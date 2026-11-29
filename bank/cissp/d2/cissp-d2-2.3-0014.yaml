@@ -1,0 +1,34 @@
+id: cissp-d2-2.3-0014
+subdomain: '2.3'
+difficulty: easy
+stem: A company plans to give its 6,000 staff an AI assistant that answers from any file the user can open. In a pilot it
+  quoted salary files and board papers to junior staff, from sites shared company-wide years ago, and few of those files
+  carry labels. Staff mostly want it for policies and handbooks, which also sit in company-wide sites. Which step BEST
+  prepares the rollout?
+options:
+  A: Exclude sites shared company-wide from the assistant's index, and roll it out
+  B: Block the assistant from answering from files labelled Restricted, and roll it out
+  C: Roll the assistant out in stages, monitoring its answers for sensitive content
+  D: Have site owners review company-wide sharing and narrow it, then roll out
+answer: D
+explanation:
+  why_correct: The assistant did not create the exposure; it made it easy to find files that any employee could already open,
+    because their sites were shared too widely. The owner of each site knows what it holds and who needs it, so having owners
+    review and narrow company-wide sharing fixes the access itself, keeps the policies and handbooks available, and lets the
+    assistant safely follow the permissions that remain.
+  why_not:
+    A: Excluding those sites stops the assistant quoting them, but it also removes the policies and handbooks staff want
+      from it, and the salary files and board papers stay open to any employee who browses or searches.
+    B: Blocking labelled files is a useful safeguard where labels are in place, but few of the exposed files carry labels,
+      so the assistant would keep quoting most of them.
+    C: A staged rollout limits how many people are affected at first, but monitoring answers finds the exposure after
+      sensitive content has been shown, and the overshared sites stay as they are.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

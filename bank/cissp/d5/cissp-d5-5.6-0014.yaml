@@ -1,0 +1,35 @@
+id: cissp-d5-5.6-0014
+subdomain: '5.6'
+difficulty: medium
+stem: Twelve internal applications, half of them vendor products that support only LDAP simple binds, authenticate staff
+  by binding to the corporate directory with the username and password typed at sign-in. In a test, a tester signed in to
+  three of them as any staff member he chose, the finance director included, by typing that person's username and leaving
+  the password blank. Which change BEST closes this?
+options:
+  A: Have the directory refuse anonymous binds that give no username and no password
+  B: Have the directory refuse binds that give a username with no password
+  C: Have the directory refuse simple binds and accept only SASL binds
+  D: Have the directory find and reset any account whose password is blank
+answer: B
+explanation:
+  why_correct: 'A simple bind that names a user but gives an empty password is what the LDAP standard calls an unauthenticated
+    bind: the directory can treat it as anonymous and report success, and these applications take that success as proof of
+    the password. Setting the directory to refuse unauthenticated binds fixes the flaw at the one place every application relies
+    on, including vendor products that cannot be changed, and leaves real simple binds working.'
+  why_not:
+    A: Refusing anonymous binds is standard hardening and is the setting most people reach for, but it covers binds that give
+      no name at all. The tester named a real user, which the standard treats as a separate, unauthenticated bind that this
+      setting does not catch.
+    C: Accepting only SASL binds would stop empty-password simple binds, but half the applications support nothing except simple
+      binds, so they could no longer sign anyone in.
+    D: Clearing blank passwords fixes accounts that really have none, but the tester signed in as anyone he chose, whose
+      accounts have ordinary passwords. The bind succeeded because no password was checked at all.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

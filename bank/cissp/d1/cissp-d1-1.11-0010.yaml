@@ -1,0 +1,34 @@
+id: cissp-d1-1.11-0010
+subdomain: '1.11'
+difficulty: medium
+stem: A bank assesses each of its 15 critical suppliers yearly, and all of them passed. Its continuity plan relies on moving
+  work to another supplier of the same service if one fails. Last month ransomware at a managed IT provider halted four of
+  the suppliers for a week, and the bank's card payments stopped. Which change BEST reduces this risk?
+options:
+  A: Require critical suppliers to test their continuity plans yearly, giving the bank the results
+  B: Require critical suppliers to report incidents affecting the bank's services within 24 hours
+  C: Assess critical suppliers in more depth, with an on-site review of each one's IT operations
+  D: Require critical suppliers to name key subcontractors, and map those shared between them
+answer: D
+explanation:
+  why_correct: The bank's plan treated its suppliers as independent alternatives, but four of them depended on the same
+    provider, so one attack took out the service and its fallbacks together. That is a concentration risk that no review
+    of a single supplier can show. Having critical suppliers name their key subcontractors, and mapping which ones are
+    shared, shows where alternatives have a common point of failure, so the bank can choose fallbacks that really are
+    independent or plan for losing them together.
+  why_not:
+    A: Tested continuity plans help each supplier recover faster, but each plan is judged on its own, and the bank's
+      fallback still failed because the alternatives went down together, which no single supplier's test reveals.
+    B: Prompt incident reports let the bank start its own response sooner, but they arrive after the shared provider has
+      failed, and the bank's fallback would still be down with the rest.
+    C: A deeper review might find that a supplier uses a managed IT provider, but it still looks at each supplier alone, so
+      it does not show that four alternatives share the same one.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

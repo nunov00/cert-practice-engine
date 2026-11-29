@@ -1,0 +1,34 @@
+id: cissp-d8-8.4-0014
+subdomain: '8.4'
+difficulty: medium
+stem: A bank wants to add a vendor's closed-source fraud-scoring SDK to its mobile banking app, where it will collect
+  device signals. Other firms have found similar SDKs sending location and contact data to advertising networks. The
+  vendor offers a SOC 2 Type II report on its scoring service and its own penetration test of the SDK, but will not
+  share source code. Which step BEST addresses the bank's concern?
+options:
+  A: Review the SOC 2 report's controls over how the scoring service handles device data
+  B: Review the vendor's penetration test of the SDK, and the fixes made after it
+  C: Agree contract terms limiting what data the SDK may collect, with audit rights
+  D: Test the app built with the SDK, observing what data it collects and where it goes
+answer: D
+explanation:
+  why_correct: The concern is what the SDK itself does inside the bank's app, which data it gathers and where it sends it.
+    Without source code, the direct evidence is to run a build of the app with the SDK and watch its behaviour, the
+    permissions and data it reads and the destinations of its network traffic, so the bank sees the collection it worries
+    about rather than relying on the vendor's account.
+  why_not:
+    A: A SOC 2 report gives tested assurance over the vendor's service, but it covers how the service handles data it
+      receives, not what the SDK collects on the phone or sends elsewhere.
+    B: A penetration test looks for weaknesses an attacker could exploit, not for data the SDK collects and shares by
+      design, and this one was commissioned and reported by the vendor.
+    C: Contract limits give the bank recourse and set expectations, but they are promises, and the firms that found
+      similar SDKs leaking data had terms too; they do not show what this SDK actually does.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

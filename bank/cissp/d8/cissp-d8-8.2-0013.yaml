@@ -1,0 +1,32 @@
+id: cissp-d8-8.2-0013
+subdomain: '8.2'
+difficulty: medium
+stem: A company's main branch accepts a merge only after an approving review. Last month a developer had a change approved
+  by the module's code owner, then pushed one more commit that turned off a signature check, and merged the pull request
+  himself an hour later. Which change to the repository rules BEST prevents a repeat?
+options:
+  A: Require two approving reviews before any merge to the main branch
+  B: Require the code owners of changed files to approve before merge
+  C: Require approvals to be given again when new commits are pushed
+  D: Require each commit in a pull request to be signed by its author
+answer: C
+explanation:
+  why_correct: The review was real, but it approved a version of the change that was not the one merged. Dismissing
+    approvals whenever new commits are pushed ties each approval to the exact code being merged, so a commit added after
+    review cannot reach the main branch until someone has reviewed it too.
+  why_not:
+    A: A second reviewer helps against a single careless or colluding approver, but both approvals would have been given
+      before the extra commit and would still count, so the unreviewed change would merge as before.
+    B: Code owner approval puts the right expert on each change, but the code owner had already approved this pull request,
+      and that approval would still stand after the new commit.
+    D: Signed commits prove who wrote each change, which matters when an account may be misused, but the developer's
+      identity was never in doubt; the problem was that nobody reviewed his last commit.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

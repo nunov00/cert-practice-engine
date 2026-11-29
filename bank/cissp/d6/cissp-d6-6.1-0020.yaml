@@ -1,0 +1,32 @@
+id: cissp-d6-6.1-0020
+subdomain: '6.1'
+difficulty: hard
+stem: A logistics company's new SOC is staffed by analysts promoted from IT support, who have written few detection rules
+  and have never seen attack techniques in the company's own telemetry. The CISO wants them able to detect the techniques
+  of the ransomware groups targeting the sector by the end of the quarter. Which test approach BEST fits?
+options:
+  A: An unannounced red-team test emulating those groups, reporting each step missed
+  B: Weekly breach-and-attack simulation of those groups' techniques, reporting each one missed
+  C: A tabletop exercise walking the analysts through a recent intrusion by one of those groups
+  D: A purple-team exercise running those groups' techniques with the analysts, tuning rules
+answer: D
+explanation:
+  why_correct: The aim is to build detection capability quickly, not to measure a SOC whose gaps are already expected. In
+    a purple-team exercise testers run each technique while the analysts watch what it leaves in their own telemetry, then
+    write and retest rules on the spot, so inexperienced analysts learn and the coverage improves within the quarter.
+  why_not:
+    A: An unannounced red-team test is the right way to measure a mature SOC's real detection and response, but here it would
+      mostly confirm known gaps, and a report of missed steps does not teach analysts how to build the rules.
+    B: Automated simulation suits a SOC that can turn each reported miss into a rule, and it is useful later to check rules
+      keep working, but these analysts have never seen the techniques and need guidance to write rules for them.
+    C: A tabletop builds shared understanding of response steps and decisions, but it generates no telemetry, so the analysts
+      write and test no detection rules.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

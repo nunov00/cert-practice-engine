@@ -1,34 +1,35 @@
 id: cissp-d4-4.3-0032
 subdomain: '4.3'
 difficulty: medium
-stem: A parcel carrier is designing how 8,000 van trackers will report positions to a message broker over the mobile network,
-  each publishing to a topic named after its van, which is where dispatch and the claims team read that van's history. Its
-  insurer accepts that history as evidence of where a van's cargo was. Trackers sit loose in cabs, and the carrier assumes
-  credentials will be pulled from some of them. Which design BEST fits?
+stem: A parcel carrier is designing how 8,000 van trackers will report positions to a message broker over the mobile network.
+  Each tracker publishes to a topic named after its van, and dispatch and the claims team read a van's history from that topic.
+  Its insurer accepts that history as evidence of where a van's cargo was. Trackers sit loose in cabs, where drivers and others
+  can handle them unwatched for hours. Which design BEST fits?
 options:
-  A: A certificate per tracker, with the broker rejecting reports that show implausible tracks
-  B: A signing key per tracker, the broker verifying each report's signer and accepting any topic
-  C: A certificate per tracker, each allowed to publish only to the topic of its own van
-  D: A certificate per tracker, with the van number carried in each report's payload
+  A: A certificate per tracker, with the broker matching the van number in each report to the certificate
+  B: A certificate per tracker, revoked at the broker as soon as that tracker is reported missing
+  C: A certificate per tracker, with each one allowed to publish only to the topic of its own van
+  D: A certificate per tracker, its private key kept in a secure element that will not export it
 answer: C
 explanation:
   why_correct: A van's history is whatever arrives on its topic, so the broker must tie each topic to the one tracker allowed
     to publish there. A certificate per tracker gives each van its own identity, and an access rule admitting each identity
-    only to its own van's topic means credentials pulled from one tracker can write only that van's history. They can no
-    longer be used to rewrite where any other van's cargo was.
+    only to its own van's topic means a tracker that has been tampered with, or credentials taken from it, can write only that
+    van's history. They can no longer be used to rewrite where any other van's cargo was.
   why_not:
-    A: Plausibility checks catch crude fakes such as jumps across the country, but a forger posting on another van's topic
-      can send a smooth, believable route, and the broker still accepts any certificate on any topic.
-    B: Signatures prove which tracker produced each report, but the broker accepts a validly signed report on any van's
-      topic, so credentials pulled from one tracker still write into other vans' histories.
-    D: Per-tracker certificates identify each device, but the broker files reports by topic and does not check the van number
-      written in the payload, so a tracker can still post on another van's topic.
+    A: Matching the van number in the report to the certificate checks the report's content, but the history is read from
+      the topic, not from the number inside each report, so a report carrying the right number can still be posted on another
+      van's topic and land in that van's history.
+    B: Revoking a missing tracker's certificate is sound practice, but trackers can be handled unwatched for hours, so a key
+      can be copied from one that is never reported missing, and until then it can post on any van's topic.
+    D: A secure element stops the key being copied, but anyone who can handle a tracker for hours can drive it to publish
+      what they choose, and nothing at the broker stops it posting on another van's topic.
 status: draft
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-11-28-daily-cissp
-  checked_by: 2026-11-28-daily-cissp-check
-  check_verdict: pass
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: fail
   options_only: not_obvious

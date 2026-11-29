@@ -1,0 +1,34 @@
+id: cissp-d3-3.2-0011
+subdomain: '3.2'
+difficulty: hard
+stem: A defence agency's file server enforces Bell-LaPadula labels on Unclassified and Secret files, using commercial backup
+  software the agency has not evaluated. Every file is backed up to tape each night. Tapes go to two vaults, one approved
+  for Secret holdings and one that may hold only Unclassified material, whose Unclassified-cleared staff restore Unclassified
+  files on request. Which backup design BEST fits?
+options:
+  A: One backup job at Secret, writing both levels' files to tapes labelled Secret for the Secret vault
+  B: One trusted backup job that reads both levels and writes each to tapes with its own label
+  C: A backup job at each level, writing only that level's files to tapes with that label
+  D: One backup job at Unclassified, given read access to Secret files for backup alone
+answer: C
+explanation:
+  why_correct: A job running at Unclassified reads only Unclassified files and writes Unclassified tapes, and a job at Secret
+    writes Secret tapes, so neither breaks the simple security or star property and neither needs trust. Unclassified tapes
+    can go to the Unclassified vault, where its staff can restore from them, and the unevaluated backup software is never
+    relied on to keep the levels apart.
+  why_not:
+    A: Backing up at system high is simple and respects the model, but tapes labelled Secret cannot go to the Unclassified
+      vault or be handled by its staff, so they could not restore Unclassified files.
+    B: A trusted subject exempt from the star property can do this, but only if its code is verified to keep the levels apart.
+      Here that would mean trusting backup software that has not been evaluated, when the same result needs no trust.
+    D: An Unclassified subject reading Secret files breaks the simple security property, and the files it read could then
+      reach Unclassified tapes.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

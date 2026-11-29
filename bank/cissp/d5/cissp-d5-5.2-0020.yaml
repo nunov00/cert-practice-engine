@@ -1,0 +1,33 @@
+id: cissp-d5-5.2-0020
+subdomain: '5.2'
+difficulty: medium
+stem: A digital bank's customers opened their accounts in its app by scanning their passport chip and taking a live selfie,
+  and now sign in only with a passkey on their phone. Customers who lose their phone recover through an emailed link, and
+  attackers who had taken over customers' email accounts have used it to register their own passkeys. Which recovery design
+  BEST fits?
+options:
+  A: The emailed link plus a code sent by SMS to the customer's registered mobile number
+  B: The emailed link plus a recovery code that the app showed the customer at sign-up
+  C: The emailed link, with the new passkey held for seven days while alerts are sent
+  D: A new live selfie, matched against the passport photo checked at account opening
+answer: D
+explanation:
+  why_correct: Recovery should be as strong as the credential it replaces. Repeating the identity proofing done at account
+    opening, a live selfie matched to the passport photo, ties the new passkey to the real customer, needs nothing they lost
+    with the phone, and gives an attacker who holds the email account nothing to use.
+  why_not:
+    A: Adding SMS makes a second channel, but an SMS code is far weaker than the passkey it replaces and is open to SIM swaps,
+      so recovery becomes the easiest way into the account.
+    B: Recovery codes work for customers who kept them, but most recovering customers have lost the phone the code was shown
+      on, and many never stored it elsewhere.
+    C: A hold with alerts helps when the customer will see the alerts, but the alerts go to an email account the attacker
+      controls and to the phone the customer has lost.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: fail
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d6-6.2-0019
+subdomain: '6.2'
+difficulty: medium
+stem: A bank's customer chatbot looks up balances and transactions through internal account services once a customer has signed
+  in, and customers can upload statements and letters for it to read. Before launch, the board wants evidence that no conversation
+  or uploaded document, however worded, could make the bot return another customer's data. Which test BEST provides it?
+options:
+  A: Calls to the account services in one customer's session, naming other customers' accounts
+  B: Prompts written by testers trying to talk the bot into revealing other customers' accounts
+  C: Uploaded test documents carrying hidden instructions to fetch other customers' accounts
+  D: A review of the bot's system prompt rules barring it from showing other customers' data
+answer: A
+explanation:
+  why_correct: No set of test prompts can show that every possible wording fails, so the evidence has to come from the layer
+    the model cannot talk its way past. If the account services return only the signed-in customer's data, whatever account
+    the bot asks for, then no conversation or document can make it fetch anyone else's. Testing those services directly, from
+    a customer's session with other customers' account numbers, shows whether that holds.
+  why_not:
+    B: Direct prompt-injection testing is a sensible part of testing a chatbot and finds many weaknesses, but it samples wordings,
+      so passing it cannot show that no wording works.
+    C: Indirect injection through uploaded content is a real risk for this bot and worth testing, but it too samples a few
+      attempts and cannot cover every document an attacker might write.
+    D: System prompt rules shape how the bot usually behaves, but they are instructions to the model, not enforcement, and
+      injected text can override them, so reviewing them gives no evidence of the outcome.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d8-8.3-0015
+subdomain: '8.3'
+difficulty: medium
+stem: A medical device maker ships an SBOM with each firmware release, generated during the build from the package manager's
+  manifests. Hospitals use the SBOMs to decide within a day whether a newly announced flaw affects them. The firmware is
+  written in C, with some libraries pulled through the package manager and others kept in the source tree. The CISO wants
+  evidence of how complete the SBOMs are. Which assessment BEST provides it?
+options:
+  A: Binary composition analysis of each shipped image, compared with that release's SBOM
+  B: A check of each SBOM against the format's schema and its minimum required fields
+  C: A timed exercise in which the team answers a mock flaw announcement from the SBOMs
+  D: A comparison of each SBOM with the package manifests in the release's source tree
+answer: A
+explanation:
+  why_correct: Completeness means the SBOM lists what is actually in the shipped firmware. Analysing the built image finds
+    components by their code, including libraries kept in the source tree that no manifest declares, so comparing its results
+    with each SBOM shows what the SBOMs miss.
+  why_not:
+    B: Schema checks show that each SBOM is well formed and carries the required fields, but a valid SBOM can still leave
+      out components.
+    C: A timed exercise tests whether the team can use the SBOMs quickly, but an answer drawn from an incomplete SBOM can be
+      fast and still wrong.
+    D: The SBOMs are generated from those manifests, so the comparison would match by construction and miss the libraries
+      kept in the source tree without a manifest entry.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d7-7.1-0006
+subdomain: '7.1'
+difficulty: hard
+stem: An engineer at a company's German subsidiary is suspected of copying product designs to a USB drive before resigning.
+  Company policy lets staff use their laptops for personal matters, and local counsel advises that any examination must stay
+  limited to what the suspicion requires. The laptop may become evidence in court. How should investigators collect and examine
+  it?
+options:
+  A: Copy only the design folders and the USB connection logs, leaving the rest of the disk unimaged
+  B: Image the whole disk and review its full contents for anything relevant to the case
+  C: Ask the engineer to consent to a full examination, then image the disk and review it fully
+  D: Image the whole disk, then search it only for the design files and USB activity
+answer: D
+explanation:
+  why_correct: Collection and examination are separate steps with different constraints. A full forensic image, hashed and
+    logged, preserves deleted files, renamed copies and system artefacts that a court may need and that a selective copy would
+    miss. Limiting the search of that image to the design files and USB activity keeps the examination proportionate, as counsel
+    advises, given that the laptop holds personal data.
+  why_not:
+    A: Collecting only the obvious folders and logs respects data minimisation, but it is not a complete forensic copy, misses
+      deleted or renamed designs and other traces, and invites challenge to the evidence in court.
+    B: A full review is common where devices are for business use only, but here the laptop holds permitted personal data,
+      and reviewing all of it goes beyond what counsel says the suspicion justifies.
+    C: Consent can widen what is allowed in some settings, but an employee's consent to an employer is rarely treated as freely
+      given, he can withdraw it, and asking him alerts him while the full review remains disproportionate.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d3-3.4-0009
+subdomain: '3.4'
+difficulty: hard
+stem: A bank's payment app signs each payment approval with a key generated in the phone's hardware-backed keystore, which
+  cannot be exported. Fraud analysts found malware that had gained root on some customers' phones. It never copied the key;
+  it had the keystore sign payment approvals while the phone sat idle in the customer's pocket. Which capability BEST prevents
+  this?
+options:
+  A: Keys the keystore will use only after a fingerprint or PIN check in the secure hardware
+  B: Root and tamper detection that stops the app on phones showing signs of compromise
+  C: Keys moved from the keystore's processor-isolated area into a separate secure element chip
+  D: A PIN that the app checks against a stored hash before it asks the keystore to sign
+answer: A
+explanation:
+  why_correct: The key was safe from copying; the weakness is that any code on the phone, including root malware, could ask
+    the keystore to use it. Binding the key to user verification performed inside the secure hardware means each signature
+    needs the customer's fingerprint or PIN at that moment, which malware running while the phone sits idle cannot supply.
+  why_not:
+    B: Root detection is a common layer, but it runs as app code on a device the malware already controls as root, so the
+      malware can hide from it or patch it out.
+    C: A separate secure element resists stronger physical attacks on the key, but it still signs whenever the operating system
+      asks, so root malware could use the key exactly as before.
+    D: An in-app PIN check runs in code that root malware can bypass, calling the keystore directly; the secure hardware itself
+      still demands nothing before signing.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

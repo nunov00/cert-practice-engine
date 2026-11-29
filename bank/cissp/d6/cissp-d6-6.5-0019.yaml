@@ -1,0 +1,33 @@
+id: cissp-d6-6.5-0019
+subdomain: '6.5'
+difficulty: medium
+stem: A refinery's audit committee wants internal audit's own opinion, in this year's annual report, on the security of the
+  plant's control systems. None of the auditors knows industrial control systems, and the team cannot hire before the report
+  is due. The plant's engineering team offers to run whatever tests the auditors specify. How should the chief audit executive
+  proceed?
+options:
+  A: Engage an OT security specialist to test under the audit plan, reviewing the work before using it
+  B: Engage an OT security firm to perform the audit and report its opinion to the committee directly
+  C: Have the auditors inspect the engineers' configuration records and interview them against the plan
+  D: Have the engineers run the tests the auditors specify, with an auditor observing each one
+answer: A
+explanation:
+  why_correct: Internal audit may use an outside expert to fill a skills gap, provided it checks the expert's competence and
+    objectivity, directs the work within its plan and evaluates the results before relying on them. The opinion then stays
+    internal audit's own, as the committee asked, while resting on testing done by someone able to do and judge it.
+  why_not:
+    B: An independent firm reporting straight to the committee suits a committee that wants an outside opinion, but this one
+      asked for internal audit's own, which the auditors cannot give on work they did not direct or evaluate.
+    C: Inspection and inquiry are normal audit evidence, but auditors without control-system knowledge cannot tell whether
+      the records and answers show secure configurations, and the evidence comes entirely from the people being audited.
+    D: Observing tests the auditors specify keeps some control over the work, but the auditee would be testing its own systems,
+      and auditors who do not know the technology cannot tell whether what they watch is a meaningful test.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

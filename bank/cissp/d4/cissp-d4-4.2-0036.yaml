@@ -1,0 +1,33 @@
+id: cissp-d4-4.2-0036
+subdomain: '4.2'
+difficulty: hard
+stem: An insurer's claims handlers open thousands of PDFs and Office files a day that members of the public upload to its
+  claims portal, and forward many of them to outside loss adjusters and repairers, who, like the handlers, need only each document's visible content. Twice this year, uploads that had passed
+  the portal's anti-malware scan exploited reader flaws for which no patch yet existed. Which control BEST protects against
+  such files?
+options:
+  A: Detonation of each upload in a sandbox, releasing only files that show no malicious behaviour
+  B: A remote isolated viewer that streams each upload to handlers as rendered pages
+  C: Rebuilding of each upload from its visible content, without scripts or embedded objects
+  D: A hardened reader with scripting off, run in an application sandbox on each handler's PC
+answer: C
+explanation:
+  why_correct: 'Content disarm and reconstruction does not need to recognise the exploit: it rebuilds each file from its visible
+    content and drops scripts, embedded objects and malformed structures, so an unknown reader exploit does not survive. Because
+    the file itself is cleaned, the copies forwarded to adjusters and repairers are safe too.'
+  why_not:
+    A: 'Sandbox detonation can catch unknown exploits, but it is still detection: files crafted to stay dormant under analysis
+      pass, and whatever passes is forwarded intact.'
+    B: Remote viewing protects the handlers' own PCs, but the original files are still forwarded unchanged to adjusters and
+      repairers, whose readers the exploit can then attack.
+    D: A hardened, sandboxed reader reduces what an exploit can do on the handler's PC, but it leaves the file unchanged for
+      everyone it is forwarded to, and sandbox escapes exist for unpatched flaws.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

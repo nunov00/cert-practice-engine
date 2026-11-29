@@ -1,0 +1,33 @@
+id: cissp-d6-6.4-0020
+subdomain: '6.4'
+difficulty: hard
+stem: A fuzzing campaign against a document converter's parser produced 6,000 crashing inputs, and the team can triage about
+  40 before release. The converter handles files uploaded by anyone, in a sandboxed worker that restarts within a second
+  after any crash. The fuzzing build ran with a memory-error sanitizer. Which crashes should the report put FIRST for fixing?
+options:
+  A: The crash stacks reached by the largest number of crashing inputs, one input from each
+  B: The crashes that also occur in the release build, which runs without the sanitizer
+  C: The unique crashes that the sanitizer reports as out-of-bounds writes or use-after-free
+  D: The crashes in the header-parsing code, which each uploaded file passes through
+answer: C
+explanation:
+  why_correct: Because the worker restarts within a second, a plain crash costs little more than one failed conversion. The
+    serious risk is memory corruption that an attacker's file could turn into code execution in the worker, and out-of-bounds
+    writes and use-after-free are the sanitizer findings most likely to be exploitable. Deduplicating those and fixing them
+    first puts the limited triage effort where the impact is.
+  why_not:
+    A: Grouping by crash stack is the right way to deduplicate, but how many inputs reach a stack says how easy the bug is
+      to hit, not how severe it is, and here most crashes cost only a restart.
+    B: Crashes that reproduce in release builds are certain to affect users, but here a crash costs little, and the most
+      dangerous memory errors often corrupt data silently in a release build without crashing at all.
+    D: Code that every file reaches is more exposed, but a crash there still costs only a restart, and a corruption bug deeper
+      in the parser is reachable by any uploaded file built to reach it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
