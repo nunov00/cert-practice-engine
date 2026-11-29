@@ -1,0 +1,33 @@
+id: cissp-d5-5.5-0017
+subdomain: '5.5'
+difficulty: medium
+stem: At a bank, staff on parental, sick or study leave of up to a year keep their full access. An audit found payments approved
+  and customer files exported from three such accounts during the leave. Staff on leave must still reach the HR portal for
+  payslips and benefits, which signs in through the same directory. HR records when each leave starts, and returns are often
+  earlier than planned. Which change BEST addresses this?
+options:
+  A: Accounts disabled automatically when a leave starts, re-enabled when HR records the return
+  B: MFA required at each sign-in, from a registered device, for accounts HR records as on leave
+  C: Accounts put in a leave role with HR self-service only, restored when HR records the return
+  D: Accounts disabled after 30 days without sign-in, re-enabled by the service desk on request
+answer: C
+explanation:
+  why_correct: Staff on leave need no business access, only HR self-service. Moving each account into a leave role when HR
+    records the start removes payment and customer-data rights for the whole leave, keeps the HR portal working, and restores
+    the normal role on the actual return date, early or not, from the same HR record.
+  why_not:
+    A: Disabling accounts is the usual answer for long absences, but here it also cuts staff off from the HR portal they must
+      reach for payslips and benefits.
+    B: MFA makes stolen passwords less useful, but the accounts keep full rights, so misuse by the holder or by anyone who
+      passes MFA still reaches payments and customer files.
+    D: An inactivity rule waits a month after leave starts, cuts off the HR portal too, and relies on service desk re-enabling
+      that can restore full access without checking leave status.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

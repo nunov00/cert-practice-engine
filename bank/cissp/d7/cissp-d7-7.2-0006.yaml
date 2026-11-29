@@ -1,0 +1,32 @@
+id: cissp-d7-7.2-0006
+subdomain: '7.2'
+difficulty: medium
+stem: A company's three SIEM engineers hold full administrator rights on the SIEM, which they need to maintain it, including
+  its approval workflows and alert settings, and they write its detection rules and suppressions. An audit found that one had added a suppression hiding alerts on his own account's
+  access to the payroll database, and nobody noticed for five months. Which change BEST addresses this?
+options:
+  A: Require a second engineer's approval in the SIEM's workflow for each rule or suppression change
+  B: Add a fixed rule alerting on payroll access by any SIEM engineer, exempt from suppression
+  C: Copy the SIEM's own change log to a store they cannot alter, reviewed outside their team
+  D: Rotate rule writing among the three engineers each quarter, with peer review of the last set
+answer: C
+explanation:
+  why_correct: The people who run the monitoring cannot be the only ones who watch it. Sending the SIEM's record of rule and
+    suppression changes to a store the engineers cannot alter, with someone outside the team reviewing it, means any change
+    that hides activity is seen by a person they do not control, whatever account or system it concerns.
+  why_not:
+    A: Approval workflows are good practice for detection changes, but the workflow is a setting inside the SIEM that the
+      engineers administer, so they can change or bypass it, and the control rests on the people it is meant to check.
+    B: A protected rule covers the case that was found, but it lives in the SIEM the engineers administer, so they can change
+      or disable it, and it does nothing for suppressions that hide other activity.
+    D: Rotation and peer review spread knowledge and catch mistakes, but each reviewer is a fellow administrator, and a suppression
+      could stand for a quarter before anyone looks.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

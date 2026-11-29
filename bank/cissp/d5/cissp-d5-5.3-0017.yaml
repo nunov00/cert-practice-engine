@@ -1,0 +1,35 @@
+id: cissp-d5-5.3-0017
+subdomain: '5.3'
+difficulty: hard
+stem: A company's staff use a SaaS file-sharing service through SAML sign-in with the corporate identity provider. In a test,
+  a consultant signed in to his own account, captured the signed response before his browser posted it, and hid it in a web
+  page that posts it automatically. A colleague who opened the page was signed in as him and uploaded a client contract into
+  his account. Which change BEST stops this?
+options:
+  A: Record each accepted assertion's ID and reject any that is presented again
+  B: Require the identity provider to encrypt each assertion to the service's key
+  C: Accept only responses to a sign-in request the service issued to that browser
+  D: Require multi-factor sign-in at the identity provider for each service sign-in
+answer: C
+explanation:
+  why_correct: The service accepted a response that nobody in that browser had asked for. Because it took any valid, unsolicited
+    response, the consultant could plant his own sign-in in a colleague's browser (login cross-site request forgery), so her
+    uploads landed in his account. Accepting only responses whose InResponseTo matches a request the service issued, tied
+    to that browser's session, rejects the planted response. Sign-ins started from the identity provider's portal can still
+    work by linking to the service's own sign-in address, which then issues the request.
+  why_not:
+    A: 'A replay cache stops a response being used twice, but this response was used only once: the consultant never posted
+      it himself, so the colleague''s browser presented it first and the cache would accept it.'
+    B: Encryption keeps the assertion's contents from being read in transit, but the consultant does not need to read it;
+      he only forwards the opaque response, which the service still decrypts and accepts.
+    D: Stronger sign-in at the identity provider protects against stolen passwords, but the consultant signed in as himself
+      and completed any factors legitimately, so the planted response would carry MFA as well.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,35 @@
+id: cissp-d1-1.6-0010
+subdomain: '1.6'
+difficulty: medium
+stem: A platform team wrote a cloud guideline as advice for project teams, covering naming, tagging and cost tips, and one
+  line saying storage buckets "must" log each read. Auditors then rated eleven teams non-compliant with that line. The
+  board-approved policy requires access to confidential data to be logged, and the cloud standard covers encryption and
+  network rules. What should the CISO do?
+options:
+  A: Put the bucket logging rule in the cloud standard, approved through its usual process
+  B: Reword the guideline's "must" as "should", as it was written as advice for teams
+  C: Have the risk committee approve the guideline, so that teams are held to it as written
+  D: Write a bucket logging procedure that the platform team maintains for project teams
+answer: A
+explanation:
+  why_correct: The policy already requires logging of access to confidential data, and in the cloud nothing mandatory says
+    how that is met, so the one line that does say it sits in a document that is advisory by nature. A specific, mandatory
+    technical requirement belongs in a standard. Moving the logging rule into the cloud standard, through its normal
+    approval, makes it binding and auditable in the right place, while the naming, tagging and cost tips stay as advice in
+    the guideline.
+  why_not:
+    B: Rewording would be right if the line were only good advice, as the rest of the guideline is. Here it carries out a
+      policy requirement, so softening it to "should" would leave the policy with nothing mandatory beneath it in the cloud.
+    C: Approval would make the line binding, but it would also make the naming, tagging and cost tips mandatory, and
+      teams would then be audited against advice. A mandatory document is a standard, whatever it is called.
+    D: A procedure is useful for showing teams how to switch logging on, but procedures describe how to meet a
+      requirement; without the requirement in the standard, the procedure has nothing mandatory to carry out.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

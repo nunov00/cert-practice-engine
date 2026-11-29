@@ -1,0 +1,35 @@
+id: cissp-d3-3.1-0011
+subdomain: '3.1'
+difficulty: hard
+stem: A design firm's web editor lets customers' staff co-edit project drawings in sessions that stay open for days, and the
+  server checks a user's rights when a session opens. Rights come from each project's sharing list, from groups synced hourly
+  from each customer's directory, and from legal holds that freeze a single file the moment they are placed. A contractor dropped
+  from a customer's project group kept editing that project's drawings for a week. Which design change BEST prevents this?
+options:
+  A: Each sharing, group or hold change pushed to open sessions, closing those whose user has lost the project
+  B: A five-minute rights token for each session, reissued only after a fresh server rights check
+  C: A rights check on the server for each edit, against the user's current rights to the file being changed
+  D: A rights check on the server for each edit, against the project's current sharing list and group data
+answer: C
+explanation:
+  why_correct: The flaw is that authorisation is decided once, at session start, and then trusted for days. Checking every
+    edit on the server against the user's current rights to that file, from all three sources, makes a group removal take
+    effect on the next edit and a legal hold freeze its file at once (complete mediation at the granularity the rights are
+    set).
+  why_not:
+    A: Pushing changes to open sessions is a strong event-driven design and would have ended the contractor's session, but
+      it judges access to the project, and a hold freezes one file without removing anyone from the project, so the file stays
+      editable in open sessions.
+    B: Short-lived tokens bound the delay to minutes and are a common way to refresh rights, but a hold must freeze its file
+      the moment it is placed, and edits made under a still-valid token in those minutes would change it.
+    D: Checking each edit against current sharing and groups would have stopped the contractor at once, but it leaves out
+      legal holds, which are set per file rather than per project, so edits to a frozen file would still be accepted.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d4-4.3-0033
+subdomain: '4.3'
+difficulty: medium
+stem: About 60 business applications at a manufacturer check users' passwords by binding to its directory with LDAP simple
+  binds on port 389. The applications come from 40 vendors, and each offers TLS as a setting for its directory connection.
+  A tester who took over a test server on the server VLAN captured service account and user passwords from that traffic. Which
+  change BEST closes this exposure?
+options:
+  A: LDAP over TLS for each application's binds, with the directory refusing simple binds in clear
+  B: A directory replica for the applications on its own VLAN, reachable only from their servers
+  C: Kerberos authentication for each application in place of its LDAP simple binds
+  D: Service account passwords held in a vault and rotated monthly, with user binds unchanged
+answer: A
+explanation:
+  why_correct: Simple binds send passwords in clear, so anyone positioned on the path can read them. Each application already
+    supports TLS, so turning it on encrypts every bind, and having the directory refuse cleartext simple binds ensures no
+    application quietly stays unprotected.
+  why_not:
+    B: Isolating the traffic narrows who can see it, but the passwords still cross that VLAN in clear, so any compromised
+      application server, or any device later added there, can capture them.
+    C: Kerberos avoids sending passwords at all and is the stronger design where supported, but it depends on each of 40 vendors'
+      products supporting it, while TLS is already available in all of them.
+    D: Vaulting and rotating service account passwords limits how long a captured one stays useful, but user passwords are
+      still sent in clear on every sign-in.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

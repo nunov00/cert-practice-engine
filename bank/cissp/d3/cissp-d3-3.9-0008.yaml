@@ -1,0 +1,32 @@
+id: cissp-d3-3.9-0008
+subdomain: '3.9'
+difficulty: medium
+stem: A colocation provider's data halls are cooled by high-volume air handlers that change the air many times an hour. A
+  clean-agent system floods a hall when two ceiling smoke detectors trigger. Customers want engineers warned of a smouldering
+  cable or power supply early enough to find and remove it before any discharge. Which detection measure BEST fits?
+options:
+  A: Ceiling spot smoke detectors added at half the current spacing, alarming at a lower threshold
+  B: Linear heat-detection cable run along the cable trays above each row of racks
+  C: Temperature sensors at each rack's air inlet, alerting the operations centre above a set limit
+  D: Aspirating smoke detection drawing air samples from the racks and the air-handler returns
+answer: D
+explanation:
+  why_correct: In high-airflow halls, smoke from a smouldering component is diluted and carried away from ceiling detectors.
+    Aspirating detection actively samples air where it collects, at the racks and the air-handler returns, and is sensitive
+    enough to raise a very early warning long before the smoke reaches the level that triggers the suppression detectors.
+  why_not:
+    A: Closer, more sensitive spot detectors help in still air, but the same airflow still dilutes the smoke before it reaches
+      the ceiling, and lower thresholds bring false alarms without giving the very early warning sought.
+    B: Linear heat cable suits cable trays where fire may spread, but it responds to heat at the cable, usually after a fire
+      is well developed, not to the faint smoke of a component starting to smoulder.
+    C: Inlet temperature sensors watch cooling performance; a smouldering power supply inside a rack barely changes the air
+      entering it, so they would not warn of it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

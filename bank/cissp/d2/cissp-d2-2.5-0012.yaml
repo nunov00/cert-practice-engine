@@ -1,0 +1,33 @@
+id: cissp-d2-2.5-0012
+subdomain: '2.5'
+difficulty: hard
+stem: A company keeps web proxy logs, with each user's name, for three years for investigations, and the privacy officer
+  says that is too long. Nearly all lookups use the last 90 days, but insider cases sometimes need a suspect's browsing
+  from up to 18 months before the case opened. Which retention rule BEST fits?
+options:
+  A: Full logs for 90 days, then pseudonymised logs to 18 months, re-identified only on approval
+  B: Full logs for 18 months, with access to logs older than 90 days limited to investigators
+  C: Full logs for 90 days, then only daily totals for each website kept to 18 months
+  D: Full logs for 90 days, with a named suspect's logs kept longer once a case opens
+answer: A
+explanation:
+  why_correct: Retention should match each need for the data. Identified logs serve almost every lookup within 90 days,
+    while the rarer insider cases need a person's history further back. Replacing names with pseudonyms after 90 days, and
+    keeping those logs to 18 months with re-identification only on an approved case, keeps that history available while
+    the logs of everyone else no longer name them for most of that time.
+  why_not:
+    B: Eighteen months of full logs meets the investigators' need and limiting access reduces misuse, but every employee's
+      named browsing is kept for over a year when nearly all lookups need only 90 days.
+    C: Daily totals per website minimise the data well, but they cannot show what one person browsed, so the insider cases
+      the longer period exists for could not be investigated.
+    D: Preserving a suspect's logs when a case opens is a sound legal-hold step, but by then the history from before the
+      case opened, which these cases need, would already have been deleted after 90 days.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d1-1.12-0010
+subdomain: '1.12'
+difficulty: medium
+stem: At a law firm, partners' email and calendars are run by their assistants, who answer most messages and accept
+  meetings on the partners' behalf. Recent spear-phishing aimed at partners used fake court deadlines and urgent client
+  requests. Partners rarely complete the yearly awareness e-learning. Which addition to the awareness programme is MOST
+  likely to reduce this risk?
+options:
+  A: Short one-to-one briefings for partners on the lures aimed at them, given by the CISO
+  B: Role-based sessions for assistants on the lures aimed at partners, with practice cases
+  C: Simulated fake-deadline emails sent to partners, with results shown to the managing partner
+  D: Completion of the yearly e-learning made a condition of each partner's annual review
+answer: B
+explanation:
+  why_correct: The lures are addressed to partners, but the people who open and act on those messages are the assistants,
+    so they are the ones who decide whether a fake deadline is believed. Sessions built for their role, on the lures aimed
+    at their partners and with practice cases, train the people at the point of decision and teach them how to check an
+    urgent request before acting on it.
+  why_not:
+    A: Personal briefings suit busy senior staff and make the threat real for them, but the partners rarely handle these
+      messages themselves, so the briefing misses the people who answer them.
+    C: Simulations aimed at partners measure and rehearse the right lures, but the assistants would be the ones to receive
+      and handle them, and a result reported against the partner teaches the wrong person.
+    D: Tying completion to the review gets the e-learning done, but it is generic content for people who mostly do not read
+      the mail, so it does little for the messages that reach the assistants.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

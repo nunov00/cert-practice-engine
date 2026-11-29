@@ -1,0 +1,34 @@
+id: cissp-d2-2.1-0012
+subdomain: '2.1'
+difficulty: hard
+stem: A company's levels, in rising order, are Internal (any employee), Confidential (named groups) and Restricted (named
+  people). An HR dashboard shows average salary, bonus and performance rating per team, computed from Restricted HR records.
+  Most teams have over 20 staff, but some have two or three. The company wants every employee to be able to see the dashboard.
+  Which classification decision BEST fits?
+options:
+  A: Restricted, the level of the HR records that its figures are drawn from
+  B: Internal, as it shows team averages rather than any one person's record
+  C: Internal, once figures for teams below a minimum size are merged or withheld
+  D: Confidential, limited to managers, as small teams' figures could identify staff
+answer: C
+explanation:
+  why_correct: Classification follows the impact of disclosing what the asset actually shows. Averages over large teams
+    reveal little about any person, but an average over two or three people lets colleagues work out each one's pay and
+    rating. Merging or withholding figures for teams below a minimum size removes that disclosure from the dashboard itself,
+    so Internal then describes its impact accurately and every employee can use it, as the company wants.
+  why_not:
+    A: Derived data often inherits its source's level, but a summary that cannot reveal individuals can rightly sit lower;
+      keeping it Restricted would confine it to named people and defeat its purpose.
+    B: Aggregates are usually less sensitive than their records, but the averages for the smallest teams are close to
+      individual figures, so Internal as it stands understates their impact.
+    D: Limiting the audience is a handling choice; managers could still work out the pay and ratings of people in small
+      teams that are not theirs, and the dashboard would no longer reach the staff it was built for.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d4-4.1-0031
+subdomain: '4.1'
+difficulty: medium
+stem: A company's monitoring system polls 900 switches with SNMPv2c, and when it detects a loop it shuts the affected port
+  down with an SNMP write. A tester on a user VLAN captured the write community string as it crossed a shared link, then used
+  it to disable the uplinks of a floor's switches. Which change BEST prevents a repeat?
+options:
+  A: Switch access lists accepting SNMP only from the monitoring servers' addresses
+  B: SNMPv3 with authentication and encryption for each monitoring server's user
+  C: Read-only community strings, with ports shut down by engineers over SSH when alerted
+  D: A long random write community string on each switch, changed monthly by a script
+answer: B
+explanation:
+  why_correct: SNMPv2c sends its community string in clear and offers no real authentication of requests, so anyone who sees
+    the traffic can issue writes. SNMPv3 with authentication and privacy gives each monitoring server its own credentials,
+    encrypts the exchange and authenticates each request, so captured traffic yields nothing usable, and automatic loop shutdown
+    keeps working.
+  why_not:
+    A: Source-address lists are a sensible layer, but SNMP runs over UDP, so a tester who has the community string can forge
+      requests that appear to come from a monitoring server's address.
+    C: Read-only strings stop remote writes, but they remove the automatic loop shutdown the monitoring system performs, trading
+      a security gap for slower loop handling.
+    D: A longer string rotated monthly still crosses the network in clear on every poll, so a tester can capture the new one
+      within minutes of a change.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

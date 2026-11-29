@@ -1,0 +1,32 @@
+id: cissp-d5-5.1-0020
+subdomain: '5.1'
+difficulty: medium
+stem: A supermarket chain's card terminals sit loose on each checkout counter, attached by a cable. At three stores, criminals
+  distracted cashiers during busy afternoons and swapped terminals for doctored lookalikes within seconds, and the fakes
+  captured card details until staff noticed them days later. Which control BEST prevents this?
+options:
+  A: A check of each terminal's seals and serial number at each change of cashier, logged
+  B: Terminals locked in the store's safe whenever the store is closed, and issued at opening
+  C: Cameras over each checkout, with footage reviewed whenever a terminal is reported faulty
+  D: Each terminal held in a locked stand on the counter that only a manager's key releases
+answer: D
+explanation:
+  why_correct: The swaps happened in seconds, in front of staff, while the stores were open. A locked stand means a terminal
+    cannot be lifted off the counter without a manager's key, so a quick swap during trading is no longer possible, while
+    customers still use the terminal as before.
+  why_not:
+    A: Checking seals and serial numbers at each cashier change would find a swapped terminal within hours instead of days,
+      but it detects a swap after cards have been captured rather than preventing it.
+    B: Locking terminals away overnight stops tampering while the store is closed, but these swaps took place during busy
+      trading hours, when the terminals were out on the counters.
+    C: Cameras help investigate a swap after it is found, but footage reviewed only when a terminal is reported faulty neither
+      prevents swaps nor reveals a fake that works normally.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

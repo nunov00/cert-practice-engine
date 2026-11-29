@@ -1,0 +1,33 @@
+id: cissp-d2-2.2-0011
+subdomain: '2.2'
+difficulty: hard
+stem: A bank's print vendor prints and posts 2 million Restricted account statements a month. Its inserters collate each
+  statement's pages, fold them and fill a window envelope addressed from page 1. About once in 200,000 envelopes, a customer
+  has found another customer's last pages in place of their own. Which handling requirement BEST prevents this?
+options:
+  A: A sequence barcode on every page, which the inserter reads before it fills each envelope
+  B: A barcode on page 1 that the inserter reads and checks against the envelope's address
+  C: A page count printed on page 1, which the inserter checks against the pages it collates
+  D: A sample of sealed envelopes from each shift, opened and checked against the print file
+answer: A
+explanation:
+  why_correct: The failure is in the later pages, which one statement swaps with another's while the first page and the
+    address stay right. A barcode on every page carrying the statement's identifier and page number lets the inserter confirm
+    that each page belongs to the same statement, in order, before the envelope is filled, and divert any set that does not
+    match. That prevents the error rather than finding it afterwards.
+  why_not:
+    B: Checking page 1 against the envelope confirms the address, but page 1 is the part that shows through the window and
+      was already right. The pages that went astray come after it.
+    C: A count check catches pages that are missing or extra, but a swap leaves the number of pages unchanged, so the wrong
+      statement's pages pass.
+    D: With errors at about one in 200,000, a sample from each shift is unlikely to contain any, and it detects some errors
+      after the fact instead of preventing them.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

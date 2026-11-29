@@ -1,0 +1,32 @@
+id: cissp-d7-7.5-0006
+subdomain: '7.5'
+difficulty: medium
+stem: Vendor technicians bring software updates into a power plant's isolated control network on their own USB sticks, each
+  scanned at a kiosk in the gatehouse. Last month a stick that passed the scan also carried malware in a hidden partition,
+  which ran on an engineering station when the stick was plugged in. Which practice BEST protects the network?
+options:
+  A: Two scanning engines at the kiosk, updated daily, each checking the whole stick
+  B: Plant-owned sticks loaded at the kiosk with vendor files whose hashes are checked
+  C: Plant stations that accept only USB sticks whose device IDs the vendor has registered
+  D: Vendor sticks held at the kiosk for a week, then rescanned with updated signatures
+answer: B
+explanation:
+  why_correct: The danger lies in outside media reaching plant machines at all, since a scan can only find what it recognises.
+    If vendor sticks stop at the kiosk, the update files are checked against the vendor's published hashes, and only plant-owned
+    sticks, used for nothing else, carry them inside, then nothing hidden on a vendor stick can reach the control network.
+  why_not:
+    A: More engines and fresher signatures raise the chance of catching known malware, but the stick that caused the incident
+      already passed a scan, and the vendor's media still reach the stations.
+    C: Allowing only registered devices stops random sticks, but the infected stick was the vendor's own, so a registered
+      stick would carry the same malware inside.
+    D: Holding media and rescanning gives signatures time to catch up, but it still depends on recognising the malware, and
+      the vendor's stick still goes into the plant.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

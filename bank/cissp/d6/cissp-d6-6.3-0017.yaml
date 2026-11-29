@@ -1,0 +1,34 @@
+id: cissp-d6-6.3-0017
+subdomain: '6.3'
+difficulty: medium
+stem: A retailer's monthly credentialed scans of 6,000 servers reported 60 percent fewer findings this quarter, and the IT
+  director credits a new patching process introduced at the same time. That quarter the identity team also moved all service
+  accounts, including the scanner's, into a vault that rotates their passwords weekly. The audit committee asks whether the
+  drop is real. Which data BEST answers this?
+options:
+  A: Share of in-scope servers scanned in each month of this quarter and the last
+  B: Share of in-scope servers whose scans signed in successfully, in each of those months
+  C: Patches the new process deployed in each of those months, taken from its change records
+  D: Days taken to fix each finding, this quarter compared with the last one
+answer: B
+explanation:
+  why_correct: A credentialed scan finds most flaws by signing in and reading installed software. If the vault's weekly rotation
+    left the scanner holding an old password, its sign-ins fail, the scan falls back to what it can see from the network,
+    and findings drop without any flaw being fixed. The share of servers where the scanner actually signed in, month by month,
+    shows whether the drop reflects fewer flaws or less visibility.
+  why_not:
+    A: Scan coverage is a sound first check, but a server can be scanned on schedule while the sign-in fails, so it would
+      appear covered either way.
+    C: Deployment records show the new process is working, but not that findings fell because of it; patches can be deployed
+      in the same months that the scanner lost its sign-in.
+    D: Fix times show how quickly the findings that were reported got fixed, but say nothing about findings the scans have
+      stopped reporting.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: fail
+  options_only: not_obvious

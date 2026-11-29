@@ -1,0 +1,33 @@
+id: cissp-d7-7.3-0006
+subdomain: '7.3'
+difficulty: hard
+stem: A bank defines its cloud infrastructure in code, and a pipeline applies each change after peer review. Engineers also
+  hold administrator rights in production, which they use during incidents. On a quiet afternoon, an engineer applied an unreviewed
+  change from his laptop that left a database reachable from the internet until the hourly drift check flagged it. Which change
+  BEST addresses the cause?
+options:
+  A: Read-only production rights, with admin granted just in time for a declared incident
+  B: Drift checks at five-minute intervals, reverting changes the pipeline did not make
+  C: An organisation policy denying settings that make a database reachable from the internet
+  D: Two reviewers' approval in the repository before the pipeline applies any change
+answer: A
+explanation:
+  why_correct: The configuration process failed because standing admin rights let an engineer change production outside it.
+    Making the pipeline the only routine way to change production, with admin rights granted for a declared incident and logged,
+    keeps changes under review and still lets engineers act in an emergency.
+  why_not:
+    B: Faster drift detection with automatic revert narrows the window, but unreviewed changes can still be made, stay live
+      for minutes, and a revert can undo a needed fix made during an incident.
+    C: A guardrail on public databases is a sound control and would have blocked this setting, but it stops one kind of bad
+      change, while other unreviewed changes could still be made the same way.
+    D: A second reviewer strengthens the review of changes that go through the pipeline, but this change never went through
+      it, so the extra approval would not have applied.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-29-daily-cissp
+  checked_by: 2026-11-29-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
