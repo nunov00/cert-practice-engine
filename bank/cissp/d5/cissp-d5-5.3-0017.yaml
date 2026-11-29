@@ -7,7 +7,7 @@ stem: A company's staff use a SaaS file-sharing service through SAML sign-in wit
   his account. Which change BEST stops this?
 options:
   A: Record each accepted assertion's ID and reject any that is presented again
-  B: Require the identity provider to encrypt each assertion to the service's key
+  B: Check each assertion's Audience and Recipient against the service's own values
   C: Accept only responses to a sign-in request the service issued to that browser
   D: Require multi-factor sign-in at the identity provider for each service sign-in
 answer: C
@@ -20,8 +20,8 @@ explanation:
   why_not:
     A: 'A replay cache stops a response being used twice, but this response was used only once: the consultant never posted
       it himself, so the colleague''s browser presented it first and the cache would accept it.'
-    B: Encryption keeps the assertion's contents from being read in transit, but the consultant does not need to read it;
-      he only forwards the opaque response, which the service still decrypts and accepts.
+    B: Audience and Recipient checks stop a response issued for a different service, but this response was issued for this
+      service, so it passes them.
     D: Stronger sign-in at the identity provider protects against stolen passwords, but the consultant signed in as himself
       and completed any factors legitimately, so the planted response would carry MFA as well.
 status: published

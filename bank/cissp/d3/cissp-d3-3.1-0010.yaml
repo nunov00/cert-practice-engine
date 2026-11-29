@@ -7,7 +7,7 @@ stem: A maker of hospital infusion pumps authenticates dose commands from its ce
   change BEST fixes this in the next model?
 options:
   A: Encrypt and sign the firmware, so that the algorithm cannot be read from a pump again
-  B: Use a standard, publicly analysed message authentication code instead
+  B: Use a standard, publicly analysed message authentication code under each pump's key
   C: Lengthen each pump's key, and have the central server rotate it monthly
   D: Add a counter and a fresh nonce to each command, so no watched command is accepted twice
 answer: B

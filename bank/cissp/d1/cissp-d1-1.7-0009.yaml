@@ -12,7 +12,7 @@ options:
   D: A 72-hour recovery point for orders, met by backups at three-day intervals, with customer resends in the plan
 answer: C
 explanation:
-  why_correct: A recovery point objective limits the data the business cannot get back, not the data a system happens to lose.
+  why_correct: A recovery point objective sets how much data the business can afford to lose, and data that can be rebuilt from another source does not count as lost.
     Customers must resend any order from the last 72 hours, so nightly backups recover the older open orders, and a documented
     step to request resends, and remove duplicates, fills the gap since the last backup. Even after 12 hours of downtime and
     an hour of resending, the newest backup is well inside the window, so the owner's real need of no lost orders is met at

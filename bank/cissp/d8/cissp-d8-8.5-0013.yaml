@@ -13,7 +13,8 @@ answer: A
 explanation:
   why_correct: Catastrophic backtracking comes from the engine, not from any one pattern. An engine that guarantees linear-time
     matching removes the failure mode for all 400 patterns, including ones written later by any team, so no crafted input
-    can stall a service.
+    can stall a service. Patterns that rely on backreferences or lookaround must be rewritten for such an engine, which is a
+    one-time cost compared with a standing outage risk.
   why_not:
     B: Length caps are good practice, but a backtracking pattern can stall on input of only 40 characters, well within any
       sensible cap for an email address.

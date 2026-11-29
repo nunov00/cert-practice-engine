@@ -13,7 +13,7 @@ answer: C
 explanation:
   why_correct: The people who run the monitoring cannot be the only ones who watch it. Sending the SIEM's record of rule and
     suppression changes to a store the engineers cannot alter, with someone outside the team reviewing it, means any change
-    that hides activity is seen by a person they do not control, whatever account or system it concerns.
+    that hides activity is seen by a person they do not control, whatever account or system it concerns, and switching off the forwarding would itself leave a gap that the outside reviewer can see.
   why_not:
     A: Approval workflows are good practice for detection changes, but the workflow is a setting inside the SIEM that the
       engineers administer, so they can change or bypass it, and the control rests on the people it is meant to check.

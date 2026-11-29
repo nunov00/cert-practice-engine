@@ -14,7 +14,7 @@ answer: C
 explanation:
   why_correct: The flaw is that authorisation is decided once, at session start, and then trusted for days. Checking every
     edit on the server against the user's current rights to that file, from all three sources, makes a group removal take
-    effect on the next edit and a legal hold freeze its file at once (complete mediation at the granularity the rights are
+    effect on the first edit after the next hourly sync and a legal hold freeze its file at once (complete mediation at the granularity the rights are
     set).
   why_not:
     A: Pushing changes to open sessions is a strong event-driven design and would have ended the contractor's session, but
@@ -22,7 +22,7 @@ explanation:
       editable in open sessions.
     B: Short-lived tokens bound the delay to minutes and are a common way to refresh rights, but a hold must freeze its file
       the moment it is placed, and edits made under a still-valid token in those minutes would change it.
-    D: Checking each edit against current sharing and groups would have stopped the contractor at once, but it leaves out
+    D: Checking each edit against current sharing and groups would have stopped the contractor within the hour, but it leaves out
       legal holds, which are set per file rather than per project, so edits to a frozen file would still be accepted.
 status: published
 outline_version: '2024-04-15'
