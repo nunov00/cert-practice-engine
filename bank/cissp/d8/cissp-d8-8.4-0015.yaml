@@ -1,0 +1,33 @@
+id: cissp-d8-8.4-0015
+subdomain: '8.4'
+difficulty: medium
+stem: A manufacturer is buying a commercial ERP package, and its integrator proposes changing the package's core code in a
+  dozen places to fit the firm's order-handling rules. At the firm's previous ERP, such changes meant that each vendor security
+  patch had to be merged and retested by the integrator, and critical fixes took months to install. Which requirement BEST
+  addresses this for the new package?
+options:
+  A: Changes made only through the vendor's supported extension points and configuration
+  B: A contract term requiring the integrator to merge each security patch within 30 days
+  C: Automated regression tests of the changed code, run against each new vendor patch
+  D: Vendor approval of each core code change, so that the package stays within support
+answer: A
+explanation:
+  why_correct: The delay comes from modified core code, which every vendor patch then collides with. Keeping all changes in
+    the vendor's supported extension points and configuration leaves the core as the vendor ships it, so security patches
+    install as released and the customisations carry across them.
+  why_not:
+    B: A deadline puts pressure on the integrator, but each patch still has to be merged into modified code and retested,
+      so critical fixes would still wait up to 30 days, and longer when merges are hard.
+    C: Automated tests speed up retesting, but every patch still has to be merged into the changed core code first, which
+      is the slow and error-prone step.
+    D: Vendor approval may keep the package supported, but the core is still modified, so each patch still needs the same
+      merging and retesting before it can be installed.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d6-6.3-0018
+subdomain: '6.3'
+difficulty: medium
+stem: A retailer's restore tests bring each of its 25 critical systems back within its recovery time objective, one system
+  per test, from the backup appliance at its recovery site. In a real event the plan restores them in priority order, sharing
+  that appliance, the recovery network and the identity services. The board asks whether the 25 could be running within two
+  days after ransomware hit the whole primary site. Which data BEST answers the board?
+options:
+  A: Timed results of each system's latest restore test, set against its recovery objective
+  B: Timed results of a test restoring the 25 systems together, in the plan's priority order
+  C: Restore times estimated from the appliance's rated throughput and the systems' data sizes
+  D: Timed results of a test restoring the five highest-priority systems together, in order
+answer: B
+explanation:
+  why_correct: The board's question is about the whole set recovering together. Only a test that restores the 25 systems concurrently,
+    in the planned order, measures the contention for the appliance and network and the waits on shared identity services
+    that single-system tests never meet.
+  why_not:
+    A: Each result is real and timed, but each test had the appliance and network to itself. Run together, the systems compete
+      for the same resources, so the separate times cannot be added up or overlapped to show the total.
+    C: An estimate from rated throughput covers the shared appliance in theory, but it is a calculation, not evidence. It
+      leaves out dependencies, rebuild steps and the real throughput under load, which is often well below the rating.
+    D: Restoring the top five together tests some contention, but the board asked about all 25 within two days, and the later
+      systems would wait for the shared resources longest. The result says little about the end of the queue.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

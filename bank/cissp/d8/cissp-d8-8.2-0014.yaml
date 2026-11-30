@@ -1,0 +1,36 @@
+id: cissp-d8-8.2-0014
+subdomain: '8.2'
+difficulty: hard
+stem: A company publishes its product as container images that customers pull from a public registry. Each build needs
+  a token to fetch private packages from the company's internal repository, so the build file copies the token in,
+  installs the packages and deletes the token in a later step. Builds run on shared runners whose layer cache other teams'
+  builds reuse. A customer found the token inside an image. Which change BEST prevents a repeat?
+options:
+  A: Scan each image for secrets before it is pushed, failing the build when one is found
+  B: Install the packages in a separate build stage, copying only the installed files into the final image
+  C: Squash each image into a single layer before it is pushed to the public registry
+  D: Pass the token through the builder's secret mount, which exposes it to one step without storing it
+answer: D
+explanation:
+  why_correct: Each build step becomes a layer, so a token copied in at one step stays in that layer even after a later
+    step deletes it. A build secret mount makes the token available to the install step only while it runs, and it is
+    never written to any layer, the image history or the runners' shared cache, so neither customers nor other teams'
+    builds can recover it.
+  why_not:
+    A: Scanning before the push would have caught this image, but it only fails builds that leak the token. It does not
+      change how the token enters the build, so every build would fail until the build itself is fixed, and the cache
+      still holds it.
+    B: A multi-stage build is the usual way to keep build-time material out of the published image, and it would have kept
+      the token from customers, but the token still sits in the build stage's layers in the shared cache, where other
+      teams' builds can reach it.
+    C: Squashing removes the earlier layers from the published image, but the build still writes the token into layers on
+      the runners first, and those stay in the cache other teams reuse.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,32 @@
+id: cissp-d4-4.3-0035
+subdomain: '4.3'
+difficulty: medium
+stem: A consultancy's laptops use an always-on IPsec VPN, and its policy lets them reach the internet only through that tunnel.
+  Guest networks at many client sites and hotels pass only web traffic, so the tunnel cannot form there and consultants cannot
+  work. Mobile signal is weak inside many of the client buildings. Which change BEST restores their access within the policy?
+options:
+  A: A fallback VPN carried over TLS on the web port when the IPsec tunnel fails
+  B: IPsec with NAT traversal, so the tunnel runs inside UDP packets on port 4500
+  C: Direct web access when the tunnel fails, filtered by a cloud security agent
+  D: Company mobile hotspots, so the laptops connect without the guest networks
+answer: A
+explanation:
+  why_correct: The guest networks block everything but web traffic, so the tunnel has to look like web traffic to get out.
+    A VPN that falls back to running over TLS on the web port passes those networks while still carrying all of the laptop's
+    traffic through the company's tunnel, so consultants can work and the policy holds.
+  why_not:
+    B: NAT traversal helps IPsec cross address translation, but it still needs UDP traffic, which networks that pass only
+      web traffic block, so the tunnel still fails.
+    C: A cloud agent would filter the traffic, but sending it directly to the internet when the tunnel fails breaks the policy
+      that laptops reach the internet only through the tunnel.
+    D: Hotspots avoid the guest networks, but mobile signal is weak inside many client buildings, which is where consultants
+      spend their working days.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d7-7.8-0006
+subdomain: '7.8'
+difficulty: medium
+stem: A home-care provider's 1,500 nurses record visits in company apps on their own tablets, and the apps' protection policies
+  keep company data inside them. The nurses' union agreement rules out enrolling the tablets in device management. Sign-in
+  records show that a quarter of the tablets run operating system versions with flaws now being exploited in the wild, which
+  updates fixed months ago. Which control BEST reduces this exposure?
+options:
+  A: Sign-in allowed only from tablets that device management reports as compliant with the patch policy
+  B: Sign-in rules blocking the company apps on OS versions below a set minimum, after a grace period
+  C: A mobile threat defence app required at sign-in, blocking tablets that it finds compromised
+  D: App protection rules that wipe company data from the apps on any tablet detected as jailbroken
+answer: B
+explanation:
+  why_correct: The provider cannot patch personal tablets, but it can decide which ones reach its apps. Refusing sign-in below
+    a minimum OS version, after a warning period, makes owners install updates that already exist, and the check uses OS versions
+    the apps already report, so it needs no device enrolment.
+  why_not:
+    A: Device compliance is the usual way to enforce patch levels, but a tablet can be reported compliant only once it is
+      enrolled in device management, which the union agreement rules out.
+    C: Threat defence blocks tablets with signs of compromise, but many exploits leave no such signs, and the flaw stays open
+      on each outdated tablet until an attacker uses it. It reacts to the attack instead of removing the exposure.
+    D: Jailbreak detection protects company data on tampered tablets, but the exposed tablets here are not jailbroken; they
+      run outdated versions whose flaws let an attacker in without any change the check would see.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,32 @@
+id: cissp-d7-7.10-0006
+subdomain: '7.10'
+difficulty: medium
+stem: A food plant's six packing lines each run on a controller model that its vendor stopped making last year. Replacement
+  units now come only from brokers, usually within three to six weeks, and a controller failure stops its line. Each line
+  has a recovery time objective of two days. Which recovery strategy BEST meets the objective?
+options:
+  A: Tested spare controllers held on site, loaded with each line's current program
+  B: A vendor support contract with an engineer on site within four hours of a failure
+  C: Offsite copies of each line's controller program, with restores tested each quarter
+  D: A broker agreement to supply a refurbished controller within a week of a failure
+answer: A
+explanation:
+  why_correct: 'The constraint is the hardware: no new units exist and broker stock takes weeks. Holding tested spares on
+    site, already loaded with the current programs, lets the plant swap a failed controller within hours, well inside the
+    two-day objective.'
+  why_not:
+    B: A fast engineer response suits faults that can be repaired, but a failed controller needs a replacement unit, which
+      the engineer cannot get any faster than the brokers.
+    C: Program backups are needed to rebuild a controller, but they are no use until a working unit is available to load them
+      onto, which here takes weeks.
+    D: A contracted supply shortens the wait and is a sound fallback, but a week is still far beyond the two-day objective,
+      and the broker's stock of a discontinued model is not assured.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

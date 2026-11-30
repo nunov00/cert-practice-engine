@@ -1,0 +1,33 @@
+id: cissp-d4-4.3-0036
+subdomain: '4.3'
+difficulty: medium
+stem: A hospital receives test results from an outside pathology lab over a private circuit that ends at its integration engine,
+  which passes the messages to clinical systems. Attackers who took over the lab's interface server sent malformed messages
+  over that connection, which crashed the engine and ran their code on it. The hospital must keep receiving results from the
+  lab. Which change BEST protects the engine from a repeat?
+options:
+  A: Mutual TLS on the connection, with a certificate for the lab's interface server
+  B: Firewall rules passing only the lab interface server's address to the engine's port
+  C: An IDS on the circuit with signatures for known attacks on integration engines
+  D: A DMZ gateway that parses each message, passing only well-formed ones to the engine
+answer: D
+explanation:
+  why_correct: The attack came from the lab's own, genuine interface server, so it was the content of the messages, not who
+    sent them, that did the harm. A gateway in a DMZ that parses each message and passes only well-formed ones keeps malformed
+    input away from the engine, whichever trusted source sends it, and results from the lab keep flowing.
+  why_not:
+    A: Mutual TLS proves the messages come from the lab's interface server, but that server was the one the attackers controlled,
+      so their messages would still be authenticated and accepted.
+    B: Restricting the port to the lab server's address limits who can connect, but the attack came from that very server,
+      so the malformed messages would still pass.
+    C: Signatures match attacks already known, and an IDS on the circuit only alerts; a new malformed message that no signature
+      covers would still reach and crash the engine.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d8-8.1-0014
+subdomain: '8.1'
+difficulty: medium
+stem: A bank's data scientists retrain its card fraud model every week in notebooks, and the team lead copies each new
+  model file into production by hand. Last month a model trained on a mislabelled data extract blocked thousands of genuine
+  payments for a day, and nobody could say which data or code had produced it. Which change BEST addresses this in the
+  development life cycle?
+options:
+  A: Allow only two senior data scientists to release models, each release needing the other's approval
+  B: Watch each new model's decline rate in production, rolling it back automatically on a sharp rise
+  C: Build each model in a pipeline from versioned code and data, released only after tests on held-out data
+  D: Have the model risk team validate the fraud model each quarter against a fresh sample of payments
+answer: C
+explanation:
+  why_correct: A model is built from data and training code, so the life cycle has to control both, as it controls source
+    code for an application. A pipeline that records the exact code and data version behind each model, and releases it
+    only after it passes tests on held-out, correctly labelled data, would have stopped this model before it reached
+    production, and makes any model that does cause trouble traceable to what produced it.
+  why_not:
+    A: Restricting who releases models is sound change control, but the faulty model was released by the team lead in good
+      faith, and a second person looking at a model file cannot see that its training data was mislabelled.
+    B: Monitoring in production is a valuable safety net, but it acts only after genuine payments are already being
+      blocked, and rolling back still leaves no record of which data or code produced the faulty model.
+    D: Independent validation is part of model risk management, but a quarterly review cannot check a model that is
+      retrained and released every week, so most versions would reach production unchecked.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

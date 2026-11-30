@@ -1,0 +1,37 @@
+id: cissp-d1-1.5-0012
+subdomain: '1.5'
+difficulty: hard
+stem: A former customer is suing a logistics firm, and the court's rules weigh the cost of producing evidence against its
+  likely value. The customer asks for all email from 2018 to 2020 sent or received by 30 named staff. The firm has already
+  produced their live mailboxes, which go back to early 2019, and older mail exists only on 400 backup tapes that would cost
+  about USD 300,000 to restore. What should the firm propose?
+options:
+  A: Restore a sample of the tapes, to show what relevant mail they hold that is not yet produced
+  B: Restore and search the 400 tapes as asked, and produce the relevant mail they hold
+  C: Hand the 400 tapes to the customer's experts, to restore and search at the customer's expense
+  D: Object that the tapes are not reasonably accessible, and decline to restore any of them
+answer: A
+explanation:
+  why_correct: In a civil case each side must produce relevant evidence, but where the rules weigh burden against value,
+    a party can resist costly sources by showing that the cost outweighs what they are likely to yield. The live mailboxes
+    already cover most of the period, so only the older mail on the tapes is new. Restoring a sample shows the court and
+    the customer how much unique, relevant mail the tapes hold, which lets the parties or the court decide on the rest,
+    or on sharing the cost, with evidence instead of argument. The tapes must stay preserved meanwhile.
+  why_not:
+    B: Full restoration meets the request, but it spends about USD 300,000 before anyone knows whether the tapes hold mail
+      that the produced mailboxes do not, which is the weighing the court's rules expect the parties to do first.
+    C: Shifting the cost to the requesting side is a recognised outcome, but handing over the tapes gives the customer every
+      message on them, including privileged advice and the mail of staff outside the request, which the firm must review
+      before anything is produced.
+    D: Inaccessibility is a legitimate objection, but asserting it with nothing to back it up invites the court to order
+      production anyway, and a court can still order restoration for good cause, often after asking for exactly the sample
+      the firm could have offered.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d1-1.9-0010
+subdomain: '1.9'
+difficulty: hard
+stem: A retailer's risk register shows 30 security risks, all rated within appetite after controls, and the board uses it
+  to set the security budget. A review found that 12 of those ratings credit controls still being built in projects, and
+  two of the projects have slipped by a year. Which change BEST makes the register reliable for the board's decisions?
+options:
+  A: Have internal audit test each year the controls behind the ratings that sit within appetite
+  B: Have control owners confirm project dates each quarter, flagging ratings that rest on delayed projects
+  C: Rate a risk at its inherent level until each control credited in its rating is in operation
+  D: Rate residual risk only on controls in operation, showing planned controls' effect as a target rating
+answer: D
+explanation:
+  why_correct: Residual risk is the risk that remains with the controls that actually operate. Crediting controls that
+    are still projects makes 12 risks look accepted when they are not, and the board then funds as if the work were
+    done. Rating residual risk on operating controls, and showing the planned controls' effect separately as a target
+    rating, lets the board see which risks sit outside appetite today and what each project is meant to achieve.
+  why_not:
+    A: Independent testing is a good check on whether controls work, but a yearly test finds the gap months after the
+      board has relied on the ratings, and it reports a problem the rating method keeps creating.
+    B: Tracking project dates makes slippage visible, but the ratings themselves would still treat unbuilt controls as
+      working, so the register would keep showing risks within appetite that are not.
+    C: This stops the register crediting controls that do not exist yet, but it also ignores the controls of each risk
+      that are in operation, so it overstates those risks and misleads the board in the other direction.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d2-2.6-0012
+subdomain: '2.6'
+difficulty: hard
+stem: A payment processor holds ISO 27001 certification, a SOC 2 report and a PCI DSS assessment, each managed by its own
+  compliance team. Last quarter a database encryption key was rotated under three procedures, one written for each team,
+  and a mismatch between them took payments offline for an afternoon. PCI DSS applies only to the card data environment,
+  about a tenth of the processor's systems. Which approach BEST fits?
+options:
+  A: One internal control set, each control mapped to the requirements it meets in each standard
+  B: PCI DSS's controls as the baseline for each system, with the other two standards mapped to them
+  C: The three teams' control lists cross-referenced, so that each team can reuse the others' evidence
+  D: The three control lists kept, with a joint board approving any change to a control they share
+answer: A
+explanation:
+  why_correct: The outage came from one need, key rotation, being met by three separate procedures because each standard
+    had its own control list. A single internal control set, with each control mapped to the requirements it satisfies
+    in each standard, means the processor runs one procedure per need and tests it once for all three, and requirements
+    that only one standard has are applied only within that standard's scope.
+  why_not:
+    B: Using one standard as the baseline does give one set of controls, but PCI DSS's detailed controls are written for
+      card data and would be imposed on the nine tenths of systems outside its scope, at real cost and for little benefit.
+    C: Cross-referencing the lists reduces duplicated evidence gathering, but each team still owns its own controls, so
+      the three key rotation procedures, the cause of the outage, stay in place.
+    D: A joint board stops shared controls drifting further apart, but it governs three lists rather than replacing them,
+      so the three existing procedures for the same key remain and each still has to be kept in step by hand.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

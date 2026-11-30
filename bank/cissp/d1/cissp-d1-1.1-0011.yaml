@@ -1,0 +1,38 @@
+id: cissp-d1-1.1-0011
+subdomain: '1.1'
+difficulty: hard
+stem: A certified consultant at an assessment firm finished a review of a hospital's patient portal three months ago, and
+  the firm's report rated its login low risk. She now sees that she misread a test result, and the portal's password reset
+  can be bypassed. No exploitation is known, the hospital has booked the firm's next review for six months' time, and the
+  firm's engagement partner can be reached today. What should she do FIRST?
+options:
+  A: Email the hospital's security lead today, describing the flaw and how to fix it
+  B: Tell the engagement partner today, so the firm corrects its report with the hospital
+  C: Add the password reset to the scope of the review the hospital has already booked
+  D: Retest the password reset from outside to confirm the flaw before raising it with anyone
+answer: B
+explanation:
+  why_correct: The code of ethics asks her to be honest and to give diligent, competent service, so a known error in a
+    report the client relies on must be corrected without delay. Her principal is her firm, which issued the report under
+    its name and holds the relationship with the hospital. Telling the engagement partner the same day lets the firm issue
+    a formal correction to the hospital promptly, review whether the same misreading affected other work, and stand behind
+    the fix. If the firm then delayed or refused, her duty to protect the hospital's patients would justify telling the
+    hospital herself.
+  why_not:
+    A: Telling the client directly is honest and fast, and would be right if the firm could not be reached or refused to
+      act. Here the partner can be reached today, so going around the firm that owns the report and the relationship gains
+      a few hours at most and leaves the firm unable to correct its own deliverable.
+    C: The booked review would find the flaw, but only in six months, while the hospital goes on trusting a report she now
+      knows is wrong about its patients' accounts. Diligence means correcting a known error now, not when it is convenient.
+    D: Confirming a finding before reporting it is normally careful practice, but the engagement has ended, so testing the
+      hospital's live portal now would be unauthorised. She can report what she has, and the firm can arrange an authorised
+      retest.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

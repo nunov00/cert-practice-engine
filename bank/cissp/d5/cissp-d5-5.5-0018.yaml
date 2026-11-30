@@ -1,0 +1,33 @@
+id: cissp-d5-5.5-0018
+subdomain: '5.5'
+difficulty: hard
+stem: At a manufacturer, each access request goes to the owner of the one application it concerns. An audit found 40 staff
+  who, through separate requests approved over several years, could both create suppliers in the ERP system and release payments
+  in the treasury platform. Each owner sees only the rights a requester holds in their own application. Which change BEST
+  prevents new cases?
+options:
+  A: A check of each request against conflict rules across the applications, before approval
+  B: A quarterly scan for conflicts across the applications, sent to each person's manager
+  C: Roles designed so that no single role holds both supplier creation and payment release
+  D: Line-manager approval of each request, added ahead of the application owner's approval
+answer: A
+explanation:
+  why_correct: The conflicts arise when a right in one application is added to a right in another, and no approver sees both.
+    Checking each request against segregation-of-duties rules that span the applications, before it is approved, stops a conflicting
+    combination from being granted and routes it to someone who can decide or add a mitigating control.
+  why_not:
+    B: A cross-application scan finds conflicts the approvers miss, but only after the rights are granted and possibly used.
+      The question asks for prevention, and the quarterly gap leaves time for the fraud the rule exists to stop.
+    C: Clean role design keeps each role free of the conflict, but the audit cases came from separate grants in two applications.
+      A person can still hold an ERP role and a treasury role that together form the conflict.
+    D: A line manager may know the person's job, but has no view of the rights already held in other systems either, and tends
+      to approve what their staff ask for. It adds a step without giving anyone the combined picture.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

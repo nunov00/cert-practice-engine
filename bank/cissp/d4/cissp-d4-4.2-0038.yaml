@@ -1,0 +1,32 @@
+id: cissp-d4-4.2-0038
+subdomain: '4.2'
+difficulty: medium
+stem: Staff at a regional office, unhappy with the office Wi-Fi, have plugged their own home wireless routers into desk wall
+  ports, and visitors in reception have joined the networks these routers create. The wall ports admit any device. Staff hot-desk,
+  so each port serves different laptops from day to day. Which control BEST prevents this?
+options:
+  A: Wireless intrusion prevention that finds unknown access points and contains them
+  B: Port security admitting one dynamically learned MAC address on each wall port
+  C: 802.1X on each wall port, admitting only devices holding company certificates
+  D: Device profiling at each wall port that blocks devices fingerprinted as routers
+answer: C
+explanation:
+  why_correct: The weakness is that any device plugged into a wall port joins the network. With 802.1X, a port passes traffic
+    only after the device proves it holds a company certificate, which a home router cannot do, so the router never gets a
+    connection to share. It works on any desk, whichever company laptop is used there that day.
+  why_not:
+    A: Wireless intrusion prevention finds the rogue networks after they appear and tries to contain them over the air, but
+      the routers stay connected to the wired network, so it detects the problem rather than preventing it.
+    B: A home router hides the devices behind it and shows the switch a single MAC address, and with hot-desking the port
+      must learn a new address each day, so the router is simply learned and admitted.
+    D: Profiling guesses a device type from traits such as its DHCP requests, which vary across router models and can be changed,
+      so it is a weaker gate than requiring each device to authenticate.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

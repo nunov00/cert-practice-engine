@@ -1,0 +1,35 @@
+id: cissp-d1-1.8-0010
+subdomain: '1.8'
+difficulty: hard
+stem: A bank screens staff in privileged IT roles, credit history included, when they join and again every five years.
+  A database administrator who had passed both checks sold customer records to a fraud ring. For eight months before, payroll
+  had been deducting a court-ordered debt from his salary, which nobody outside payroll knew. Which change to the bank's
+  personnel security BEST addresses this?
+options:
+  A: Re-screen staff in privileged roles each year, with a fresh credit check
+  B: Re-screen staff in privileged roles whenever they are promoted or change team
+  C: Have payroll and HR refer defined events, such as debt orders, for review of privileged staff
+  D: Require privileged staff to declare serious financial difficulty each year, under the code of conduct
+answer: C
+explanation:
+  why_correct: Screening at fixed intervals checks a person at a few moments, but pressures such as debt arise in between.
+    Here the bank already held a clear indicator for eight months, in payroll. A defined list of reportable events,
+    referred by payroll and HR to a small review function for staff in privileged roles, and disclosed in the bank's
+    policy, brings that indicator to someone who can act on it as soon as it appears, and lets the bank respond in
+    proportion, such as with support, closer monitoring or a change of duties, without screening everyone more often.
+  why_not:
+    A: Yearly re-screening shortens the gap between checks, but the debt could still go unnoticed for up to a year, and the
+      bank would run credit checks on every privileged employee each year to find an event its own payroll already knew.
+    B: Re-screening at promotions or team moves is good practice for roles with new risk, but his role did not change, so
+      this trigger would never have fired.
+    D: Self-declaration is a common part of a code of conduct, but it relies on the person under pressure to report it, and
+      someone already planning to sell data has every reason not to.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

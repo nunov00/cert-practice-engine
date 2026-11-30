@@ -1,0 +1,35 @@
+id: cissp-d5-5.2-0021
+subdomain: '5.2'
+difficulty: hard
+stem: A parcel depot's 600 sorters each take any of 400 shared handheld scanners from a charging rack at the start of a shift,
+  then sign in to the warehouse apps through the company's identity provider. After phished passwords were used to change
+  sorters' bank details in the HR portal, the company now requires phishing-resistant MFA for each sorter. Which authenticator
+  BEST fits?
+options:
+  A: Device-bound passkeys, registered on each handheld for each sorter who uses it
+  B: FIDO2 security keys issued to each sorter, tapped on the handheld over NFC
+  C: Passkeys synced through each sorter's account to the handhelds they pick up
+  D: Hardware one-time password tokens issued to each sorter, read at each sign-in
+answer: B
+explanation:
+  why_correct: A roaming FIDO2 key belongs to the person, not the device, so a sorter can tap it on whichever handheld they
+    took from the rack. It is phishing-resistant because the key signs only for the genuine sign-in origin, and nothing has
+    to be registered on the 400 shared devices.
+  why_not:
+    A: Device-bound passkeys are phishing-resistant, but each one lives on a single handheld. With 600 sorters picking any
+      of 400 devices, each sorter would need a passkey registered on every device they might take, which cannot be kept up
+      as people and devices change.
+    C: Synced passkeys follow a person's own platform account to devices signed in to that account. Shared handhelds run under
+      the company's device setup, not each sorter's account, and syncing personal credentials onto pooled devices would leave
+      them for the next user.
+    D: Hardware tokens work on any device, but a one-time code can be typed into a phishing page and relayed, so they do not
+      meet the phishing-resistant requirement.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
