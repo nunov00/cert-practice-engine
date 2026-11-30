@@ -1,0 +1,34 @@
+id: cissp-d6-6.2-0020
+subdomain: '6.2'
+difficulty: medium
+stem: A bank's account API asks a separate policy service whether each request is allowed. It reaches that service through
+  a shared client library and a sidecar proxy, whose timeouts and retry rules the platform team sets in deployment configuration.
+  The design says the API must refuse requests whenever the policy service cannot answer. Which test BEST shows that the deployed
+  API does this?
+options:
+  A: Unit tests in which a mocked policy client throws errors, checking each request is refused
+  B: A review of the API's error-handling code around each call to the policy client
+  C: A dynamic scan of the deployed API with requests crafted to bypass its authorisation checks
+  D: Blocking the policy service in a production-like deployment, then sending requests
+answer: D
+explanation:
+  why_correct: How the API behaves when the policy service is down depends not only on its own code but on the shared library
+    and on the sidecar's timeout and retry settings in deployment configuration. Making the policy service unreachable in
+    a deployment built like production, then sending requests, exercises that whole chain and shows whether requests are actually
+    refused.
+  why_not:
+    A: A mocked client throws the errors the test author expects, and it replaces the real library and sidecar, whose timeouts
+      and retries decide what the API actually receives when the service fails.
+    B: A code review checks the API's own handling, but the behaviour also depends on the library and the sidecar's deployment
+      settings, which the API's code does not show.
+    C: A scan for authorisation bypasses tests the checks while the policy service is answering, so it never creates the condition
+      the design requirement is about.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

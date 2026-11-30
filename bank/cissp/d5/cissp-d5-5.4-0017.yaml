@@ -1,0 +1,34 @@
+id: cissp-d5-5.4-0017
+subdomain: '5.4'
+difficulty: hard
+stem: A hospital's record system lets clinicians open a patient's record only while the patient is assigned to their care
+  team, and each member of a team can open the records of every patient assigned to it. Ward clerks enter both assignments
+  and patients' locations. Most nights, and in each major incident, emergency staff cannot open the records of patients they
+  are treating until clerks register the arrivals hours later. Which change BEST addresses this while keeping the care-team
+  rule?
+options:
+  A: Per-patient emergency access for the clinician after a stated reason, with each use reviewed later
+  B: Access for emergency staff to the patients located in their department, with each use reviewed later
+  C: Access to any record while a major incident is declared, with each use reviewed after the incident
+  D: Self-assignment of a patient to the treating clinician's care team, with each one reviewed later
+answer: A
+explanation:
+  why_correct: Per-patient emergency access opens one record, for the clinician who needs it, at the moment care cannot wait,
+    and the reason and later review keep each use accountable. It does not depend on clerks' data being current, works on
+    ordinary nights as well as in incidents, and leaves the care-team rule as the default.
+  why_not:
+    B: A department rule sounds broader, but it depends on the patient's location, which the same clerks enter late. Patients
+      not yet registered are not recorded in the department either, so this rule refuses them too.
+    C: An incident mode helps in declared major incidents, but the same gap occurs most nights with no incident declared.
+      It also opens every record to everyone for the incident's length, far wider than the need.
+    D: Self-assignment reaches the patient quickly, but adding the patient to the care team opens the record to every member
+      of that team for the whole stay. The exception becomes wider and longer-lasting than one clinician's emergency need.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

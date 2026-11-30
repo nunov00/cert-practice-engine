@@ -1,0 +1,34 @@
+id: cissp-d4-4.1-0034
+subdomain: '4.1'
+difficulty: hard
+stem: A hospital's access points serve a staff network and a public guest network. Guest traffic travels on its own VLAN,
+  trunked through the access and core switches to the internet firewall, with access lists on the core keeping it off clinical
+  subnets. Three network teams change switch configurations every week, and the board wants guests kept apart from clinical
+  systems even after a mistaken change. Which design BEST fits?
+options:
+  A: A separate routing instance for guest traffic on the core, leading only to the firewall
+  B: Guest traffic tunnelled from each access point to a controller in the DMZ
+  C: The core access lists replaced by a firewall in the core that filters guest VLAN traffic
+  D: Automated checks of each switch change against the guest segmentation rules
+answer: B
+explanation:
+  why_correct: While the guest VLAN is carried across every access and core switch, one wrong VLAN on a port or trunk can
+    put guests on a clinical segment, whatever filtering sits at the core. Tunnelling guest traffic from each access point
+    straight to a controller in the DMZ means the switches carry only the encapsulated tunnel, so no guest VLAN exists on them
+    for a mistaken change to bridge.
+  why_not:
+    A: A separate routing instance keeps guest routes apart at the core, but the guest VLAN still crosses the access switches,
+      where a mis-set port or trunk can join it to a clinical VLAN below the core.
+    C: A core firewall filters better than access lists, but it inspects only traffic that reaches the core, and a mistake
+      at the access layer can bridge guests into a clinical VLAN without passing it.
+    D: Automated checks catch many mistakes before they are applied, but they reduce rather than remove the risk, and a change
+      the checks miss still exposes clinical systems, which the board wants to rule out.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

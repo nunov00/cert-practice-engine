@@ -1,0 +1,33 @@
+id: cissp-d7-7.12-0007
+subdomain: '7.12'
+difficulty: medium
+stem: An online retailer's yearly DR tests bring its order platform up at a cloud recovery site, run test orders
+  for a day, then discard the environment. Its plan says that after a real failover the business may run there
+  for weeks, then return to the rebuilt primary with the orders taken meanwhile. Its return runbook had a tabletop walkthrough last
+  quarter. Management accepts a planned four-hour outage on a quiet night. Which test addition BEST fits?
+options:
+  A: A parallel test at the year's peak trading volume, measuring the site's capacity
+  B: A parallel test left running at the recovery site for a full week of order traffic
+  C: A walkthrough of the return-to-primary runbook with the teams that would run it
+  D: A full interruption test, ending with live orders moved back to the primary site
+answer: D
+explanation:
+  why_correct: 'No test so far has moved real data back: each one throws the recovery environment away. A full interruption
+    test that takes live orders at the recovery site and then returns them to the primary exercises the reverse replication
+    and cut-over the plan depends on, and the four-hour outage the business has accepted covers the two cut-overs.'
+  why_not:
+    A: A peak-volume test checks that the recovery site can carry the load, a real concern, but it too ends without moving
+      any data back, which is the part of the plan never tested.
+    B: A longer parallel test shows the recovery site can keep running, but it still ends by discarding the environment, so
+      the return with weeks of orders is never tried.
+    C: The teams have already walked through the runbook, and a repeat discussion still only talks about the return. It cannot
+      show that the orders taken at the recovery site actually reach the primary intact.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

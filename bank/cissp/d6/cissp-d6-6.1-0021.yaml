@@ -1,0 +1,33 @@
+id: cissp-d6-6.1-0021
+subdomain: '6.1'
+difficulty: hard
+stem: An insurer's internal audit tests its 120 key IT controls on a fixed three-year rotation, about 40 tests a year, which
+  is all its budget covers. In a typical year about 30 of the controls see a change to the system or process beneath them.
+  A medium-risk control over database administrator access, found effective two years ago, failed badly last month after its
+  database platform was replaced. Which change to the audit strategy BEST fits?
+options:
+  A: Choose each year's 40 tests by risk rating and by change since last tested, rotating the rest
+  B: Test the 40 highest-risk controls each year, leaving the others to owners' self-assessment
+  C: Keep the three-year rotation, ordering each cycle so that the highest-risk controls come first
+  D: Keep the three-year rotation, adding an out-of-cycle test of each control whose system changes
+answer: A
+explanation:
+  why_correct: With capacity fixed at 40 tests, the plan has to decide which controls are most likely to be failing now. Selecting
+    each year by both risk and change since the last test puts the replaced database platform's control into this year's plan,
+    while stable controls still come round on rotation, all within the budget.
+  why_not:
+    B: Ranking by risk alone tests the same high-risk controls every year, but a medium-risk control whose platform was just
+      replaced would never be tested by audit again. Owners' self-assessment is not independent evidence for it.
+    C: Ordering by risk brings important controls forward in each cycle, but it still ignores change. A medium-risk control
+      tested early in a cycle stays untested for three years whatever happens beneath it.
+    D: Out-of-cycle testing reacts to change, as needed here, but about 30 changed controls a year on top of the 40 rotation
+      tests is far beyond what the budget covers. Either the plan overruns or the rotation quietly slips.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

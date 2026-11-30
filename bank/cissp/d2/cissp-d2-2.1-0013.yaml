@@ -1,0 +1,35 @@
+id: cissp-d2-2.1-0013
+subdomain: '2.1'
+difficulty: hard
+stem: The owner of a software company's internal library has decided to release it as open source and asks for it to be
+  reclassified Public. Its repository holds nine years and some 40,000 commits of history. Earlier versions included test
+  files with real customer names, and connection strings to internal databases, which different developers removed bit
+  by bit over the years. How should the company handle the release?
+options:
+  A: Publish a new repository holding only the current code, reviewed before release
+  B: Publish a new repository holding the current code and the commits after the last removal
+  C: Publish the existing repository once its history is rewritten to drop the files a review flags
+  D: Publish the existing repository once scans of its history for secrets and personal data are clean
+answer: A
+explanation:
+  why_correct: A classification describes the asset as it will be disclosed, and a repository published with history
+    discloses every version in that history, not only the current code. The current code can be reviewed thoroughly
+    before release, while 40,000 commits of piecemeal changes cannot. A new repository that contains only the reviewed
+    code makes the thing labelled Public exactly the thing that was reviewed, and the full history stays Internal.
+  why_not:
+    B: Keeping recent history is a reasonable way to preserve some context, but the removals were made bit by bit by
+      different people over years, so there is no reliable point after which the history is known to be clean, and any
+      commit kept discloses its version of the code.
+    C: Rewriting history to remove sensitive files is a real technique, but it depends on a review finding every such file
+      and every change that touched one across nine years of commits, which cannot be done reliably at this size.
+    D: Scanning the history finds credentials well, but customer names in test data have no fixed pattern, and a scan that
+      misses even a few of them across 40,000 commits publishes personal data that the history will keep for good.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

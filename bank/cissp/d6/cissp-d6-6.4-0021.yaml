@@ -1,0 +1,34 @@
+id: cissp-d6-6.4-0021
+subdomain: '6.4'
+difficulty: hard
+stem: In a red-team test, a company's endpoint protection blocked and quarantined the testers' first two payloads on a finance
+  laptop. Over three days the testers changed the payload twice more, and the fourth ran undetected and gave them access to
+  the payments server. The SOC's SIEM receives the endpoint tool's detection alerts for running threats but not its quarantine
+  events. Which point should the report's main finding lead with?
+options:
+  A: The fourth payload's evasion of endpoint protection, with detection for it requested from the vendor
+  B: The two blocked payloads as evidence the control works, with the fourth listed as a finding
+  C: The blocked attempts raising no alert in the SOC, which let the testers retry unseen until one worked
+  D: The access the fourth payload gave to the payments server, ranked by the data it exposed
+answer: C
+explanation:
+  why_correct: Prevention tools will eventually be evaded by an attacker who keeps adjusting. The finding that matters is
+    that two blocked attempts on a finance laptop reached nobody, so the testers had three days to retry without a response.
+    Forwarding and acting on quarantine events would have let the SOC stop the attack before any payload succeeded.
+  why_not:
+    A: The evasion is real and the vendor should hear of it, but a signature for this payload fixes one variant. A determined
+      attacker changes the payload again, as the testers did, while the blocks still go unseen.
+    B: The blocks did work, but presenting them as success hides that nobody learned of them. The test shows prevention alone
+      did not stop a persistent attacker, which a success framing would bury.
+    D: The impact on the payments server shows why the result matters, and belongs in the report, but leading with it describes
+      the damage rather than the gap that allowed it. Impact belongs in the executive summary, but the finding to fix is the
+      control gap.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

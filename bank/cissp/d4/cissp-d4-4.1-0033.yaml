@@ -1,0 +1,33 @@
+id: cissp-d4-4.1-0033
+subdomain: '4.1'
+difficulty: hard
+stem: Each of a retailer's 40 regional depots has a primary fibre circuit and a standby circuit from a second carrier, which
+  carries traffic only when the primary fails. Last month a digger cut one depot's fibre, and the depot was offline for a
+  day, because its standby circuit had been dead for five months without anyone knowing. Which monitoring change BEST prevents
+  a repeat?
+options:
+  A: Test transactions from each depot to head office once a minute, alerting on a failure
+  B: Alerts whenever a depot circuit's traffic moves outside its normal range, high or low
+  C: A failover drill at each depot once a quarter, moving its traffic onto the standby
+  D: Probes sent across each standby circuit itself, alerting when they go unanswered
+answer: D
+explanation:
+  why_correct: A standby path that carries no traffic can fail silently, because nothing that watches the service or the traffic
+    ever touches it. Sending probes across each standby circuit itself, all the time, tests the path that will be needed and
+    raises an alert within minutes of it failing, so it can be repaired long before the primary is cut.
+  why_not:
+    A: Test transactions show that the depot can reach head office, but they travel over the primary circuit, so they stay
+      green for months while the standby is dead.
+    B: A standby circuit's normal traffic is zero, so a dead standby looks exactly like a healthy idle one and never leaves
+      its normal range.
+    C: Quarterly drills do test the standby, but a failure just after a drill stays hidden for up to three months, and each
+      drill risks disrupting the depot; continuous probing finds the failure within minutes.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: fail
+  options_only: not_obvious

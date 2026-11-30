@@ -1,0 +1,34 @@
+id: cissp-d3-3.6-0010
+subdomain: '3.6'
+difficulty: hard
+stem: A web company starts each new API server by restoring a memory snapshot of a server that has already booted, so that
+  it serves traffic within a second. Each instance generates its own TLS key pair once restored, and its services draw session
+  tokens and signature nonces from the operating system's random number generator. Testers found groups of instances holding
+  identical TLS private keys. Which change BEST fits?
+options:
+  A: Reseed each instance's random number generator from the host's entropy source on restore
+  B: Have each instance fetch its TLS key pair from a central key service when it is restored
+  C: Generate each instance's TLS key pair inside a virtual TPM attached when it is restored
+  D: Compare each new instance's public key with the fleet's, regenerating any duplicates
+answer: A
+explanation:
+  why_correct: The keys repeat because every restored instance starts with the same generator state copied from the snapshot,
+    so they produce the same random output. That same output also feeds session tokens and signature nonces, so tokens could
+    be predicted and repeated nonces can reveal signing keys. Reseeding the generator from the host's entropy source at each
+    restore makes every instance's random output unique, which fixes the keys and everything else that depends on the generator.
+  why_not:
+    B: Keys from a central service would be unique, but the instances would still share generator state, so session tokens
+      and signature nonces would keep repeating across instances.
+    C: A virtual TPM has its own generator, so the TLS keys would differ, but the services still take tokens and nonces from
+      the cloned operating system generator, which stays the same on each instance.
+    D: Checking for duplicate public keys treats only the visible symptom after the fact, and it does nothing for the repeated
+      tokens and nonces drawn from the same cloned generator state.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d4-4.2-0037
+subdomain: '4.2'
+difficulty: hard
+stem: A retailer's 300 stores each keep a small server in a back-office cupboard that staff and contractors can open. Its
+  disks use full-disk encryption unlocked by the TPM alone, so that it restarts unattended after nightly patching. A server
+  stolen last year booted to its sign-in screen, and testers have since read a running server's memory through its expansion
+  port. Which change BEST protects data on a server that is stolen?
+options:
+  A: A pre-boot PIN, typed by the regional IT team through each server's remote console
+  B: Kernel DMA protection and a locked firmware setup, with TPM-only unlock kept
+  C: A case-intrusion switch that erases the disk key when the server's case is opened
+  D: Unlock needing both the TPM and a key released only to the server on its store network
+answer: D
+explanation:
+  why_correct: 'With TPM-only unlock, a stolen server unlocks its disk by itself and leaves the attacker free to attack the
+    running system, as the memory test showed. Network-bound unlock adds a second factor that a thief cannot carry away: the
+    disk opens only when a key server releases its part to the server over its own store network. The server still
+    restarts unattended in the store, but away from it the disk stays locked.'
+  why_not:
+    A: A PIN would stop a stolen server unlocking, but someone would have to type it at each of 300 servers after every nightly
+      patch restart, so the servers could no longer restart unattended.
+    B: Blocking DMA closes the one memory attack the testers used, but a stolen server still unlocks its disk at boot, leaving
+      other attacks on the running system, such as sniffing the TPM bus, open to the thief.
+    C: A thief takes the whole server and never needs to open its case; the stolen server still boots and unlocks its disk
+      through the TPM.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

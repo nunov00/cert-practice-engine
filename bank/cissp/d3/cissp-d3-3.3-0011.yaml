@@ -1,0 +1,34 @@
+id: cissp-d3-3.3-0011
+subdomain: '3.3'
+difficulty: medium
+stem: A state agency runs about 30 systems that hold patients' health records, each categorised as moderate impact, and more
+  are planned. A new health privacy law sets safeguards, such as accounting for each disclosure and giving patients copies
+  of their records, for any system holding such records. The agency selects each system's controls from its moderate baseline.
+  Which approach to control selection BEST brings in the law's safeguards?
+options:
+  A: The high baseline for each of these systems, in place of the moderate baseline
+  B: The moderate baseline, with each system's gaps against the law tracked in its action plan
+  C: The law's safeguards added to each system as its team tailors the moderate baseline
+  D: An overlay of the law's safeguards, applied over each system's moderate baseline
+answer: D
+explanation:
+  why_correct: The law adds requirements that come from the kind of data held, not from a higher impact level, and they apply
+    in the same way to 30 systems and to those still planned. An overlay captures those safeguards once, as a reviewed set
+    of added and adjusted controls, and is applied over the moderate baseline wherever health records are held, so every system
+    gets the same safeguards and new systems inherit them from the start.
+  why_not:
+    A: The systems are categorised as moderate, so the high baseline would add costly controls their impact does not call
+      for, and it still would not contain the law's specific safeguards, such as disclosure accounting.
+    B: Tracking gaps in an action plan records non-compliance instead of selecting the controls the law requires, so the systems
+      would run without the safeguards until each gap was closed.
+    C: Tailoring each baseline can add the safeguards, but each of 30 teams, and every new one, would interpret the law on
+      its own, which gives uneven results; an overlay does that work once and is reused.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

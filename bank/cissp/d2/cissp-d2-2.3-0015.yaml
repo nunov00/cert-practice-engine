@@ -1,0 +1,35 @@
+id: cissp-d2-2.3-0015
+subdomain: '2.3'
+difficulty: hard
+stem: A company selling a division gives six bidders documents through a virtual data room. Two of the bidders compete
+  directly with the division, and its customer contracts and pricing would help either of them win those customers even
+  if it loses the bid. Each bidder that reaches the final round needs to understand that pricing to set its final offer.
+  Which way of providing the pricing BEST fits?
+options:
+  A: To each final-round bidder in the data room, view-only and watermarked per viewer
+  B: To each final-round bidder, through a clean team of its outside advisers
+  C: To each final-round bidder in the data room, with customer names coded
+  D: To each final-round bidder, under an agreement barring use beyond the bid
+answer: B
+explanation:
+  why_correct: Provisioning information to outsiders should give each party only what its purpose needs, when it needs
+    it. The harm here comes from a competitor's own staff knowing the pricing at all, which no handling control can undo
+    once it has been seen. A clean team of each finalist's outside advisers reviews the detailed pricing and reports
+    conclusions, not the detail, to its client, so each finalist can set its offer while the detail stays away from
+    the people who could use it against the division.
+  why_not:
+    A: View-only access and personal watermarks make a leaked copy traceable and discourage copying, but every competitor's
+      staff in the final round would still see and remember the pricing, which is the harm.
+    C: Coding the names hides which customer is which, but the pricing structure itself is what helps a competitor, and in
+      a market with few large customers the contracts are often easy to match to names.
+    D: A non-use agreement gives the division legal recourse, but misuse of what a competitor's staff remember is hard to
+      detect or prove, and the agreement cannot take the knowledge back.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

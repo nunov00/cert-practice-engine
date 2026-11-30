@@ -1,0 +1,33 @@
+id: cissp-d5-5.6-0015
+subdomain: '5.6'
+difficulty: hard
+stem: A SaaS firm's single-page app signs users in through the OAuth authorization code flow with PKCE. To serve customer-branded
+  sites, its client registration accepts any redirect URI under the firm's own domain. An attacker took over a dangling customer
+  subdomain, emailed users sign-in links naming it as the redirect, and received their authorization codes, which he redeemed.
+  Marketing creates and retires such subdomains weekly. Which change BEST stops this?
+options:
+  A: Require the state value in each callback to match the one stored in the browser
+  B: Delete the DNS record of each customer subdomain when its branded site is retired
+  C: Register each redirect URI in full, and have the server accept only an exact match
+  D: Show a consent screen naming the app before each authorization code is issued
+answer: C
+explanation:
+  why_correct: The authorization server sent codes to an address the attacker controlled because its rule accepted any URI
+    under the domain. Exact matching against registered URIs means a code goes only to addresses the firm has deliberately
+    listed, so a subdomain that was never registered, or was removed from the list when retired, receives nothing.
+  why_not:
+    A: The state check protects the legitimate client against forged callbacks. Here the code goes to the attacker's own page,
+      which never runs the firm's check, and he started the request himself, so he holds his own state and PKCE verifier.
+    B: Removing dangling records is good hygiene and closes this subdomain, but the wildcard rule still sends codes to any host
+      under the domain, so the next one taken over, or any subdomain with an open redirect, receives them again.
+    D: A consent screen would name the firm's genuine app, since the attacker used its real client ID, so users would approve
+      as normal. It does not change where the code is sent.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

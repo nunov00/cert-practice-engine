@@ -1,0 +1,38 @@
+id: cissp-d1-1.2-0010
+subdomain: '1.2'
+difficulty: hard
+stem: A bank replicates its account ledger synchronously between two data centres. Its rule is that a balance must never
+  be wrong, even briefly, and payments may stop for only a few minutes, even if a data centre is lost. Last month the
+  link between the sites was down for six hours, and operators promoted the standby while the primary went on taking
+  payments, so the copies diverged. Which design BEST fits the rule?
+options:
+  A: A witness in the primary's data centre, letting only the side that can reach it accept payments
+  B: A witness at a third site, letting only the side that can reach it accept payments
+  C: A primary that refuses payments the standby has not confirmed, with operators promoting the standby
+  D: Operators promoting the standby only once a second network confirms that the primary is down
+answer: B
+explanation:
+  why_correct: The bank ranks integrity first but also sets a limit on availability, and the design has to meet both. A
+    witness at a third site gives a majority that only one side can hold at a time. If the link fails, the primary still
+    reaches the witness and carries on, and the standby stays passive. If the primary's data centre is lost, the standby
+    and the witness form the majority, so the standby takes over within minutes. A primary that loses both its peers
+    stops accepting payments by itself, so two copies can never both accept them.
+  why_not:
+    A: A witness also prevents two writable copies, and with it in the primary's data centre a link failure leaves the
+      primary running. But if that whole data centre is lost, the witness goes with it, the standby can never form a
+      majority, and payments stop until someone intervenes, far beyond a few minutes.
+    C: Refusing payments the standby has not confirmed keeps both copies identical, so integrity holds. But during a six-hour
+      link failure the primary can confirm nothing and the standby has not been promoted, so payments stop for the whole
+      outage.
+    D: A second network makes a wrong promotion less likely, but nothing makes the primary itself stop. A primary that hangs
+      looks down on every network, and if it resumes after the standby has been promoted, it carries on taking payments,
+      so the copies diverge again.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-11-30-daily-cissp
+  checked_by: 2026-11-30-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious
