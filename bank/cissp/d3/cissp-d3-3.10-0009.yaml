@@ -2,14 +2,13 @@ id: cissp-d3-3.10-0009
 subdomain: '3.10'
 difficulty: medium
 stem: An insurer's claims system was authorised three years ago. Since then about 40 changes have each passed a security impact
-  analysis and been rated low. An audit now finds that, taken together, they let a repair partner's integration, which connects
-  over a private link, read payroll data that the original design kept internal. Which lifecycle activity would BEST have
+  analysis and been rated low. An audit now finds that, taken together, they let a repair partner's integration read payroll data that the original design kept internal. Which lifecycle activity would BEST have
   caught this sooner?
 options:
   A: Weekly automated scans of the system's configuration against its hardening baseline
   B: A second reviewer for each change's security impact analysis before approval
   C: A yearly review of the whole system's current data flows against its approved design
-  D: A yearly penetration test of the system's internet-facing interfaces by an outside firm
+  D: A yearly penetration test of the system's interfaces, including the partner integration
 answer: C
 explanation:
   why_correct: Each change looked harmless on its own; the exposure came from how they combined over time. Only an activity
@@ -21,8 +20,8 @@ explanation:
       which can be fully compliant with the hardening baseline.
     B: A second reviewer still looks at one change at a time, so the reviewers would likely have rated each change low again;
       the problem is the combined effect, which no single-change review sees.
-    D: The partner reaches the system over a private link, not an internet-facing interface, and a test from the internet
-      would not judge whether a permitted integration exceeds what the design intended.
+    D: A penetration test looks for flaws an attacker can exploit, but the partner reaches payroll data through permitted
+      integration rights, and a test would not judge whether that access exceeds what the design intended.
 status: published
 outline_version: '2024-04-15'
 sample: false

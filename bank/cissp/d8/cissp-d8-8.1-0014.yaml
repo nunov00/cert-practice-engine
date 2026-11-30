@@ -8,13 +8,13 @@ stem: A bank's data scientists retrain its card fraud model every week in notebo
 options:
   A: Allow only two senior data scientists to release models, each release needing the other's approval
   B: Watch each new model's decline rate in production, rolling it back automatically on a sharp rise
-  C: Build each model in a pipeline from versioned code and data, released only after tests on held-out data
+  C: Build each model in a pipeline from versioned code and data, released only after tests on a fixed, verified data set
   D: Have the model risk team validate the fraud model each quarter against a fresh sample of payments
 answer: C
 explanation:
   why_correct: A model is built from data and training code, so the life cycle has to control both, as it controls source
     code for an application. A pipeline that records the exact code and data version behind each model, and releases it
-    only after it passes tests on held-out, correctly labelled data, would have stopped this model before it reached
+    only after it passes tests on a fixed, independently verified validation set, would have stopped this model before it reached
     production, and makes any model that does cause trouble traceable to what produced it.
   why_not:
     A: Restricting who releases models is sound change control, but the faulty model was released by the team lead in good

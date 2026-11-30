@@ -14,7 +14,7 @@ answer: D
 explanation:
   why_correct: 'With TPM-only unlock, a stolen server unlocks its disk by itself and leaves the attacker free to attack the
     running system, as the memory test showed. Network-bound unlock adds a second factor that a thief cannot carry away: the
-    disk opens only when a head-office key server releases its part to the server on its own store network. The server still
+    disk opens only when a key server releases its part to the server over its own store network. The server still
     restarts unattended in the store, but away from it the disk stays locked.'
   why_not:
     A: A PIN would stop a stolen server unlocking, but someone would have to type it at each of 300 servers after every nightly

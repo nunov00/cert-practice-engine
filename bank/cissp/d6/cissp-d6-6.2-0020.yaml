@@ -8,7 +8,7 @@ stem: A bank's account API asks a separate policy service whether each request i
 options:
   A: Unit tests in which a mocked policy client throws errors, checking each request is refused
   B: A review of the API's error-handling code around each call to the policy client
-  C: A dynamic scan of the API with requests crafted to bypass its authorisation checks
+  C: A dynamic scan of the deployed API with requests crafted to bypass its authorisation checks
   D: Blocking the policy service in a production-like deployment, then sending requests
 answer: D
 explanation:

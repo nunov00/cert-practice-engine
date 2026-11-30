@@ -9,7 +9,7 @@ options:
   A: Scan each image for secrets before it is pushed, failing the build when one is found
   B: Install the packages in a separate build stage, copying only the installed files into the final image
   C: Squash each image into a single layer before it is pushed to the public registry
-  D: Pass the token through the builder's secret mount, which exposes it to one step without storing it
+  D: Pass the token to the install step through the builder's secret mount
 answer: D
 explanation:
   why_correct: Each build step becomes a layer, so a token copied in at one step stays in that layer even after a later
