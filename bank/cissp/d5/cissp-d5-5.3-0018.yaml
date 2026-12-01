@@ -1,0 +1,34 @@
+id: cissp-d5-5.3-0018
+subdomain: '5.3'
+difficulty: hard
+stem: A project-management SaaS lets each business customer set up single sign-on with its own identity provider, and then
+  sends any user whose email matches a domain that customer listed to that provider. A tester's trial company listed a large
+  customer's domain, and its provider then signed testers in as that customer's staff, opening their projects. Which control
+  BEST stops this?
+options:
+  A: Accept only assertions whose email claim the customer's provider marks as verified
+  B: Route a domain to a customer's provider only once it proves control of that domain
+  C: Have the SaaS firm's staff review and approve each customer's sign-on setup first
+  D: Alert a customer's admins whenever another provider is set up for one of its domains
+answer: B
+explanation:
+  why_correct: The flaw is that any customer can claim any email domain, so a provider the attacker runs is trusted to speak
+    for another company's users. Requiring proof of domain control, such as a DNS record only the domain's owner can publish,
+    before routing users to a provider ties each domain to the organisation that really owns it, and it scales to every self-service
+    setup.
+  why_not:
+    A: The tester runs their own identity provider, so it marks whatever addresses they choose as verified. A claim checked only
+      by the party being distrusted proves nothing about who owns the domain.
+    C: Manual review adds friction but gives staff no reliable way to tell whether a trial company owns the domain it lists,
+      and it does not scale to self-service sign-ups.
+    D: An alert is useful as a backstop, but it comes after the takeover, and the customer whose domain was claimed may not
+      have any admin watching yet.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

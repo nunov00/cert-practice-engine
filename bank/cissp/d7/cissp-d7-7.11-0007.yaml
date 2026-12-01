@@ -1,0 +1,33 @@
+id: cissp-d7-7.11-0007
+subdomain: '7.11'
+difficulty: hard
+stem: A distributor's order system failed over to its recovery site after a storage fault. The DR plan lets the DR manager
+  fail over and resume service when data loss stays within the 15-minute recovery point objective. Once the site was up, the
+  team found that replication had silently stopped nine hours earlier. The primary storage may be readable again within two
+  days. What should the DR manager do?
+options:
+  A: Resume service at the recovery site, re-entering lost orders from customers' records
+  B: Hold service until the primary storage is readable, then copy the missing data over
+  C: Resume at the recovery site, with engineers working to read the primary storage
+  D: Put the choice to the business owner, with estimates of the data lost and the delay
+answer: D
+explanation:
+  why_correct: The plan gives the DR manager authority only within the agreed recovery point. Nine hours of lost orders is
+    outside it, and choosing between losing that data and a two-day outage is a business risk decision. The DR manager's job
+    is to give the accountable owner the facts and options quickly.
+  why_not:
+    A: Resuming with rebuilt data may well be the right outcome, but accepting nine hours of loss is beyond what the plan
+      lets the DR manager decide alone.
+    B: Waiting protects the data but accepts up to two days of outage, again a tradeoff the plan does not delegate to the
+      DR manager.
+    C: Running new orders on top of a nine-hour gap makes merging the recovered data harder, and it still commits the business
+      to the loss without the owner's decision.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

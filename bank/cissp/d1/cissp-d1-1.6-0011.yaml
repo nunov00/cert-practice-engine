@@ -1,0 +1,34 @@
+id: cissp-d1-1.6-0011
+subdomain: '1.6'
+difficulty: medium
+stem: A bank's owners review each of its security standards every January. In March the architecture board approved a
+  serverless platform that no standard covered, and for nine months teams built customer services on it with no mandatory
+  security requirements to meet or be audited against. The board approves four or five new platforms a year. Which change
+  BEST prevents a repeat?
+options:
+  A: Review the security standards quarterly instead of once a year
+  B: Have architects publish a guideline for each new platform as it is approved
+  C: Make approval of a new platform trigger a review of the standards it falls under
+  D: Require new platforms to meet the closest existing standard until the next review
+answer: C
+explanation:
+  why_correct: The gap opened because standards changed only on a calendar while the estate changed whenever the board
+    approved a platform. Tying the review to the approval means the requirements for a new platform are written, approved
+    and auditable when teams start using it, and the yearly review still catches slower drift.
+  why_not:
+    A: Quarterly reviews shorten the gap but do not close it, as a platform approved just after a review still runs for
+      months with no requirements, and every standard is reviewed four times a year whether anything changed or not.
+    B: A guideline arrives quickly and helps teams, but it is advice, so teams are not bound by it and auditors cannot hold
+      them to it, which leaves the same gap in mandatory requirements.
+    D: Applying the nearest standard is a sensible stopgap for a platform much like an existing one, but a standard written
+      for other platforms asks for controls that do not exist on a serverless platform and is silent on the ones that matter, so teams
+      are left to guess.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

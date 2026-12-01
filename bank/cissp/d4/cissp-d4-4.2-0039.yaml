@@ -1,0 +1,33 @@
+id: cissp-d4-4.2-0039
+subdomain: '4.2'
+difficulty: medium
+stem: A logistics firm's internet and data-centre firewalls hold about 4,000 rules. Two audits in a row found rules opened
+  for finished projects still allowing traffic years later, and many of them still log hits from scanners and old partner
+  systems. The network team reviews the whole rule base each year but cannot tell which rules are still needed. Which change
+  BEST addresses this?
+options:
+  A: An owner and expiry date on each rule, with rules lapsing unless their owner renews them
+  B: A quarterly analysis that removes rules with no recent hits and rules shadowed by others
+  C: Change board approval of each new rule, recording its business justification and requester
+  D: A full review of the rule base by the network team each quarter instead of each year
+answer: A
+explanation:
+  why_correct: The rules outlive their purpose because nobody is answerable for them and nothing makes them end. Naming an owner
+    and an expiry date for each rule, and letting it lapse unless that owner confirms it is still needed, puts the decision with
+    the person who knows the business need and removes forgotten rules by default.
+  why_not:
+    B: Removing unused and shadowed rules is good hygiene, but these stale rules still see traffic from scanners and old partners,
+      so a hit-based analysis would keep them.
+    C: Recording a justification for new rules helps later reviews, but it does nothing about the thousands of rules already in
+      place, and a justified project rule still stays open after the project ends.
+    D: Reviewing more often repeats the same problem four times a year. The network team still cannot tell which rules are needed,
+      because that knowledge sits with the business owners.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

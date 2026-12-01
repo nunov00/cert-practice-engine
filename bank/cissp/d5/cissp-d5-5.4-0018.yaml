@@ -1,0 +1,35 @@
+id: cissp-d5-5.4-0018
+subdomain: '5.4'
+difficulty: medium
+stem: A payments firm's 40 microservices ask a central authorization service to decide each request. Last month a malformed
+  policy update made that service crash for three hours, and the microservices were switched to allow every request so that
+  payments kept flowing. Policies change a few times a month, and most decisions concern pairs of accounts not seen earlier
+  that day. Which design BEST keeps decisions enforced if it fails again?
+options:
+  A: Deny each request while the service is down, holding payments until it recovers
+  B: Cache each decision at each service for an hour, denying requests not in the cache
+  C: Evaluate policies in an engine beside each service, keeping the last bundle that loaded
+  D: Fail over to a standby authorization service in a second zone, kept in sync with the first
+answer: C
+explanation:
+  why_correct: Running the policy engine locally at each service removes the dependency on one central decision point, and
+    because each engine keeps enforcing the last bundle that loaded when an update fails to load, a malformed update cannot
+    stop decisions. Every request is
+    still decided against real policy, and because policies change only a few times a month, the last good bundle stays current
+    enough while payments keep flowing.
+  why_not:
+    A: Failing closed protects the rules but stops payments for the whole outage, which the business has already shown it
+      will not accept; it would be switched off again.
+    B: Caching helps only for decisions already made, and most requests involve account pairs not seen that day, so most payments
+      would still be denied.
+    D: A standby protects against a zone or host failure, but it is kept in sync with the primary, so a malformed policy update
+      reaches it at once and it crashes the same way.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

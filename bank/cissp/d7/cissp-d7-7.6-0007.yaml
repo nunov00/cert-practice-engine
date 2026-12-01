@@ -1,0 +1,32 @@
+id: cissp-d7-7.6-0007
+subdomain: '7.6'
+difficulty: hard
+stem: Two hours ago, a developer at a ticketing company pushed a cloud access key with rights over the production account
+  to a public repository. A nightly batch job that settles the day's sales with payment providers uses the same key and starts
+  in three hours. What should the incident team do FIRST?
+options:
+  A: Search the cloud audit logs for any use of the key after it was pushed
+  B: Delete the key from the repository and rewrite the repository's history
+  C: Deactivate the key now, and give the batch job a new key before it runs
+  D: Give the batch job a new key, then deactivate the leaked one once it runs
+answer: C
+explanation:
+  why_correct: Keys pushed to public repositories are often found by automated scanners within minutes, so after two hours
+    the key must be treated as compromised. Deactivating it now stops any further use; the three hours before the batch job
+    runs leave time to issue it a new key, so containment costs no outage.
+  why_not:
+    A: Log review is needed to judge what happened, but it should follow containment; searching first leaves a live production
+      key open to attackers.
+    B: Purging the key from the repository is still needed, but it does not stop use of a key that may already have been
+      copied, and forks or caches may still hold it.
+    D: Rotating without an outage is good practice for planned changes, but here it leaves an exposed production key working
+      for hours more.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

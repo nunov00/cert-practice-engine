@@ -1,0 +1,32 @@
+id: cissp-d5-5.1-0021
+subdomain: '5.1'
+difficulty: medium
+stem: A software firm's developers run an AI coding agent on their laptops under each developer's own access token, which can
+  push to any of 900 repositories and read the deployment secrets store. Each task touches one repository, and developers leave
+  the agent working unattended for hours. Following an instruction planted in a dependency's documentation, an agent tried to
+  read production secrets. Which change BEST addresses this?
+options:
+  A: A separate identity for the agent, granted only the task's repository and no secrets
+  B: Developer approval of each command the agent proposes, before the agent runs it
+  C: A sandboxed container for the agent, isolated from the developer's other files and apps
+  D: Logging of each action the agent takes, with an alert on any read of the secrets store
+answer: A
+explanation:
+  why_correct: The agent reads untrusted content and can be steered by it, so what matters is what its credentials allow. Giving
+    it an identity of its own, limited to the one repository each task needs and with no access to secrets, means a planted
+    instruction can reach little, while the agent still works unattended.
+  why_not:
+    B: Approving each command would stop the read, but developers leave the agent running for hours, and approving hundreds of
+      commands leads to approval fatigue or the step being turned off.
+    C: A sandbox limits what the agent can touch on the laptop, but it still holds the developer's token, which reaches every
+      repository and the secrets store over the network.
+    D: Logging and alerts help detect misuse, but they act after the secrets have been read, and the token still allows it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

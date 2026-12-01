@@ -1,0 +1,34 @@
+id: cissp-d3-3.5-0010
+subdomain: '3.5'
+difficulty: medium
+stem: An insurer's 120 serverless functions, built by 30 teams that ship new ones every week, all run under one execution role
+  that can read every storage bucket and database table in its cloud account. A tester exploited an injection flaw in the
+  public quote calculator and, using that function's own permissions, had it return claims documents in its responses. Which
+  design change BEST reduces the risk from flaws like this?
+options:
+  A: A separate role for each function, granting only the resources that function uses
+  B: A web application firewall in front of the functions, with its injection rules turned on
+  C: The functions placed in a private network with no outbound route to the internet
+  D: Credentials for the shared role that the platform renews at 15-minute intervals
+answer: A
+explanation:
+  why_correct: With many teams shipping code weekly, more flaws like this one will appear. The architectural weakness is that
+    every function carries the rights of all of them, so any single flaw exposes the whole account. Giving each function its
+    own role scoped to the resources it needs means a flaw in the quote calculator reaches only the quote data, whatever the
+    flaw is.
+  why_not:
+    B: A web firewall blocks many common injection payloads and is a reasonable layer, but it can be bypassed and covers only
+      the flaw types it has rules for. Any flaw that gets through still carries rights over every bucket and table.
+    C: Removing outbound internet access stops a compromised function sending data out on its own, but here the data left in
+      the calculator's normal responses to the tester, a path the function must keep.
+    D: Short-lived credentials limit how long stolen keys stay useful, but the tester never took the keys away. The tester used the
+      function's permissions from inside it while it ran, where fresh credentials are always available.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

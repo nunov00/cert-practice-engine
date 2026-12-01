@@ -1,0 +1,34 @@
+id: cissp-d1-1.7-0010
+subdomain: '1.7'
+difficulty: medium
+stem: A gas distributor's impact analysis gives its whole call centre a 4-hour maximum tolerable downtime, set by a licence
+  condition that gas-escape calls be answered by trained staff. These are a fifth of all calls. Customers who
+  report a loss of supply must be called back within two days, and billing calls have no deadline. Restoring all 250 positions
+  within 4 hours would cost twice the budget. How should the requirement be revised?
+options:
+  A: A 4-hour limit for the whole centre, with the board asked to fund it under the licence
+  B: A 4-hour limit for gas-escape calls, with other calls taken once the centre is restored
+  C: A 4-hour limit for gas-escape and supply-loss calls, and a longer one for billing calls
+  D: A 4-hour limit for gas-escape calls, and limits for other calls set by their impacts
+answer: D
+explanation:
+  why_correct: The 4-hour figure comes from one obligation that covers only gas-escape calls, yet it was applied to the whole
+    centre. Each function should carry the limit its own impact sets, 4 hours for gas-escape calls, a limit that protects the
+    two-day callback for supply-loss reports, and a looser one for billing, so recovery is sized to what the business really
+    needs at a cost it can bear.
+  why_not:
+    A: Funding what the analysis asks for is right when the requirement is right, but here it overstates the need, so the
+      board would pay to restore billing and supply-loss calls on the timescale of emergency calls.
+    B: Separating gas-escape calls is the right first step, but leaving every other call until the centre is rebuilt sets no
+      limit at all for them, and a long outage would break the two-day callback owed to customers without supply.
+    C: Supply-loss reports do carry an obligation, but it is a two-day callback, not a 4-hour answer, so grouping them with
+      gas-escape calls sizes recovery for far more agents than the obligations require.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d8-8.5-0014
+subdomain: '8.5'
+difficulty: hard
+stem: A retailer's web app has about 900 routes, and each handler calls a shared helper to check the caller's role. Twice
+  this year, testers signed in as ordinary customers reached new staff functions, such as order exports, through handlers
+  that called the helper on only some code paths. Teams add about 30 routes a month. Which rule should the secure coding standard
+  set?
+options:
+  A: A pipeline test for each staff route that calls it as a customer and expects refusal
+  B: Routes refused by the framework unless they declare the role they require
+  C: A role decorator on each staff handler, which the framework checks before the handler
+  D: Staff functions placed under an admin path that the gateway limits to staff roles
+answer: B
+explanation:
+  why_correct: Both flaws came from a check that developers must remember to place correctly in each handler. If the framework
+    refuses any route that does not declare its required role, and checks that role before the handler runs, a forgotten declaration
+    fails closed, and no code path inside the handler can skip the check.
+  why_not:
+    A: A refusal test per staff route catches a partial check like these, but someone has to remember to write it for each new
+      route, so a route added without its test is still exposed, the same kind of omission as before.
+    C: A decorator checked before the handler removes the code-path problem, but it is opt-in. A staff handler that a developer
+      forgets to mark is open to any signed-in user, so the protection still depends on remembering it each time.
+    D: Path-based protection at the gateway is a useful layer, but it depends on developers placing each staff function under
+      the admin path, and any staff function placed elsewhere gets no check at all.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

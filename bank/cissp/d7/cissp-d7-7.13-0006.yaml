@@ -1,0 +1,32 @@
+id: cissp-d7-7.13-0006
+subdomain: '7.13'
+difficulty: hard
+stem: A frozen-food maker's continuity plan assumes that if its own depot floods, its logistics provider will run deliveries
+  from the provider's depot 60 km away within a day. The contract includes this commitment, and the provider holds a continuity
+  certification. That depot also serves several other food makers in the same flood plain. As the security member of the planning
+  group, which exercise should you push for?
+options:
+  A: An internal tabletop of a depot flood, taking the provider's commitment as given
+  B: A joint tabletop with the provider's planners, flooding the region's depots at once
+  C: A review of the provider's certification audit and the results of its own exercises
+  D: A live test in which the provider runs one day's deliveries from its other depot at peak season
+answer: B
+explanation:
+  why_correct: 'The plan''s weak assumption is capacity: a flood that hits this maker will hit the other food makers the same
+    depot serves, and all of them will call on it at once. A joint tabletop with a regional scenario brings out how the provider
+    would share trucks and space, which neither the contract nor the certification shows.'
+  why_not:
+    A: An internal exercise cannot test the provider's side, and it takes for granted the very commitment that is in doubt.
+    C: Certification evidence shows the provider plans for its own disruptions, not whether it can serve every customer in
+      the region at once.
+    D: A live run shows the provider can make deliveries from the other depot even at peak, not when a regional
+      flood has other customers competing for the same capacity.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

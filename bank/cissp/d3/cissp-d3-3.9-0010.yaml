@@ -1,0 +1,33 @@
+id: cissp-d3-3.9-0010
+subdomain: '3.9'
+difficulty: medium
+stem: A company's five investigators keep seized laptops and drives in an evidence room that all five open with their badges,
+  and the reader logs each entry. Items leave the room for imaging several times a week. At a dismissal hearing, the employee's
+  lawyer argued that any of the five could have taken and altered a drive without record. Which change to the evidence storage
+  BEST addresses this?
+options:
+  A: A camera recording inside the room, with footage kept for the life of each case
+  B: Tamper-evident bags for each item, with the seal numbers recorded at intake
+  C: Lockers that one evidence custodian controls, signing each item out and in
+  D: Two-person entry to the room, so that no investigator is ever inside alone
+answer: C
+explanation:
+  why_correct: The weakness is that nobody is answerable for each item, so the record cannot show who held a drive at any time.
+    Lockers controlled by a single custodian, who signs each item out to a named investigator and back in, give an unbroken
+    item-by-item chain of custody, including the frequent trips out for imaging.
+  why_not:
+    A: A camera shows who was in the room, but items leave it several times a week, and footage of someone collecting a bag
+      does not record which drive went where or who held it afterwards.
+    B: Seals show whether a bag was opened, but imaging means opening them several times a week. Any of the five can then reseal
+      an item, and the seal record alone does not show who opened it or why.
+    D: Two-person entry stops one investigator acting alone in the room, but the items still leave for imaging with no record
+      of who holds each one, and five people still share the access.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

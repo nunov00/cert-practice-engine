@@ -1,0 +1,35 @@
+id: cissp-d3-3.7-0010
+subdomain: '3.7'
+difficulty: medium
+stem: A medical device firm's handheld glucose meters, which show each reading on their own display and have an OK button, send readings to patients'
+  phones over Bluetooth Low Energy. Meter and phone pair through an elliptic-curve key exchange when the patient taps Pair
+  in the app. Researchers in a clinic waiting room placed themselves between a meter and a phone as they paired, then read
+  and altered the readings sent. Which change BEST counters this attack?
+options:
+  A: A fixed six-digit passkey printed on each meter's label, typed into the app
+  B: A pairing key built into the meters' firmware, used to encrypt the key exchange
+  C: Pairing accepted only at very low radio power, so that it works within a metre
+  D: A six-digit code shown on the meter and the phone, confirmed as matching
+answer: D
+explanation:
+  why_correct: This is a man-in-the-middle attack on the key exchange. Nothing authenticated it, so each device ran a separate
+    exchange with the researchers' relay and trusted it. A code derived from the exchanged keys, shown on the meter's display
+    and in the app and confirmed by the patient, authenticates the exchange, because a relay produces different codes on each
+    side. A fresh code is computed for every pairing, so nothing reusable is exposed.
+  why_not:
+    A: Passkey entry does authenticate the exchange, but a fixed passkey is reused for the meter's whole life, can be read off
+      the label by anyone near it, and in this pairing method leaks to an attacker who takes part in one pairing attempt, so
+      later pairings can be relayed again.
+    B: A key shared across all meters authenticates the exchange only until someone extracts it from one device's firmware, after
+      which every meter's pairing can be relayed again.
+    C: Low-power pairing shrinks the range, but an attacker with a directional antenna or amplifier can still take part from
+      across a waiting room, and the exchange remains unauthenticated.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

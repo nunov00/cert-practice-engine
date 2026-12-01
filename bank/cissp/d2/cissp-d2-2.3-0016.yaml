@@ -1,0 +1,34 @@
+id: cissp-d2-2.3-0016
+subdomain: '2.3'
+difficulty: medium
+stem: A listed company issued its non-executive directors managed tablets for board papers, but most kept reading the papers
+  on their own phones and laptops, forwarding them from the tablet to personal email. The directors sit on other boards and
+  will not carry a second device. The papers include unannounced results and deal terms. Which way of providing board papers
+  BEST fits?
+options:
+  A: Managed tablets again, with forwarding to outside addresses blocked
+  B: Encrypted files emailed to each director, opened with a password sent by text
+  C: A board portal on directors' own devices, with MFA and papers watermarked with each director's name
+  D: A board portal on directors' own devices, with MFA and viewing only inside its app
+answer: D
+explanation:
+  why_correct: The tablets failed because the directors would not change how they work, so the papers have to reach the
+    devices they already use while the company keeps control of the content. A portal app with strong sign-in that shows
+    the papers without letting them be saved or sent on gives directors what they need on their own devices, and access
+    can be withdrawn when a director leaves. Screenshots remain possible, but saving and forwarding are cut off.
+  why_not:
+    A: Blocking forwarding closes the route used last time, but the directors have said they will not carry a second
+      device, so they would turn to photographs, printouts or copies sent by the company secretary instead.
+    B: Encryption protects the files in transit, but once opened they sit as ordinary copies on personal devices and mailboxes
+      that the company does not manage and cannot clear.
+    C: The portal and MFA meet the directors where they are, and watermarks deter leaks and help trace them, but the papers
+      can still be saved as copies on unmanaged devices, outside the company's control once a director leaves or a device is lost.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

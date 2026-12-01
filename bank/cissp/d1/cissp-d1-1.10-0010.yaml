@@ -1,0 +1,34 @@
+id: cissp-d1-1.10-0010
+subdomain: '1.10'
+difficulty: hard
+stem: A clinical lab's architects threat modelled its results service from the design, which sends results through an interface
+  engine to the hospital record system. When the engine stalls, lab staff email results as spreadsheets to ward clerks, who
+  type them into the record system, a fallback the operations team set up and never documented. Spreadsheets have since gone
+  to outside addresses, and values were mistyped. What would BEST improve the next model?
+options:
+  A: Include lab and operations staff, walking through how the service runs when parts fail
+  B: Build the model from the deployed servers, jobs and network flows, not the design documents
+  C: Add the email fallback to the model as a data flow crossing the lab's trust boundary
+  D: Extend the model's scope to the hospital record system that receives the results
+answer: A
+explanation:
+  why_correct: The model missed these threats because it described the service as designed, not as it runs, especially
+    when something breaks. The people who operate it know the fallbacks, manual steps and workarounds that never reach a
+    design document. Walking through failure and recovery with them puts those paths in the model, so disclosure and tampering
+    on this route, and on others like it, can be found.
+  why_not:
+    B: Modelling from what is deployed catches components the documents left out, but this path is people emailing and retyping
+      results, which no server inventory, job list or network flow shows.
+    C: Adding the email route fixes this one omission, but it treats the symptom. The next undocumented workaround, which
+      the architects do not know about either, would be missed in the same way.
+    D: The receiving system matters, but the weak path runs around both systems, through email and manual entry, so widening
+      the scope while still working from design documents would not reveal it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

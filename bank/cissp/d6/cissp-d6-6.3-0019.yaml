@@ -1,0 +1,33 @@
+id: cissp-d6-6.3-0019
+subdomain: '6.3'
+difficulty: medium
+stem: A bank's DLP tool blocks emails carrying files labelled Confidential. Staff choose a label when they save a file, and
+  Internal is applied when they choose none. The CISO reports that 99% of files carry a label. Last year's leaked customer
+  lists were not recognised by the tool's content patterns. The audit committee asks whether DLP can rely on the labels. Which
+  data BEST answers this?
+options:
+  A: Share of a random sample of files, reviewed by hand, whose label fits their content
+  B: Share of files that the tool's content scan flags as customer data and that carry the Confidential label
+  C: Share of labelled files whose label was chosen by staff rather than applied by default
+  D: Number of emails blocked each month for carrying Confidential files, shown as a trend
+answer: A
+explanation:
+  why_correct: The question is whether labels match what the files hold. A random sample reviewed by people who read the content
+    measures that directly, including the kinds of customer data the tool's patterns miss, and gives an error rate the committee
+    can weigh.
+  why_not:
+    B: This checks labels only on files the content scan already recognises, and the scan missed last year's customer lists,
+      so the files that matter most fall outside the measure.
+    C: Deliberate choice is a useful signal of engagement, but a chosen label can still be wrong, and a default can be right,
+      so it does not show accuracy.
+    D: Blocked emails show the tool acting on files already labelled Confidential; they say nothing about Confidential content
+      carrying a lower label.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

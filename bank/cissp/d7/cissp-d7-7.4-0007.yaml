@@ -1,0 +1,32 @@
+id: cissp-d7-7.4-0007
+subdomain: '7.4'
+difficulty: medium
+stem: A defence supplier's document system lets any employee cleared to Secret open the Secret files of all 30 of its programmes.
+  An engineer who had moved off one programme copied its design files before leaving for a competitor. Programme managers
+  assign staff to programmes, staff move between programmes several times a year, and the security office learns of moves
+  from monthly HR reports. Which change BEST addresses this?
+options:
+  A: Programme groups that each programme manager maintains, removing staff as they move
+  B: Formal compartments for each programme, with read-ins and read-outs by the security office
+  C: Alerts to the security office when a cleared user copies many files in a short time
+  D: Yearly reviews by each programme manager of who has opened the programme's files
+answer: A
+explanation:
+  why_correct: Clearance shows a person can be trusted with Secret material, not that they need a given programme's files.
+    Tying access to programme membership, kept by the managers who make the assignments, enforces need-to-know and removes
+    access as soon as someone moves on.
+  why_not:
+    B: Compartments enforce need-to-know too, but read-outs would follow the monthly HR reports, so someone who moves off
+      a programme keeps its files for up to a month, as the engineer did.
+    C: Bulk-copy alerts help detect theft, but they leave every cleared employee able to open every programme's files.
+    D: A yearly review leaves months of unneeded access when staff move several times a year, and it looks at past opens rather
+      than removing access.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

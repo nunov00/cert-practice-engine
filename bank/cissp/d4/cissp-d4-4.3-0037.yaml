@@ -1,0 +1,35 @@
+id: cissp-d4-4.3-0037
+subdomain: '4.3'
+difficulty: hard
+stem: A payments platform tells 2,000 merchants of completed payments by posting webhooks to each merchant's HTTPS endpoint.
+  Most merchants run their shops on hosting services that end TLS at shared proxies and pass each request on to the shop.
+  Fraudsters who found several merchants' endpoints posted fake payment notices to them, and the merchants shipped the goods.
+  Which change BEST lets merchants reject forged notices?
+options:
+  A: Dedicated sending addresses, published for merchants to allow-list at their endpoints
+  B: Mutual TLS, with each merchant's endpoint presenting a certificate the platform checks
+  C: A secret for each merchant, used to sign each webhook's body and timestamp
+  D: A static token for each merchant, sent in a header with each webhook
+answer: C
+explanation:
+  why_correct: The merchants need to know that a notice came from the platform and was not altered, and the check has to survive
+    the hosting proxies in between. Signing each webhook's body and timestamp with a secret shared only with that merchant lets
+    the shop verify origin and integrity itself, the secret never travels with the request, and the timestamp lets it reject
+    replays of old notices.
+  why_not:
+    A: Dedicated addresses make allow-listing workable for merchants who receive connections directly, but most shops sit behind
+      shared hosting proxies, so the connection they see comes from the proxy, not from the platform.
+    B: In this setup the merchant's certificate proves the endpoint's identity to the platform, which protects where notices are
+      sent. It does nothing to prove to the merchant who sent a notice.
+    D: A per-merchant token does identify the sender, but it travels in every request through the hosting proxies, where it is
+      decrypted and often logged. Anyone who obtains it can forge any notice, and nothing ties it to a notice's content or time,
+      so captured notices can be altered or replayed.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

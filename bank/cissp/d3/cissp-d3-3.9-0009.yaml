@@ -1,0 +1,33 @@
+id: cissp-d3-3.9-0009
+subdomain: '3.9'
+difficulty: hard
+stem: A water company's 60 unstaffed pumping stations sit behind chain-link fences with floodlights and recording cameras.
+  Thieves stealing copper cable cut through a fence at night and spend 20 to 30 minutes on site. The police attend only alarms
+  confirmed as genuine, and reach most stations within ten minutes; the company's on-call engineer is often an hour away. Which
+  control BEST reduces these losses?
+options:
+  A: A taller anti-climb fence, topped with razor wire, around each pumping station
+  B: Fence intrusion sensors whose alarms a monitoring centre checks on live video
+  C: Intruder alarms in each pump building, signalling the company's on-call engineer
+  D: Higher-resolution cameras, so that thieves can be identified and prosecuted
+answer: B
+explanation:
+  why_correct: Physical protection works when detection plus response is faster than the intruder can finish. Sensors on the
+    fence detect the break-in as it starts, and a monitoring centre that confirms it on the existing cameras turns it into a
+    verified alarm the police will attend, arriving within ten minutes while the thieves still need far longer.
+  why_not:
+    A: A stronger fence adds delay and some deterrence, but these thieves cut through fences. Delay helps only when someone has
+      been alerted and is on the way, and no one is.
+    C: Building alarms detect an intrusion, but later, once the thieves are already at the copper, and they go to an engineer
+      who is often an hour away. An unconfirmed alarm will not bring the police.
+    D: Better images help after the event, but the stations already record video and the thefts continue. Recording does not
+      stop the loss or bring anyone in time.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious
