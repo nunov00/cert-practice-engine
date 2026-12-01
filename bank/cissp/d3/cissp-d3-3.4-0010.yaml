@@ -1,0 +1,32 @@
+id: cissp-d3-3.4-0010
+subdomain: '3.4'
+difficulty: hard
+stem: A cloud provider rents GPUs by the hour, passing each whole card through to one customer's virtual machine at a time.
+  A researcher who rented a card straight after a bank's analytics job had finished read fragments of the bank's model and
+  training data from the card's own memory. Which capability BEST prevents this?
+options:
+  A: Encryption of each customer's datasets in storage, under keys that the customer holds
+  B: An IOMMU that limits the passed-through card's memory access to its own virtual machine
+  C: Clearing of the card's memory by the host before the card is assigned to the next VM
+  D: Confidential VMs whose system memory is encrypted under a key unique to each VM
+answer: C
+explanation:
+  why_correct: The leak is residual data left behind when a shared resource passes from one customer to the next, the object
+    reuse problem. The bank's data was in the card's memory while its job ran and stayed there after the card was released.
+    Having the host or hypervisor scrub the card's memory every time it changes hands removes what the next renter could read,
+    without slowing the GPU while a customer is using it.
+  why_not:
+    A: Encryption in storage protects the datasets on disk, but the job has to load them decrypted into the GPU to work on them,
+      and that decrypted copy is what was left behind.
+    B: An IOMMU stops a passed-through device reaching memory outside its own virtual machine, which guards against attacks between
+      tenants running at the same time. Here the researcher read the card's own memory after the card had been handed to him,
+      which an IOMMU does not clear.
+    D: Confidential VMs encrypt the virtual machine's system memory, protecting it from the host and other tenants, but the data
+      was in the GPU's separate on-card memory, which that encryption does not cover.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,31 @@
+id: cissp-d8-8.5-0014
+subdomain: '8.5'
+difficulty: hard
+stem: A retailer's web app has about 900 routes, and each handler calls a shared helper to check the caller's role. Twice
+  this year, testers signed in as ordinary customers reached new staff functions, such as order exports, through handlers
+  that had passed code review but called the helper on only some code paths. Teams add about 30 routes a month. Which rule
+  should the secure coding standard set?
+options:
+  A: A review checklist item confirming that each new handler calls the role-check helper
+  B: Routes refused by the framework unless they declare the role they require
+  C: A static-analysis rule flagging any handler that does not call the role-check helper
+  D: Staff functions placed under an admin path that the gateway limits to staff roles
+answer: B
+explanation:
+  why_correct: Both flaws came from a check that each developer has to remember to place correctly in each handler. If the framework
+    refuses any route that does not declare its required role, and checks that role before the handler runs, a missing or misplaced
+    check fails closed, and no code path inside the handler can skip it.
+  why_not:
+    A: A checklist item adds a reminder, but both flawed handlers had already passed review, and a partial check is easy to miss
+      when the helper call is present.
+    C: Static analysis catches handlers that never call the helper, but these handlers did call it, on some paths, so the rule
+      would pass them.
+    D: Path-based protection at the gateway is useful, but it still depends on developers placing each staff function under the
+      admin path, and these exports were added alongside customer routes.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

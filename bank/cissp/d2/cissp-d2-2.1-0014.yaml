@@ -1,0 +1,32 @@
+id: cissp-d2-2.1-0014
+subdomain: '2.1'
+difficulty: hard
+stem: A hospital's levels, in rising order, are Internal, Confidential (personal data) and Restricted (health data). Its booking
+  system holds patients' names, phone numbers and appointment times for each clinic, including sexual health, fertility and
+  cancer clinics, but no clinical notes. The system's owner rates it Confidential, as it holds personal data but no health
+  records. How should the system be classified?
+options:
+  A: Confidential, as it holds contact and booking details but no clinical records
+  B: Confidential, with clinic names shown to booking staff only as codes
+  C: Restricted, as the clinic a patient is booked into reveals health information
+  D: Restricted for bookings at the sensitive clinics, Confidential for the rest
+answer: C
+explanation:
+  why_correct: Classification follows what the information reveals, not the type of record it sits in. A booking at a
+    named clinic tells anyone who reads it that this person is being treated for a kind of condition, which is health data
+    under the hospital's own scheme, so the system belongs at Restricted whatever its owner calls the records.
+  why_not:
+    A: This is the owner's reasoning, and it would hold for a system with contact details alone, but it ignores what the
+      link between a patient and a clinic discloses.
+    B: Coding clinic names on screen limits casual exposure, but the codes map to clinics inside the system, so the data
+      and the harm if it leaks are unchanged, and a display setting is a handling control, not a classification.
+    D: Treating stigmatised clinics as most sensitive is understandable, but any specialist booking reveals health information,
+      and the scheme rates health data by kind, not by how embarrassing it might be. Splitting one system's records also
+      leaves its handling hard to apply.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,33 @@
+id: cissp-d2-2.4-0012
+subdomain: '2.4'
+difficulty: hard
+stem: An energy supplier sends a mailing house its full customer file before each quarterly campaign, and the mailing house
+  selects the recipients. It keeps every file it receives, to save loading addresses again. A regulator found that it still
+  holds details of customers who left years ago, and some former customers still get letters. Which change BEST fits the
+  data lifecycle?
+options:
+  A: Send a monthly list of former and opted-out customers for the mailing house to delete
+  B: Select each campaign's recipients in-house, sending only the printed fields for one run
+  C: Give the mailing house read access to the live customer file, so that it keeps no copies
+  D: Audit each year that the mailing house deletes former customers under its contract
+answer: B
+explanation:
+  why_correct: The mailing house needs only the names and addresses it will print for one campaign, and only until the run
+    is done. Selecting recipients in-house and sending that minimum, to be deleted after the run, means stale or former
+    customers' data never accumulates there, so retention and accuracy are controlled at the source rather than chased
+    afterwards.
+  why_not:
+    A: A deletion list is a common fix and would clear the former customers, but the mailing house would still hold the full
+      file on every current customer, most of whom are not in any given campaign, and the list relies on it applying each
+      update correctly.
+    C: Live access removes stale copies, but it gives the processor every customer's record rather than the few fields it
+      prints, and nothing stops it saving what it reads.
+    D: Auditing deletion checks the contract is kept, but it still sends the processor far more data than it needs and finds
+      failures only once a year.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

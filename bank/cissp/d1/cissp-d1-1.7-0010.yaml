@@ -1,0 +1,32 @@
+id: cissp-d1-1.7-0010
+subdomain: '1.7'
+difficulty: hard
+stem: A gas distributor's business impact analysis gives its customer call centre a 4-hour maximum tolerable downtime,
+  set by a licence condition that gas-escape calls be answered by staff trained in its safety advice. Those calls are about
+  a fifth of the centre's volume. Restoring all 250 agent positions within 4 hours would cost twice the continuity budget.
+  How should the continuity manager revise the requirement?
+options:
+  A: A 4-hour limit for the whole centre, with the board asked to fund it under the licence
+  B: A 4-hour limit for the whole centre, met by an outsourced provider's agents on standby
+  C: A limit for the whole centre set from the cost of lost calls, gas-escape calls included
+  D: A 4-hour limit for gas-escape calls at reduced capacity, a longer one for other calls
+answer: D
+explanation:
+  why_correct: The 4-hour figure comes from one obligation, which covers only gas-escape calls, yet it was applied to the
+    whole centre. Setting the limit at the level of service that must return first, enough trained agents for the emergency
+    calls, and a longer limit for the rest, states what the business really needs, so recovery can be sized to it at a cost
+    the budget can bear.
+  why_not:
+    A: Funding what the analysis asks for is the normal response when a requirement is right, but here the requirement overstates
+      the need, so the board would pay to restore billing and enquiry calls on the timescale of emergency calls.
+    B: A standby provider is a common and cheaper strategy, but it still sizes recovery to the whole centre, and outsourced
+      agents are not trained in the distributor's safety advice, which is the one service the licence requires.
+    C: Costing lost calls is a normal impact measure, but the gas-escape obligation is a licence condition, not a cost to
+      weigh, so a limit set from lost revenue would breach it.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

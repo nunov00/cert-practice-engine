@@ -1,0 +1,29 @@
+id: cissp-d5-5.2-0022
+subdomain: '5.2'
+difficulty: hard
+stem: A council's 30 older web applications each check staff passwords against the directory over LDAP and cannot use federation.
+  Staff reach them from home over the internet. After phished passwords were used against them, the council requires MFA before
+  anyone reaches these applications, and their code cannot be changed this year. Which approach BEST fits?
+options:
+  A: A password manager that fills each app's sign-in form once its vault is unlocked with MFA
+  B: A one-time code sent by text message, which each app asks for after the password
+  C: Conditional access rules in the identity provider, requiring MFA for each of the 30 apps
+  D: An identity-aware proxy in front of the apps, requiring an MFA sign-in at the IdP first
+answer: D
+explanation:
+  why_correct: The apps cannot do MFA themselves or federate, so MFA has to be enforced in front of them. An identity-aware proxy
+    published in place of the apps lets no request through until the user has signed in at the identity provider with MFA, and
+    the apps keep their own LDAP sign-in behind it unchanged.
+  why_not:
+    A: A password manager adds MFA to unlocking the vault, but the apps still accept the password on its own, so an attacker with
+      a phished password signs in directly.
+    B: A text-message code is a second factor, but each app would have to ask for it, which means changing their code this year.
+    C: Conditional access applies only to sign-ins that go through the identity provider, and these apps check passwords against
+      the directory over LDAP, so the rules would never be applied to them.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

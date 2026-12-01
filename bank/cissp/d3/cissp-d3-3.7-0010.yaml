@@ -1,0 +1,32 @@
+id: cissp-d3-3.7-0010
+subdomain: '3.7'
+difficulty: hard
+stem: A medical device firm's glucose monitors send readings to patients' phones over Bluetooth Low Energy, and both the monitor
+  and the phone app have screens. The two pair through an elliptic-curve key exchange that needs no action from the patient.
+  Researchers in a clinic waiting room placed themselves between a monitor and a phone as they paired, then read and altered
+  readings. Which change BEST counters this attack?
+options:
+  A: A larger elliptic curve for the pairing exchange, so that the shared key resists attack
+  B: A pairing key built into the monitors' firmware, used to encrypt the key exchange
+  C: Pairing accepted only at very low radio power, so that it works within a metre
+  D: A six-digit code shown on both screens, which the patient confirms as matching
+answer: D
+explanation:
+  why_correct: This is a man-in-the-middle attack on the key exchange. Without authentication, each device ran a separate exchange
+    with the researchers' relay and trusted it. Showing a code derived from the exchanged keys on both screens, and having the
+    patient confirm they match, authenticates the exchange, because a relay produces different values on each side. The devices
+    already have the screens it needs.
+  why_not:
+    A: A larger curve makes the key harder to compute from the exchange, but the researchers did not break the key. They took
+      part in two exchanges, so they held both keys whatever the curve size.
+    B: A key shared across all monitors would authenticate the exchange only until someone extracts it from one device's firmware,
+      after which every monitor's pairing can be relayed again.
+    C: Low-power pairing shrinks the range, but an attacker with a directional antenna or amplifier can still take part from
+      across a waiting room, and the exchange remains unauthenticated.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

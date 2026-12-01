@@ -1,0 +1,31 @@
+id: cissp-d8-8.1-0015
+subdomain: '8.1'
+difficulty: hard
+stem: A retailer's innovation team builds prototypes in three-week sprints with copies of production data, outside the standard
+  development life cycle so that it can test ideas quickly. About one in ten prototypes is adopted, and two adopted ones have
+  run as business services for a year without security testing, one of them exposing supplier bank details. Which change
+  BEST addresses this?
+options:
+  A: Penetration test each prototype before it is demonstrated to the business
+  B: Build each prototype in an isolated sandbox, using synthetic data only
+  C: Review each prototype's design with security at the start of its sprint
+  D: Put each prototype chosen for adoption through the life cycle's gates
+answer: D
+explanation:
+  why_correct: The risk arises when a prototype becomes a business service, not while it is an experiment. Making adoption
+    the point where a prototype enters the life cycle, with its requirements, design review and testing, gives every service
+    the same assurance while leaving the nine prototypes in ten that are thrown away free to move fast.
+  why_not:
+    A: Testing before demonstration catches flaws in the version shown, but it spends effort on prototypes that will be dropped,
+      and an adopted prototype keeps changing after its demo without further testing.
+    B: A sandbox with synthetic data protects production data during experiments, but an adopted prototype still has to be
+      connected to real data to serve the business, and nothing checks it when that happens.
+    C: Early design review builds security in, but doing it for every prototype slows the team for work that is mostly discarded,
+      and a review alone does not test what is finally run.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

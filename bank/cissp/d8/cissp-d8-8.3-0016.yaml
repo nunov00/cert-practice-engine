@@ -1,0 +1,30 @@
+id: cissp-d8-8.3-0016
+subdomain: '8.3'
+difficulty: hard
+stem: A software company's open findings for known flaws in its open-source dependencies rose 40% this year, and the board
+  asks whether teams are getting worse at keeping dependencies secure. Teams say they upgrade faster than ever, and the number
+  of flaws published for their language's packages doubled over the year. Which measure BEST answers the board?
+options:
+  A: Open dependency findings per service, weighted by severity and trended by quarter
+  B: Share of each service's dependencies running their latest released version
+  C: Days from each fix's release to its deployment in the services it affects
+  D: Dependency upgrade pull requests merged by each team, trended by quarter
+answer: C
+explanation:
+  why_correct: The board's question is about the teams' response, but the count of open findings also rises with every
+    new disclosure, which doubled. Measuring the time from a fix being available to its deployment, for the flaws that
+    affect each service, isolates what the teams control and shows whether they are getting faster or slower.
+  why_not:
+    A: Severity weighting makes the count more meaningful, but it is still driven by how many flaws are published, so a doubling
+      in disclosures can hide faster fixing.
+    B: Currency is a useful hygiene measure, but most new releases fix no security flaw, and a team that pins a safe version
+      looks as bad as one running a vulnerable one.
+    D: Merged upgrades show activity, but not whether the upgrades that mattered were made, or how quickly after a fix was
+      released.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

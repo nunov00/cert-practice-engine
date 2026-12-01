@@ -1,0 +1,32 @@
+id: cissp-d1-1.10-0010
+subdomain: '1.10'
+difficulty: hard
+stem: A bank's architects threat modelled its mobile banking service from the design documents, and every high threat had
+  a mitigation before launch. Since then fraudsters have twice had support agents register a new phone to a victim's account
+  after answering security questions with facts from social media, using a support console that the documents mention only
+  as admin functions. What would BEST improve the next model?
+options:
+  A: Include support and operations staff, walking through how the service is run day to day
+  B: Build the model from the deployed components and network flows, not the design documents
+  C: Add the support console to the model as a component inside its own trust boundary
+  D: Map fraud techniques reported against other banks onto the model's existing flows
+answer: A
+explanation:
+  why_correct: The model missed the attack because it described the service as designed, not as it is run. The people who
+    operate it know the manual steps, consoles and workarounds, such as re-registering a phone after a few questions, that
+    never appear in design documents. Bringing them into the sessions puts those processes in the model, so this kind of
+    path, and others like it, can be found.
+  why_not:
+    B: Modelling from what is deployed catches components the documents left out, but the console is part of the deployed
+      application, and the weakness is a support procedure that no inventory or network flow shows.
+    C: Adding the console fixes this one omission, but it treats the symptom. The next operational process the architects
+      do not know about would be missed in the same way.
+    D: Threat intelligence helps rank threats, but techniques can only be mapped onto flows the model contains, and the
+      re-registration process is not one of them.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

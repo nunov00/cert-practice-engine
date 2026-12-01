@@ -1,0 +1,32 @@
+id: cissp-d1-1.2-0011
+subdomain: '1.2'
+difficulty: hard
+stem: A hospital's medicine cabinets release controlled drugs only after a nurse signs in against the central identity
+  service, and each release is logged to that nurse. Last month a network fault cut the cabinets off for three hours, and
+  staff forced one open to treat a patient in pain. Law requires each controlled-drug dose to be traceable to the person
+  who took it. Which design BEST fits?
+options:
+  A: Cabinets stay locked until the link returns, with a pharmacist bringing doses on request
+  B: Cabinets check nurses against a local copy of recent users, logging releases for upload
+  C: Cabinets open with a ward override code held by the nurse in charge, logging each use
+  D: Cabinets open to any hospital staff badge, recording the badge number with each release
+answer: B
+explanation:
+  why_correct: The design has to keep three things at once. Drugs must stay available to treat patients during an outage,
+    only authorised nurses may take them, and each dose must stay tied to the person who took it. Checking nurses against
+    a local copy of the cabinet's recent authorised users keeps both the authorisation and the individual record working
+    while the link is down, and the queued log entries reach the central system when it returns.
+  why_not:
+    A: Failing closed protects the stock, and a pharmacist's dispensing is traceable, but it puts patient care behind a
+      round trip to the pharmacy for the whole outage, which is the availability failure that led staff to force a cabinet.
+    C: An override code is a common break-glass design, but everyone who learns the code uses it, so the log shows that
+      the code was used, not which person took each dose, and the legal traceability fails exactly when it is needed.
+    D: A badge does identify a person, so each release stays attributable, but any staff member, porters and clerks included,
+      could take controlled drugs, so authorisation is lost even though accountability is kept.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,30 @@
+id: cissp-d4-4.3-0037
+subdomain: '4.3'
+difficulty: hard
+stem: A payments platform tells 2,000 merchants of completed payments by posting webhooks to each merchant's HTTPS endpoint,
+  sent from a public cloud's shared outbound addresses. Fraudsters who found several merchants' endpoints posted fake payment
+  notices to them, and the merchants shipped the goods. Which change BEST lets merchants reject forged notices?
+options:
+  A: A published list of the platform's sending addresses, for merchants to allow-list
+  B: Mutual TLS, with each merchant's endpoint presenting a certificate the platform checks
+  C: A secret for each merchant, used to sign each webhook's body and timestamp
+  D: An unguessable endpoint address issued to each merchant for receiving its webhooks
+answer: C
+explanation:
+  why_correct: The merchants need to know that a notice came from the platform and was not altered. Signing each webhook's body
+    and timestamp with a secret shared only with that merchant lets the merchant verify the origin and integrity of every notice,
+    and the timestamp lets it reject replays of old ones.
+  why_not:
+    A: Address allow-listing is common, but the platform sends from a public cloud's shared addresses, which other customers of
+      the same cloud can also send from, so a fraudster could still get through.
+    B: In this setup the merchant's certificate proves the endpoint's identity to the platform, which protects where notices are
+      sent. It does nothing to prove to the merchant who sent a notice.
+    D: A secret URL hides the endpoint, but it is a static value that leaks through logs, proxies and staff, and once known it
+      lets anyone post notices with nothing to show that they are genuine or unaltered.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending
