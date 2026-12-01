@@ -19,10 +19,11 @@ explanation:
     A: Encryption in storage protects the datasets on disk, but the job has to load them decrypted into the GPU to work on them,
       and that decrypted copy is what was left behind.
     B: An IOMMU stops a passed-through device reaching memory outside its own virtual machine, which guards against attacks between
-      tenants running at the same time. Here the researcher read the card's own memory after the card had been handed to him,
+      tenants running at the same time. Here the researcher read the card's own memory after the card had been handed to the researcher,
       which an IOMMU does not clear.
     D: Confidential VMs encrypt the virtual machine's system memory, protecting it from the host and other tenants, but the data
-      was in the GPU's separate on-card memory, which that encryption does not cover.
+      was in the GPU's separate on-card memory, which a standard confidential VM's memory encryption does not
+      extend to.
 status: published
 outline_version: '2024-04-15'
 sample: false

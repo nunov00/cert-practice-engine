@@ -13,7 +13,8 @@ options:
 answer: C
 explanation:
   why_correct: Running the policy engine locally at each service removes the dependency on one central decision point, and
-    an engine that keeps enforcing the last bundle that loaded when an update fails to load. Every request is
+    because each engine keeps enforcing the last bundle that loaded when an update fails to load, a malformed update cannot
+    stop decisions. Every request is
     still decided against real policy, and because policies change only a few times a month, the last good bundle stays current
     enough while payments keep flowing.
   why_not:

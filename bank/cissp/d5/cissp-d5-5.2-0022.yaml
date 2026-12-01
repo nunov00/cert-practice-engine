@@ -1,6 +1,6 @@
 id: cissp-d5-5.2-0022
 subdomain: '5.2'
-difficulty: hard
+difficulty: medium
 stem: A council's 30 older web applications each check staff passwords against the directory over LDAP and cannot use federation.
   Staff reach them from home over the internet. After phished passwords were used against them, the council requires MFA for these applications, and their code cannot be changed this year. Which approach BEST fits?
 options:
@@ -12,7 +12,7 @@ answer: D
 explanation:
   why_correct: The apps cannot do MFA themselves or federate, so MFA has to be enforced in front of them. An identity-aware proxy
     published in place of the apps lets no request through until the user has signed in at the identity provider with MFA, and
-    the apps keep their own LDAP sign-in behind it unchanged.
+    the apps keep their own LDAP sign-in behind it unchanged. The apps' direct internet exposure is removed, so the proxy is the only way in.
   why_not:
     A: A password manager adds MFA to unlocking the vault, but the apps still accept the password on its own, so an attacker with
       a phished password signs in directly.

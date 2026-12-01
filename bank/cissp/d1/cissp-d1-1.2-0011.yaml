@@ -19,8 +19,9 @@ explanation:
   why_not:
     A: Failing closed protects the stock, and a pharmacist's dispensing is traceable, but it puts patient care behind a
       round trip to the pharmacy for the whole outage, which is the availability failure that led staff to force a cabinet.
-    C: An override code is a common break-glass design, but everyone who learns the code uses it, so the log shows that
-      the code was used, not which person took each dose, and the legal traceability fails exactly when it is needed.
+    C: An override code is a common break-glass design, but even if only the nurse in charge holds it, it is entered for
+      whoever needs a dose, so the log records the code or the charge nurse, not the person who took each dose, and the legal
+      traceability fails exactly when it is needed.
     D: A badge does identify a person, so each release stays attributable, but any staff member, porters and clerks included,
       could take controlled drugs, so authorisation is lost even though accountability is kept.
 status: published

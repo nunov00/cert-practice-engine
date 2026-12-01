@@ -7,7 +7,7 @@ stem: A retailer will move its 200 applications to a public cloud over the next 
 options:
   A: The yearly test of the current estate as planned, covering the cloud in next year's test
   B: One test of the complete cloud estate once the migration has finished
-  C: Half the budget on the current estate now, half on the cloud estate after migration
+  C: A test of each application as it moves onto the cloud, spread across the 18 months
   D: A test of the landing zone and first workloads before the rest migrate onto that design
 answer: D
 explanation:
@@ -19,8 +19,8 @@ explanation:
       future system depends on goes untested for a year.
     B: Waiting until the end means any flaw in the shared design has already been copied to every application, when fixing
       it is costly and disruptive.
-    C: Splitting the budget looks balanced, but it still tests the shared design only after the migration, too late to stop
-      its flaws spreading.
+    C: Testing each application as it lands spreads the budget thinly across 200 tests, and a landing-zone flaw is found only
+      after early workloads already inherit it, with no single assessment of the shared design.
 status: published
 outline_version: '2024-04-15'
 sample: false

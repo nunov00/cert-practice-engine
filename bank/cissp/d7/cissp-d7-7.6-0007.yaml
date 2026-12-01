@@ -17,8 +17,8 @@ explanation:
   why_not:
     A: Log review is needed to judge what happened, but it should follow containment; searching first leaves a live production
       key open to attackers.
-    B: Removing the key from the repository does not help once it may have been copied, and forks or caches may still hold
-      it.
+    B: Purging the key from the repository is still needed, but it does not stop use of a key that may already have been
+      copied, and forks or caches may still hold it.
     D: Rotating without an outage is good practice for planned changes, but here it leaves an exposed production key working
       for hours more.
 status: published
