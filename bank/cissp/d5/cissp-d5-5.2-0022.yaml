@@ -2,8 +2,7 @@ id: cissp-d5-5.2-0022
 subdomain: '5.2'
 difficulty: hard
 stem: A council's 30 older web applications each check staff passwords against the directory over LDAP and cannot use federation.
-  Staff reach them from home over the internet. After phished passwords were used against them, the council requires MFA before
-  anyone reaches these applications, and their code cannot be changed this year. Which approach BEST fits?
+  Staff reach them from home over the internet. After phished passwords were used against them, the council requires MFA for these applications, and their code cannot be changed this year. Which approach BEST fits?
 options:
   A: A password manager that fills each app's sign-in form once its vault is unlocked with MFA
   B: A one-time code sent by text message, which each app asks for after the password
@@ -27,3 +26,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-01-daily-cissp
   check_verdict: pending
+  options_only: not_obvious

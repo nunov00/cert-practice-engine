@@ -1,26 +1,27 @@
 id: cissp-d3-3.7-0010
 subdomain: '3.7'
 difficulty: hard
-stem: A medical device firm's glucose monitors send readings to patients' phones over Bluetooth Low Energy, and both the monitor
-  and the phone app have screens. The two pair through an elliptic-curve key exchange that needs no action from the patient.
-  Researchers in a clinic waiting room placed themselves between a monitor and a phone as they paired, then read and altered
-  readings. Which change BEST counters this attack?
+stem: A medical device firm's handheld glucose meters, which show each reading on their own display, send readings to patients'
+  phones over Bluetooth Low Energy. Meter and phone pair through an elliptic-curve key exchange when the patient taps Pair
+  in the app. Researchers in a clinic waiting room placed themselves between a meter and a phone as they paired, then read
+  and altered the readings sent. Which change BEST counters this attack?
 options:
-  A: A larger elliptic curve for the pairing exchange, so that the shared key resists attack
-  B: A pairing key built into the monitors' firmware, used to encrypt the key exchange
+  A: A fixed six-digit passkey printed on each meter's label, typed into the app
+  B: A pairing key built into the meters' firmware, used to encrypt the key exchange
   C: Pairing accepted only at very low radio power, so that it works within a metre
-  D: A six-digit code shown on both screens, which the patient confirms as matching
+  D: A six-digit code shown on the meter and the phone, confirmed as matching
 answer: D
 explanation:
-  why_correct: This is a man-in-the-middle attack on the key exchange. Without authentication, each device ran a separate exchange
-    with the researchers' relay and trusted it. Showing a code derived from the exchanged keys on both screens, and having the
-    patient confirm they match, authenticates the exchange, because a relay produces different values on each side. The devices
-    already have the screens it needs.
+  why_correct: This is a man-in-the-middle attack on the key exchange. Nothing authenticated it, so each device ran a separate
+    exchange with the researchers' relay and trusted it. A code derived from the exchanged keys, shown on the meter's display
+    and in the app and confirmed by the patient, authenticates the exchange, because a relay produces different codes on each
+    side. A fresh code is computed for every pairing, so nothing reusable is exposed.
   why_not:
-    A: A larger curve makes the key harder to compute from the exchange, but the researchers did not break the key. They took
-      part in two exchanges, so they held both keys whatever the curve size.
-    B: A key shared across all monitors would authenticate the exchange only until someone extracts it from one device's firmware,
-      after which every monitor's pairing can be relayed again.
+    A: Passkey entry does authenticate the exchange, but a fixed passkey is reused for the meter's whole life, can be read off
+      the label by anyone near it, and in this pairing method leaks to an attacker who takes part in one pairing attempt, so
+      later pairings can be relayed again.
+    B: A key shared across all meters authenticates the exchange only until someone extracts it from one device's firmware, after
+      which every meter's pairing can be relayed again.
     C: Low-power pairing shrinks the range, but an attacker with a directional antenna or amplifier can still take part from
       across a waiting room, and the exchange remains unauthenticated.
 status: draft

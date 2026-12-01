@@ -1,0 +1,32 @@
+id: cissp-d8-8.3-0017
+subdomain: '8.3'
+difficulty: hard
+stem: A tester reports that a logistics firm's reporting service builds database queries from fields in the messages it
+  reads off an internal queue, and rates the injection flaw critical. The developers rate it low, as only internal services
+  can publish to that queue. The customer portal and the partner API both publish shipment events to it. Which assessment
+  BEST settles the rating?
+options:
+  A: Trace which fields in each publisher's messages come from outside users, and test one of those paths end to end
+  B: Review the queue's access policy with the platform team, confirming that only internal services hold write rights
+  C: Re-score the finding with environmental metrics that reflect the queue being reachable only from inside
+  D: Have a second tester reproduce the injection on a copy of the service, with crafted messages placed on the queue
+answer: A
+explanation:
+  why_correct: The dispute is about whether an attacker can get malicious input into the queue, not about whether the flaw
+    exists. Services that publish to the queue are internal, but the portal and partner API copy what customers and partners
+    send into the events they publish. Tracing which message fields carry outside input, and proving one path from the
+    portal or API through to the query, measures the real exposure rather than the queue's network position.
+  why_not:
+    B: Checking write rights is a sound step and would confirm the developers' claim as stated, but internal publishers that
+      relay customer and partner input make the queue reachable to outsiders by proxy, which an access policy cannot show.
+    C: Environmental scoring is the right way to adjust a rating for its context, but here it would build in the unproven
+      assumption that only insiders can influence the messages, so the score inherits the error under dispute.
+    D: Reproducing the flaw confirms that it exists and how severe it is once triggered, which nobody disputes, but placing
+      messages on the queue directly skips the question of whether an outsider can get them there.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-01-daily-cissp
+  check_verdict: pending

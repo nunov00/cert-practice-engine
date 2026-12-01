@@ -7,9 +7,9 @@ stem: An energy supplier sends a mailing house its full customer file before eac
   data lifecycle?
 options:
   A: Send a monthly list of former and opted-out customers for the mailing house to delete
-  B: Select each campaign's recipients in-house, sending only the printed fields for one run
-  C: Give the mailing house read access to the live customer file, so that it keeps no copies
-  D: Audit each year that the mailing house deletes former customers under its contract
+  B: Choose each campaign's recipients in-house, sending only printed fields, deleted after the run
+  C: Give the mailing house read access to the live customer file for each campaign
+  D: Cap the mailing house's retention at 30 days by contract, with a deletion certificate per campaign
 answer: B
 explanation:
   why_correct: The mailing house needs only the names and addresses it will print for one campaign, and only until the run
@@ -22,8 +22,9 @@ explanation:
       update correctly.
     C: Live access removes stale copies, but it gives the processor every customer's record rather than the few fields it
       prints, and nothing stops it saving what it reads.
-    D: Auditing deletion checks the contract is kept, but it still sends the processor far more data than it needs and finds
-      failures only once a year.
+    D: A retention limit with certificates would clear old files and the former customers in them, but the mailing house
+      would still receive the full customer file each quarter to choose a few recipients, so far more data than the job needs
+      leaves the supplier every time.
 status: draft
 outline_version: '2024-04-15'
 sample: false

@@ -1,28 +1,28 @@
 id: cissp-d1-1.10-0010
 subdomain: '1.10'
 difficulty: hard
-stem: A bank's architects threat modelled its mobile banking service from the design documents, and every high threat had
-  a mitigation before launch. Since then fraudsters have twice had support agents register a new phone to a victim's account
-  after answering security questions with facts from social media, using a support console that the documents mention only
-  as admin functions. What would BEST improve the next model?
+stem: A clinical lab's architects threat modelled its results service from the design, which sends results through an interface
+  engine to the hospital record system. When the engine stalls, lab staff email results as spreadsheets to ward clerks, who
+  type them into the record system, a fallback the operations team set up and never documented. Spreadsheets have since gone
+  to outside addresses, and values were mistyped. What would BEST improve the next model?
 options:
-  A: Include support and operations staff, walking through how the service is run day to day
-  B: Build the model from the deployed components and network flows, not the design documents
-  C: Add the support console to the model as a component inside its own trust boundary
-  D: Map fraud techniques reported against other banks onto the model's existing flows
+  A: Include lab and operations staff, walking through how the service runs when parts fail
+  B: Build the model from the deployed servers, jobs and network flows, not the design documents
+  C: Add the email fallback to the model as a data flow crossing the lab's trust boundary
+  D: Extend the model's scope to the hospital record system that receives the results
 answer: A
 explanation:
-  why_correct: The model missed the attack because it described the service as designed, not as it is run. The people who
-    operate it know the manual steps, consoles and workarounds, such as re-registering a phone after a few questions, that
-    never appear in design documents. Bringing them into the sessions puts those processes in the model, so this kind of
-    path, and others like it, can be found.
+  why_correct: The model missed these threats because it described the service as designed, not as it runs, especially
+    when something breaks. The people who operate it know the fallbacks, manual steps and workarounds that never reach a
+    design document. Walking through failure and recovery with them puts those paths in the model, so disclosure and tampering
+    on this route, and on others like it, can be found.
   why_not:
-    B: Modelling from what is deployed catches components the documents left out, but the console is part of the deployed
-      application, and the weakness is a support procedure that no inventory or network flow shows.
-    C: Adding the console fixes this one omission, but it treats the symptom. The next operational process the architects
-      do not know about would be missed in the same way.
-    D: Threat intelligence helps rank threats, but techniques can only be mapped onto flows the model contains, and the
-      re-registration process is not one of them.
+    B: Modelling from what is deployed catches components the documents left out, but this path is people emailing and retyping
+      results, which no server inventory, job list or network flow shows.
+    C: Adding the email route fixes this one omission, but it treats the symptom. The next undocumented workaround, which
+      the architects do not know about either, would be missed in the same way.
+    D: The receiving system matters, but the weak path runs around both systems, through email and manual entry, so a wider
+      scope drawn from designs still would not show it.
 status: draft
 outline_version: '2024-04-15'
 sample: false
