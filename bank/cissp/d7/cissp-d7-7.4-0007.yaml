@@ -1,6 +1,6 @@
 id: cissp-d7-7.4-0007
 subdomain: '7.4'
-difficulty: hard
+difficulty: medium
 stem: A defence supplier's document system lets any employee cleared to Secret open the Secret files of all 30 of its programmes.
   An engineer who had moved off one programme copied its design files before leaving for a competitor. Programme managers
   assign staff to programmes, staff move between programmes several times a year, and the security office learns of moves
@@ -21,10 +21,12 @@ explanation:
     C: Bulk-copy alerts help detect theft, but they leave every cleared employee able to open every programme's files.
     D: A yearly review leaves months of unneeded access when staff move several times a year, and it looks at past opens rather
       than removing access.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-01-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

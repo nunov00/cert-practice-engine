@@ -1,6 +1,6 @@
 id: cissp-d5-5.4-0018
 subdomain: '5.4'
-difficulty: hard
+difficulty: medium
 stem: A payments firm's 40 microservices ask a central authorization service to decide each request. Last month a malformed
   policy update made that service crash for three hours, and the microservices were switched to allow every request so that
   payments kept flowing. Policies change a few times a month, and most decisions concern pairs of accounts not seen earlier
@@ -13,7 +13,7 @@ options:
 answer: C
 explanation:
   why_correct: Running the policy engine locally at each service removes the dependency on one central decision point, and
-    an engine that keeps its last bundle that loaded rejects a malformed update instead of crashing on it. Every request is
+    an engine that keeps enforcing the last bundle that loaded when an update fails to load. Every request is
     still decided against real policy, and because policies change only a few times a month, the last good bundle stays current
     enough while payments keep flowing.
   why_not:
@@ -23,10 +23,12 @@ explanation:
       would still be denied.
     D: A standby protects against a zone or host failure, but it is kept in sync with the primary, so a malformed policy update
       reaches it at once and it crashes the same way.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-01-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

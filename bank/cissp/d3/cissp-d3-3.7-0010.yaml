@@ -1,7 +1,7 @@
 id: cissp-d3-3.7-0010
 subdomain: '3.7'
-difficulty: hard
-stem: A medical device firm's handheld glucose meters, which show each reading on their own display, send readings to patients'
+difficulty: medium
+stem: A medical device firm's handheld glucose meters, which show each reading on their own display and have an OK button, send readings to patients'
   phones over Bluetooth Low Energy. Meter and phone pair through an elliptic-curve key exchange when the patient taps Pair
   in the app. Researchers in a clinic waiting room placed themselves between a meter and a phone as they paired, then read
   and altered the readings sent. Which change BEST counters this attack?
@@ -24,10 +24,12 @@ explanation:
       which every meter's pairing can be relayed again.
     C: Low-power pairing shrinks the range, but an attacker with a directional antenna or amplifier can still take part from
       across a waiting room, and the exchange remains unauthenticated.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-01-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-01-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
