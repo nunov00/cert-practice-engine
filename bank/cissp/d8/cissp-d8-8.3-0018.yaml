@@ -1,0 +1,32 @@
+id: cissp-d8-8.3-0018
+subdomain: '8.3'
+difficulty: hard
+stem: A fintech's 35 teams report that each credential once written into their source code is now read from the secrets
+  vault, and the board asks whether a leak of the company's repositories would still expose working credentials. Teams moved
+  each credential by deleting it from the code and storing its existing value in the vault. Which assessment BEST answers
+  the board?
+options:
+  A: A secrets scan of each repository's current code and build files, each find checked by its team
+  B: A secrets scan of each repository's full history, each credential found tested to see if it works
+  C: Vault access logs matched to each service's credential list, flagging those no service has read
+  D: A secrets scan of each repository's full history, counting the credentials committed per quarter
+answer: B
+explanation:
+  why_correct: A leaked repository carries its whole history, and because each credential kept its old value when it moved
+    to the vault, every credential ever committed is likely to sit in an old commit and still work. Scanning the full history
+    finds them, and testing each one shows whether a leak would actually expose working access, which is what the board asked.
+    Any that still work need rotating.
+  why_not:
+    A: Scanning the current code shows that the move was carried out, but the deleted values remain in earlier commits, which
+      a leak of the repositories would include, so a clean result here does not answer the board's question.
+    C: Matching vault reads to services shows that the services now use the vault, but the values they read are the same ones
+      still sitting in the code's history, so the logs say nothing about whether those values would work for an attacker.
+    D: A trend of credentials committed shows whether teams have stopped adding new ones, but it does not show whether the
+      ones already in the history still work, which is the exposure a leak would create.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

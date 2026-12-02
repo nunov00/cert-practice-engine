@@ -1,0 +1,31 @@
+id: cissp-d6-6.2-0022
+subdomain: '6.2'
+difficulty: hard
+stem: A mobile carrier's call-centre agents must verify callers by account PIN or, if it is forgotten, by a code sent to the
+  account's email address, before moving a number to a new SIM. Fraudsters holding customers' details from another firm's
+  data breach have talked agents into skipping these checks by claiming urgency. The board wants evidence of how well agents
+  resist this, before and after retraining. Which test BEST provides it?
+options:
+  A: A quality review of recorded SIM-move calls, scoring agents against the verification script
+  B: Mystery-shopper calls by staff on their own accounts, checking agents follow each script step
+  C: A scored test of each agent's knowledge of the verification policy, before and after retraining
+  D: Pretext calls on test accounts by testers who hold only details a breach would expose
+answer: D
+explanation:
+  why_correct: The control fails when a caller cannot pass the checks and pushes the agent to skip them. Testers calling about
+    accounts the carrier owns, with only breach-type details and the same pressure, measure exactly that behaviour, give
+    comparable results before and after retraining, and put no real customer at risk.
+  why_not:
+    A: Reviewing recorded calls shows how agents handle real callers, but almost all of them are genuine customers who pass
+      the checks, and fraud calls cannot be picked out, so resistance to pressure is barely measured.
+    B: Mystery-shopper calls test whether agents follow the script, but callers who know their PIN never put the agent under
+      the pressure that defeats the control.
+    C: A knowledge test shows whether agents know the policy, but the agents tricked so far knew it and skipped the checks
+      under pressure, which a test of knowledge cannot reveal.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,31 @@
+id: cissp-d4-4.1-0037
+subdomain: '4.1'
+difficulty: hard
+stem: A home-improvement chain is replacing its 180 stores' MPLS links with broadband SD-WAN, so that store traffic to cloud
+  services no longer crosses the head-office internet link. Head-office proxies now inspect all store web traffic, decrypting
+  it to scan for malware. The stores' SD-WAN appliances can run the same inspection, and they sit in unlocked back-office
+  cupboards. Which design BEST keeps inspection of store web traffic?
+options:
+  A: Web traffic backhauled to the head-office proxies, with approved cloud apps sent direct
+  B: Store traffic tunnelled to a cloud service that decrypts and scans it
+  C: Decryption and malware scanning turned on in each store's SD-WAN appliance
+  D: Direct internet access with DNS filtering, and anti-malware on each store PC
+answer: B
+explanation:
+  why_correct: A cloud inspection service keeps decryption and scanning for all store web traffic, including cloud apps,
+    without sending it through head office, and the signing key that lets it decrypt traffic stays in the provider's secured
+    data centres under one central policy. Each store only needs a tunnel to the nearest point of presence.
+  why_not:
+    A: Selective breakout is common, but the approved cloud apps, where file sharing and downloads now happen, would leave
+      inspection altogether, so the stores would no longer have all web traffic inspected.
+    C: The appliances can do the work, but decrypting traffic means each one holds a signing key that every company device
+      trusts. With 180 boxes in unlocked cupboards, one stolen appliance would let an attacker forge trusted certificates.
+    D: DNS filtering and endpoint anti-malware are useful layers, but neither decrypts and scans the traffic, so the inspection
+      the stores have today would be lost.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

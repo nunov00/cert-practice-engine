@@ -1,0 +1,31 @@
+id: cissp-d2-2.6-0015
+subdomain: '2.6'
+difficulty: hard
+stem: A bank's regulator in one market requires customers' identifying data to stay in that country, and its guidance treats
+  data shown on a screen abroad as having left the country. The bank's 24-hour support centre abroad troubleshoots that market's
+  failed payments, working from each case's transaction history and error logs. Which control BEST fits?
+options:
+  A: Support staff abroad use virtual desktops hosted in the country, which keep the data there
+  B: Support staff abroad open cases decrypted with keys that are held only in the country
+  C: Support staff abroad see identifying fields as tokens, which local staff resolve when needed
+  D: Support staff abroad get access under a transfer agreement using the regulator's model clauses
+answer: C
+explanation:
+  why_correct: Under the regulator's guidance, what counts is what reaches a screen abroad, not where the data is stored or
+    processed. Tokenising the identifying fields lets the support centre work on transaction histories and error logs, which
+    is what troubleshooting needs, while the identities themselves are never shown outside the country. The few cases that
+    need the customer's identity are resolved by staff in the country.
+  why_not:
+    A: Hosted desktops are a common way to keep data stored in one place, and they do keep it on servers in the country, but
+      the identifying data still appears on screens abroad, which the guidance treats as the data leaving.
+    B: Keeping keys in the country controls who can decrypt the stored data, but the cases are decrypted to be worked on, so
+      staff abroad still see the identifying data on their screens.
+    D: A transfer agreement is the usual safeguard where a law allows data to go abroad with protections. This rule requires
+      the data to stay in the country, so an agreement legitimises nothing that the guidance forbids.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,32 @@
+id: cissp-d4-4.2-0041
+subdomain: '4.2'
+difficulty: hard
+stem: A café chain's 600 tills are PCs running a vendor's point-of-sale software, and their card readers pass card data to
+  the till in clear. The vendor administers every till remotely with full rights. Another of the vendor's customers lost card
+  data when attackers used the vendor's remote access to plant memory-scraping malware on its tills. Which control BEST protects
+  the chain's card data?
+options:
+  A: Application allowlisting on each till, permitting only the vendor's signed software
+  B: Card readers that encrypt card data at entry, with keys held only by the processor
+  C: EDR with tamper protection on each till, reporting to the chain's security team
+  D: Vendor remote sessions brokered through a jump host, approved and recorded each time
+answer: B
+explanation:
+  why_correct: The threat comes through an account that has full rights on every till, so any control that runs on the till
+    can be changed or worked around by whoever holds that access. Encrypting card data inside the reader, with keys only
+    the processor holds, means the till never sees a usable card number, so malware on it has nothing to scrape whatever
+    route it arrives by.
+  why_not:
+    A: Allowlisting is strong against unknown software on fixed-function devices, but an attacker with the vendor's full administrative
+      rights can change the allow-list or run code through software it already trusts.
+    C: Tamper-protected EDR raises the cost of the attack and may detect it, but it detects rather than removes the exposure,
+      and card data in the till's memory stays readable to malware it misses.
+    D: Brokering vendor sessions narrows when access happens, but attackers inside the vendor would use its approved routine
+      sessions, which still carry full rights on tills holding clear card data.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending
