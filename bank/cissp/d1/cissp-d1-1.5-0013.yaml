@@ -1,0 +1,34 @@
+id: cissp-d1-1.5-0013
+subdomain: '1.5'
+difficulty: hard
+stem: A logistics firm's HR team plans to dismiss a dispatcher after audit logs showed his account copying the customer list
+  to a USB drive at his workstation on a Saturday. He says he was not at work that weekend, and admits that colleagues on
+  his shift knew his password. Only an internal disciplinary process is planned. What should the investigator do before
+  HR decides?
+options:
+  A: Give HR the logs and USB record as sufficient evidence for an internal decision on the balance of probabilities
+  B: Image the workstation, with its record of connected USB devices, under chain of custody
+  C: Check door, camera and rota records for who was at the workstation at the time of the copy
+  D: Report the copy to the police as suspected theft, and hold HR action until they respond
+answer: C
+explanation:
+  why_correct: The logs show what his account did, not who was at the keyboard, and his account of the weekend and the shared
+    password give a credible alternative. Door, camera and rota records can show who was physically at the workstation at
+    that time, which is the open question. Even an internal decision on the balance of probabilities needs that question
+    answered, and the same records point to the real person if it was not him.
+  why_not:
+    A: An internal process does use a lower standard of proof than a criminal one, but evidence that ties the act only to an
+      account others could use, against a specific denial, does not make it more likely than not that he was the one.
+    B: Preserving the workstation under chain of custody is good practice, but what was copied and when is not in dispute,
+      and the image would show the same account activity without showing who was sitting there, while camera footage and door logs are often overwritten within days, so they are the evidence to secure first.
+    D: Copying the customer list may well be a crime, but the firm has chosen an internal process, and police involvement does
+      not answer who made the copy any sooner than the firm's own records can.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

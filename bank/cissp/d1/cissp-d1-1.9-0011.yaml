@@ -1,0 +1,34 @@
+id: cissp-d1-1.9-0011
+subdomain: '1.9'
+difficulty: hard
+stem: Two health insurers have merged, and the board wants a first view of the combined company's security risks within
+  six weeks, to decide where to spend the integration budget. The combined estate has about 4,000 systems, and neither
+  company's asset inventory is complete. Which approach BEST provides this view?
+options:
+  A: A gap assessment of both companies' controls against one framework, ranking the gaps found
+  B: Risk scenarios built from sector threat intelligence on attacks against health insurers
+  C: The critical business services identified, and risks assessed for the systems they rely on
+  D: A vulnerability scan of the whole estate, with risks rated from the findings for each system
+answer: C
+explanation:
+  why_correct: The board must decide where integration money removes the most risk to the business, within weeks. Starting
+    from the critical business services, such as claims and member payments, and tracing the systems each one relies on
+    focuses the work on the assets whose loss would hurt most, finds them even where inventories are incomplete, and rates
+    risk in business terms the board can compare.
+  why_not:
+    A: A gap assessment against one framework is a common way to compare two merged estates, but it ranks missing controls
+      by the framework's structure, not by what each gap could cost the business, and covering both companies in full takes
+      longer than six weeks.
+    B: Threat intelligence shows how insurers are attacked and helps judge likelihood, but it does not show which of the
+      combined company's services and systems would be hurt, so the board still cannot see where to spend.
+    D: A scan finds technical weaknesses, but with incomplete inventories it misses systems nobody knows about, and it rates
+      findings by technical severity across 4,000 systems rather than by their effect on the business.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

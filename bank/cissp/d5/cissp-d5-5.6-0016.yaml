@@ -1,0 +1,32 @@
+id: cissp-d5-5.6-0016
+subdomain: '5.6'
+difficulty: hard
+stem: A retailer's single-page web shop keeps customers' OAuth access and refresh tokens in browser storage. A tampered
+  analytics script, loaded from a vendor the shop allows, sent refresh tokens to an attacker, who used them from his own
+  servers for weeks to read orders and saved addresses. Most customers visit only a few times a year, and marketing changes
+  such scripts weekly. Which change BEST fits?
+options:
+  A: Refresh tokens rotated at each use, revoking the chain when an old one is replayed
+  B: A content security policy that loads scripts only from the vendors the shop approves
+  C: Access tokens valid for five minutes, with refresh tokens limited to 30 days
+  D: A backend-for-frontend that holds the tokens, the browser keeping only a session cookie
+answer: D
+explanation:
+  why_correct: The tokens could be stolen because any script running in the page could read them. A backend-for-frontend
+    keeps the tokens on the server and gives the browser only an HttpOnly session cookie, which scripts cannot read, so a
+    tampered script can no longer carry tokens away for use from the attacker's servers.
+  why_not:
+    A: Rotation with replay detection revokes a stolen chain only when the real customer next refreshes. Most customers return
+      a few times a year, so the attacker, refreshing first, keeps a valid chain for months.
+    B: The tampered script came from a vendor the shop allows, so a policy listing approved vendors would still load it.
+    C: Short access tokens do not help when the attacker holds a refresh token to mint new ones, and a 30-day limit still
+      leaves a month of access, renewed by each refresh.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-02-daily-cissp-check
+  options_only: not_obvious

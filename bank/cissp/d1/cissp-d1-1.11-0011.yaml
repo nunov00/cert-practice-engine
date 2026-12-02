@@ -1,0 +1,34 @@
+id: cissp-d1-1.11-0011
+subdomain: '1.11'
+difficulty: hard
+stem: A building society is moving its mortgage servicing to a SaaS platform run by a young fintech. Its regulator expects
+  it to be able to leave any critical supplier within a year without disrupting customers. The fintech offers to place its
+  source code in escrow. Which contract term BEST supports the regulator's expectation?
+options:
+  A: Source code escrow, released to the society if the fintech fails, with yearly deposit checks
+  B: Quarterly financial reports from the fintech, with agreed triggers that start a planned exit
+  C: Termination without penalty on a serious breach or on a change of control of the fintech
+  D: Full data exports in a documented format, with exit assistance, tested before go-live
+answer: D
+explanation:
+  why_correct: The regulator's test is whether the society can actually move to another provider within a year without
+    harming customers. For a SaaS service, that depends on getting complete data out in a form another platform can load,
+    and on the outgoing supplier's help during migration. Writing both into the contract, and testing an export before
+    go-live, shows that exit is workable before the society comes to depend on the platform.
+  why_not:
+    A: Escrow is the usual protection against supplier failure for installed software, but this is a service the fintech
+      runs; source code without its hosting, operations and the society's live data would not keep mortgages serviced, and
+      escrow does nothing for an exit while the fintech is healthy.
+    B: Financial monitoring gives early warning that an exit may be needed, which is useful, but it does not make leaving
+      possible; when a trigger fires, the society would still have no proven way to take its data elsewhere.
+    C: Termination rights let the society end the contract, but a right to leave is not the ability to leave; without a
+      usable export and the supplier's help, it could not move its mortgages within a year.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-02-daily-cissp-check
+  options_only: not_obvious

@@ -1,0 +1,32 @@
+id: cissp-d8-8.2-0015
+subdomain: '8.2'
+difficulty: hard
+stem: A software company's 70 product teams each choose public base images for their containers. Scans show that most critical
+  flaws in production images come from base-image packages, and some images use bases their publishers no longer update. Teams
+  say they have no time to track base-image releases. Which control BEST addresses this?
+options:
+  A: Fail each build whose image scan finds a critical flaw, unless security grants an exception
+  B: Allow only official images from verified publishers on the public registry
+  C: Build only on internal base images that a platform team patches and rebuilds
+  D: Pin each base image by digest, with automated pull requests for each new version
+answer: C
+explanation:
+  why_correct: The flaws sit in base images that 70 teams must each track, and some of those bases will never be fixed. A
+    small set of internal base images, maintained and rebuilt by one platform team as fixes appear, moves that work to people
+    whose job it is, so each team gets current bases on its next build.
+  why_not:
+    A: A scan gate stops flawed images from shipping, but teams cannot fix flaws in a base they do not maintain, least of
+      all an abandoned one, so builds fail or exceptions pile up.
+    B: Verified official images are better maintained, but each team still has to track and adopt updates for many different
+      bases, which is the work teams say they cannot do.
+    D: Digest pinning with automated update requests makes new versions visible and easy to adopt, but abandoned bases never
+      publish a fixed version, and every team must still review and merge each update.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

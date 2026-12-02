@@ -1,0 +1,33 @@
+id: cissp-d5-5.3-0019
+subdomain: '5.3'
+difficulty: medium
+stem: A pension provider lets members sign in through a national digital identity scheme, which issues identities at a basic
+  level, from details a person enters, or at a high level, after a document and face check. The provider accepts either level.
+  Fraudsters opened basic identities in members' names with stolen details, first redirecting the members' post, then linked
+  them to the members' pensions and changed the bank accounts for payments. Which change BEST prevents this?
+options:
+  A: Require a high-level identity to link a pension or to change its payment details
+  B: Link a pension only after the member enters a code posted to their address on file
+  C: Match more personal details, such as tax number and birthplace, before linking
+  D: Hold each change of bank details for 14 days, emailing the member about it
+answer: A
+explanation:
+  why_correct: The provider trusted the federated identity at a level of assurance too low for what it unlocks. Requiring
+    the scheme's high level, backed by a document and face check, for linking a pension and changing where it is paid matches
+    assurance to the risk, so details stolen about a member are no longer enough to become that member.
+  why_not:
+    B: A posted code is a sound out-of-band check, but these fraudsters had already redirected the members' post, so the code
+      would have reached them.
+    C: Matching more details adds nothing against fraudsters who hold the members' stolen personal details, which is how they
+      opened the identities in the first place.
+    D: A hold with notice may let some members stop a payment change in time, but it treats the symptom. The fraudster is
+      still linked to the pension and can see the member's data, and members who miss the email lose the money.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

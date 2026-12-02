@@ -1,0 +1,34 @@
+id: cissp-d5-5.4-0019
+subdomain: '5.4'
+difficulty: medium
+stem: A wealth manager's 300 advisers sign in each morning with phishing-resistant MFA to its client-records app, and work
+  from offices, clients' homes and hotels in several countries. Malware on one adviser's laptop sent her session cookie to
+  an attacker, who over two days opened about 60 client records from another country, a few an hour, while she kept working
+  as usual. Which control BEST limits a repeat?
+options:
+  A: Device compliance checked at sign-in, admitting only company-managed laptops
+  B: A daily cap on the client records each adviser can open, set from their usual use
+  C: Per-request checks of device and location, requiring step-up when either changes
+  D: Sign-in allowed only from the countries in each adviser's approved travel plans
+answer: C
+explanation:
+  why_correct: The attacker never signed in; he reused a valid session from a different device and country. Risk-based
+    access control that weighs the device and location on each request notices when the same session suddenly comes from
+    somewhere else, and demands step-up authentication that the attacker cannot complete, while advisers who travel are
+    challenged only when their own context changes.
+  why_not:
+    A: A compliance check runs only at sign-in, which the attacker skipped by
+      replaying the session cookie.
+    B: A cap set from usual use would not trip, because the attacker opened a few records an hour, a volume that blended
+      with the adviser's own work.
+    D: Country rules apply at sign-in, and the attacker reused an existing session without signing in, so they would not
+      have stopped him.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

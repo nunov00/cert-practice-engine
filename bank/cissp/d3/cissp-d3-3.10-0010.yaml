@@ -1,0 +1,33 @@
+id: cissp-d3-3.10-0010
+subdomain: '3.10'
+difficulty: hard
+stem: A logistics firm's dispatch system was built by two teams, one writing the drivers' mobile app and its API, the
+  other the load-allocation engine behind it. Each component passed its own team's security tests. After launch, a driver
+  edited app requests to take other drivers' high-value loads. The API team expected the engine to check that a load was
+  offered to that driver, and the engine team expected the API to. Which lifecycle activity would BEST have prevented this?
+options:
+  A: Interface definitions at design that state which component enforces each security check
+  B: Integration testing of the whole system with abuse cases written for each user role
+  C: A threat model of each component, kept current by its own team at each release
+  D: A penetration test of the combined system by an outside firm before go-live
+answer: A
+explanation:
+  why_correct: The flaw sits between the components. Each team assumed the other enforced the check, so it was never
+    built. Agreeing at architecture and design which component enforces each security check, and writing it into the
+    interface definitions, gives every check an owner before code is written, so this gap and others like it do not arise.
+  why_not:
+    B: Integration testing with abuse cases could find this flaw, but only late and only if someone writes that exact case.
+      It detects a missing check rather than preventing the gap between the teams' assumptions.
+    C: Each team's threat model would rest on the same assumption that the other component checks the load, so per-component
+      models are exactly where this gap stays hidden.
+    D: An outside penetration test might find this flaw before go-live, but it samples the system at the end of development
+      and leaves the cause, unowned checks at interfaces, in place for every later change.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

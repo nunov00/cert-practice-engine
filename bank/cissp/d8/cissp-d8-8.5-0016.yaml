@@ -1,0 +1,33 @@
+id: cissp-d8-8.5-0016
+subdomain: '8.5'
+difficulty: hard
+stem: An e-commerce platform hosts each merchant's storefront at a subdomain of its main domain, where merchants may add their
+  own HTML and scripts. The merchant dashboard, on another subdomain of that domain, uses cookie sessions and has about 300
+  actions that change data. A tester's storefront page made a visiting merchant's browser post a form that changed that merchant's
+  payout account. Which rule should the secure coding standard set?
+options:
+  A: Session cookies marked SameSite=Strict, so the browser sends them only from the same site
+  B: A random token in a cookie, which each form must echo back in a hidden field
+  C: Re-authentication before changes to payout details and other sensitive settings
+  D: A random token bound to the server-side session, checked on each data-changing request
+answer: D
+explanation:
+  why_correct: A token stored with the server-side session cannot be read or set by another origin, so a forged request from
+    any page, including a sibling storefront, arrives without it and is refused. Checking it on every data-changing request
+    covers all 300 actions, not just the one the tester used.
+  why_not:
+    A: SameSite cookies block requests from other sites, but browsers treat every subdomain of the platform's domain as the
+      same site (unless that domain is on the Public Suffix List), so a merchant's storefront page still sends the dashboard cookie.
+    B: The double-submit pattern works when attackers cannot set cookies for the domain, but script on a sibling subdomain
+      can set a cookie for the parent domain and then submit a matching value.
+    C: Re-authentication protects the most sensitive changes, but the other actions that change data would remain open to
+      the same forged requests.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

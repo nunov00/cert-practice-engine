@@ -1,0 +1,33 @@
+id: cissp-d4-4.3-0039
+subdomain: '4.3'
+difficulty: hard
+stem: A construction firm's outsourced payroll bureau connects each night over a permanent site-to-site VPN to the firm's
+  HR database, querying it for the month's pay data. The bureau has told clients that attackers were inside its network for
+  weeks before being found. The firm wants to keep the bureau while limiting what attackers in the bureau could reach next
+  time. Which change BEST fits?
+options:
+  A: Firewall rules limiting the tunnel to the HR database's port, from one bureau server
+  B: A database account for the bureau, limited to read-only views of the pay fields
+  C: An API reached through the tunnel that returns only pay fields, replacing direct queries
+  D: A nightly encrypted, signed pay extract that the firm sends out to the bureau
+answer: D
+explanation:
+  why_correct: The bureau needs only a nightly set of pay data, not a way into the firm. Sending a signed, encrypted extract
+    out to the bureau removes the inbound tunnel altogether, so attackers inside the bureau have no network path to the HR
+    database or anything else in the firm, and they can reach only data the firm chose to send.
+  why_not:
+    A: Narrowing the tunnel to one port and server is a sound step, but it still lets the bureau's network query the HR database
+      directly, exposing all its data and any database flaw.
+    B: Read-only views limit what the bureau's queries can return, but the tunnel and the database listener stay open to its
+      network, so a weak view, a misconfiguration or a database flaw remains in reach.
+    C: An API narrows the data more cleanly than direct queries, but attackers in the bureau still have an inbound path into
+      the firm's network and a live service to probe each night.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,32 @@
+id: cissp-d7-7.3-0007
+subdomain: '7.3'
+difficulty: medium
+stem: A consultancy's 2,000 laptops get configuration baseline updates from a management server on its corporate network,
+  so they receive changes only in an office or on the VPN. Most staff now work at client sites and at home, using cloud apps
+  directly, and some laptops miss months of changes. The VPN gateways can carry a fifth of staff at once. Which change BEST
+  keeps laptops on the current baseline?
+options:
+  A: Require a VPN connection each week, reporting laptops that miss it to their users' managers
+  B: Block cloud apps on laptops whose baseline is out of date until they next join the VPN
+  C: Move laptop management to a cloud service that applies the baseline over any connection
+  D: Make the VPN connect automatically at startup with split tunnelling, so only management traffic uses it
+answer: C
+explanation:
+  why_correct: The baseline fails to arrive because it is delivered only over a path staff rarely use. Managing the laptops
+    from a cloud service delivers each change wherever the laptop has an internet connection, matching how staff now work,
+    without depending on the VPN or on users remembering to connect.
+  why_not:
+    A: A weekly connection would shorten the gaps, but it depends on users and managers acting, leaves laptops up to a week
+      or more behind, and the gateways carry only a fifth of staff at once.
+    B: Conditional access is a sound way to stop out-of-date laptops reaching company data, but it blocks staff from their
+      work and still relies on the VPN, the path they rarely use, to bring them up to date.
+    D: Split tunnelling keeps cloud traffic off the gateways, but every laptop would still hold a VPN session, on gateways sized for a fifth of staff at once.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

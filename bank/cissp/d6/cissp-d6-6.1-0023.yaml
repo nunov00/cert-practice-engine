@@ -1,0 +1,33 @@
+id: cissp-d6-6.1-0023
+subdomain: '6.1'
+difficulty: hard
+stem: A manufacturer hires one firm to test its on-premises network and another to test its cloud tenant, each within its
+  own scope. The on-premises directory syncs accounts to the cloud identity provider, and the cloud device-management service
+  runs scripts on the office laptops. The board asks whether an attacker who takes over either environment could reach the
+  other. Which test design BEST answers this?
+options:
+  A: The two current tests, each scope extended to the sync server and management agents
+  B: An assumed-breach test from a cloud administrator account, aimed at the office network
+  C: One test scoped across both environments, trying to cross between them by any route
+  D: A configuration review of the cloud tenant and directory sync against vendor benchmarks
+answer: C
+explanation:
+  why_correct: The board's question is about paths that start in one environment and end in the other, such as a synced account
+    or a device-management script. One test team with both environments in scope can follow such a path the whole way, in
+    either direction, and show whether it works end to end, which is exactly what split scopes leave untested.
+  why_not:
+    A: Adding the joining components to both scopes looks thorough, but each firm still stops at its own boundary, so neither
+      tries to chain a foothold in one environment into control of the other.
+    B: Starting from cloud administrator rights tests one crossing realistically, but the board asked about either direction,
+      and a takeover of the on-premises directory reaching the cloud would go untested.
+    D: A benchmark review finds weak settings on the joining components, but it does not show whether an attacker could actually
+      chain them into a route from one environment to the other.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

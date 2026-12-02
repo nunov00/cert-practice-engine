@@ -1,0 +1,35 @@
+id: cissp-d5-5.6-0017
+subdomain: '5.6'
+difficulty: hard
+stem: A payroll SaaS serves 900 business customers, and each customer's administrator connects the customer's own SAML identity
+  provider. For each assertion whose signature verifies, the service signs in the user account holding the email address it
+  names. An administrator at one customer set her identity provider to assert the email of another customer's payroll manager,
+  and was signed in to that customer's payroll. Many customers' users are contractors with their own firms' addresses. Which
+  change BEST stops this?
+options:
+  A: Accept users from each identity provider only within the tenant that registered it
+  B: Let each identity provider assert only email domains its customer has proven it owns
+  C: Match users on a staff number the assertion carries, instead of their email address
+  D: Pin each customer identity provider's signing certificate when it is first connected
+answer: A
+explanation:
+  why_correct: Each customer's identity provider is trusted to vouch only for that customer's users, but the service let any
+    of them vouch for any account on the platform. Looking up the asserted user only within the tenant that registered the
+    identity provider bounds that trust where it belongs, so whatever one customer's provider asserts, it can reach only that
+    customer's accounts, and contractors with outside addresses still sign in through the customer they work for.
+  why_not:
+    B: Domain proof is the right control for routing users to a provider by domain, and would have blocked this attack, but each customer's provider could then
+      assert only its own domains, and the contractors who sign in with their own firms' addresses would be locked out.
+    C: A staff number is a steadier identifier than an email address, but it is still a value the asserting provider chooses,
+      so an administrator can set her provider to assert another customer's staff number just as easily.
+    D: Pinning the certificate stops forged or substituted signatures, but this assertion was genuinely signed by the provider
+      the customer had connected. The flaw is what that provider was allowed to assert, not who signed it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d6-6.2-0021
+subdomain: '6.2'
+difficulty: hard
+stem: A university requires MFA for all staff sign-ins through policies on its cloud identity provider, which have built
+  up dozens of exclusions for devices, locations and older protocols over three years. Staff reach about 400 applications,
+  many connected by departments without telling IT. The audit committee wants evidence of where password-only sign-ins still
+  succeed. Which test BEST provides it?
+options:
+  A: A review of each policy and exclusion with a tool that models which sign-ins it covers
+  B: A month of the identity provider's sign-in logs, analysed for successes without MFA
+  C: Sign-in attempts to each known application with a test account that has no MFA
+  D: A configuration scan of the tenant against the provider's recommended MFA baseline
+answer: B
+explanation:
+  why_correct: The committee asks where password-only sign-ins actually succeed. The provider's sign-in logs record every
+    sign-in, to every connected application and over every protocol, including the apps IT does not know about, so analysing
+    a month of them for successful sign-ins without MFA shows the real gaps, which accounts use them and through which
+    exclusions.
+  why_not:
+    A: Modelling the policies shows which sign-ins the rules should cover, but it depends on the reviewers' grasp of dozens
+      of overlapping exclusions and gives no evidence of what happens in practice.
+    C: Active tests with a test account are good evidence for each app tested, but they reach only the applications IT knows
+      about, and many were connected without telling IT.
+    D: A baseline scan shows where settings differ from the provider's recommendations, not which of this tenant's sign-ins
+      succeed without MFA.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-02-daily-cissp-check
+  options_only: not_obvious

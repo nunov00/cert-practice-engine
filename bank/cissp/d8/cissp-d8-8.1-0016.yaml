@@ -1,0 +1,33 @@
+id: cissp-d8-8.1-0016
+subdomain: '8.1'
+difficulty: hard
+stem: An insurer's pricing analysts change about 50 underwriting rules a week in a rules engine, editing them live in production
+  through its admin screen so that prices respond to the market within hours. Last month a mistyped rule sold policies at
+  a tenth of their price for two days before finance noticed. Which change BEST brings these rule changes into a secure life
+  cycle?
+options:
+  A: Rules versioned, tested on reference quotes and peer-approved before promotion
+  B: Rule edits limited to two senior analysts, with the engine logging their edits
+  C: A daily review by finance of rule changes and pricing outliers, with fast rollback
+  D: Rule changes handed to developers as tickets, built and released in each sprint
+answer: A
+explanation:
+  why_correct: The rules decide prices, so they behave like code, yet they reach production untested and unreviewed. Versioning
+    them, running each change against reference quotes and having a second analyst approve it before promotion gives them
+    the controls code gets, while analysts still make the changes themselves within hours.
+  why_not:
+    B: Fewer editors and a log improve accountability, but the error was a mistake, not misuse, and a senior analyst can mistype
+      a rule just as easily, with nothing testing it before it goes live.
+    C: A daily review with rollback would cut the loss from two days to about one, but it still finds a bad rule after policies
+      have been sold at the wrong price.
+    D: Moving changes into the development process gives them testing and review, but sprint releases cannot keep prices responding
+      to the market within hours, which is why analysts edit rules themselves.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
