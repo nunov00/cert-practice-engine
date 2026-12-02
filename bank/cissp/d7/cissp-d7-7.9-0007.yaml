@@ -1,0 +1,30 @@
+id: cissp-d7-7.9-0007
+subdomain: '7.9'
+difficulty: hard
+stem: At 03:00 an engineer at an online retailer changed a database setting to end a two-hour outage of order processing,
+  without a change record. The on-call duty manager, who can approve emergency changes at any hour, was not called. Orders
+  have run normally since. What should the change manager do?
+options:
+  A: Back the change out, then apply it again through the emergency change process
+  B: Log it as an emergency change, reviewed at the next board as such changes are
+  C: Keep the change, updating the configuration records to show the new setting
+  D: Log it as an unauthorised change, for the board to keep or reverse
+answer: D
+explanation:
+  why_correct: The change may well have been right, but it was made without the approval that the emergency route requires
+    and that was available. Recording it as unauthorised keeps the change records accurate, lets the board assess the setting
+    and decide whether it stays, and brings the skipped approval into view so the cause can be dealt with.
+  why_not:
+    A: Backing out restores process discipline, but it risks bringing back an outage the change ended, to approve a setting
+      that is already working, while a review can reach the same decision safely.
+    B: Treating it as an emergency change gets it reviewed, but no emergency approval was sought although the duty manager
+      was available, so the record would hide a bypass of the process.
+    C: Updating the records keeps them accurate, but it accepts the setting without anyone assessing its impact, and the skipped
+      approval is never looked at.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

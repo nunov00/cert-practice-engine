@@ -1,0 +1,32 @@
+id: cissp-d3-3.6-0011
+subdomain: '3.6'
+difficulty: hard
+stem: A firm's VPN gateway admits laptops by machine certificate and downloads its CA's revocation list once a day. A stolen
+  laptop, revoked within minutes of the theft, still connected for 20 hours. Policy now requires a revoked laptop to lose
+  access within an hour. The gateway must keep admitting staff when the CA's servers at head office are down, as they were
+  for a day during a recent storm. Which approach BEST fits?
+options:
+  A: OCSP checks at each connection, refusing laptops whose status cannot be confirmed
+  B: OCSP checks at each connection, admitting laptops whose status cannot be confirmed
+  C: Laptop certificates valid for one day, renewed automatically from the CA each morning
+  D: Revocation lists issued and fetched every 15 minutes, each one valid for three days
+answer: D
+explanation:
+  why_correct: Publishing a revocation list every 15 minutes, and fetching it as often, brings revocation within the hour.
+    Giving each list a validity of several days means the gateway keeps using its last list when head office is down, so it
+    goes on admitting staff and still refuses every laptop revoked before the outage. It meets both the one-hour rule and the
+    availability requirement.
+  why_not:
+    A: Hard-fail OCSP would meet the one-hour rule, but when the CA's servers are down no status can be confirmed, so the
+      gateway would refuse every laptop, which the availability requirement forbids.
+    B: Soft-fail OCSP keeps staff working in an outage, but during it the gateway checks nothing at all, so a laptop revoked
+      the day before would be admitted. A cached revocation list still blocks it.
+    C: A one-day certificate still leaves up to a day of access after a theft unless revocation is checked, which breaks the
+      one-hour rule, and renewals would fail while the CA is down, locking staff out the next day.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

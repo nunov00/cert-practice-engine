@@ -1,0 +1,31 @@
+id: cissp-d2-2.3-0017
+subdomain: '2.3'
+difficulty: hard
+stem: A hospital will give ward nurses tablets for its patient-record app, which caches the records each user opens so
+  that it keeps working through Wi-Fi gaps on the wards. About 160 nurses across three shifts will share 40 tablets that
+  stay on the wards. Which way of provisioning the tablets BEST fits?
+options:
+  A: Each tablet assigned to a ward with a shared ward PIN, and each nurse signing in to the app
+  B: Each tablet enrolled to one nurse for a shift, then handed over and re-enrolled at shift change
+  C: Each tablet in shared-device mode, each nurse signing in, with their cache cleared at sign-out
+  D: Each tablet streaming the app from a virtual desktop, so that no patient data stays on it
+answer: C
+explanation:
+  why_correct: The tablets are shared, and the app keeps patient records on each one, so provisioning has to separate one
+    nurse's session and data from the next. Shared-device mode with each nurse signing in, and that nurse's cached records
+    cleared at sign-out, ties every entry to a named user, keeps the offline cache the app needs on the ward, and leaves
+    nothing for the next nurse to see.
+  why_not:
+    A: A ward PIN with personal app sign-in identifies each nurse in the app, but the cached records of everyone who has
+      used the tablet stay on it, readable by anyone who knows the shared PIN.
+    B: Enrolling each tablet to one nurse gives clean separation, but re-enrolling 40 tablets at each of three shift changes
+      a day is not workable on a busy ward, and tablets would soon be passed on without it.
+    D: Streaming the app leaves no patient data on the tablet, but the cache exists so that the app keeps working through
+      Wi-Fi gaps, and a streamed session stops whenever the connection drops.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,31 @@
+id: cissp-d4-4.1-0036
+subdomain: '4.1'
+difficulty: hard
+stem: A hospital's access points broadcast nine wireless networks, one for each class of medical device, each with its own
+  passphrase, and their beacons now take much of the airtime. The team wants fewer networks. Most of the devices support only
+  passphrase sign-in, and each class must stay on its own segment. Last year a visitor joined one class's network with a passphrase
+  taped to a pump. Which design BEST fits?
+options:
+  A: One network using 802.1X, with RADIUS placing each device in its class's VLAN
+  B: One network with a shared passphrase, placing devices in VLANs by MAC address profile
+  C: One network with a unique passphrase per device, each mapped to its class's VLAN
+  D: Two networks, one using 802.1X for capable devices and one passphrase for the rest
+answer: C
+explanation:
+  why_correct: A passphrase per device works with devices that support only passphrase sign-in, and the network maps each
+    key to its device's class VLAN, so one network keeps every class on its own segment. A passphrase taped to one pump now
+    admits only that pump's identity, into that pump's segment, and it can be revoked without touching any other device.
+  why_not:
+    A: 802.1X would give strong per-device identity and VLAN assignment, but most of these devices cannot use it, so it cannot
+      carry the fleet.
+    B: With one shared passphrase, anyone who reads it off a device can join, and a MAC address is easy to copy, so a visitor
+      could spoof a device and land in any class's segment.
+    D: The 802.1X network suits the capable devices, but every passphrase-only class would share one network and one key,
+      which breaks the rule that each class stays on its own segment.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

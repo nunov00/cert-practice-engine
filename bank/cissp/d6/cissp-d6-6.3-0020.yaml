@@ -1,0 +1,30 @@
+id: cissp-d6-6.3-0020
+subdomain: '6.3'
+difficulty: hard
+stem: A law firm's monthly phishing simulations had a 22% click rate last year. This year it moved to a new simulation provider,
+  whose lures come from a different library, and the click rate has averaged 6%. The managing partners ask whether staff have
+  actually become harder to phish. Which data BEST answers them?
+options:
+  A: Click rates when a sample of last year's lures is sent again this year
+  B: Monthly click rates from the simulations, trended over the two years
+  C: Share of simulated emails reported, trended over the two years
+  D: Click rates for each practice group against the new provider's sector benchmark
+answer: A
+explanation:
+  why_correct: The fall coincides with a change of lures, and click rates depend heavily on how convincing each lure is. Resending
+    a sample of last year's lures holds the lures constant, so any change in the click rate reflects the staff rather than
+    the library the new provider draws from.
+  why_not:
+    B: A two-year trend is the usual way to show progress, but it runs across the change of provider, so it cannot separate
+      better staff from easier lures.
+    C: Reporting is a better measure of useful behaviour than clicking, but it also rises or falls with how convincing the
+      lures are, so the same change of library distorts its trend.
+    D: A sector benchmark shows how the firm compares with others on the new provider's lures, not whether its own staff have
+      improved since last year.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

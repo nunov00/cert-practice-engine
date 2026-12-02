@@ -1,0 +1,31 @@
+id: cissp-d8-8.5-0015
+subdomain: '8.5'
+difficulty: hard
+stem: A project-management SaaS lets users attach files of any type to tasks and serves each attachment from its main web
+  domain, so files open in the browser. A tester attached an SVG image carrying script, which ran in the session of a colleague
+  who opened it. Customers attach drawings, reports and web exports of every kind. Which rule should the secure coding standard
+  set?
+options:
+  A: Accept only file types on an allow-list, checking that each file's content matches its extension
+  B: Serve attachments from a separate domain that holds no session, as downloads where possible
+  C: Pass SVG, HTML and other active formats through a sanitiser that strips script on upload
+  D: Set each attachment's content type from its detected file signature, not from its name
+answer: B
+explanation:
+  why_correct: Script in an attachment runs with the rights of the site that serves it. Serving every attachment from a separate
+    domain with no session cookies or access to the application means that whatever a file contains, it cannot act as the
+    user, and serving files as downloads where the browser need not render them reduces what can run at all.
+  why_not:
+    A: An allow-list with content checks suits services that need only a few types, but customers attach files of every kind,
+      and an SVG is a legitimate image that would pass.
+    C: Sanitising active formats keeps them usable, but it needs a sound sanitiser for every format that can carry script,
+      and any format or bypass it misses runs in the main domain.
+    D: Setting the type from the file's content stops browsers being tricked into rendering one type as another, but an SVG
+      detected correctly is still served as an image that runs script.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,31 @@
+id: cissp-d4-4.2-0040
+subdomain: '4.2'
+difficulty: hard
+stem: Vendor engineers service a food plant's packaging-line controllers several times a month, plugging their own laptops
+  into the control network. Last year one laptop brought in malware that no anti-malware product detected at the time, and
+  it halted two lines. The vendors' engineering software can be installed on any laptop under the plant's licence. Which
+  control BEST reduces this risk?
+options:
+  A: A network access check admitting only laptops with current anti-malware and patches
+  B: Plant-owned, hardened maintenance laptops kept on site, which vendor engineers must use
+  C: A scanning kiosk where each vendor laptop is checked for malware before it connects
+  D: Control network ports kept off until the control room enables one for each visit
+answer: B
+explanation:
+  why_correct: The risk is an unmanaged device whose state the plant cannot know. Since the vendors' software runs on any
+    laptop under the plant's licence, the plant can supply hardened laptops it controls and that never leave site, so a vendor's
+    infected laptop never touches the control network, whatever malware it carries.
+  why_not:
+    A: A posture check confirms that anti-malware is present and current, but last year's malware was one that no product
+      detected, so the laptop would have passed.
+    C: A scanning kiosk relies on the same detection, and the malware was unknown to every product at the time, so the laptop
+      would have been cleared.
+    D: Enabling ports per visit controls when a laptop connects, but the infected laptop would be connected during an approved
+      visit just the same.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,31 @@
+id: cissp-d2-2.6-0014
+subdomain: '2.6'
+difficulty: hard
+stem: A hospital's policy, set to meet its regulator's rules, requires patient data to be encrypted wherever it crosses
+  the hospital network. Forty laboratory analysers send results in clear text to the lab system over shared network links,
+  and their vendor cannot add encryption before the planned model replacement in four years. Which control BEST fits?
+options:
+  A: An encrypting gateway beside each analyser, tunnelling its traffic to the lab system
+  B: The analysers moved to their own network segment, allowed to reach only the lab system
+  C: A recorded exception until replacement, with monitoring of the analysers' network traffic
+  D: Earlier replacement of the analysers with a model that supports encrypted connections
+answer: A
+explanation:
+  why_correct: The requirement is encryption wherever patient data crosses the network, and the analysers cannot provide
+    it themselves for four years. An encrypting gateway beside each analyser, on a short dedicated cable, tunnels its
+    traffic to the lab system, so results cross the shared links encrypted from now on, without changing the validated
+    analysers or waiting for their replacement.
+  why_not:
+    B: Segmentation limits who can reach the analysers and is a sound compensating control, but the results still cross
+      shared links in clear text, which is what the policy forbids.
+    C: A recorded exception with monitoring is the right route when no workable control exists, but here one does, and the
+      exception would leave patient data in clear text on shared links for four years.
+    D: Replacing the analysers removes the cause, but bringing forward the planned replacement of forty clinical analysers
+      is costly, slow and needs revalidation, when gateways meet the requirement without it.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

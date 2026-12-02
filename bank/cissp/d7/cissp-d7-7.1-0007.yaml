@@ -1,0 +1,30 @@
+id: cissp-d7-7.1-0007
+subdomain: '7.1'
+difficulty: hard
+stem: Investigators collect a company-owned phone from an engineer suspected of leaking designs. The phone is on and screen-locked,
+  and he unlocked it an hour ago. His personal cloud account is signed in on it and can erase it remotely. The forensic lab
+  is three hours' drive away. How should investigators handle the phone until it reaches the lab?
+options:
+  A: Power it off, so that nothing on it can change before it is imaged
+  B: Keep it powered and charging, inside a signal-blocking bag
+  C: Leave it connected, with his company accounts and wipe rights disabled
+  D: Clear its passcode through the device-management console for the lab
+answer: B
+explanation:
+  why_correct: A phone that has been unlocked since it started keeps many of its data protection keys in memory, so lab tools
+    can recover far more from it than from one that has restarted. Keeping it powered preserves that state, and a signal-blocking
+    bag stops a remote erase and new data arriving, without anyone changing the device.
+  why_not:
+    A: Powering off is the traditional way to freeze a computer's disk, but on a modern phone it discards the keys held in
+      memory, and most data then stays encrypted until the passcode is entered.
+    C: Disabling his company access removes the company's own routes to the phone, but his personal account can still erase
+      it while it stays connected, and incoming data keeps changing it.
+    D: Clearing the passcode would help the lab unlock it, but it changes the device's state before imaging and needs the
+      phone to stay online, where his personal account can still erase it.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending

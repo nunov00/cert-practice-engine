@@ -1,0 +1,32 @@
+id: cissp-d2-2.4-0013
+subdomain: '2.4'
+difficulty: hard
+stem: A clinic chain's website runs an advertising platform's tracking script to measure its campaigns. A review found
+  that on the booking pages the script sends the platform each visitor's chosen specialty and appointment time, linked to
+  the platform's own cookie, and the platform's terms let it use what it receives for its own ad targeting. Which change
+  BEST fits the data lifecycle?
+options:
+  A: A consent banner on the booking pages, loading the script only for visitors who accept it
+  B: A data processing agreement with the platform, limiting its use to the clinic's own campaigns
+  C: Hashing of the specialty and appointment fields in the script, before they are sent on
+  D: The script removed from the booking pages, with bookings per campaign counted server-side
+answer: D
+explanation:
+  why_correct: The clinic's purpose is to measure campaigns, which needs only how many bookings each campaign brought, not
+    which specialty a visitor chose or when. Removing the script from the booking pages stops health-related data being
+    collected and passed to a third party at all, and counting bookings per campaign on the clinic's own server meets the
+    purpose without it.
+  why_not:
+    A: Consent can make some tracking lawful, but the data would still flow to a platform that uses it for its own targeting,
+      and visitors clicking past a banner on a booking page rarely understand that their health choices are being shared.
+    B: A processing agreement is the normal way to limit what a supplier does with data, but the clinic would still be sending
+      health-related details about each visitor to a third party when measuring campaigns does not need them.
+    C: Hashing hides the raw values, but there are only a few dozen specialties and appointment slots, so the hashes are easily
+      reversed, and they stay linked to each visitor's cookie on the platform.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-02-daily-cissp
+  check_verdict: pending
