@@ -12,7 +12,7 @@ options:
   D: Two networks, one using 802.1X for capable devices and one passphrase for the rest
 answer: C
 explanation:
-  why_correct: A passphrase per device works with devices that support only passphrase sign-in, and the network maps each
+  why_correct: A passphrase per device (offered by most enterprise Wi-Fi platforms) works with devices that support only passphrase sign-in, and the network maps each
     key to its device's class VLAN, so one network keeps every class on its own segment. A passphrase taped to one pump now
     admits only that pump's identity, into that pump's segment, and it can be revoked without touching any other device.
   why_not:

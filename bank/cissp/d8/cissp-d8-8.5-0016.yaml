@@ -17,7 +17,7 @@ explanation:
     covers all 300 actions, not just the one the tester used.
   why_not:
     A: SameSite cookies block requests from other sites, but browsers treat every subdomain of the platform's domain as the
-      same site, so a merchant's storefront page still sends the dashboard cookie.
+      same site (unless that domain is on the Public Suffix List), so a merchant's storefront page still sends the dashboard cookie.
     B: The double-submit pattern works when attackers cannot set cookies for the domain, but script on a sibling subdomain
       can set a cookie for the parent domain and then submit a matching value.
     C: Re-authentication protects the most sensitive changes, but the other actions that change data would remain open to

@@ -18,7 +18,7 @@ explanation:
     identity provider bounds that trust where it belongs, so whatever one customer's provider asserts, it can reach only that
     customer's accounts, and contractors with outside addresses still sign in through the customer they work for.
   why_not:
-    B: Domain verification is a common safeguard and would have blocked this attack, but each customer's provider could then
+    B: Domain proof is the right control for routing users to a provider by domain, and would have blocked this attack, but each customer's provider could then
       assert only its own domains, and the contractors who sign in with their own firms' addresses would be locked out.
     C: A staff number is a steadier identifier than an email address, but it is still a value the asserting provider chooses,
       so an administrator can set her provider to assert another customer's staff number just as easily.

@@ -12,16 +12,15 @@ options:
 answer: A
 explanation:
   why_correct: The requirement is encryption wherever patient data crosses the network, and the analysers cannot provide
-    it themselves for four years. An encrypting gateway beside each analyser, on a short dedicated cable, tunnels its
-    traffic to the lab system, so results cross the shared links encrypted from now on, without changing the validated
-    analysers or waiting for their replacement.
+    it themselves for four years. An encrypting gateway beside each analyser tunnels its
+    traffic to the lab system, so results cross the shared links encrypted from now on, without changing the analysers or waiting for their replacement.
   why_not:
     B: Segmentation limits who can reach the analysers and is a sound compensating control, but the results still cross
       shared links in clear text, which is what the policy forbids.
     C: A recorded exception with monitoring is the right route when no workable control exists, but here one does, and the
       exception would leave patient data in clear text on shared links for four years.
     D: Replacing the analysers removes the cause, but bringing forward the planned replacement of forty clinical analysers
-      is costly, slow and needs revalidation, when gateways meet the requirement without it.
+      is costly and slow, when gateways meet the requirement without it.
 status: published
 outline_version: '2024-04-15'
 sample: false

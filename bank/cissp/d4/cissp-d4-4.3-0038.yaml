@@ -2,14 +2,13 @@ id: cissp-d4-4.3-0038
 subdomain: '4.3'
 difficulty: medium
 stem: Staff at an insurer received phone calls whose display showed the IT service desk's own number and name, asking them
-  to read out the MFA codes they had just received. The calls came in over the company's carrier trunk, placed through an
-  internet calling service that lets callers choose the number shown. The insurer takes many calls from customers abroad,
-  whose numbers carriers often cannot verify. Which change to the phone system BEST addresses this?
+  to read out the MFA codes they had just received. The calls came in over the company's carrier trunk, placed via an internet calling service letting callers choose the number shown. The insurer takes many calls from customers abroad,
+  whose numbers carriers often cannot verify. The desk calls staff only internally. Which change to the phone system BEST addresses this?
 options:
   A: SIP over TLS and SRTP on the carrier trunk, so calls cannot be altered in transit
   B: A session border controller accepting trunk calls only from the carrier's addresses
   C: Rejection of trunk calls whose number the originating carrier has not verified
-  D: Trunk calls that present one of the insurer's own numbers shown to staff as external
+  D: Trunk calls presenting one of the insurer's own numbers flagged to staff as external
 answer: D
 explanation:
   why_correct: A genuine call from the service desk never arrives over the carrier trunk, so an incoming trunk call presenting

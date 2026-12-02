@@ -9,7 +9,7 @@ options:
   A: Require a VPN connection each week, reporting laptops that miss it to their users' managers
   B: Block cloud apps on laptops whose baseline is out of date until they next join the VPN
   C: Move laptop management to a cloud service that applies the baseline over any connection
-  D: Make the VPN connect automatically at startup, so laptops reach the management server
+  D: Make the VPN connect automatically at startup with split tunnelling, so only management traffic uses it
 answer: C
 explanation:
   why_correct: The baseline fails to arrive because it is delivered only over a path staff rarely use. Managing the laptops
@@ -20,8 +20,7 @@ explanation:
       or more behind, and the gateways carry only a fifth of staff at once.
     B: Conditional access is a sound way to stop out-of-date laptops reaching company data, but it blocks staff from their
       work and still relies on the VPN, the path they rarely use, to bring them up to date.
-    D: A VPN that connects at startup would deliver each change, but it would put all 2,000 laptops on gateways sized for
-      a fifth of staff, and route cloud app traffic through them as well.
+    D: Split tunnelling keeps cloud traffic off the gateways, but every laptop would still hold a VPN session, on gateways sized for a fifth of staff at once.
 status: published
 outline_version: '2024-04-15'
 sample: false
