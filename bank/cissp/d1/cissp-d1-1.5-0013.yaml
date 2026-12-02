@@ -6,7 +6,7 @@ stem: A logistics firm's HR team plans to dismiss a dispatcher after audit logs 
   his shift knew his password. Only an internal disciplinary process is planned. What should the investigator do before
   HR decides?
 options:
-  A: Give HR the logs as sufficient, as an internal process needs only the balance of probabilities
+  A: Give HR the logs and USB record as sufficient evidence for an internal decision on the balance of probabilities
   B: Image the workstation, with its record of connected USB devices, under chain of custody
   C: Check door, camera and rota records for who was at the workstation at the time of the copy
   D: Report the copy to the police as suspected theft, and hold HR action until they respond
@@ -23,10 +23,12 @@ explanation:
       and the image would show the same account activity without showing who was sitting there.
     D: Copying the customer list may well be a crime, but the firm has chosen an internal process, and police involvement does
       not answer who made the copy any sooner than the firm's own records can.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-02-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
