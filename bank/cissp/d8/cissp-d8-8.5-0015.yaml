@@ -22,10 +22,12 @@ explanation:
       and any format or bypass it misses runs in the main domain.
     D: Setting the type from the file's content stops browsers being tricked into rendering one type as another, but an SVG
       detected correctly is still served as an image that runs script.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-02-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

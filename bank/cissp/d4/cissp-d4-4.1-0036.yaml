@@ -1,6 +1,6 @@
 id: cissp-d4-4.1-0036
 subdomain: '4.1'
-difficulty: hard
+difficulty: medium
 stem: A hospital's access points broadcast nine wireless networks, one for each class of medical device, each with its own
   passphrase, and their beacons now take much of the airtime. The team wants fewer networks. Most of the devices support only
   passphrase sign-in, and each class must stay on its own segment. Last year a visitor joined one class's network with a passphrase
@@ -22,10 +22,12 @@ explanation:
       could spoof a device and land in any class's segment.
     D: The 802.1X network suits the capable devices, but every passphrase-only class would share one network and one key,
       which breaks the rule that each class stays on its own segment.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-02-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

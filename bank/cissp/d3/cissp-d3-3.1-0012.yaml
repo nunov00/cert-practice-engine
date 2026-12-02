@@ -1,6 +1,6 @@
 id: cissp-d3-3.1-0012
 subdomain: '3.1'
-difficulty: hard
+difficulty: medium
 stem: A document-collaboration SaaS creates each new share link as open to anyone holding it, unless a customer's admin changes
   that default, and most of its customers are small firms whose admins never open the settings. Several customers' contracts
   turned up in search results within hours of being shared. Usage data shows that nine in ten links are opened only by people
@@ -23,10 +23,12 @@ explanation:
       period, so the exposure would have happened anyway.
     D: Warnings shown on nearly every share, for links that mostly should not be open at all, become noise that users click
       through. The open default stays in place and the decision still rests on a hurried prompt.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-02-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-02-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious
