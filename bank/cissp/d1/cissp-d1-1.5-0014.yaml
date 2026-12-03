@@ -1,35 +1,37 @@
 id: cissp-d1-1.5-0014
 subdomain: '1.5'
 difficulty: hard
-stem: Attackers holding domain administrator rights at a retail bank have been copying customer records out each
-  night for a week. A police cyber unit, which has linked them to a gang it is investigating, asks the bank to leave
-  their access in place for two weeks while officers identify the members. The bank cannot block the transfers without
-  the attackers noticing. What should the security manager recommend?
+stem: Attackers holding domain administrator rights at a retail bank have copied customer records out at about 2 a.m.
+  each night for a week, and it is now mid-morning. A police cyber unit, which has linked them to a gang it is
+  investigating, asks the bank to leave their access in place for two weeks while officers identify the members.
+  What should the security manager recommend?
 options:
-  A: Leave their access in place for the two weeks, logging each night's transfer as evidence
-  B: Cut their access to the customer database servers only, leaving the rest in place for police
-  C: Contain the intrusion now, first handing police images and logs of the attackers' activity
-  D: Leave their access in place, swapping the customer records they copy for decoy records
+  A: Leave their access in place for the two weeks, logging each night's transfer as evidence for police
+  B: Contain the intrusion this morning, giving police the logs and images gathered while containing it
+  C: Image the affected servers and capture the attackers' activity today, then contain this evening
+  D: Contain the intrusion this morning, then let police watch the outside servers receiving the data
 answer: C
 explanation:
-  why_correct: Supporting a criminal investigation matters, but the bank's first duty is to the customers whose
-    records are leaving every night. Two more weeks would mean fourteen more nights of theft. Capturing images and
-    logs first gives the police the evidence they need, then containment stops the harm. The decision to delay containment
-    rests with the bank, not the police.
+  why_correct: Supporting the police matters, but the bank cannot knowingly let customer records leave for two more
+    weeks, and the decision to delay containment is the bank's, made on the harm to its customers. The theft happens
+    at about 2 a.m. and it is mid-morning, so the bank has most of a day in which nothing more is taken. Using it to
+    image the servers and capture the attackers' tools and activity, before any containment step alerts them, gives
+    police far stronger evidence, and containing this evening still stops the next transfer.
   why_not:
-    A: Leaving access in place at police request can be right when the harm is contained or minor. Here customer
-      records are being taken every night, and the bank cannot block the transfers, so delay means knowingly letting
-      the theft continue.
-    B: Cutting off only the most sensitive systems is a sensible partial containment against a narrow foothold.
-      These attackers hold domain administrator rights, so they can reach the database again by other routes, and
-      cutting only one path will alert them anyway.
-    D: Deception with decoy data is a recognised technique, but attackers with domain administrator rights can see
-      the systems they are taking data from. Swapping records without blocking the transfers is the same kind of
-      change the bank cannot make unnoticed.
+    A: Leaving access in place at police request can be right when the harm is minor or already contained. Here customer
+      records leave every night, so two weeks means fourteen more thefts that the bank knowingly allows.
+    B: Containing at once is the usual response to active theft, but the next transfer is not due until about 2 a.m.
+      Containment alerts attackers with domain administrator rights, who may then wipe their tools and traces, so evidence
+      gathered while containing is thinner than what the bank could give police by capturing it first.
+    D: Pointing police to the receiving servers helps their inquiry, but containing this morning gives up the hours before
+      the next transfer in which the bank could capture evidence inside its own network, and once alerted the attackers
+      can move or wipe those outside servers.
 status: draft
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: fail
+  options_only: not_obvious

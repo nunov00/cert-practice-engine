@@ -1,0 +1,35 @@
+id: cissp-d1-1.4-0011
+subdomain: '1.4'
+difficulty: medium
+stem: A fintech start-up's app decides personal loan applications with no staff involvement, which its market's data
+  protection law permits for loan contracts, subject to safeguards for applicants. A self-employed applicant who was
+  refused accepts that the figures the app used are correct, but says two years of accounts show his income is steadier
+  than the model assumes. How should the start-up respond?
+options:
+  A: Explain the main factors behind the refusal, and how his income pattern weighed in it
+  B: Have a credit officer check the figures with him, then run the application through the app again
+  C: Have a data scientist rerun his application with the model's weighting of self-employed income eased
+  D: Have a credit officer review the refusal with his accounts, with authority to approve the loan
+answer: D
+explanation:
+  why_correct: Where the law allows decisions made with no human involvement, the usual safeguards include the right to
+    obtain human intervention, to give one's view and to contest the decision. He is contesting the model's judgement of
+    his case, not its data, so the safeguard that answers him is a person with real authority over the decision weighing
+    his accounts and deciding afresh, able to approve the loan if the evidence supports it.
+  why_not:
+    A: Applicants are entitled to meaningful information about the logic of such decisions, and this would give it, but
+      he already accepts the inputs and disputes the judgement. An explanation leaves the refusal standing without anyone
+      reconsidering it.
+    B: Checking the figures with him would be the right step if he disputed the data, but he accepts it is correct. Running
+      the same inputs through the same model gives the same refusal, so the officer's involvement changes nothing.
+    C: Adjusting the model for one applicant looks responsive, but it is not a decision by someone with credit authority,
+      it treats him differently from others the model refused, and it leaves his case decided by a model again.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

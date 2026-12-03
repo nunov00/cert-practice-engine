@@ -1,34 +1,38 @@
 id: cissp-d1-1.1-0012
 subdomain: '1.1'
-difficulty: hard
+difficulty: medium
 stem: A certified security manager at a logistics firm writes the quarterly risk report that the CIO presents to
-  the board. Board policy rates each risk on its current exposure. An unpatched flaw in the customer portal rates
-  red, and the CIO, pointing to a funded fix that starts next week, asks for it to be shown amber. What should the
-  security manager do?
+  the board. The board's risk policy rates each risk on the controls operating at the report date. An unpatched
+  flaw in the customer portal rates red. The CIO, pointing to a funded fix that starts next week, asks for it to
+  be shown amber. What should the security manager do?
 options:
-  A: Show it amber, with a footnote that it stays red until the funded fix is live
-  B: Show it red, with the funded fix and its start date in the commentary
-  C: Show it red, and report the CIO's request to the audit committee chair
-  D: Leave the rating to the CIO, and record the red rating in the security risk register
+  A: Show it amber, giving the funded fix and its start date as the reason in the commentary
+  B: Show it red, giving the funded fix and its start date in the commentary
+  C: Show it red, with the CIO's case for amber set out beside it in the commentary
+  D: Show it red, and hold the funded fix back for next quarter's report, once work has begun
 answer: B
 explanation:
-  why_correct: 'The honesty canon means the board must get a true picture, and the board''s own rule rates current
-    exposure, which is red. The CIO''s point is fair but belongs in the commentary: showing the funded fix and its
-    date gives the board both the true rating and the context, without misleading anyone or turning a disagreement
-    into an accusation.'
+  why_correct: The policy rates each risk on the controls operating at the report date, and a fix that has not started
+    is not operating, so the honest rating is red. The CIO's point is still true and relevant, since the fix is funded
+    and dated. Giving it in the commentary lets the board see both the accurate rating and the response under way,
+    which is what an honest and complete report owes the people who rely on it, without turning a fair request into
+    a dispute.
   why_not:
-    A: A footnote is a reasonable way to add context, but the headline rating is what boards read and act on. Under
-      a rule that rates current exposure, amber is simply wrong, and a footnote does not make a wrong rating honest.
-    C: Escalating around a manager is right when someone tries to mislead the board. Here the CIO has asked openly,
-      given a reason, and nothing false has reached the board. Keeping the report accurate settles it; going to
-      the audit committee now is premature.
-    D: Deferring to the report's presenter respects the reporting line, but the security manager writes the report
-      and the board relies on it. Recording the true rating only in a register the board does not see leaves the
-      board misled.
-status: draft
+    A: Funding and a start date make amber sound reasonable, and the commentary would be accurate, but under a policy
+      that rates operating controls a fix that has not begun changes nothing yet. The headline rating, which is what
+      the board reads and acts on, would be wrong.
+    C: Showing both views looks transparent, but the policy settles the rating, so there is no rival rating to present.
+      Setting out the CIO's case beside it turns a matter of fact into a disagreement and invites the board to pick
+      a rating its own policy does not allow.
+    D: Reporting only what has begun sounds strictly accurate, but the funded fix and its date are facts the board needs
+      to judge the red rating and decide whether to act. Holding them back gives a less complete picture than the
+      security manager is able to give.
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

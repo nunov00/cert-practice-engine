@@ -1,6 +1,6 @@
 id: cissp-d4-4.1-0038
 subdomain: '4.1'
-difficulty: hard
+difficulty: medium
 stem: A drug developer has bought a biotech firm whose 120 scientists must use the parent's lab information system and compute
   cluster from next month, moving instrument data sets of several hundred gigabytes. The biotech's network has unmanaged lab
   PCs and no central logging, and bringing it to the parent's standard will take a year. Which way of connecting the two networks
@@ -22,10 +22,12 @@ explanation:
       cannot reach the cluster, which is the work the scientists must do.
     D: Lab PCs that drive instruments are often unmanaged because they cannot take an agent, and with no logging nobody knows
       what is already on the network. Merging gives every device full reach before that is known.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

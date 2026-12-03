@@ -1,6 +1,6 @@
 id: cissp-d1-1.11-0012
 subdomain: '1.11'
-difficulty: hard
+difficulty: medium
 stem: An energy company's smart meters are made by an overseas contract manufacturer, which loads each meter's unique
   private key on the production line from encrypted batches the company sends. An audit found that line staff could
   read the decrypted batches on the line computers. The meters' secure chips can generate key pairs, and about 200,000
@@ -26,10 +26,12 @@ explanation:
     D: Audits and penalties give oversight and recourse, but they detect or punish exposure after it happens. The
       audit has already found staff able to read keys; the meters need a design in which there is nothing for them
       to read.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

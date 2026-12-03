@@ -1,6 +1,6 @@
 id: cissp-d7-7.5-0007
 subdomain: '7.5'
-difficulty: hard
+difficulty: medium
 stem: A charity sends nightly copies of its donor database backups over the internet to a disaster recovery provider, whose
   engineers administer the storage and servers at its site. In a disaster, the charity's own staff would restore the
   database there. The charity runs a key manager, replicated between its two offices. Which protection BEST fits these
@@ -24,10 +24,12 @@ explanation:
       systems that decrypt the data, so it gives no protection from the people who run the site.
     D: The appliance encrypts too late and in the wrong hands. Copies cross the provider's network before it acts, and the
       keys sit in a device at a site run by the provider's engineers.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

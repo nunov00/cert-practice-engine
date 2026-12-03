@@ -1,6 +1,6 @@
 id: cissp-d8-8.4-0017
 subdomain: '8.4'
-difficulty: hard
+difficulty: medium
 stem: A port authority is buying crane-control software for its container terminal, which runs on an isolated operations
   network. The vendor's licence agent must reach the vendor's cloud service each day, and the software stops working after
   72 hours without a successful check. Last year a storm cut the port's internet links for four days. Which purchase
@@ -23,10 +23,12 @@ explanation:
       but it depends on the same internet links, so a four-day cut still stops the software.
     C: A service-level term covers the vendor's side, but last year's outage was on the port's own links. A licence
       service that is always up does not help when the port cannot reach it.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

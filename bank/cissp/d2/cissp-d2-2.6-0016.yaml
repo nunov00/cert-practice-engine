@@ -1,0 +1,34 @@
+id: cissp-d2-2.6-0016
+subdomain: '2.6'
+difficulty: hard
+stem: A court service's staff share documents with litigants, many of whom have no accounts, through public links from
+  its cloud file service. An audit found public links on sealed case files among the four million files moved into the
+  service over six years. The court service wants sealed material kept off public links while staff go on sharing other
+  files this way. Which control BEST fits?
+options:
+  A: A forward-proxy CASB on court networks, blocking public links on files with sealed-case markings
+  B: Sensitivity labels that clerks apply to sealed files, with public links refused on labelled files
+  C: An API-connected CASB, finding files with sealed-case markings and removing their public links
+  D: A tenant policy making each public link expire after 14 days and allow viewing only
+answer: C
+explanation:
+  why_correct: The exposure sits in files and links that already exist, spread across four million files built up over
+    six years. A CASB connected to the file service's API inspects content at rest, so it can find files bearing sealed-case
+    markings wherever they are, remove the public links already on them and catch new ones as they are made, while staff
+    keep sharing other files with litigants as before.
+  why_not:
+    A: A forward proxy sees activity as it passes through court networks, which helps with new sharing, but it never sees
+      the links already created on files moved in over six years, nor sharing done from outside court networks.
+    B: Labels let the service enforce a sharing rule reliably once a file is labelled, but the four million files already
+      in the service carry no labels, and clerks would have to find and label each sealed one before its link was refused.
+    D: Short-lived, view-only links reduce exposure across the board, but they still expose sealed files for 14 days at
+      a time and do nothing to tell sealed files from others, so sealed material stays on public links.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

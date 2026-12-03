@@ -1,6 +1,6 @@
 id: cissp-d5-5.4-0020
 subdomain: '5.4'
-difficulty: hard
+difficulty: medium
 stem: A school district's payments system lets the clerk who raised a supplier payment edit it until it is paid, so that typing
   errors found after a budget holder approves it can be fixed. Payments run each night. An audit found that one clerk had
   raised the amounts of 30 payments after approval, sharing the extra with a supplier. Which authorization rule BEST prevents
@@ -20,10 +20,12 @@ explanation:
       to cancel and re-raise payments, or look for workarounds.
     B: More approvals before payment add nothing when the amount is changed after every approval has been given.
     C: A weekly review only detects the change. Payments run each night, so the money has left days before anyone looks.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

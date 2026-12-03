@@ -1,6 +1,6 @@
 id: cissp-d3-3.2-0012
 subdomain: '3.2'
-difficulty: hard
+difficulty: medium
 stem: A defence logistics system enforces Bell-LaPadula labels. Unclassified depot clerks report stock movements
   into Secret records that planners read to build deployment plans, so clerks may write up to Secret. Last month
   a clerk's mistyped command overwrote a Secret deployment plan that he could not read. Which change BEST addresses
@@ -22,10 +22,12 @@ explanation:
       Planners ranked above clerks could no longer read the clerks' reports that they build plans from.
     C: Auditing write-ups helps find who changed what and supports recovery, but it is detective. The plan is still
       overwritten before anyone reviews the log.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-03-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,35 @@
+id: cissp-d1-1.3-0011
+subdomain: '1.3'
+difficulty: hard
+stem: A brewery group's board has approved a move into selling direct to consumers online. It has left the commercial
+  director to choose, next month, between building the group's own web shop and selling through established online
+  marketplaces. The CISO learns of the plan from the board minutes. What should the CISO do FIRST?
+options:
+  A: Assess the security risks of each sales model, and report them to the board's risk committee
+  B: Assess the security risks of each sales model, and take them to the commercial director
+  C: Update the security strategy and roadmap to support selling direct to consumers online
+  D: Start a card-payment compliance readiness assessment for selling direct online
+answer: B
+explanation:
+  why_correct: Security governance supports the business's goals by shaping its decisions while they are still open. The
+    board has set the direction and delegated the choice of model to the commercial director, so that is where security's
+    view can change the outcome. The two models carry very different security burdens, such as who handles card data and
+    who runs the shop, and putting those in front of the person choosing, before the choice, aligns security with the
+    strategy instead of reacting to it.
+  why_not:
+    A: Reporting new risks to the board's risk committee is sound oversight, but the board has already set the direction
+      and delegated the choice of model. Going to the committee first bypasses the person making the decision, and its
+      view may arrive after the choice is made.
+    C: The security strategy should follow the business strategy, but the model that decides what it must cover is not
+      chosen yet, so a revision now would plan for a shop that may never be built.
+    D: Card-payment compliance matters for online sales, but its scope depends on the model. Selling through marketplaces
+      leaves most card handling to them, so a readiness assessment before the choice may assess the wrong thing.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
