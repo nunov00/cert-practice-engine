@@ -1,0 +1,35 @@
+id: cissp-d1-1.2-0012
+subdomain: '1.2'
+difficulty: hard
+stem: An insurer records each claim decision in an append-only log in which every entry carries a hash of the entry
+  before it, so that it can show in disputes that no decision was changed afterwards. Privacy law requires claimants'
+  names and contact details to be erased six years after a claim closes, and disputes can arise for up to ten years.
+  Which log design BEST meets both requirements?
+options:
+  A: Personal details deleted from entries at six years, with the chain then recomputed and newly timestamped
+  B: Personal details kept in the entries, encrypted under a key released only when a dispute arises
+  C: Personal details in entries replaced at six years by a keyed hash, the key held by the privacy officer
+  D: Personal details held in a separate store, with each entry chaining only a salted hash of them
+answer: D
+explanation:
+  why_correct: The chain only needs something fixed to hash, not the personal details themselves. If each entry
+    carries a salted hash of the details and the details sit in a separate store, deleting them at six years leaves
+    every entry, and so the whole chain, unchanged and verifiable for the full ten years. The salt stops anyone
+    confirming a guessed name against the hash.
+  why_not:
+    A: Recomputing and re-timestamping a chain is a normal way to repair it, but the new chain only proves the log
+      from the date of the rebuild. For a dispute in years seven to ten, the insurer could no longer show that decisions
+      were unchanged since they were made.
+    B: Encrypting personal data and controlling the key is a sound confidentiality control, but encrypted data is
+      still held, and the law requires erasure. Keeping the key for disputes means the details stay recoverable
+      for the full ten years.
+    C: Pseudonymising data at the end of its retention period is common, but rewriting the entries changes what
+      the chain hashed, so the chain breaks as in a rebuild. A keyed hash whose key is kept also still links each
+      entry to a person.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

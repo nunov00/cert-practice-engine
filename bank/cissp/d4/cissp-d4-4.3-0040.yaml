@@ -1,0 +1,32 @@
+id: cissp-d4-4.3-0040
+subdomain: '4.3'
+difficulty: hard
+stem: A hotel chain's loyalty app talks to its booking API over TLS. Fraudsters stole members' points after persuading them
+  to install a 'free hotel Wi-Fi' profile that added a root certificate to their phones, then reading the app's traffic. The
+  chain has changed public certificate authorities twice in three years at short notice, after a price rise and after browsers
+  distrusted a CA. Which change BEST protects the app's traffic?
+options:
+  A: Pin the API's current leaf certificate in the app, shipping an update before each renewal
+  B: Pin the chain's own API public keys in the app, the current key and an offline backup
+  C: Monitor Certificate Transparency logs for any certificate issued for the API's names
+  D: Pin the current public CA's root certificate in the app, trusting no other root for the API
+answer: B
+explanation:
+  why_correct: Pinning makes the app accept only keys the chain expects, so a root certificate added to the phone cannot be
+    used to impersonate the API. Pinning the public keys the chain itself holds, with a backup key kept offline, lets it renew
+    certificates or move to any CA by having the new certificate issued for a pinned key, so the pin survives the sudden CA
+    changes the chain has had to make.
+  why_not:
+    A: Leaf pinning blocks the installed root, but each renewal needs an app update in place first, and members who have not
+      updated are locked out. It is brittle at every renewal, let alone a sudden CA change.
+    C: Transparency logs record certificates that public CAs issue. A certificate made under a root the fraudsters installed
+      is never logged, so monitoring would not see this attack.
+    D: Pinning the CA's root also defeats the installed root, but the next forced change of CA would break the app for every
+      member until an update shipped, and that has happened twice at short notice.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

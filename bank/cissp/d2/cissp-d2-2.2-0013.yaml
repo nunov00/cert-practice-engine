@@ -1,0 +1,34 @@
+id: cissp-d2-2.2-0013
+subdomain: '2.2'
+difficulty: hard
+stem: A university's research ethics committee, which includes outside lay members, discusses applications naming
+  patients in health studies, classified Restricted, in video meetings. The platform records and transcribes every
+  meeting, stores the files in the chair's cloud drive and emails a summary to all invitees. The committee's terms
+  of reference make its approved minutes the only record of its discussions. Which handling requirement BEST fits?
+options:
+  A: Recordings, transcripts and summaries labelled Restricted automatically, with outside sharing blocked
+  B: Recordings, transcripts and summaries deleted automatically 30 days after each meeting
+  C: No recording or transcription of the committee's meetings, with minutes issued on its Restricted site
+  D: Lay members given university accounts, so that summaries reach only managed mailboxes
+answer: C
+explanation:
+  why_correct: The committee's own rules say the approved minutes are its only record, so recordings, transcripts
+    and summaries are copies of Restricted discussions that serve no purpose. Not creating them removes the exposure
+    at its source, and issuing the minutes through the committee's Restricted site gives every member, lay members
+    included, the one record they need.
+  why_not:
+    A: Automatic labelling is a strong handling control when copies must exist. Here they need not exist at all,
+      and blocking outside sharing would also cut off the lay members, who are outside the university.
+    B: Short retention limits how long copies sit around, but each recording and summary still spreads Restricted
+      details to drives and mailboxes for a month, and the terms of reference do not call for them in the first
+      place.
+    D: Managed accounts would keep summaries out of personal mailboxes, a real improvement for outside members.
+      But the recordings and transcripts would still be made and kept in the chair's drive, against the rule that
+      minutes are the only record.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

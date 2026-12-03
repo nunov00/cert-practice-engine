@@ -1,0 +1,34 @@
+id: cissp-d1-1.1-0012
+subdomain: '1.1'
+difficulty: hard
+stem: A certified security manager at a logistics firm writes the quarterly risk report that the CIO presents to
+  the board. Board policy rates each risk on its current exposure. An unpatched flaw in the customer portal rates
+  red, and the CIO, pointing to a funded fix that starts next week, asks for it to be shown amber. What should the
+  security manager do?
+options:
+  A: Show it amber, with a footnote that it stays red until the funded fix is live
+  B: Show it red, with the funded fix and its start date in the commentary
+  C: Show it red, and report the CIO's request to the audit committee chair
+  D: Leave the rating to the CIO, and record the red rating in the security risk register
+answer: B
+explanation:
+  why_correct: 'The honesty canon means the board must get a true picture, and the board''s own rule rates current
+    exposure, which is red. The CIO''s point is fair but belongs in the commentary: showing the funded fix and its
+    date gives the board both the true rating and the context, without misleading anyone or turning a disagreement
+    into an accusation.'
+  why_not:
+    A: A footnote is a reasonable way to add context, but the headline rating is what boards read and act on. Under
+      a rule that rates current exposure, amber is simply wrong, and a footnote does not make a wrong rating honest.
+    C: Escalating around a manager is right when someone tries to mislead the board. Here the CIO has asked openly,
+      given a reason, and nothing false has reached the board. Keeping the report accurate settles it; going to
+      the audit committee now is premature.
+    D: Deferring to the report's presenter respects the reporting line, but the security manager writes the report
+      and the board relies on it. Recording the true rating only in a register the board does not see leaves the
+      board misled.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,32 @@
+id: cissp-d6-6.4-0022
+subdomain: '6.4'
+difficulty: hard
+stem: During an authorised test of a stock exchange's order-entry gateway, one malformed order message sent by the testers
+  made the gateway restart, halting order entry for 40 seconds. The rules of engagement excluded denial-of-service and load
+  testing, and the test lead told the exchange's contact at once. How should the final report record the event?
+options:
+  A: As a rated finding on how the gateway handles malformed input, citing the message used
+  B: As a test incident in the engagement log, kept apart from the report's rated findings
+  C: As a scope limitation, recommending a separate resilience test to rate the gateway's availability
+  D: As a rated finding on the gateway's capacity, recommending load testing before the next release
+answer: A
+explanation:
+  why_correct: The rules excluded flooding the gateway, but the testers did not flood it. A single malformed message, of
+    the kind any connected member or intruder could send, stopped trading-related order entry. That is an input-validation
+    flaw with a severe availability impact, found within scope and already demonstrated, so it belongs in the findings,
+    rated for its impact on the exchange and with the message recorded so that the developers can reproduce and fix it.
+  why_not:
+    B: The engagement log should record the unplanned outage, but keeping it out of the findings would hide a real,
+      reproducible weakness from the people who must fix it. The exclusion of denial-of-service testing describes what the
+      testers may attempt, not which results may be reported.
+    C: A separate resilience test makes sense when availability has not been examined, but here the weakness has already
+      been shown by one message. Calling it a scope limitation would treat a demonstrated flaw as an untested area.
+    D: Load testing measures how the gateway copes with volume, which is not what failed. One message caused the restart,
+      so more capacity would not prevent it; the defect lies in how the gateway parses input.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

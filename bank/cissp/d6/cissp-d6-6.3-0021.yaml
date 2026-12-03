@@ -1,0 +1,33 @@
+id: cissp-d6-6.3-0021
+subdomain: '6.3'
+difficulty: hard
+stem: At a food producer, 45 buyers can both maintain supplier records and release payments in the ERP, a conflict kept
+  because the buying team is small. As a compensating control, finance managers sign off a monthly report of these users'
+  activity. The audit committee asks whether anyone has used this conflict to pay a supplier improperly. Which data BEST
+  answers this?
+options:
+  A: Share of the monthly activity reports that finance managers signed off on time, over the year
+  B: Payments approved by the buyer who had created that supplier or changed its bank details
+  C: Payments to supplier bank accounts that match an employee's account in payroll records
+  D: Findings from re-performing a sample of the finance managers' monthly sign-offs
+answer: B
+explanation:
+  why_correct: The committee asks whether the conflict was exercised, so the data must show both of its halves used by one
+    person on one supplier. Matching each payment's approver against who created the supplier or last changed its bank
+    details covers every payment in the period and isolates exactly the cases the conflict makes possible, which can then
+    be investigated one by one.
+  why_not:
+    A: Timely sign-offs show that the compensating control was performed, not that it worked or that no abuse took place.
+      A manager can sign a report without spotting a problem in it.
+    C: Matching supplier accounts to staff bank accounts is a standard fraud test, but it catches only payments to a buyer's
+      own account. A buyer holding both rights could just as easily pay an accomplice's account, which this test misses.
+    D: Re-performing the managers' reviews is how an auditor tests whether the compensating control operates, which is a
+      useful but different question. It covers a sample, and it tells the committee about the review, not whether the
+      conflict was used.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

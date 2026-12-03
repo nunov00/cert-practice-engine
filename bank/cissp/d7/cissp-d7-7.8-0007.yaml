@@ -1,0 +1,30 @@
+id: cissp-d7-7.8-0007
+subdomain: '7.8'
+difficulty: hard
+stem: A cloud provider runs customers' virtual machines on 20,000 hosts. A newly disclosed processor flaw lets a guest read
+  the memory of other guests on the same host, and exploit code is public. The fix is a firmware update that takes effect
+  only when a host restarts. Most guests run customers' production systems. Which approach BEST fits?
+options:
+  A: Restart each host in the maintenance windows its customers have chosen, after giving notice
+  B: Apply a hypervisor live patch that limits the exposure, leaving firmware to the quarterly cycle
+  C: Restart hosts in nightly batches, warning customers of brief interruptions to their guests
+  D: Move guests off each host by live migration, then update and restart hosts in waves
+answer: D
+explanation:
+  why_correct: With public exploit code, any tenant could read its neighbours' memory, so every host needs the firmware
+    and therefore a restart, quickly. Live-migrating guests off a host before it restarts lets the provider roll the fix
+    across the fleet in waves at its own pace, without interrupting the customers' production systems.
+  why_not:
+    A: Honouring customers' maintenance windows is normal for routine work, but those windows spread over weeks or months.
+      With working exploits public, that leaves hosts exposed for far too long.
+    B: An interim software mitigation can be worth applying, but the actual fix is firmware that needs a restart. Leaving it
+      to a quarterly cycle keeps a publicly exploitable cross-tenant flaw open for months.
+    C: Nightly batches would fix the fleet quickly, but restarting hosts with guests on them interrupts customers'
+      production systems, when live migration achieves the same speed without that disruption.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

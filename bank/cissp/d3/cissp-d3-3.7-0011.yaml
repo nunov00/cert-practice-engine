@@ -1,0 +1,33 @@
+id: cissp-d3-3.7-0011
+subdomain: '3.7'
+difficulty: hard
+stem: A water utility's private CA signs certificates for its 5,000 smart meters with SHA-1, because the meters' firmware
+  can check no other hash, and new firmware is three years away. Forty installation contractors obtain meter certificates
+  through an automated request portal. Researchers have published a chosen-prefix collision attack on SHA-1 that could let
+  a requester turn a signed certificate into a rogue CA certificate. Which change BEST counters this attack in the meantime?
+options:
+  A: Meter certificates valid for 30 days, renewed automatically through the portal
+  B: A registration officer's review of each certificate request before it is signed
+  C: An unpredictable 64-bit random serial number placed in each certificate issued
+  D: Revocation lists published each hour, which meters check before trusting a peer
+answer: C
+explanation:
+  why_correct: 'A chosen-prefix collision only works if the attacker knows in advance the exact bytes the CA will sign at
+    the start of the certificate, so that a matching collision can be computed for the rogue certificate before the request
+    is sent. Unpredictable random bits near the start of the signed data, in the serial number, leave the attacker unable
+    to compute that collision, so the attack fails while SHA-1 is still in use. Public CAs adopted this stopgap after rogue
+    CA certificates were forged against MD5, for exactly this situation: a weak hash that cannot yet be replaced.'
+  why_not:
+    A: Short lifetimes limit how long a stolen certificate is useful, but the attacker writes the rogue CA certificate's own
+      validity dates, and a single signature from the CA is all the attack needs.
+    B: The attacker can be one of the forty authorised contractors, and the request carrying the collision looks like any
+      ordinary meter certificate request, so a reviewer has nothing to reject.
+    D: Revocation lists name certificates the CA knows it issued. The rogue CA certificate never passed through the CA, so
+      it never appears on a list, and neither do the certificates it goes on to issue.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,31 @@
+id: cissp-d3-3.2-0012
+subdomain: '3.2'
+difficulty: hard
+stem: A defence logistics system enforces Bell-LaPadula labels. Unclassified depot clerks report stock movements
+  into Secret records that planners read to build deployment plans, so clerks may write up to Secret. Last month
+  a clerk's mistyped command overwrote a Secret deployment plan that he could not read. Which change BEST addresses
+  this?
+options:
+  A: The strong star property, so that each subject writes only at its own clearance level
+  B: Biba integrity labels beside the Bell-LaPadula ones, ranking clerks below planners
+  C: An audit of every write-up, reviewed each day by the Secret system's security officer
+  D: Write-up limited to appending new records, never changing existing Secret objects
+answer: D
+explanation:
+  why_correct: Bell-LaPadula protects confidentiality only, so a blind write-up can destroy higher-level data. Limiting
+    write-up to appending new records keeps the reporting flow the planners depend on, while no lower-level subject
+    can alter or overwrite an existing Secret object such as a plan.
+  why_not:
+    A: The strong star property is the textbook fix for blind write-up, but it stops all writing up. Clerks must
+      report into Secret records, so it would cut the feed the planners rely on.
+    B: Adding Biba labels protects high-integrity objects from lower subjects, but Biba also forbids reading down.
+      Planners ranked above clerks could no longer read the clerks' reports that they build plans from.
+    C: Auditing write-ups helps find who changed what and supports recovery, but it is detective. The plan is still
+      overwritten before anyone reviews the log.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

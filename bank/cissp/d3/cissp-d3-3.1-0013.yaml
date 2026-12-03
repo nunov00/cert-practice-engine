@@ -1,0 +1,32 @@
+id: cissp-d3-3.1-0013
+subdomain: '3.1'
+difficulty: hard
+stem: A city council's 12 online services each have their own sign-in for residents, offering a password, the national e-ID
+  or a code by text, and were built by five vendors in different languages. Penetration tests keep finding sign-in flaws,
+  each in one service's version of one method. About a third of the residents using the services, many of them businesses,
+  hold no national e-ID. Which design change BEST fits?
+options:
+  A: A penetration test of each service's sign-in each year, with each fix tracked to closure
+  B: One sign-in service with the three methods, whose tokens the 12 services accept
+  C: Sign-in through the national e-ID alone, which the state runs, removing the other methods
+  D: A sign-in library written once to the council's standard, which each vendor builds in
+answer: B
+explanation:
+  why_correct: 'The flaws come from building the same three methods twelve times over: each copy is another place to get sign-in
+    wrong. Keeping the mechanism small and in one place means one sign-in service implements each method once, is hardened
+    and tested once, and passes every fix to all services at the same time. The services only check its tokens, a far smaller
+    job, and residents keep all three ways of signing in.'
+  why_not:
+    A: Yearly testing finds flaws after they ship and leaves 36 separate implementations in place. It treats the symptom while
+      the number of places where sign-in can go wrong stays the same.
+    C: Relying on the national e-ID would remove most of the code, but a third of the users hold none, so the council would
+      shut many residents and businesses out of its services.
+    D: A shared library cuts duplicated logic, but five vendors work in different languages, so it would have to be rewritten
+      for each language and kept in step, recreating the problem.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

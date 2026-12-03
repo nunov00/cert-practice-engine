@@ -1,0 +1,31 @@
+id: cissp-d7-7.2-0007
+subdomain: '7.2'
+difficulty: hard
+stem: A research institute's SOC receives a sector sharing group's report on a campaign against research institutes, active
+  for five months. It lists the domains and server addresses the attackers used, each for only a few days, and describes how
+  they kept access on compromised hosts. The SIEM retains twelve months of network telemetry. What should the SOC do FIRST?
+options:
+  A: Add the domains and addresses to the firewall and DNS block lists
+  B: Add the domains and addresses to the SIEM as real-time alert rules
+  C: Search past DNS and proxy records for the domains and addresses
+  D: Hunt across endpoints for the persistence methods the report describes
+answer: C
+explanation:
+  why_correct: The campaign has run for five months and each address was used for only a few days, so the indicators
+    mostly describe the past. The first question is whether the institute was already hit, and the retained DNS and proxy
+    records can answer it quickly, naming any hosts that contacted the attackers' infrastructure. Those hosts then become
+    the starting point for containment and for a focused hunt.
+  why_not:
+    A: Blocking known-bad infrastructure is cheap and often worth doing, but addresses used for a few days months ago will
+      rarely be seen again. It protects against little and says nothing about whether the attackers are already inside.
+    B: Live alerting is the usual way to use fresh indicators, but these are old and short-lived, so new matches are
+      unlikely. A quiet alert rule could give false comfort while an earlier intrusion goes unexamined.
+    D: Hunting for the described persistence methods is a sound step, but across every endpoint it is slow and broad.
+      Searching the retained network records first shows quickly which hosts to hunt on, and whether a hunt is urgent.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,32 @@
+id: cissp-d7-7.10-0007
+subdomain: '7.10'
+difficulty: hard
+stem: A travel agency's booking platform runs across three zones of one cloud region. Last year the provider's whole region
+  was unavailable for eight hours. The business now sets a four-hour recovery time for bookings, and seat inventory must
+  have a single writable copy to prevent double booking. Restore tests of the booking database take about nine hours.
+  Which strategy BEST fits?
+options:
+  A: Active-active deployment in two regions, with each region accepting bookings
+  B: Warm standby in a second region, its replicated database copy promoted on failover
+  C: Backups copied hourly to a second region, restored there by a tested runbook
+  D: Templates that rebuild the platform in a second region from the latest copied backup
+answer: B
+explanation:
+  why_correct: Spreading across zones does not survive the loss of the whole region, so a second region is needed. A warm
+    standby keeps a replicated database copy ready there, so failover takes minutes to promote it rather than nine hours
+    to restore, which meets the four-hour target. Because the standby copy only receives changes until it is promoted, there is
+    only ever one writable copy of the seat inventory.
+  why_not:
+    A: Active-active gives the fastest recovery, but two regions accepting bookings means two writable copies of the seat
+      inventory, which is exactly what the business forbids to prevent double booking.
+    C: Cross-region backups protect the data against a regional loss and cost little, but a nine-hour restore cannot meet
+      a four-hour recovery time.
+    D: Rebuilding the infrastructure from templates is quick, but the database still has to be restored from backup,
+      which takes about nine hours and misses the four-hour target.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  check_verdict: pending
