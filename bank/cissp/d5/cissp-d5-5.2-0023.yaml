@@ -1,0 +1,34 @@
+id: cissp-d5-5.2-0023
+subdomain: '5.2'
+difficulty: hard
+stem: An airline will move its 18,000 staff from push MFA to FIDO2 security keys, which its supplier can deliver at 1,000
+  a month. Last year, approvals of push prompts sent by attackers led to a fraudulent change of a fuel supplier's bank details
+  and to an intruder's use of a network engineer's account. Email filtering shows that cabin crew receive the most phishing.
+  Which group should receive keys FIRST?
+options:
+  A: The 900 staff holding finance approval or system administrator rights
+  B: Cabin crew, starting with those based at the busiest hub airport
+  C: A 200-person trial group from IT, then the remaining staff by department
+  D: The 4,000 staff who reach internal systems remotely over the VPN
+answer: A
+explanation:
+  why_correct: With keys arriving slowly, each batch should go where a takeover would do the most harm. Both incidents came
+    from accounts able to move money or change systems, and the 900 holders of those rights fit within the first month's supply.
+    Protecting them first removes the highest-impact takeovers while the rest of the rollout continues.
+  why_not:
+    B: Cabin crew are phished most often, but likelihood is only half of the risk. Their accounts are not the kind the incidents
+      show attackers turning into payments or system access, and the group would take several months of supply before any
+      finance or administrator account was protected.
+    C: A small trial is sound rollout practice and can run alongside the first batch, but making it the first group spends
+      a month on staff chosen for convenience, while finance and administrator accounts stay on push.
+    D: Remote VPN users include engineers like the one whose account was misused, but 4,000 people need four months of supply,
+      and the finance approvers behind the bank-detail fraud would wait.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

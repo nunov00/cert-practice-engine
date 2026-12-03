@@ -1,0 +1,34 @@
+id: cissp-d8-8.4-0017
+subdomain: '8.4'
+difficulty: medium
+stem: A port authority is buying crane-control software for its container terminal, which runs on an isolated operations
+  network. The vendor's licence agent must reach the vendor's cloud service each day, and the software stops working after
+  72 hours without a successful check. Last year a storm cut the port's internet links for four days. Which purchase
+  requirement BEST fits?
+options:
+  A: An outbound firewall rule from the operations network to the vendor's licence service alone
+  B: A licence relay in the port's DMZ, forwarding checks from the operations network to the vendor
+  C: A contract term obliging the vendor to keep its licence service available 99.9% of the time
+  D: A signed licence file installed locally, renewed yearly, that needs no contact with the vendor
+answer: D
+explanation:
+  why_correct: As bought, the software ties the terminal's cranes to the port's internet links and the vendor's cloud,
+    and a four-day outage like last year's would stop them after three days. A signed local licence removes that
+    dependency and keeps the operations network isolated, so it is the requirement to agree before purchase, while the
+    port still has leverage over the vendor's terms.
+  why_not:
+    A: A tightly scoped rule limits the exposure of opening the isolated network, but it still needs the internet. When
+      the links fail for longer than 72 hours, the cranes stop.
+    B: A relay in the DMZ is the usual way to let an isolated network reach an outside service without a direct path,
+      but it depends on the same internet links, so a four-day cut still stops the software.
+    C: A service-level term covers the vendor's side, but last year's outage was on the port's own links. A licence
+      service that is always up does not help when the port cannot reach it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

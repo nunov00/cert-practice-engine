@@ -1,0 +1,37 @@
+id: cissp-d2-2.3-0018
+subdomain: '2.3'
+difficulty: medium
+stem: A news organisation's investigations desk hires freelance reporters, each for a single story lasting from
+  two weeks to eight months. Files that could identify sources sit in a folder for each story, and the desk's
+  publishing system records when each story's final article goes out. A freelancer kept access for five months
+  after her story was published, and has since joined a rival outlet. Which way of provisioning freelancers' access
+  BEST fits?
+options:
+  A: Access to one story's folder, approved by its editor, ending when the story's last article is published
+  B: Access to one story's folder, approved by its editor, expiring after 30 days unless the editor renews it
+  C: Access to the desk's story folders, granted at contract start and removed when the contract ends
+  D: Access to one story's folder, approved by its editor, and confirmed in IT's quarterly access review
+answer: A
+explanation:
+  why_correct: Each freelancer needs one story's source files for as long as that story runs, which may be two weeks
+    or eight months. Limiting the grant to that story's folder and ending it at publication of the last article, an
+    event the publishing system already records, matches access to need-to-know and to the real end of the need,
+    without relying on anyone remembering to act. The freelancer who kept access for five months shows that removal
+    which waits for someone to notice does not happen.
+  why_not:
+    B: Short renewable grants are a good default when the end of a need is unknown. Here the end is a recorded event,
+      and with stories of up to eight months editors would renew many times and come to approve by habit, while a two-
+      week story would leave access open for about two weeks after it is published.
+    C: Removing access at contract end is the usual leaver control, but it gives each freelancer every story's source
+      files, not just their own. That breaks need-to-know for the most sensitive files the desk holds.
+    D: Periodic reviews catch access that has outlived its purpose, but only at the next review. A quarterly cycle
+      can leave a departed freelancer with source files for up to three months after the story ends.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

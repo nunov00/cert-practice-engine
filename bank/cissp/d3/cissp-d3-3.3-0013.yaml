@@ -1,0 +1,35 @@
+id: cissp-d3-3.3-0013
+subdomain: '3.3'
+difficulty: medium
+stem: A satellite operator uplinks a government customer's imaging requests to its satellites over an encrypted link
+  that rival states can monitor. The customer requires that watching the uplink must not reveal when its interest in
+  a region rises. On a normal day it sends one or two requests per pass, and during a crisis it may send dozens. Which
+  control BEST meets this requirement?
+options:
+  A: Dummy requests added to passes at random, so the count per pass varies even on quiet days
+  B: Each request padded to one fixed size before encryption, so no request stands out from another
+  C: A fixed number of fixed-size frames sent on every pass, with dummy frames filling unused ones
+  D: All customers' requests mixed into one encrypted stream, so this customer's cannot be singled out
+answer: C
+explanation:
+  why_correct: Encryption hides what each request says, but an observer can still count transmissions, and a jump from
+    one or two requests a pass to dozens is exactly the sign of rising interest the customer wants hidden. Sending the
+    same number of same-size frames on every pass, filled with dummies when there is nothing to send, makes a crisis
+    pass look the same as a quiet one. The cost is uplink capacity and a cap per pass, which has to be sized for the
+    crisis load.
+  why_not:
+    A: Random cover traffic blurs small changes, but a jump from one or two requests to dozens still stands out from the
+      noise unless the dummies reach crisis levels on every pass, which is the fixed-rate design in C.
+    B: Fixed-size padding stops lengths revealing what kind of request each one is, a sound traffic-analysis control,
+      but the number of padded requests still rises from one or two to dozens.
+    D: Mixing with other customers' traffic hides which customer sent a request, but the customer's concern is the rise
+      itself, and a crisis adds dozens of requests to the shared stream, so the total still jumps when its interest does.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

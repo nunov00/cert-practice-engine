@@ -1,0 +1,38 @@
+id: cissp-d1-1.1-0012
+subdomain: '1.1'
+difficulty: medium
+stem: A certified security manager at a logistics firm writes the quarterly risk report that the CIO presents to
+  the board. The board's risk policy rates each risk on the controls operating at the report date. An unpatched
+  flaw in the customer portal rates red. The CIO, pointing to a funded fix that starts next week, asks for it to
+  be shown amber. What should the security manager do?
+options:
+  A: Show it amber, noting in the commentary that it rates red under the policy until the fix starts
+  B: Show it red, giving the funded fix and its start date in the commentary
+  C: Show it red, with the CIO's case for amber set out beside it in the commentary
+  D: Show it red, and hold the funded fix back for next quarter's report, once work has begun
+answer: B
+explanation:
+  why_correct: The policy rates each risk on the controls operating at the report date, and a fix that has not started
+    is not operating, so the honest rating is red. The CIO's point is still true and relevant, since the fix is funded
+    and dated. Giving it in the commentary lets the board see both the accurate rating and the response under way,
+    which is what an honest and complete report owes the people who rely on it, without turning a fair request into
+    a dispute.
+  why_not:
+    A: Disclosing the policy rating in the commentary looks transparent, but the headline rating is what the board reads
+      and acts on, and under a policy that rates operating controls a fix that has not begun changes nothing yet. A
+      footnote does not make a wrong headline right.
+    C: Showing both views looks transparent, but the policy settles the rating, so there is no rival rating to present.
+      Setting out the CIO's case beside it turns a matter of fact into a disagreement and invites the board to pick
+      a rating its own policy does not allow.
+    D: Reporting only what has begun sounds strictly accurate, but the funded fix and its date are facts the board needs
+      to judge the red rating and decide whether to act. Holding them back gives a less complete picture than the
+      security manager is able to give.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

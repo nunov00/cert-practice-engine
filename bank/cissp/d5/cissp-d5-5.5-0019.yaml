@@ -1,0 +1,34 @@
+id: cissp-d5-5.5-0019
+subdomain: '5.5'
+difficulty: hard
+stem: A shipping line's booking system is used by 250 agents of an outsourced customer-service firm, each with a named account
+  the line creates when the firm asks. Agent turnover is high, and although the contract requires leavers to be reported within
+  a day, every audit finds accounts of agents who left months earlier. The firm's agents log on to its own network with firm
+  accounts at each shift. Which change BEST addresses this?
+options:
+  A: Agent accounts that expire after 30 days unless a firm team leader renews them
+  B: Sign-in through the firm's identity provider, admitting only its booking team
+  C: A monthly check of active agent accounts against a staff list the firm sends
+  D: Agent accounts disabled automatically after 10 days with no sign-in to the booking system
+answer: B
+explanation:
+  why_correct: The firm has to disable a leaver's own account, since agents need it to log on each shift. Federating
+    ties the line's access to that account, so an agent loses booking access as soon as the firm disables them, with no
+    separate notice to remember. The line still decides which group may sign in and what rights its members get. Short
+    session lifetimes on the booking system then make sure a disabled agent's open session ends quickly.
+  why_not:
+    A: Expiry caps the exposure at 30 days, but team leaders tend to renew in bulk, and with high turnover leavers can keep
+      access for weeks.
+    C: A reconciliation depends on the firm's own list, the same reporting that keeps failing, and still leaves up to a month
+      of exposure.
+    D: Inactivity lockout removes a leaver only after the idle period has passed, and a leaver who still knows the
+      password can keep the account alive by signing in.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

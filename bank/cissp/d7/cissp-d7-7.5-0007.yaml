@@ -1,0 +1,35 @@
+id: cissp-d7-7.5-0007
+subdomain: '7.5'
+difficulty: medium
+stem: A charity sends nightly copies of its donor database backups over the internet to a disaster recovery provider, whose
+  engineers administer the storage and servers at its site. In a disaster, the charity's own staff would restore the
+  database there. The charity runs a key manager, replicated between its two offices. Which protection BEST fits these
+  copies?
+options:
+  A: Encryption by the backup software before copies leave, with keys in the charity's key manager
+  B: An IPsec tunnel between the charity's backup server and the provider's storage network
+  C: Encryption at rest on the provider's storage, with keys held in the provider's key service
+  D: Encryption at rest on the provider's storage, with keys the charity supplies from its key manager
+answer: A
+explanation:
+  why_correct: The provider's engineers administer the systems where the copies sit, so protection must hold against
+    them as well as against anyone on the internet. Encrypting before the copies leave protects them in transit and at
+    rest, and because the keys stay in the charity's own key manager, the provider only ever holds ciphertext. Keeping
+    that key manager at two offices means the keys remain available to the charity's staff when they restore after a
+    disaster.
+  why_not:
+    B: A tunnel protects the copies on the way to the provider, but they land in clear on storage that the provider's
+      engineers administer. It covers transit only.
+    C: Storage encryption protects against stolen disks, but the provider holds the keys and its engineers manage the
+      systems that decrypt the data, so it gives no protection from the people who run the site.
+    D: Supplying its own keys keeps ownership with the charity, but the provider's storage uses them to decrypt, so the
+      engineers who administer it can still read the copies.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

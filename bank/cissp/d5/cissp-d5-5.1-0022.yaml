@@ -1,0 +1,33 @@
+id: cissp-d5-5.1-0022
+subdomain: '5.1'
+difficulty: hard
+stem: A game studio's outside QA firm has moved its 150 testers to home working, each with a studio devkit that stores the
+  prerelease builds it is sent. A devkit stolen from a tester's flat, and reported that evening, was sold online, and footage
+  of an unreleased game appeared days later. Testers measure frame rates and loading times on the devkit's own hardware. Which
+  control BEST prevents a repeat?
+options:
+  A: Builds watermarked for each tester, so that leaked footage can be traced to its source
+  B: Builds streamed from the studio's servers to each devkit, so none is stored on it
+  C: Builds encrypted to each devkit, which must check in with the studio to launch one
+  D: Builds deleted from each devkit after each test session, and fetched again over the VPN for the next
+answer: C
+explanation:
+  why_correct: Binding each build to one devkit's key, and releasing it only after an online check, means a devkit reported
+    stolen can be cut off the same day, so its builds will not launch for whoever holds it, and copies taken from it run nowhere
+    else. The builds still run on the devkit's own hardware, where the testers must measure performance.
+  why_not:
+    A: Watermarks identify the source of a leak after footage appears. They deter insiders, but do nothing to stop a thief
+      who sells the devkit, and the game is exposed all the same.
+    B: Streaming keeps builds off the devkit, but frame rates and loading times would then measure the stream and the network
+      rather than the console hardware, defeating the testing.
+    D: Deleting builds between sessions shortens the exposure, but a devkit stolen mid-session, or between a fetch and a
+      session, still holds a build that runs anywhere.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

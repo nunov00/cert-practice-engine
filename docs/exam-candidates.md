@@ -43,7 +43,7 @@ market; every row is *to verify* until a daily run checks it).
 | 5 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-11-30 |
 | 6 | CC (ISC2) | Adaptive (CAT), 5 domains (outline from 2026-09-01; weights to confirm from the outline) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-01 |
 | 7 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-02 |
-| 8 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-11-23 |
+| 8 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-03 |
 | 9 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-11-24 |
 | 10 | CGRC (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 7 domains (16/10/14/17/16/14/13%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-11-25 |
 
@@ -254,6 +254,16 @@ older Checked date.
   V3 page still gives the English retirement on 2026-12-22. The free official
   set of 10 V4 practice questions with answers is still published. No price
   or demand figures on the page. Scores, total and rank unchanged.
+  Re-checked 2026-12-03: the V4 page still gives CS0-004, launched
+  2026-06-23, a maximum of 85 questions in 165 minutes, pass mark 750/900,
+  and the same four weights (34/26/24/16%); it still does not state question
+  types or a price, so performance-based items rest on earlier checks (the V3
+  page still describes its own exam as multiple choice and performance-based),
+  and fit stays at 3. The V3 page now gives both retirements: English on
+  2026-12-22, Japanese, Portuguese and Spanish on 2027-03-23. The free official
+  set of 10 V4 practice questions with an answer key and no sign-up is still
+  published, so calibration stays at 4. Scores, total and rank unchanged (8th,
+  ahead of SSCP and CGRC on the higher demand score).
 - **CGRC:** solid but smaller market; kept as the tail of the queue. Checked
   2026-11-01: 125 items in 3 hours, multiple choice and advanced item types,
   pass mark 700/1000, on the outline in force since 2024-06-15 with seven
@@ -358,3 +368,4 @@ older Checked date.
 | 2026-11-30 | Security+ row re-checked: V8 (SY0-801, launched 2026-11-17) still up to 90 MCQ and performance-based items in 90 minutes, 750/900, 16/24/19/27/14%; V7 retires 2027-06-11 (English) and 2027-08-13 (translations); a free 10-question official practice set exists for V7 only, none for V8, so calibration stays at 3; scores, total and rank unchanged | CompTIA [Security+ V8 page](https://www.comptia.org/en-us/certifications/security/v8/), [Security+ page](https://www.comptia.org/en-us/certifications/security/), [practice questions (V7)](https://comptia.org/en-us/certifications/security/practice-questions), [8140 post](https://www.comptia.org/en-us/blog/what-8140-means-for-companies-working-with-dod/) |
 | 2026-12-01 | CC row re-checked: outline page still headed "effective September 1, 2026" with the same five domains (Security Principles; Security Governance; IAM Concepts; Networking and Cloud Security Concepts; Security Operations and Incident Response), no later outline change announced; weights, item count, CAT wording, passing score and price are not readable on these pages; the official CC practice quiz and free flash cards are still linked, and no free-exam programme or holder count is mentioned; scores, total and rank unchanged | ISC2 [CC exam outline](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), [CC page](https://www.isc2.org/certifications/cc), [CC self-study resources](https://www.isc2.org/certifications/cc/cc-self-study-resources) |
 | 2026-12-02 | CEH row re-checked: the CEH page is still "CEH AI", version 13, with no v14 announced; it still gives no exam format, weights or free samples (only "20 learning modules" and a "CEH AI MCQ Exam" retake note), so format and weights rest on earlier checks and blueprint v5; the assessment page could not be loaded from here; demand evidence is still issuer survey figures (92% of employers prefer CEH, 45+ mapped roles); scores, total and rank unchanged | EC-Council [CEH page](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) |
+| 2026-12-03 | CySA+ row re-checked: V4 (CS0-004) format (max 85 questions, 165 minutes, 750/900) and weights 34/26/24/16% confirmed; V3 retires in English on 2026-12-22 and in Japanese, Portuguese and Spanish on 2027-03-23; question types still not stated on the V4 page; the 10 free official V4 practice questions with answer key still published; scores, total and rank unchanged | CompTIA [CySA+ V4 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/), [V4 practice questions](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/practice-questions/), [CySA+ V3 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v3/) |

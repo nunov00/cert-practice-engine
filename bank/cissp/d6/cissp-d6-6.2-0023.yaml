@@ -1,0 +1,33 @@
+id: cissp-d6-6.2-0023
+subdomain: '6.2'
+difficulty: hard
+stem: An online jeweller's stock vault at its warehouse has door and motion alarms, monitored by a contracted centre that
+  must have a guard on site within 15 minutes of any alarm, day or night. At night one guard in a patrol car covers 30 client
+  sites. The vault has had no real alarm in three years. The board wants evidence that the response requirement is met. Which
+  test BEST provides it?
+options:
+  A: Alarm trips during the installer's yearly service visit, timing the guard's arrival
+  B: The centre's records of guard arrival times for each alarm it handled last year
+  C: Alarm trips on sample nights, not announced to the centre, timed on site
+  D: Alarm trips on sample nights, announced to the centre an hour before, timed on site
+answer: C
+explanation:
+  why_correct: The requirement covers the whole chain, from the alarm reaching the centre to a guard arriving, including at
+    night when one car covers 30 sites. Only real alarm trips on nights the centre does not know about test that chain as
+    it actually runs, and timing the arrival on site gives the jeweller its own evidence rather than the provider's.
+  why_not:
+    A: A trip during a planned daytime service visit is expected, and daytime cover differs from the single night patrol,
+      so it shows little about how the centre responds at night.
+    B: The centre's records are its own account, and they cover alarms at other clients' sites. They say nothing about this
+      vault, which has had no alarm to answer.
+    D: Warning the centre lets it hold the patrol car near the vault, so the timing shows a best case, not the response
+      on an ordinary night.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

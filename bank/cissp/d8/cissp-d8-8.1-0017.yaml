@@ -1,0 +1,33 @@
+id: cissp-d8-8.1-0017
+subdomain: '8.1'
+difficulty: medium
+stem: A news publisher's subscription platform ships weekly. During a wave of account takeovers, investigators found that
+  the password-reset and email-change features, built last year, recorded neither the account nor the source address of
+  each request. Each product team decides what its features log. Which change BEST addresses this in the SDLC?
+options:
+  A: A coding standard rule that features log through the shared logging library
+  B: A SOC review of each new feature's logs at the quarterly architecture review
+  C: The SOC's logging needs, written as acceptance criteria for sensitive stories
+  D: A monthly SOC check of production logs, raising defects for each gap it finds
+answer: C
+explanation:
+  why_correct: The gap began when the features were specified, because nobody who investigates incidents said what they
+    would need to know. Writing the SOC's logging needs, such as the account, source address and outcome of each sensitive
+    action, into the acceptance criteria of stories like password reset makes them part of what the team builds and tests
+    each week, so a feature is not done until it records them.
+  why_not:
+    A: A shared library makes logs consistent in format and destination, but teams still choose which events and fields
+      to record, which is where these features fell short.
+    B: The SOC's input is right, but a quarterly review cannot keep pace with weekly releases. Features would run in
+      production for up to three months before anyone checks what they record.
+    D: Checking production logs finds gaps only after features are live, as these were for a year. Defects raised then
+      mean rework, and any incident in the meantime cannot be investigated.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-03-daily-cissp
+  checked_by: 2026-12-03-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
