@@ -9,7 +9,7 @@ options:
   A: Personal details deleted from entries at six years, with the chain then recomputed and newly timestamped
   B: Personal details kept in the entries, encrypted under a key released only when a dispute arises
   C: Personal details in entries replaced at six years by a keyed hash, the key held by the privacy officer
-  D: Personal details held in a separate store, with each entry chaining only a salted hash of them
+  D: Details and their salts in a separate store, each entry chaining only a salted hash of them
 answer: D
 explanation:
   why_correct: The chain only needs something fixed to hash, not the personal details themselves. If each entry

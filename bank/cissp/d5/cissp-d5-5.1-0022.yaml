@@ -9,7 +9,7 @@ options:
   A: Builds watermarked for each tester, so that leaked footage can be traced to its source
   B: Builds streamed from the studio's servers to each devkit, so none is stored on it
   C: Builds encrypted to each devkit, which must check in with the studio to launch one
-  D: Devkits kept in a locked case at each tester's home, checked on a monthly video call
+  D: Builds deleted from each devkit after each test session, and fetched again over the VPN for the next
 answer: C
 explanation:
   why_correct: Binding each build to one devkit's key, and releasing it only after an online check, means a devkit reported
@@ -20,8 +20,8 @@ explanation:
       who sells the devkit, and the game is exposed all the same.
     B: Streaming keeps builds off the devkit, but frame rates and loading times would then measure the stream and the network
       rather than the console hardware, defeating the testing.
-    D: A locked case and video checks may curb careless storage, but a burglar can take the case too, and a monthly check
-      finds nothing until after the leak.
+    D: Deleting builds between sessions shortens the exposure, but a devkit stolen mid-session, or between a fetch and a
+      session, still holds a build that runs anywhere.
 status: published
 outline_version: '2024-04-15'
 sample: false

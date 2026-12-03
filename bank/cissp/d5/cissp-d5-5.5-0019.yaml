@@ -9,19 +9,20 @@ options:
   A: Agent accounts that expire after 30 days unless a firm team leader renews them
   B: Sign-in through the firm's identity provider, admitting only its booking team
   C: A monthly check of active agent accounts against a staff list the firm sends
-  D: Contract service credits for each late-reported leaver, checked at each audit
+  D: Agent accounts disabled automatically after 10 days with no sign-in to the booking system
 answer: B
 explanation:
-  why_correct: The firm has to disable a leaver's own account, since agents need it to log on each shift. Federating ties
-    the line's access to that account, so an agent loses booking access as soon as the firm disables them, with no separate
-    notice to remember. The line still decides which group may sign in and what rights its members get.
+  why_correct: The firm has to disable a leaver's own account, since agents need it to log on each shift. Federating
+    ties the line's access to that account, so an agent loses booking access as soon as the firm disables them, with no
+    separate notice to remember. The line still decides which group may sign in and what rights its members get. Short
+    session lifetimes on the booking system then make sure a disabled agent's open session ends quickly.
   why_not:
     A: Expiry caps the exposure at 30 days, but team leaders tend to renew in bulk, and with high turnover leavers can keep
       access for weeks.
     C: A reconciliation depends on the firm's own list, the same reporting that keeps failing, and still leaves up to a month
       of exposure.
-    D: Penalties add an incentive to a duty the contract already sets and that keeps failing. Access still depends on someone
-      remembering to report each leaver.
+    D: Inactivity lockout removes a leaver only after the idle period has passed, and a leaver who still knows the
+      password can keep the account alive by signing in.
 status: published
 outline_version: '2024-04-15'
 sample: false

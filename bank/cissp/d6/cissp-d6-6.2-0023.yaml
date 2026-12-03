@@ -9,7 +9,7 @@ options:
   A: Alarm trips during the installer's yearly service visit, timing the guard's arrival
   B: The centre's records of guard arrival times for each alarm it handled last year
   C: Alarm trips on sample nights, not announced to the centre, timed on site
-  D: The patrol car's GPS records for a year, checked for its distance from the vault
+  D: Alarm trips on sample nights, announced to the centre an hour before, timed on site
 answer: C
 explanation:
   why_correct: The requirement covers the whole chain, from the alarm reaching the centre to a guard arriving, including at
@@ -20,8 +20,8 @@ explanation:
       so it shows little about how the centre responds at night.
     B: The centre's records are its own account, and they cover alarms at other clients' sites. They say nothing about this
       vault, which has had no alarm to answer.
-    D: GPS shows where the car was, not whether the centre would dispatch it or how long a real response takes. Being within
-      reach is not the same as responding.
+    D: Warning the centre lets it hold the patrol car near the vault, so the timing shows a best case, not the response
+      on an ordinary night.
 status: published
 outline_version: '2024-04-15'
 sample: false

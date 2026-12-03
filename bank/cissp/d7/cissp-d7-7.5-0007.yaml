@@ -9,7 +9,7 @@ options:
   A: Encryption by the backup software before copies leave, with keys in the charity's key manager
   B: An IPsec tunnel between the charity's backup server and the provider's storage network
   C: Encryption at rest on the provider's storage, with keys held in the provider's key service
-  D: Encryption by a gateway appliance at the provider's site as copies arrive, with keys in the appliance
+  D: Encryption at rest on the provider's storage, with keys the charity supplies from its key manager
 answer: A
 explanation:
   why_correct: The provider's engineers administer the systems where the copies sit, so protection must hold against
@@ -22,8 +22,8 @@ explanation:
       engineers administer. It covers transit only.
     C: Storage encryption protects against stolen disks, but the provider holds the keys and its engineers manage the
       systems that decrypt the data, so it gives no protection from the people who run the site.
-    D: The appliance encrypts too late and in the wrong hands. Copies cross the provider's network before it acts, and the
-      keys sit in a device at a site run by the provider's engineers.
+    D: Supplying its own keys keeps ownership with the charity, but the provider's storage uses them to decrypt, so the
+      engineers who administer it can still read the copies.
 status: published
 outline_version: '2024-04-15'
 sample: false

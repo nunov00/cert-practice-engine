@@ -13,13 +13,15 @@ options:
 answer: D
 explanation:
   why_correct: Bell-LaPadula protects confidentiality only, so a blind write-up can destroy higher-level data. Limiting
-    write-up to appending new records keeps the reporting flow the planners depend on, while no lower-level subject
-    can alter or overwrite an existing Secret object such as a plan.
+    write-up to appending new records keeps the reporting flow the planners depend on, while no lower-level subject can
+    alter or overwrite an existing Secret object such as a plan. Bell-LaPadula's own access modes include append, which
+    lets a subject add to a higher object without reading or altering it.
   why_not:
     A: The strong star property is the textbook fix for blind write-up, but it stops all writing up. Clerks must
       report into Secret records, so it would cut the feed the planners rely on.
     B: Adding Biba labels protects high-integrity objects from lower subjects, but Biba also forbids reading down.
-      Planners ranked above clerks could no longer read the clerks' reports that they build plans from.
+      Planners ranked above clerks could no longer read the clerks' reports that they build plans from. Biba's no-write-
+      up rule would also stop clerks writing into the planners' higher-integrity records at all.
     C: Auditing write-ups helps find who changed what and supports recovery, but it is detective. The plan is still
       overwritten before anyone reviews the log.
 status: published

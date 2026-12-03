@@ -12,10 +12,11 @@ options:
   D: Audit the factory's key handling each quarter, with contract penalties for any exposure
 answer: A
 explanation:
-  why_correct: The chips can create their own key pairs, so no private key ever needs to exist outside the meter.
-    The supplier then handles only public keys, which need no secrecy, and the company signs a certificate for each.
-    This removes the supplier's exposure to secrets altogether instead of trying to control how the supplier handles
-    them.
+  why_correct: The chips can create their own key pairs, so no private key ever needs to exist outside the meter. The
+    supplier then handles only public keys, which need no secrecy, and the company signs a certificate for each. This
+    removes the supplier's exposure to secrets altogether instead of trying to control how the supplier handles them.
+    The company must still confirm that each public key came from a genuine chip, for example through the chip's
+    attestation certificate, before certifying it.
   why_not:
     B: A sealed HSM on the line is a standard way to inject keys a chip cannot generate. Here the chips can, and
       with an HSM every private key still exists at the company and in a device run inside the supplier's plant,

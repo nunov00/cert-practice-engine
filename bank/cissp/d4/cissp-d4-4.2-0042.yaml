@@ -12,11 +12,11 @@ options:
   D: Stateless router filters that admit only customer ranges, with no firewall in path
 answer: D
 explanation:
-  why_correct: A DNS query and its answer are one packet each way, so tracking them gives a stateful firewall almost nothing
-    to enforce, yet every new source port takes a table entry, and the firewall becomes the weakest component. Stateless filters
-    on the routers keep the protection that matters, admitting only the provider's customer ranges to the resolvers, hold
-    no state that a flood can exhaust, and let the resolvers' spare capacity absorb the load. Operators of large DNS services
-    commonly run them this way.
+  why_correct: A DNS query and its answer are usually one UDP packet each way, so tracking them gives a stateful
+    firewall almost nothing to enforce, yet every new source port takes a table entry, and the firewall becomes the
+    weakest component. Stateless filters on the routers keep the protection that matters, admitting only the provider's
+    customer ranges to the resolvers, hold no state that a flood can exhaust, and let the resolvers' spare capacity
+    absorb the load. Operators of large DNS services commonly run them this way.
   why_not:
     A: A bigger table buys time, but the floods cost the attackers nothing to grow, and each newly infected router adds entries
       again. The provider keeps paying for state that protects nothing here.
