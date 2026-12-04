@@ -1,6 +1,6 @@
 id: cissp-d3-3.8-0011
 subdomain: '3.8'
-difficulty: hard
+difficulty: medium
 stem: A colocation firm is designing a data centre with two utility power feeds from different substations and fibre from two carriers.
   The draft design brings all four into one cable vault beside the access road on the north side, from which they run in separate
   ducts to the electrical and network rooms. Which design change BEST improves the site's resilience?
@@ -21,11 +21,12 @@ explanation:
     B: Encasement protects ducts from digging, but they still converge on the same vault, which remains the shared point of failure.
     C: A third carrier adds provider diversity, but it enters through the same vault, so the event that cuts the first two carriers
       cuts the third as well.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-04-daily-cissp
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-04-daily-cissp-check
   options_only: not_obvious
