@@ -1,0 +1,31 @@
+id: cissp-d5-5.2-0024
+subdomain: '5.2'
+difficulty: hard
+stem: A defence contractor is moving the engineers in its secure labs from passwords to multi-factor sign-in at shared workstations,
+  and phones of any kind are banned inside the labs. An inspection found several workstations still signed in while their
+  users were elsewhere. Engineers move between labs, workshops and the canteen many times a day, through doors that open to
+  their ID cards. Which authenticator BEST fits?
+options:
+  A: FIDO2 security keys, inserted and touched at each sign-in to a workstation
+  B: Smart cards that also serve as door badges, kept in the reader while signed in
+  C: One-time password tokens, their codes entered with the password at each sign-in
+  D: Proximity badges tapped on a reader to sign in, and tapped again to sign out
+answer: B
+explanation:
+  why_correct: A smart card read in a slot gives strong multi-factor sign-in (the card plus its PIN), and the workstation can
+    be set to lock as soon as the card is removed. Because the same card opens the doors, an engineer cannot leave the lab
+    without taking it out, so the session locks every time they walk away, which is the failure the inspection found.
+  why_not:
+    A: A FIDO2 key is a phishing-resistant authenticator, but it is needed only at sign-in. Nothing forces the engineer to take
+      it along, and pulling it out does not end the session, so workstations would still be left signed in.
+    C: Hardware one-time password tokens work without phones and add a second factor, but they do nothing about sessions
+      left open, and their codes can be phished or read over a shoulder.
+    D: Tap-in and tap-out is fast on shared workstations, but signing out depends on the engineer remembering to tap again,
+      which is the habit that already fails, and a proximity badge alone is a single factor that can be cloned.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

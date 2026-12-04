@@ -1,0 +1,31 @@
+id: cissp-d5-5.3-0020
+subdomain: '5.3'
+difficulty: hard
+stem: An insurer's 40 brokers use a CRM service that must record every email they exchange with clients from a broker's first
+  day, and new brokers often meet clients for weeks before their CRM training and first sign-in. The vendor's setup asks an
+  administrator to let its app read mail across the insurer's cloud mail tenant, which also holds the board's and HR's mailboxes.
+  Which grant BEST fits?
+options:
+  A: Application read access to mail, restricted by a tenant policy to the brokers' mailbox group
+  B: Delegated read access to mail, consented by each broker at their first sign-in to the CRM
+  C: Application read access to mail, with the vendor's contract confining its use to brokers' mail
+  D: Delegated read access to mail, consented by an administrator for the whole tenant
+answer: A
+explanation:
+  why_correct: An application permission lets the CRM read mail without any broker signing in, so capture starts on a broker's
+    first day. Restricting it in the mail tenant to the brokers' group means the vendor's app technically cannot open the board's
+    or HR's mailboxes, whatever happens at the vendor.
+  why_not:
+    B: Delegated access is the narrower grant in many cases, since the app acts only as the signed-in user, but it yields a
+      token only once that broker signs in to the CRM, so mail from the weeks before training would never be captured.
+    C: This is the grant the vendor asked for. A contract limits what the vendor may do, but the app could still technically
+      read every mailbox in the tenant, including the board's and HR's, if it were misconfigured or compromised.
+    D: Administrator consent saves each user a consent prompt, but delegated tokens are still issued only when a user signs
+      in, so it misses the same early weeks, and it covers every user in the tenant rather than the brokers.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

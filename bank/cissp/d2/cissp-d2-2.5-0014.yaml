@@ -1,0 +1,30 @@
+id: cissp-d2-2.5-0014
+subdomain: '2.5'
+difficulty: hard
+stem: A shipping broker meets its retention schedule by keeping nightly backups of every system for seven years, the longest
+  period on the schedule, which only finance and contract records need. Other records have periods of one to three years.
+  Last year a court-ordered search of six years of email took ten weeks of restores. Which change BEST fits?
+options:
+  A: An archive keeping each record type for its own period, with backups kept 35 days
+  B: Seven-year backups, with each retired backup software version kept on a virtual machine
+  C: Seven-year backups, with an index of their contents built as each backup is written
+  D: An archive keeping each system's backed-up data seven years, with backups kept 35 days
+answer: A
+explanation:
+  why_correct: Backups exist to recover systems, not to keep records. An archive that holds each record type for its scheduled
+    period, and then deletes it, makes records searchable without restores and stops keeping one- to three-year records for
+    seven years. Backups can then be kept only as long as recovery needs.
+  why_not:
+    B: Keeping old software running keeps backups readable over seven years, which matters when backups are the only copy,
+      but searches still need restores, and records with shorter periods are still kept far too long.
+    C: An index speeds finding data in backups, but every record type is still kept for seven years, against its schedule,
+      and every item found must still be restored.
+    D: An archive makes searching easy, but holding everything for seven years keeps records with one- to three-year periods
+      far beyond their schedule, widening what must be searched and produced in each lawsuit.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

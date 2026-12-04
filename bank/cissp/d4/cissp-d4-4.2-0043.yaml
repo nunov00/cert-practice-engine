@@ -1,0 +1,31 @@
+id: cissp-d4-4.2-0043
+subdomain: '4.2'
+difficulty: hard
+stem: A broadcaster's playout centre sends its 30 channels to a satellite uplink site over two 10 Gbps circuits from different
+  carriers, each sized to carry the whole load alone. Last month a single excavation 300 metres from the centre cut both circuits,
+  and the channels were off air for six hours. Which change BEST prevents a repeat?
+options:
+  A: A third 10 Gbps circuit from another carrier, with a four-hour repair commitment
+  B: Circuits whose physical routes and building entries are surveyed and kept apart
+  C: A bonded cellular link that carries the channels whenever both circuits are down
+  D: Circuits only from carriers that run their own fibre rather than leasing others'
+answer: B
+explanation:
+  why_correct: One dig cutting both circuits means they shared a physical path near the building, whatever the contracts said.
+    Redundancy holds only when the routes are diverse on the ground, so the broadcaster should have each carrier's route mapped,
+    require separate ducts and separate building entries, and recheck them when carriers reroute. That removes the single
+    point of failure that took the channels off air.
+  why_not:
+    A: A third carrier adds a circuit but not, by itself, a different path. Carriers commonly share ducts near a building,
+      so a third circuit could run through the same trench, and a four-hour repair time still means hours off air.
+    C: Bonded cellular suits a few contribution feeds, but 30 broadcast channels need far more steady bandwidth than mobile
+      networks give, so it cannot replace the circuits.
+    D: Owning its fibre stops one carrier reselling the other's cable, but two carriers' own cables can still share the same
+      street duct and building entry. Ownership does not prove physical separation.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

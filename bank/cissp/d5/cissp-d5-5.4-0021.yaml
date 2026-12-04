@@ -1,0 +1,30 @@
+id: cissp-d5-5.4-0021
+subdomain: '5.4'
+difficulty: hard
+stem: A consumer lender's collections agents may place a payment hold only on accounts in arrears, and each hold must come
+  with a dated note in the account's history. To do this, the team was given update rights on the accounts table, which its
+  tools reach directly, and an agent later raised a friend's credit limit. Which change BEST fits?
+options:
+  A: Update rights on the hold column alone, replacing those on the whole table
+  B: An updatable view of accounts in arrears, exposing only the hold column
+  C: A stored procedure that applies each hold, granted as the team's only right
+  D: Update rights kept, with an alert on any change to a column but the hold
+answer: C
+explanation:
+  why_correct: A stored procedure is a well-formed transaction in the Clark-Wilson sense. It can check that the account is
+    in arrears, set the hold and write the dated history note together, and when it is the team's only right, agents cannot
+    reach the table in any other way. Every rule of the task is then enforced, not just the column agents may touch.
+  why_not:
+    A: Narrowing the grant to the hold column stops credit limits being changed, but agents could still place holds on accounts
+      that are not in arrears and could skip the history note, since nothing ties the two writes together.
+    B: A view filtered to accounts in arrears enforces two of the rules, which column and which accounts, but the history note
+      remains a separate write that agents can leave out, so holds without notes are still possible.
+    D: An alert might catch the next misuse after it happens, but agents keep rights to change any column, and nothing enforces
+      the arrears rule or the history note.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

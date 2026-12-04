@@ -1,0 +1,33 @@
+id: cissp-d2-2.1-0015
+subdomain: '2.1'
+difficulty: hard
+stem: A city council's classification levels are Public, Internal and Confidential, the last covering details of a person's
+  health, finances or conduct. Residents answer its public consultations in a free-text box, and reviewers publish edited
+  extracts. About one comment in fifty mentions someone's illness, debts or a neighbour's alleged crimes, usually in passing.
+  How should the raw comments be classified?
+options:
+  A: Internal, with reviewers removing personal details before any extract is published
+  B: Confidential for comments a scanner flags as personal, Internal for the rest
+  C: Confidential as a whole, with extracts that reviewers clear released as Public
+  D: Internal, with access limited to the staff who run each consultation
+answer: C
+explanation:
+  why_correct: Classification follows the most sensitive information a collection can hold when its records cannot be reliably
+    separated in advance. Passing mentions of illness, debts or alleged crimes can appear in any comment, so the raw set carries
+    Confidential content and must be handled that way. Reviewed extracts are new, cleared information and can then be classified
+    Public for publication.
+  why_not:
+    A: Reviewing extracts protects what is published, but until then the raw comments, which hold Confidential details, would
+      be handled as Internal by anyone with Internal access.
+    B: Splitting by scanner result would be sound if sensitive content were easy to detect, but passing remarks such as a
+      neighbour's alleged crimes have no pattern a scanner reliably catches, so many Confidential comments would be labelled
+      Internal.
+    D: Limiting access is a handling decision, not a classification. The label would still understate the content, and every
+      other rule tied to Internal, such as sharing and storage, would apply to Confidential details.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

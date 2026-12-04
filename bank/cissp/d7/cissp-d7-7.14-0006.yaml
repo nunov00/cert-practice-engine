@@ -1,0 +1,31 @@
+id: cissp-d7-7.14-0006
+subdomain: '7.14'
+difficulty: hard
+stem: A rail operator's 80 unstaffed trackside buildings hold signalling cable that thieves target. Fence sensors alarm at a control
+  centre, which sends mobile response teams that take about 30 minutes to arrive. In this year's thefts, the alarms fired as the
+  fences were cut, and the thieves left within 15 minutes with the cable. The buildings are spread along 1,200 km of line. Which
+  change BEST protects the cable?
+options:
+  A: Cameras at each site that control-centre staff view as soon as an alarm fires
+  B: Reinforced doors on each building, with locked steel cages around the drums
+  C: More response teams based along the line, so that one reaches any site sooner
+  D: Floodlights and sirens at each site that switch on when the fence alarm fires
+answer: B
+explanation:
+  why_correct: Detection already works; the thieves win because they finish before anyone can arrive. Physical protection works
+    when the delay after detection outlasts the response time. Hardened doors and steel cages around the cable drums add that delay
+    at the asset itself, at each of the 80 sites, for a fixed cost and without needing anyone nearer.
+  why_not:
+    A: Cameras help verify alarms and identify thieves, which matters where false alarms swamp the response. Here the alarms are
+      genuine, and watching the theft does not make the team arrive sooner.
+    C: Shorter response would also close the gap, and suits a compact estate. Bringing response under 15 minutes for every site
+      along 1,200 km of line needs many more teams on standby, at a recurring cost far above hardening the buildings.
+    D: Lights and sirens may deter casual intruders, but at remote unstaffed sites with nobody nearby, organised thieves who already
+      ignore a fence alarm have little reason to stop.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

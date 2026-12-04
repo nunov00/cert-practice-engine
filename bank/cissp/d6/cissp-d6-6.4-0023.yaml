@@ -1,0 +1,30 @@
+id: cissp-d6-6.4-0023
+subdomain: '6.4'
+difficulty: hard
+stem: A school-timetabling SaaS used by 800 schools receives frequent requests from customers for its latest penetration test
+  report. The report covers the platform that all customers share, and two of its high findings are still being fixed, each
+  described with the steps to reproduce it. Which response BEST meets these requests?
+options:
+  A: The full report, to each customer that signs a non-disclosure agreement
+  B: A tester's letter giving scope, dates, and findings by severity and fix status
+  C: The full report, with the reproduction steps removed from the open findings
+  D: The report's executive summary, as the testers wrote it for the company's board
+answer: B
+explanation:
+  why_correct: An attestation letter from the testing firm tells customers what was tested, when, how many issues were found
+    at each severity and whether they are fixed, which is what a customer's due diligence needs. It does not describe the open
+    weaknesses, so it can go to hundreds of schools without pointing anyone at a flaw in the platform they all share.
+  why_not:
+    A: Sharing the full report under NDA is common with a few large customers, but sent to hundreds of schools it spreads working
+      instructions for two unfixed flaws, and an NDA does nothing once a copy leaks.
+    C: Removing the reproduction steps helps, but the open findings would still say what is weak and where, on a shared platform,
+      to every school that asks.
+    D: A summary written for the board is meant for internal decisions and usually names the most serious open issues and the
+      business context around them; it was not written for outside readers.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

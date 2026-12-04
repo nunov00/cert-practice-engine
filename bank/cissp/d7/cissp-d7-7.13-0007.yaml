@@ -1,0 +1,31 @@
+id: cissp-d7-7.13-0007
+subdomain: '7.13'
+difficulty: hard
+stem: A chain of 120 hardware stores uses a cloud messaging app to alert its 3,000 staff in a crisis; staff read alerts in the
+  app after signing in with their company accounts. In this year's ransomware exercise, the scenario took the company's identity
+  servers offline, and the crisis team could not reach staff. As the security member of the planning group, which change should
+  you push for?
+options:
+  A: Alerts by SMS and voice call to staff numbers kept outside the company directory
+  B: Break-glass accounts for the crisis team in the app, with credentials held in a safe
+  C: A printed call tree in each store, kept current each quarter by the store manager
+  D: A standby identity service for the app, synchronised each night from the directory
+answer: A
+explanation:
+  why_correct: The alerting path fails in exactly the scenario it is most needed for, because every recipient must sign in through
+    the identity service that ransomware takes down. Sending alerts by SMS and voice to numbers held outside the directory removes
+    that dependency for all 3,000 recipients, and works whether the directory is offline or untrusted.
+  why_not:
+    B: Break-glass accounts let the crisis team into the app, which is the right fix when only senders depend on single sign-on.
+      Here the staff must also sign in to read alerts, and they still cannot.
+    C: A call tree works without systems and suits a small team, but cascading calls through 120 store managers to 3,000 people
+      is slow and loses accuracy as it fans out.
+    D: A standby identity service avoids the outage only if the directory it copies is sound. In a ransomware event the directory
+      is a likely target, and a nightly copy can carry the attacker's changes or be unavailable itself.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,32 @@
+id: cissp-d6-6.5-0022
+subdomain: '6.5'
+difficulty: hard
+stem: Internal audit at a bank is testing a daily detective control. A treasury manager reviews a system report of payments over
+  $1 million released without a second approval, investigates each one and signs the report off. The report runs on a query that
+  a treasury analyst wrote and edits as needs change. Which test BEST supports a conclusion that the control operated throughout
+  the year?
+options:
+  A: Sample days across the year, checking each sign-off's date and the reviewer's authority
+  B: Re-perform the review for sampled days, following up each payment the report listed
+  C: Re-run the report's selection logic on the payment records for sampled days and compare
+  D: Inspect the payment system's approval settings and their change log for the year
+answer: C
+explanation:
+  why_correct: A review can only be as good as the list it reviews. The report is built by a query that someone in the reviewed
+    function wrote and changes at will, so nobody has shown that it lists every large payment released without a second approval.
+    Running the selection independently against the payment records for sampled days tests the completeness and accuracy of that
+    report, which the sign-offs and follow-ups depend on.
+  why_not:
+    A: Dated sign-offs by an authorised reviewer show that the review happened, not that the report put every relevant payment
+      in front of the reviewer. A query that silently drops some payments would pass this test.
+    B: 'Re-performing the review checks the manager''s judgement on the payments the report listed. It inherits the same blind
+      spot: any payment the query missed never reaches either the manager or the auditor.'
+    D: The control exists because the system lets these payments through without a second approval, so its settings are not what
+      the control relies on. Testing them says nothing about whether the daily review caught the payments that went through.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

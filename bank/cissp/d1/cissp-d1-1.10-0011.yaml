@@ -1,0 +1,32 @@
+id: cissp-d1-1.10-0011
+subdomain: '1.10'
+difficulty: hard
+stem: An airline is threat modelling a support assistant built on a language model. The assistant reads incoming customer emails,
+  looks up bookings, and can rebook flights and issue travel vouchers of up to $200 through internal APIs. The draft model places
+  the assistant and those APIs inside one trust boundary, with the email gateway outside it. Which change to the model is MOST
+  important?
+options:
+  A: A boundary at the model provider's API, with threats to booking data sent to it
+  B: Hallucinated rebookings ranked as the top integrity threat to the booking system
+  C: The assistant treated as acting for each email's author when it calls the APIs
+  D: Spoofing threats from senders who forge another customer's email address
+answer: C
+explanation:
+  why_correct: The assistant's actions are driven by text that anyone on the internet can write, so instructions hidden in an email
+    can steer it to rebook flights or issue vouchers. Modelling its API calls as made on behalf of the email's author moves the
+    trust boundary to where it really is and exposes the need to check, outside the model, that each action is one the sender is
+    entitled to.
+  why_not:
+    A: Data sent to an outside model provider is a real confidentiality threat worth modelling, but it is governed by a contract
+      with a known party, whereas the email path lets any stranger trigger financial actions.
+    B: Hallucinated actions are a real integrity risk, but they are errors, not attacks; a deliberately crafted email can cause
+      the same actions at will and at scale.
+    D: Forged senders are a real spoofing threat, but they still depend on the assistant obeying the text it reads; once that is
+      modelled, any sender can obtain vouchers whether or not they forge an address.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

@@ -1,0 +1,30 @@
+id: cissp-d6-6.1-0025
+subdomain: '6.1'
+difficulty: hard
+stem: A car-rental company's 240 branches had the same key safes, alarms and door controls installed over five years by three
+  contractors, the smallest of which fitted 24 branches. The board must tell its insurer whether these controls work as designed
+  across the network, and can fund physical tests at 30 branches. Which selection BEST fits?
+options:
+  A: The 30 branches that reported the most security incidents in the past three years
+  B: The 30 branches with the oldest installations, which have run longest without upgrade
+  C: Ten branches chosen at random from among those each contractor fitted
+  D: Thirty branches chosen at random from across the whole network
+answer: C
+explanation:
+  why_correct: With identical equipment, the main source of difference between branches is who installed it, so each contractor's
+    work is a separate group. A random sample of ten from each gives enough tests to reach a conclusion on every contractor's
+    installations, including the smallest, and the results can be weighted to speak for the whole network.
+  why_not:
+    A: Choosing the branches with the most incidents is a sound way to find problems, but it is not representative, so the
+      results cannot support a statement about the whole network, and incidents may reflect location rather than installation.
+    B: Oldest installations are a reasonable risk focus, but they likely come mostly from one contractor's early work, so the
+      sample would say little about the others' installations or the network as a whole.
+    D: A simple random sample is representative on average, but the smallest contractor's 24 branches would expect only about
+      three tests, too few to show whether that contractor's work is sound.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending

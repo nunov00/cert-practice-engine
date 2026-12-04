@@ -1,0 +1,32 @@
+id: cissp-d5-5.1-0023
+subdomain: '5.1'
+difficulty: hard
+stem: A hosting company's 40 operations engineers manage the baseboard management controllers of 6,000 servers over a management
+  network that the engineers' workstations can reach. Malware from a phishing email gave an attacker control of one engineer's
+  workstation for a week, and he used the controllers to boot customer servers from an image of his own. Which control BEST
+  prevents a repeat?
+options:
+  A: A unique controller password for each server, released per use from the vault
+  B: A jump host with MFA as the only route from engineers' workstations to the controllers
+  C: Controller access logged centrally, with alerts on each remote boot-media mount
+  D: Admin-only workstations, used for nothing else, as the sole route to the controllers
+answer: D
+explanation:
+  why_correct: The attacker did not need to break any credential; he held the engineer's own workstation for a week and could
+    watch, record and reuse whatever the engineer did from it. Admin workstations that do no email or browsing, and that are
+    the only machines able to reach the management network, take the phishing-exposed workstation out of the path altogether,
+    so control of it no longer brings control of the servers.
+  why_not:
+    A: Unique passwords released per use stop one shared or default password opening every controller, but each password the
+      engineer checks out is typed or pasted on the compromised workstation, where the attacker can capture and use it.
+    B: A jump host with MFA is a strong control against stolen passwords, but the engineer still connects from the infected
+      workstation, so an attacker in control of it can ride the engineer's authenticated session or wait for the next one.
+    C: Alerts on boot-media mounts could reveal the attack sooner, but engineers mount images as routine work, and the alert
+      only detects what the attacker is still able to do.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pending
