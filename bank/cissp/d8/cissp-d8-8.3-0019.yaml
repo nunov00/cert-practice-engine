@@ -13,13 +13,13 @@ answer: B
 explanation:
   why_correct: 'A quiet fuzzer means either that the code it reaches is robust or that it is not reaching new code. Mutated inputs
     almost never keep a valid checksum, so the new decoder may never run at all. Coverage per part of the parser shows which is
-    true: if the decoder''s branches are unreached, the fuzzing needs a checksum fix-up or a harness for the decoder, not retirement;
-    if coverage is high and flat, the servers can move.'
+    true: if the decoder''s branches are unreached, the fuzzing needs a checksum fix-up or a harness for the decoder, not
+    retirement; if coverage is high and flat, the servers can move.'
   why_not:
     A: A falling crash rate is the usual signal that fuzzing has saturated, and it is what the lead relies on. It cannot tell robust
       code from code that the fuzzer never executes.
-    C: A second engine can find what the first misses, but it starts from the same corpus and meets the same checksum, so a clean
-      week says as little as the first engine's silence.
+    C: A second engine can find what the first misses, but a clean week from it says only that it found nothing in that time, not
+      whether either engine is reaching the new decoder behind the checksum.
     D: A manual review may find defects in the decoder, but it says nothing about whether the fuzzing is still exercising the parser,
       which is what the proposal turns on.
 status: published

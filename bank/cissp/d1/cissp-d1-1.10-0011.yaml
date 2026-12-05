@@ -13,14 +13,14 @@ options:
 answer: C
 explanation:
   why_correct: The assistant's actions are driven by text that anyone on the internet can write, so instructions hidden in an email
-    can steer it to rebook flights or issue vouchers. Modelling its API calls as made on behalf of the email's author moves the
-    trust boundary to where it really is and exposes the need to check, outside the model, that each action is one the sender is
-    entitled to.
+    (indirect prompt injection) can steer it to rebook flights or issue vouchers, making it a confused deputy. Modelling its API
+    calls as made on behalf of the email's author moves the trust boundary to where it really is and exposes the need to check,
+    outside the model, that each action is one the sender is entitled to.
   why_not:
-    A: Data sent to an outside model provider is a real confidentiality threat worth modelling, but it is governed by a contract
-      with a known party, whereas the email path lets any stranger trigger financial actions.
-    B: Hallucinated actions are a real integrity risk, but they are errors, not attacks; a deliberately crafted email can cause
-      the same actions at will and at scale.
+    A: Data sent to an outside model provider is a real confidentiality threat worth modelling, but it is governed by a contract with
+      a known party, whereas the email path lets any stranger trigger financial actions.
+    B: Hallucinated actions are a real integrity risk, but they are errors, not attacks; a deliberately crafted email can cause the
+      same actions at will and at scale.
     D: Forged senders are a real spoofing threat, but they still depend on the assistant obeying the text it reads; once that is
       modelled, any sender can obtain vouchers whether or not they forge an address.
 status: published

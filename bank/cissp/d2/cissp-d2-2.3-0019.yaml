@@ -2,8 +2,8 @@ id: cissp-d2-2.3-0019
 subdomain: '2.3'
 difficulty: hard
 stem: A rail operator's smartcard system holds ten years of each card's journeys. University researchers studying how commuting
-  changed after a new line opened need to follow individual cards' travel over several years. Studies of similar data show
-  that four journeys are enough to single out most travellers. Which way of providing the data BEST fits?
+  changed after a new line opened need to follow individual cards' travel over several years. Studies of similar data show that
+  four journeys are enough to single out most travellers. Which way of providing the data BEST fits?
 options:
   A: A de-identified extract with card numbers replaced, under a data use agreement
   B: Analysis in the operator's research environment, checking outputs before release
@@ -11,15 +11,15 @@ options:
   D: An extract of journey counts between stations by hour, sent to the university
 answer: B
 explanation:
-  why_correct: The researchers need card-level histories, and journey histories identify people from a handful of trips, so
-    any extract of them remains personal data however the card numbers are replaced. Keeping the data inside a controlled
-    research environment, where the researchers run their analysis and only checked aggregate results leave, gives them the
-    individual-level detail while the operator keeps control of the records.
+  why_correct: The researchers need card-level histories, and journey histories identify people from a handful of trips, so any
+    extract of them remains personal data however the card numbers are replaced. Keeping the data inside a controlled research
+    environment (often called a trusted research environment or secure data enclave), where the researchers run their analysis and
+    only checked aggregate results leave, gives them the individual-level detail while the operator keeps control of the records.
   why_not:
-    A: Replacing card numbers is a common way to share data under an agreement, but the journeys themselves identify travellers,
-      so the extract would leave the operator's control as re-identifiable personal data.
-    C: Synthetic data protects individuals, but it reproduces the patterns it was built from rather than real travellers'
-      changes, so it cannot measure how actual commuting shifted after the line opened.
+    A: Replacing card numbers is a common way to share data under an agreement, but the journeys themselves identify travellers, so
+      the extract would leave the operator's control as re-identifiable personal data.
+    C: Synthetic data protects individuals, but it reproduces the patterns it was built from rather than real travellers' changes, so
+      it cannot measure how actual commuting shifted after the line opened.
     D: Station-to-station counts are safe to share, but they cannot follow any card over time, which is what the study needs.
 status: published
 outline_version: '2024-04-15'

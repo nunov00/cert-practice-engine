@@ -2,9 +2,9 @@ id: cissp-d4-4.3-0042
 subdomain: '4.3'
 difficulty: medium
 stem: A retailer's databases are run by an outsourced team of DBAs working on the outsourcer's own laptops, through a remote
-  desktop gateway and a jump host in the retailer's data centre. An audit found that a DBA had copied a full customer table
-  export from the jump host to his laptop. The DBAs must keep producing exports for restores and testing inside the data centre.
-  Which change BEST prevents a repeat?
+  desktop gateway and a jump host in the retailer's data centre. An audit found that a DBA had copied a full customer table export
+  from the jump host to his laptop. The DBAs must keep producing exports for restores and testing inside the data centre. Which
+  change BEST prevents a repeat?
 options:
   A: Clipboard, drive and printer redirection turned off on the jump host
   B: Each jump host session recorded, with recordings reviewed weekly by security
@@ -12,17 +12,17 @@ options:
   D: Data loss prevention agents on the DBA team's laptops, blocking customer data
 answer: A
 explanation:
-  why_correct: The file left through the remote session itself, which by default can carry files, clipboard contents and print
-    jobs to the connecting laptop. Turning those channels off at the gateway and jump host means the DBAs see and work on
-    data only inside the data centre, so exports stay there while the team keeps its work. What remains, such as photographing
-    the screen, is far slower and is a matter for monitoring and contract.
+  why_correct: The file left through the remote session itself, which by default can carry files, clipboard contents and print jobs
+    to the connecting laptop. Turning those channels off for sessions to the jump host means the DBAs see and work on data only
+    inside the data centre, so exports stay there while the team keeps its work. What remains, such as photographing the screen,
+    is far slower and is a matter for monitoring and contract.
   why_not:
-    B: Recording deters and helps investigation, but a weekly review finds a copy days after the data has left. It does not
-      stop the transfer.
-    C: Removing export rights would stop the copy, but the DBAs must keep producing exports for restores and testing. Moving
-      that work to retailer staff discards the service the retailer is paying for.
-    D: The laptops belong to the outsourcer, so the retailer cannot install or enforce agents on them, and a DLP agent controlled
-      by the outsourcer gives the retailer no assurance.
+    B: Recording deters and helps investigation, but a weekly review finds a copy days after the data has left. It does not stop the
+      transfer.
+    C: Removing export rights would stop the copy, but the DBAs must keep producing exports for restores and testing. Moving that work
+      to retailer staff discards the service the retailer is paying for.
+    D: The laptops belong to the outsourcer, so the retailer could only rely on the outsourcer to deploy and run the agents, and would
+      get no direct assurance that they block the transfer.
 status: published
 outline_version: '2024-04-15'
 sample: false

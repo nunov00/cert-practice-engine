@@ -1,9 +1,9 @@
 id: cissp-d5-5.6-0018
 subdomain: '5.6'
 difficulty: hard
-stem: A freight marketplace's 300 partners call its booking API, each with a static API key. One partner's key turned up in
-  a public code repository and was used to cancel bookings. Many partners send their outbound traffic through proxies that
-  inspect TLS by terminating and re-encrypting it. Which client authentication BEST fits?
+stem: A freight marketplace's 300 partners call its booking API, each with a static API key. One partner's key turned up in a
+  public code repository and was used to cancel bookings. Many partners send their outbound traffic through proxies that inspect
+  TLS by terminating and re-encrypting it. Which client authentication BEST fits?
 options:
   A: Mutual TLS, each partner presenting a client certificate issued to it
   B: OAuth client credentials, each partner proving itself with a signed assertion
@@ -11,17 +11,17 @@ options:
   D: OAuth client credentials, each partner proving itself with a client secret it stores
 answer: B
 explanation:
-  why_correct: With a signed client assertion (such as private_key_jwt), each partner signs a short-lived token with a private
-    key that can stay in a key store, and the marketplace holds only the public key. Nothing reusable is sent or stored that
-    could leak into a code repository, and because the proof travels inside the request, it survives proxies that terminate
-    TLS.
+  why_correct: With a signed client assertion (such as private_key_jwt), each partner signs a short-lived token with a private key,
+    and the marketplace holds only the public key. Only short-lived signed tokens cross the wire, the marketplace stores no
+    secret, and the partner's private key can sit in a key store or HSM rather than in code or configuration. Because the proof
+    travels inside the request, it survives proxies that terminate TLS.
   why_not:
-    A: Mutual TLS is a strong choice for many APIs, but a proxy that terminates the partner's TLS connection cannot pass the
-      partner's client certificate on, so the handshake fails or the certificate is replaced by the proxy's.
-    C: Rotation and address lists narrow the window and the sources, but the key is still a static secret that can be leaked
-      the same way, and the leaked key stays usable until the next rotation from any listed address.
-    D: Moving to OAuth adds short-lived tokens, but a client secret is still a shared static value that developers keep in
-      code and configuration, exactly what leaked here, and anyone holding it can obtain fresh tokens.
+    A: Mutual TLS is a strong choice for many APIs, but a proxy that terminates the partner's TLS connection cannot pass the partner's
+      client certificate on, so the handshake fails or the certificate is replaced by the proxy's.
+    C: Rotation and address lists narrow the window and the sources, but the key is still a static secret that can be leaked the same
+      way, and the leaked key stays usable until the next rotation from any listed address.
+    D: Moving to OAuth adds short-lived tokens, but a client secret is still a shared static value that developers keep in code and
+      configuration, exactly what leaked here, and anyone holding it can obtain fresh tokens.
 status: published
 outline_version: '2024-04-15'
 sample: false

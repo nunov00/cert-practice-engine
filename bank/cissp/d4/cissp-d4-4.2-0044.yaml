@@ -1,28 +1,27 @@
 id: cissp-d4-4.2-0044
 subdomain: '4.2'
 difficulty: medium
-stem: A car-rental firm's 300 airport branches each receive new routers shipped straight from a reseller; branch staff plug
-  them in, and each fetches its configuration from the central controller. In a test, a red team intercepted a router in transit,
-  replaced its operating software with a modified build, resealed the box and let it go on. It joined the network normally.
-  Which control BEST prevents this?
+stem: A car-rental firm's 300 airport branches each receive new routers shipped straight from a reseller; branch staff plug them
+  in, and each fetches its configuration from the central controller. In a test, a red team intercepted a router in transit,
+  replaced its operating software with a modified build, resealed the box and let it go on. It joined the network normally. Which
+  control BEST prevents this?
 options:
   A: Tamper-evident seals on each box, checked by branch staff before installation
-  B: Configuration released only to routers whose serial numbers match the order
+  B: Configuration released only to routers presenting their factory device certificate
   C: Routers that boot only signed images and attest to the controller when joining
   D: Routers shipped first to a central depot, where staff inspect and set up each one
 answer: C
 explanation:
-  why_correct: The attack changed the software on a genuine device, so the defence must check the software itself. Secure
-    boot refuses an image the vendor has not signed, and attestation lets the controller see measured evidence of what booted
-    before it hands over configuration. A modified router then either fails to start or is refused, wherever and however it
-    was intercepted.
+  why_correct: The attack changed the software on a genuine device, so the defence must check the software itself. Secure boot
+    refuses an image the vendor has not signed, and attestation lets the controller see measured evidence of what booted before it
+    hands over configuration. A modified router then either fails to start or is refused, wherever and however it was intercepted.
   why_not:
-    A: Seals help detect crude tampering, but the red team resealed the box, and branch staff cannot judge a skilled reseal.
-      Nothing about the seal checks the software inside.
-    B: Matching serial numbers stops an unknown device joining, but the intercepted router was the genuine one with its own
-      serial. It would pass this check.
-    D: A depot adds a checkpoint, but the modified software is invisible to inspection, and routers still travel from the
-      depot to each branch afterwards. It also adds cost and delay without verifying what the router runs.
+    A: Seals help detect crude tampering, but the red team resealed the box, and branch staff cannot judge a skilled reseal. Nothing
+      about the seal checks the software inside.
+    B: A device certificate proves the router is genuine, and this one was. It says nothing about the software the router now runs, so
+      the modified device would pass.
+    D: A depot adds a checkpoint, but the modified software is invisible to inspection, and routers still travel from the depot to
+      each branch afterwards. It also adds cost and delay without verifying what the router runs.
 status: published
 outline_version: '2024-04-15'
 sample: false

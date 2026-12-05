@@ -11,17 +11,18 @@ options:
   D: Continuous monitoring of the portal's controls, reported monthly to the authorising official
 answer: A
 explanation:
-  why_correct: An authorisation accepts a defined risk; it goes stale when the system changes in ways that alter that risk, such
-    as a new flow of claimant data to an outside party. Criteria for significant change, checked as changes move through the pipeline,
-    send only those changes to a security impact analysis, and through it to the authorising official where the risk changes. Routine
-    releases keep flowing, and the risk decisions reach the person who owns them before the change is live.
+  why_correct: An authorisation accepts a defined risk; it goes stale when the system changes in ways that alter that risk, such as
+    a new flow of claimant data to an outside party. Criteria for significant change, checked as changes move through the
+    pipeline, send only those changes to a security impact analysis, and through it to the authorising official where the risk
+    changes. Routine releases keep flowing, and the risk decisions reach the person who owns them before the change is live.
   why_not:
     B: A yearly reassessment is sound for systems that change rarely. Here a new data flow could run for up to a year before anyone
       with authority looks at it, which is what happened with the analytics partner.
     C: Sending every release to the authorising official at several deployments a week buries the few changes that alter risk among
       many that do not, and turns authorisation into a rubber stamp.
-    D: Continuous monitoring keeps the official informed about whether existing controls still work, and is part of ongoing authorisation.
-      It would not show that a new partner now receives claimant data, because that is a new risk decision, not a control failure.
+    D: Continuous monitoring keeps the official informed about whether existing controls still work, and is part of ongoing
+      authorisation. Monthly control reporting would not put a new data flow to an outside party in front of the official before
+      it goes live, because that is a new risk decision, not a control failure.
 status: published
 outline_version: '2024-04-15'
 sample: false
