@@ -1,0 +1,33 @@
+id: cissp-d8-8.3-0019
+subdomain: '8.3'
+difficulty: hard
+stem: A software vendor has fuzzed its document parser continuously for a year, and no new crash has appeared in four months, so
+  the team lead proposes moving the fuzzing servers to other work. This quarter the parser gained a decoder for compressed images,
+  which runs only on files whose header carries a valid checksum. Which evidence BEST decides the proposal?
+options:
+  A: The trend in unique crashes found per month across the whole year
+  B: Branch coverage the fuzzing corpus reaches in each part of the parser
+  C: Crashes found in a week's run of a second fuzzing engine on the same corpus
+  D: Defects found in a manual review of the image decoder by a senior engineer
+answer: B
+explanation:
+  why_correct: 'A quiet fuzzer means either that the code it reaches is robust or that it is not reaching new code. Mutated inputs
+    almost never keep a valid checksum, so the new decoder may never run at all. Coverage per part of the parser shows which is
+    true: if the decoder''s branches are unreached, the fuzzing needs a checksum fix-up or a harness for the decoder, not
+    retirement; if coverage is high and flat, the servers can move.'
+  why_not:
+    A: A falling crash rate is the usual signal that fuzzing has saturated, and it is what the lead relies on. It cannot tell robust
+      code from code that the fuzzer never executes.
+    C: A second engine can find what the first misses, but a clean week from it says only that it found nothing in that time, not
+      whether either engine is reaching the new decoder behind the checksum.
+    D: A manual review may find defects in the decoder, but it says nothing about whether the fuzzing is still exercising the parser,
+      which is what the proposal turns on.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pass
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: not_obvious

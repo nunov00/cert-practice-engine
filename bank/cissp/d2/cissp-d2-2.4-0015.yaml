@@ -1,0 +1,32 @@
+id: cissp-d2-2.4-0015
+subdomain: '2.4'
+difficulty: hard
+stem: A software firm publishes a virtual machine image of its product on a public cloud marketplace for customers to deploy.
+  Engineers prepare each release by cleaning up the server they used to reproduce customer faults, then snapshotting it. A
+  researcher recovered customer files from unused blocks of a published image's disk. Which change BEST prevents this?
+options:
+  A: Zero the free space on the server's disk before each snapshot is taken
+  B: Scan each image for secrets and personal data before it is published
+  C: Share each image privately with customers' accounts instead of publicly
+  D: Build each image in an automated pipeline from a fresh base install
+answer: D
+explanation:
+  why_correct: The image inherits whatever the server held while it was used for customer work, so cleaning it can only remove
+    the remnants someone thinks to look for. Building each release from a fresh base in a pipeline means customer data never
+    touched the disk that becomes the image, which deals with remanence in free blocks and with the logs, caches, swap and
+    history that cleaning misses.
+  why_not:
+    A: Zeroing free space removes deleted files from unused blocks, the symptom found here, but the server still carries customer
+      data in logs, caches, swap and application files that the cleanup missed.
+    B: Scanning finds obvious secrets and personal data in files, but it does not read deleted data in unused blocks and depends
+      on recognising what it finds.
+    C: Private sharing narrows who receives the image, but each customer would still receive other customers' files.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pass
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: not_obvious

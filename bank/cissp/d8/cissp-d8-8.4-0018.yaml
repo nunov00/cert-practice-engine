@@ -1,0 +1,34 @@
+id: cissp-d8-8.4-0018
+subdomain: '8.4'
+difficulty: hard
+stem: A food processor is buying production-line management software. The vendor's standard support model places a remote-access
+  appliance on the plant network so that its engineers can connect whenever they choose. They expect to connect a few times a year,
+  mostly during urgent line stoppages, and the plant's control room is staffed around the clock. Which purchase requirement BEST
+  limits the risk of this access?
+options:
+  A: Multi-factor sign-in on the vendor's appliance for each named support engineer
+  B: The appliance in its own segment, reaching only the line management servers
+  C: Contract terms on vendor staff vetting, access logging and breach liability
+  D: Sessions through the plant's own gateway, opened per case by the control room
+answer: D
+explanation:
+  why_correct: The risk is a standing path into the plant network that the vendor controls and that is open all year for use a
+    few times a year. Requiring sessions through the plant's own gateway, enabled by the control room for each support case, keeps
+    the path closed by default and puts the decision and the recording with the plant. Because the control room is always staffed,
+    urgent stoppages still get support quickly.
+  why_not:
+    A: Multi-factor sign-in makes stolen passwords less useful, but the appliance stays reachable at all times and under the vendor's
+      control, so a compromise of the vendor's own systems or a session hijack still reaches the plant.
+    B: Segmentation limits what the appliance can reach, which helps, but the line management servers are exactly what a vendor-side
+      attacker would want, and the path stays open the whole year.
+    C: Contract terms set expectations and assign liability after an incident. They do not reduce the always-open path that an
+      attacker could use.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: not_obvious

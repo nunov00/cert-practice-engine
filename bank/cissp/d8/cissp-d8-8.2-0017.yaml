@@ -1,0 +1,34 @@
+id: cissp-d8-8.2-0017
+subdomain: '8.2'
+difficulty: hard
+stem: A games studio's pipelines deploy to its cloud accounts by exchanging each CI job's signed identity token for a cloud role,
+  so no keys are stored. The production role's trust policy checks that the token was issued for the studio's CI organisation.
+  A developer's workflow on a feature branch of an unrelated tools repository changed a production database setting. Which change
+  BEST prevents a repeat?
+options:
+  A: Code-owner review of each change to workflow files in each repository
+  B: Alerts on production role sessions started from repositories off an approved list
+  C: Production moved to a separate cloud account with its own deployment role
+  D: Trust only tokens from the release repository's protected production environment
+answer: D
+explanation:
+  why_correct: The identity token carries claims about the repository, branch and environment of the job. A trust policy that checks
+    only the organisation lets any job in any repository, on any branch, act as production. Binding the role to the release repository's
+    protected environment, which only approved branches and reviewers can deploy through, means a workflow anywhere else cannot
+    obtain the role at all.
+  why_not:
+    A: Code-owner review gates merges into protected branches. A workflow pushed to a feature branch runs on that branch before
+      any review, so the developer's job would still have received the production role.
+    B: An alert would have flagged the session, but only after the database setting had changed. It detects misuse of a trust that
+      is still too broad instead of narrowing it.
+    C: Separate accounts limit what one role can reach, which is good practice. If the new production role trusts the same organisation-wide
+      tokens, any branch of any repository can still assume it.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: not_obvious

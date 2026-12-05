@@ -1,0 +1,34 @@
+id: cissp-d6-6.2-0024
+subdomain: '6.2'
+difficulty: hard
+stem: A dating app promises that a closed account's data is erased everywhere within 30 days. Over the years, teams have copied
+  member data into about 40 systems, including analytics, support tools and log stores, and the nightly erasure job reports
+  success. Before a regulator's review, the privacy officer wants evidence that the promise holds. Which test BEST provides
+  it?
+options:
+  A: Test accounts seeded with unique values, closed, then searched for in each store
+  B: A year of the erasure job's logs, checked for failed runs and for accounts it skipped
+  C: Queries of the member database for records of accounts closed over 30 days ago
+  D: Signed confirmations from each system owner, checked against the data-flow map
+answer: A
+explanation:
+  why_correct: Test accounts carrying unique values, such as a made-up name and email that exist nowhere else, can be closed
+    and then searched for as plain strings across every store, including logs, exports and analytics copies, once the 30 days
+    have passed. Any hit shows a copy the erasure missed, which tests the promise end to end rather than the job's own view
+    of its work.
+  why_not:
+    B: Job logs show whether the job ran and what it touched, but a job that does not know about a copy will report success
+      while that copy survives, and data has spread to many systems over the years.
+    C: The member database is where erasure most often works, since it is the system the job was built for. Checking it alone
+      says nothing about the copies held in analytics, support tools and logs.
+    D: Owner confirmations and the data-flow map are useful evidence of design, but copies that teams made over the years
+      may be missing from the map, and a confirmation is a statement, not a test.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: obvious

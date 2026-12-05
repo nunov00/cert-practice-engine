@@ -1,0 +1,34 @@
+id: cissp-d4-4.1-0040
+subdomain: '4.1'
+difficulty: hard
+stem: A university's core routers run OSPF on every interface, including those facing its 40 user VLANs, with one authentication
+  key that also appears in router configuration backups on a shared file server. A tester using a standard university laptop
+  on a user VLAN read a backup, announced a more specific route for the finance servers' subnet and drew their traffic to
+  his laptop. Which change BEST prevents this?
+options:
+  A: SHA-based OSPF authentication with a separate key on each link
+  B: 802.1X on user ports, admitting only university-managed laptops
+  C: Router backups moved to a restricted store, with the keys in them encrypted
+  D: OSPF set passive on each interface where only user devices sit
+answer: D
+explanation:
+  why_correct: No router belongs on a user VLAN, so letting OSPF form neighbours there exposes the routing control plane to
+    every device on those segments. A passive interface still advertises its subnet but never sends hellos or accepts a neighbour,
+    so no laptop can inject routes, whatever keys it learns. This removes the exposure at its cause instead of guarding the
+    secret that protects it.
+  why_not:
+    A: Stronger hashing and per-link keys are good practice between routers, but each user VLAN interface would still need
+      a key, held in the same backups and devices. One leak of that key reopens the same path.
+    B: The tester used a standard university laptop, which 802.1X would admit. Port authentication decides who joins the VLAN,
+      not whether a joined device may take part in routing.
+    C: Protecting the backups removes one way to learn the key, and is worth doing. The routers still invite neighbours on
+      segments full of user devices, so any other leak of the shared key, or a weak key, repeats the attack.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pass
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: not_obvious

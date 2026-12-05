@@ -1,0 +1,34 @@
+id: cissp-d4-4.1-0039
+subdomain: '4.1'
+difficulty: hard
+stem: A container port is moving its 200 remotely driven cranes and straddle carriers from Wi-Fi, which drops their control
+  links at handovers across the 2 km yard, to 5G. Twice last year storms cut the port off from every outside network for a
+  day. The port wants yard operations to keep running through such events. Which design BEST fits?
+options:
+  A: A private 5G network, with its radio and its core both run on the port's own site
+  B: A carrier 5G network slice reserved for the port, with guaranteed latency
+  C: Carrier 5G with an edge computing node on site that keeps yard traffic local
+  D: A private 5G network, with radio on site and its core hosted in the carrier's cloud
+answer: A
+explanation:
+  why_correct: A mobile network needs its core to admit devices, keep their sessions and hand them between cells; the radio
+    alone cannot. Only a standalone private network whose core runs on the port's site keeps attaching and steering the moving
+    machines when every link off the site is down, which is what the two storms showed will happen. It also gives the handover
+    behaviour that the move away from Wi-Fi is meant to deliver.
+  why_not:
+    B: A slice gives the port reserved capacity and latency on the carrier's network, a good choice where that network stays
+      reachable. The slice still depends on the carrier's core, reached over links off the site, so it fails when the port
+      is cut off.
+    C: Local breakout at an edge node keeps the user traffic on site, but device attachment, authentication and session control
+      still run in the carrier's core. With the outside links down, machines cannot attach or keep sessions as they move.
+    D: Keeping the radio private but hosting the core in the carrier's cloud leaves the control plane off site. The radio
+      keeps transmitting during a cut-off, yet no device can authenticate or re-establish a session.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pass
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: not_obvious

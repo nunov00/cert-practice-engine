@@ -1,0 +1,33 @@
+id: cissp-d5-5.5-0020
+subdomain: '5.5'
+difficulty: hard
+stem: A fitness-app start-up found that its accounts with outside services, including code hosting, cloud hosting and its
+  domain registrar, had each been opened by an individual employee, some under personal email addresses and phones. When its
+  lead developer left after a dispute, the company could not reach its code or renew its domain for a month. Which change
+  BEST fits?
+options:
+  A: A shared vault for each service's sign-in details, with passwords rotated whenever a holder leaves
+  B: A leaver checklist naming each outside service, with ownership handed over before the exit date
+  C: Each service's sign-in and recovery details moved to a shared team mailbox and phone number
+  D: Each service held under an organisation account, with staff added and removed as named members
+answer: D
+explanation:
+  why_correct: When the company itself owns each service through an organisation account, staff sign in as themselves and
+    hold only the roles they are given. Removing a leaver is then an action the company takes alone, without needing anything
+    from the person leaving, which is what a departure after a dispute requires.
+  why_not:
+    A: A vault helps with shared passwords, but the account would still belong to one sign-in that the holder knows, and a
+      hostile leaver can change its password or move its MFA before the rotation happens.
+    B: A handover checklist is good practice for a cooperative leaver, but it depends on the leaver agreeing to transfer ownership,
+      which a departure after a dispute cannot be counted on to give.
+    C: A team mailbox and number keep recovery within the company, but everyone still shares one identity, so there is no record
+      of who did what, and anyone who knew the password keeps it until someone changes it.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: obvious

@@ -1,0 +1,32 @@
+id: cissp-d6-6.3-0022
+subdomain: '6.3'
+difficulty: medium
+stem: A ride-hailing company's audit committee asks whether each code change reaching production was reviewed by someone other
+  than its author. Code ships in weekly releases cut from release branches, and on-call engineers may commit fixes directly to a
+  release branch during incidents. Which data BEST answers the committee?
+options:
+  A: Share of repositories whose main branch blocks merging without an approving review
+  B: Share of merged pull requests that carry an approval from a second engineer
+  C: Share of weekly releases approved by the change advisory board before deployment
+  D: Share of commits in each production release approved by someone other than the author
+answer: D
+explanation:
+  why_correct: The committee's question is about what reached production, so the population to test is the commits inside each
+    release. Tracing each one to an approval catches the incident fixes committed straight to release branches, which never pass
+    through a pull request on the main branch, as well as everything that did.
+  why_not:
+    A: Branch protection settings show how the main branch is designed to work, but they say nothing about commits made directly to
+      release branches, and a setting is not evidence of what actually happened.
+    B: Pull request approvals are good evidence for changes that went through review, but the incident fixes committed directly to a
+      release branch never became pull requests, so they are missing from this measure.
+    C: Change board approval shows that each release was authorised as a whole, but the board does not review each commit's code, so
+      it cannot show that every change had a second reviewer.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: pass
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: not_obvious

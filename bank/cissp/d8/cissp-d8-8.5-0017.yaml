@@ -1,0 +1,33 @@
+id: cissp-d8-8.5-0017
+subdomain: '8.5'
+difficulty: hard
+stem: A print shop's ordering site converts each uploaded file by building a shell command that passes the file's original name
+  to a command-line converter. A tester uploaded a file whose name began with two hyphens and contained no quotes, semicolons or
+  other shell metacharacters, and the converter wrote its output into the site's web root. Which rule should the secure coding
+  standard set?
+options:
+  A: Quote each argument with the language's shell-escaping function before the command runs
+  B: Accept only file names built from letters, digits, hyphens, underscores and dots
+  C: Call the converter with no shell, as an argument array after an end-of-options marker
+  D: Run the converter under an account that can write to its own output folder alone
+answer: C
+explanation:
+  why_correct: 'This is argument injection: the converter read the name as one of its own options, so no shell trick was needed.
+    Starting the program directly with an argument array removes the shell from the path, and an end-of-options marker such as
+    -- makes the converter treat everything after it as a file name, even one that starts with hyphens.'
+  why_not:
+    A: Shell escaping stops metacharacters from being interpreted by the shell, but the converter still receives the quoted value
+      as an argument and parses a leading -- as an option.
+    B: A character allow-list is a useful second layer, but this one permits hyphens, so a name beginning with -- still passes
+      and is still read as an option.
+    D: Least privilege would have kept the file out of the web root, but option injection could still read files, change formats
+      or abuse other converter options within the account's rights.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-04-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-04-daily-cissp-check
+  options_only: obvious
