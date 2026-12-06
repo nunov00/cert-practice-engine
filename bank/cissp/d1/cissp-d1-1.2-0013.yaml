@@ -1,0 +1,35 @@
+id: cissp-d1-1.2-0013
+subdomain: '1.2'
+difficulty: medium
+stem: A frozen-food distributor's warehouse chillers take temperature setpoints from a central building-management server,
+  each message carrying a message authentication code. Rooms are switched between chilled and frozen goods several times a
+  year, and goods in a room whose chiller stops start to warm within the hour. How should a chiller's controller handle a
+  setpoint message that fails its MAC check?
+options:
+  A: Apply it only if the next message repeats it, and raise an alarm
+  B: Shut the chiller down in a controlled way, and raise an alarm for a site visit
+  C: Discard it, keep running at the current setpoint, and raise an alarm
+  D: Switch to the controller's factory default setpoint, and raise an alarm
+answer: C
+explanation:
+  why_correct: A message that fails its MAC check may be forged or corrupted, so nothing in it can be trusted, and integrity
+    requires that it not be acted on. Availability matters too, because stopped chillers spoil stock within the hour. Keeping
+    the last setpoint that did verify is the best-known value and keeps the goods cold, while the alarm lets staff find out
+    why a bad message arrived and resend a genuine change if the room's use is being switched.
+  why_not:
+    A: Waiting for a repeat filters out one-off corruption, but a forger or a faulty server can send the same bad message twice,
+      and a message that fails its MAC is no more trustworthy the second time. Rooms move between chilled and frozen use, so
+      acting on it can still spoil the goods.
+    B: Stopping a system when its inputs cannot be trusted suits cases where running on is the danger. Here the danger is the
+      chiller stopping, as goods start to warm within the hour, while the current setpoint is still a safe state to hold.
+    D: Falling back to a known default is a common safe state, but a factory default is not set for this room. With rooms
+      switched between chilled and frozen goods, the default may be wrong for what the room now holds.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

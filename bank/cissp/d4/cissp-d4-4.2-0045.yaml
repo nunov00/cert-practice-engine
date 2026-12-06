@@ -1,0 +1,34 @@
+id: cissp-d4-4.2-0045
+subdomain: '4.2'
+difficulty: hard
+stem: A payments processor is placing an inline intrusion prevention system in front of the card authorisation API that
+  40 acquiring banks call. The firewall admits only those banks' addresses, and each bank authenticates with a client
+  certificate. Contracts impose penalties for each minute the API is unavailable, and the IPS is there to block exploit
+  attempts against the API software. How should the IPS behave if its inspection engine fails?
+options:
+  A: Fail closed, blocking traffic to the API until inspection recovers
+  B: Fail open through its bypass, alerting the SOC that inspection has stopped
+  C: Fail closed for new connections, letting sessions already open continue
+  D: Fail open for up to 15 minutes, then fail closed if inspection is still down
+answer: B
+explanation:
+  why_correct: The IPS is one layer among several. While it is down, only 40 known banks holding valid certificates can
+    reach the API, so the exposure is small and short, whereas every minute of outage costs penalties. Failing open keeps
+    the service up, and the alert lets the SOC watch the API more closely and restore inspection quickly, which balances
+    availability against a modest, temporary loss of one control.
+  why_not:
+    A: Failing closed is the secure default where the inline device is the main barrier, but here the allowlist and client
+      certificates still stand. Blocking all traffic turns a fault in one control into a costly outage for every bank.
+    C: Keeping open sessions sounds like a compromise, but as connections end and new ones are needed the API becomes
+      unreachable, so this is a slower outage with the same penalties.
+    D: A time limit sounds balanced, but repairing an inspection engine often takes longer than 15 minutes, so the API still
+      goes down, while the first 15 minutes are as uninspected as in a straight fail-open.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

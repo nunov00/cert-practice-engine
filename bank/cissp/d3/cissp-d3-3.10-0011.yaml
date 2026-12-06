@@ -1,0 +1,34 @@
+id: cissp-d3-3.10-0011
+subdomain: '3.10'
+difficulty: hard
+stem: A city council's new parking-permit system was built by an integrator, whose engineers installed and configured its
+  servers, database, card-payment integration and certificates over eight months. At go-live next month, the council's IT
+  team takes over operation and the integrator's contract ends. The engineers' named accounts are listed in the handover pack.
+  Which transition activity is MOST important?
+options:
+  A: Disabling the integrator engineers' named accounts on the day of handover
+  B: Replacing the credentials and keys in use while the engineers had access
+  C: Confidentiality terms, signed by each engineer, covering the system's secrets
+  D: Reassigning the integrator's admin accounts to council staff, with new passwords
+answer: B
+explanation:
+  why_correct: 'Over eight months of build work the engineers set or saw the secrets the system runs on: database and service
+    passwords, the payment provider''s API credentials and the certificates'' private keys. None of these belongs to a named
+    account, so they keep working for whoever knows them after the contract ends. Replacing them as part of transition, before
+    the council takes over, ensures that only the operating team holds what the live system trusts.'
+  why_not:
+    A: Disabling the engineers' own accounts is a necessary step and the one most handover plans include, but it leaves the
+      service passwords, payment credentials and private keys they configured unchanged and still usable.
+    C: Confidentiality terms give the council a remedy after misuse, but they do not stop a former engineer, or an attacker
+      who later breaches the integrator, from using the secrets while they stay valid.
+    D: Taking over the admin accounts with new passwords covers the interactive sign-ins, but the system's service passwords,
+      the payment API credentials and the certificate keys the engineers handled stay as they were.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

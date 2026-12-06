@@ -1,0 +1,34 @@
+id: cissp-d8-8.2-0018
+subdomain: '8.2'
+difficulty: medium
+stem: A payments firm's web services use a framework whose debug mode shows an in-browser console that can run code on the
+  server. Debug mode has been switched on in production three times in two years, each time a different way, through an environment
+  variable in a deployment template, a setting in a config file, and a command-line flag added during an incident. Which control
+  BEST removes this exposure?
+options:
+  A: Production images built without the framework's debug component installed
+  B: A deployment check that fails when the debug variable or setting is turned on
+  C: A gateway rule that blocks requests to the console's path in production
+  D: The console protected by a PIN that the framework prints in the server log
+answer: A
+explanation:
+  why_correct: The console has been enabled by a different route each time, so blocking known switches keeps leaving new
+    ones open. Building production images without the debug component removes the capability from the runtime itself, so
+    no variable, file or flag, including one typed during an incident, can turn it on, while developers keep it in local
+    and test builds.
+  why_not:
+    B: A deployment check catches the variable and setting it knows about, but the third case was a flag added during an incident,
+      outside the deployment pipeline, and the next route may be different again.
+    C: A gateway rule blocks the console's usual path, but many frameworks also show the interactive debugger on error pages
+      at any URL, and rules on a path are easy to miss as routes change.
+    D: A PIN raises the bar, but it is written to logs that many staff and log tools can read, and the console stays one guessed
+      or leaked PIN away from running code on payment servers.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

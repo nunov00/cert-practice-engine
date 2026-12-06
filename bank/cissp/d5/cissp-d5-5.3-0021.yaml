@@ -1,0 +1,34 @@
+id: cissp-d5-5.3-0021
+subdomain: '5.3'
+difficulty: medium
+stem: A software firm lets a hosted release-automation service act on its 400 code repositories through an OAuth grant, and
+  the service builds, tags and publishes releases in each of them. At a peer company last year, attackers stole a similar
+  vendor's database of customer tokens and used the tokens from their own servers for weeks before the vendor noticed. Which
+  control BEST limits this risk?
+options:
+  A: A grant limited to the scopes the service's features use, reviewed each year
+  B: Tokens the service must exchange for fresh ones after 30 days, ending old ones
+  C: Revocation of the grant as soon as the vendor reports a breach of its systems
+  D: Calls on the grant accepted only from the vendor's own network addresses
+answer: D
+explanation:
+  why_correct: The threat is a copy of the tokens used from outside the vendor, which is how the peer's tokens were abused.
+    Accepting calls on this grant only from the vendor's registered network addresses means a stolen token fails from the
+    attackers' servers, while the service keeps the access it needs. Attackers who also take over the vendor's own systems
+    are not stopped, but the bulk theft of a token database is.
+  why_not:
+    A: Least-privilege scopes are always worth setting, but this service must write, tag and publish in each repository, so even
+      its narrowest grant gives an attacker who holds the token release rights across the firm.
+    B: Rotating tokens limits how long a copy stays useful, but a 30-day window still covers most of the weeks the peer's tokens
+      were abused, and attackers holding a refresh token can rotate it themselves.
+    C: Prompt revocation is part of the response, but it starts only when the vendor notices and reports, which in the peer's
+      case took weeks.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

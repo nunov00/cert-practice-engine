@@ -1,0 +1,32 @@
+id: cissp-d7-7.12-0008
+subdomain: '7.12'
+difficulty: hard
+stem: A freight forwarder's yearly DR tests bring its booking platform up at a recovery site on an isolated network, where
+  stubs stand in for the 30 shipping lines' APIs it calls, and each test meets the four-hour RTO. Several of those lines accept
+  calls only from source addresses that each customer has registered with them. How should the next test change?
+options:
+  A: A full interruption test, taking live bookings at the recovery site for a day
+  B: A check by the network team that each line holds the recovery site's addresses
+  C: A tabletop with the lines' technical contacts, walking through a failover
+  D: Test bookings from the recovery site to each line's live API, cancelled after
+answer: D
+explanation:
+  why_correct: After a failover the platform is of little use if the shipping lines refuse its calls, and the stubs hide that.
+    Test bookings sent from the recovery site to each line's real API, then cancelled, show whether the site's outbound addresses,
+    certificates and routes actually work with each line, without moving live bookings off the primary.
+  why_not:
+    A: A full interruption test would also reveal the problem, but it puts a day of live bookings at risk to answer a question
+      a targeted test can answer, and any failure would fall on real customers.
+    B: Checking registrations finds missing addresses, but the recovery site's traffic may leave from other addresses, or
+      fail on certificates or routing; only a real call shows the path works.
+    C: A tabletop can bring the dependency to light, but it does not show that any line will accept a call from the recovery
+      site.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

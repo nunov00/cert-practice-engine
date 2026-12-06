@@ -1,0 +1,34 @@
+id: cissp-d3-3.4-0011
+subdomain: '3.4'
+difficulty: hard
+stem: A maker of battery-powered door locks for apartment buildings is designing its next model. Locks will install only firmware
+  images signed with the company's release key, which is held in an HSM, and residents update them over Bluetooth from the
+  company's phone app. The threat model adds an attacker at the door who loads an older, genuinely signed release with a known
+  unlocking flaw. Which capability BEST counters this threat?
+options:
+  A: Firmware images encrypted for each lock model, so attackers cannot read or alter them
+  B: A check in the phone app refusing to send a release older than the lock's current one
+  C: Measured boot, with each lock reporting its firmware version to the company's cloud
+  D: A hardware counter of the lowest version allowed, raised by each security release
+answer: D
+explanation:
+  why_correct: The attacker's image is genuine and validly signed, so any check of signature or origin accepts it. An anti-rollback
+    counter held in one-way hardware, such as fuses or a monotonic counter that can only go up, records the lowest security
+    version the lock will run. The boot loader refuses any image below it, each security release raises it, and the check
+    is made by the lock itself at the door, with no connection and no change to the signing process.
+  why_not:
+    A: Encrypting images stops attackers studying or modifying firmware, but the old release was produced and encrypted by
+      the company itself, so the lock decrypts and accepts it like any other genuine image.
+    B: A check in the app stops residents installing old releases by mistake, but the lock accepts any signed image sent over
+      Bluetooth. An attacker at the door can send it with his own tool and never touch the company's app.
+    C: Version reports let the company spot downgraded locks, but a battery-powered lock reaches the cloud only through a
+      resident's phone, so the report comes after the attacker has used the flaw, which takes minutes.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

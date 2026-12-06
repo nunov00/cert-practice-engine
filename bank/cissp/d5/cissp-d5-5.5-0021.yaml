@@ -1,0 +1,34 @@
+id: cissp-d5-5.5-0021
+subdomain: '5.5'
+difficulty: medium
+stem: A consultancy's staff invite client contacts as guests into its collaboration tenant, which now holds 9,000 guest accounts.
+  Guests sign in with their own employers' accounts. Engagements last from weeks to years, and contacts often move between
+  engagements with the same client. An audit found many guests still opening project sites a year or more after their work
+  with the firm ended. Which change BEST fits?
+options:
+  A: Guest access that lapses each quarter unless the inviting employee renews it
+  B: Guest access removed automatically when the inviting employee leaves the firm
+  C: Guest access removed automatically after 90 days with no sign-in to the tenant
+  D: A yearly review of the guest accounts by the IT team, removing those not needed
+answer: A
+explanation:
+  why_correct: Guests' own employers disable them when they leave, so the gap is contacts who stay at the client after their
+    engagement ends. Only the employee who invited a guest knows when that work is over. Making access lapse unless that person
+    renews it puts the decision with them, removes access soon after the work ends without anyone having to remember, and
+    keeps long engagements running with a quick renewal. If the inviter has left, nobody renews and the access lapses.
+  why_not:
+    B: Tying a guest to the inviter's employment closes one common gap, but most engagements end while the inviting employee
+      stays at the firm, so the guests from those engagements keep their access.
+    C: Removing idle guests is a common clean-up rule, but the audit found guests still opening sites after their work ended.
+      Their regular use keeps them clear of an inactivity rule while they reach material they should no longer see.
+    D: A yearly review finds some stale guests, but the IT team cannot tell which of 9,000 client contacts still have work
+      under way, and access can run for up to a year after an engagement ends.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

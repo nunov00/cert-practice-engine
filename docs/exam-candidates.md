@@ -44,8 +44,8 @@ market; every row is *to verify* until a daily run checks it).
 | 6 | CC (ISC2) | Adaptive (CAT), 5 domains (outline from 2026-09-01; weights to confirm from the outline) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-01 |
 | 7 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-02 |
 | 8 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-03 |
-| 9 | CGRC (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 7 domains (16/10/14/17/16/14/13%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-11-25 |
-| 10 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-04 |
+| 9 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-04 |
+| 10 | CGRC (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 7 domains (16/10/14/17/16/14/13%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-06 |
 
 Rank follows the total; ties go to the higher demand score, then to the
 older Checked date.
@@ -296,6 +296,15 @@ older Checked date.
   stays at 3. No holder count on the page, so demand stays at 2 on the 5,000
   figure from January 2026. Scores and total (20) unchanged; it moves from 9th
   to 10th, as SSCP now has the older Checked date.
+  Re-checked 2026-12-06: the outline page still shows the outline effective
+  2024-06-15 and its seven domains, with no outline change announced; its
+  weight and format panels again did not render through a page fetch, so the
+  weights, item count, duration and pass mark rest on the 2026-11-01 check.
+  The self-study page names free interactive flash cards as its free resource
+  and lists no free practice quiz, so calibration stays at 3. No new holder
+  figure since the 5,000 announced in January 2026, so demand stays at 2.
+  Scores and total (20) unchanged; it moves from 9th to 10th, as SSCP now has
+  the older Checked date.
 - **SSCP:** ISC2's practitioner-level operations exam; shares ground with
   CISSP and CCSP. Checked 2026-10-31: adaptive (CAT) since 2025-10-01, 100 to
   125 items in 2 hours, multiple choice and advanced item types, pass mark
@@ -370,3 +379,4 @@ older Checked date.
 | 2026-12-02 | CEH row re-checked: the CEH page is still "CEH AI", version 13, with no v14 announced; it still gives no exam format, weights or free samples (only "20 learning modules" and a "CEH AI MCQ Exam" retake note), so format and weights rest on earlier checks and blueprint v5; the assessment page could not be loaded from here; demand evidence is still issuer survey figures (92% of employers prefer CEH, 45+ mapped roles); scores, total and rank unchanged | EC-Council [CEH page](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) |
 | 2026-12-03 | CySA+ row re-checked: V4 (CS0-004) format (max 85 questions, 165 minutes, 750/900) and weights 34/26/24/16% confirmed; V3 retires in English on 2026-12-22 and in Japanese, Portuguese and Spanish on 2027-03-23; question types still not stated on the V4 page; the 10 free official V4 practice questions with answer key still published; scores, total and rank unchanged | CompTIA [CySA+ V4 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/), [V4 practice questions](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/practice-questions/), [CySA+ V3 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v3/) |
 | 2026-12-04 | SSCP row re-checked: outline effective 2025-10-01 and its seven domains confirmed, no outline change announced; the outline and SSCP pages still show no format, weights or holder count in their text, so the CAT format (100-125 items, 2 hours) and weights rest on the 2025-10-01 outline PDF and earlier checks; DoDM 8140.03 approval still listed; no free knowledge check linked from either page, so demand stays at 2 and calibration at 3; scores and total unchanged, rank 9 to 10 (CGRC now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline), [SSCP page](https://www.isc2.org/certifications/sscp) |
+| 2026-12-06 | CGRC row re-checked: outline effective 2024-06-15 and its seven domains confirmed, no outline change announced; weights, item count, duration and pass mark still not readable from the page, so they rest on the 2026-11-01 check; self-study page lists free flash cards but no free practice quiz, so calibration stays at 3; no new holder figure (5,000 in January 2026), demand stays at 2; scores and total unchanged, rank 9 to 10 (SSCP now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline), [self-study resources](https://www.isc2.org/certifications/cgrc/cgrc-self-study-resources), [5,000 holders post](https://www.isc2.org/insights/2026/01/isc2-cgrc-credential-surpasses-5000-global-members) |
