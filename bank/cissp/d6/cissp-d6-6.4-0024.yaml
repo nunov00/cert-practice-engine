@@ -3,8 +3,8 @@ subdomain: '6.4'
 difficulty: medium
 stem: A bank is choosing between two vulnerability scanners after a 30-day trial on the same 300 servers. Scanner X reported
   4,100 findings and Scanner Y 2,900, and two analysts triage results. The bank is replacing its current scanner after an
-  intruder used a flaw it never reported. A penetration test of those servers last month exploited 60 flaws. Which analysis
-  of the trial results BEST informs the choice?
+  intruder used a flaw it never reported. A penetration test of those servers just before the trial exploited 60 flaws, none
+  of which has yet been fixed. Which analysis of the trial results BEST informs the choice?
 options:
   A: Compare the scanners' counts of critical and high findings per server
   B: Verify a random sample of each scanner's findings, measuring false positives
@@ -12,14 +12,14 @@ options:
   D: Measure how many flaws known from the recent test each scanner missed
 answer: D
 explanation:
-  why_correct: 'The bank is replacing its scanner because it missed a flaw, so the deciding measure is how many real flaws
-    each candidate misses. The penetration test gives a list of flaws proven real on the same servers, an independent baseline:
+  why_correct: "The bank is replacing its scanner because it missed a flaw, so the deciding measure is how many real flaws each
+    candidate misses. The penetration test gives a list of flaws proven real on the same servers, an independent baseline:
     the scanner that reports more of them misses less. Counts and false-positive rates cannot show what a scanner fails to
-    see.'
+    see."
   why_not:
     A: Counts by severity favour the noisier scanner and say nothing about whether either one reports the flaws that matter.
-    B: With two analysts triaging, false positives matter for workload, and a sample measures them well. It says nothing,
-      though, about flaws a scanner never reports, the failure that prompted the change.
+    B: With two analysts triaging, false positives matter for workload, and a sample measures them well. It says nothing, though,
+      about flaws a scanner never reports, the failure that prompted the change.
     C: Findings unique to one scanner show some of what the other misses, but flaws that both miss stay invisible, and the
       comparison has no independent record of what is really there.
 status: published

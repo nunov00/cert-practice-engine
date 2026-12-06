@@ -7,7 +7,7 @@ stem: A retailer's network monitoring platform polls its 900 Windows servers wit
   BEST reduces this risk?
 options:
   A: A non-administrative account granted only the remote read rights the checks use
-  B: A separate administrator account for each server group, stored in the platform
+  B: Credentials fetched from a vault for each poll, with sign-in limited to the platform's servers
   C: The platform's servers moved to a management network open only to administrators
   D: The account restricted so that it can sign in only from the platform's own servers
 answer: A
@@ -16,8 +16,9 @@ explanation:
     more. If attackers take over the platform, its credential can no longer install software or run commands on the servers,
     which removes the path used at the peer firm while monitoring carries on as before.
   why_not:
-    B: Splitting the account by group limits what one stolen password reaches, but the platform stores each group's credential,
-      so whoever controls the platform still reaches the 900 servers.
+    B: A vault keeps the credential out of the platform's own storage and the sign-in limit stops its use elsewhere, but the
+      platform can still fetch it, so whoever controls the platform still holds a domain administrator credential for all 900
+      servers.
     C: A protected management network makes the platform harder to reach, but once attackers control it, its administrator
       credential works as before.
     D: Limiting where the account can sign in stops its use from other machines, but the attack runs from the platform itself,

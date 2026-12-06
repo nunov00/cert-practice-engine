@@ -1,10 +1,10 @@
 id: cissp-d4-4.3-0043
 subdomain: '4.3'
 difficulty: medium
-stem: A retailer's mobile app sends payment requests to its API through a cloud provider's managed load balancer, which routes
-  each request by URL path and applies the provider's web application firewall rules. A new design rule says card numbers
-  must not be readable by any component the retailer does not run itself, the load balancer included. Which design BEST meets
-  the rule?
+stem: A retailer's mobile app sends payment requests to its API through a cloud provider's managed load balancer, which
+  routes each request by URL path and applies the provider's web application firewall rules. A new design rule says card
+  numbers must not be readable by any component the retailer does not run itself, the load balancer included. Which design
+  BEST meets the rule while keeping the load balancer's routing and firewall rules?
 options:
   A: TCP passthrough at the load balancer, with TLS ending on the payment servers
   B: TLS ended at the load balancer, then re-encrypted to the payment servers
@@ -19,10 +19,10 @@ explanation:
   why_not:
     A: Passthrough keeps the load balancer from reading anything, but it then sees only encrypted bytes, so it can no longer
       route requests by path or apply the firewall rules the design depends on.
-    B: Re-encryption protects each network hop, but the load balancer decrypts every request to route it, so card numbers
-      are in clear inside a component the retailer does not run.
-    D: Field encryption with a symmetric key would hide card numbers from the load balancer, but a key shipped in each copy
-      of the app can be extracted by anyone who unpacks it, and it then decrypts every customer's captured card fields.
+    B: Re-encryption protects each network hop, but the load balancer decrypts every request to route it, so card numbers are in
+      clear inside a component the retailer does not run.
+    D: Field encryption with a symmetric key would hide card numbers from the load balancer, but a key shipped in each copy of
+      the app can be extracted by anyone who unpacks it, and it then decrypts every customer's captured card fields.
 status: published
 outline_version: '2024-04-15'
 sample: false

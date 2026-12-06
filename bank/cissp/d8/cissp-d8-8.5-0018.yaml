@@ -1,26 +1,26 @@
 id: cissp-d8-8.5-0018
 subdomain: '8.5'
 difficulty: easy
-stem: A music-streaming service lets users pick usernames in any script, and sign-up accepts any name not already stored. A
-  tester registered ＢＩＧＪＯＥ, written in full-width letters, then asked for a password reset for that name. The reset link
-  emailed to the tester changed the password of the existing account bigjoe. Which coding practice would MOST likely have
+stem: A photo-sharing service lets users pick usernames in any script, and sign-up accepts any name not already stored. A
+  tester registered ＲＥＤＦＯＸ, written in full-width letters, then asked for a password reset for that name. The reset link
+  emailed to the tester changed the password of the existing account redfox. Which coding practice would MOST likely have
   prevented this?
 options:
-  A: Usernames limited to ASCII letters and digits, rejecting everything else
+  A: Each name restricted to characters from a single script, rejecting mixed-script names
   B: Names compared without regard to case, at sign-up as well as at reset
   C: Each name mapped to one standard form on input, and only that form compared
   D: New names screened for look-alikes of existing names, with any matches reviewed
 answer: C
 explanation:
-  why_correct: Sign-up and password reset disagree about when two names are the same. Sign-up compared the raw string and
-    saw a new name, while reset folded the full-width letters and case into plain ones and found bigjoe. Canonicalising each
-    name once, on input, with a defined Unicode normalisation and case folding, and storing and comparing only that form everywhere,
-    makes every code path agree, so ＢＩＧＪＯＥ is refused at sign-up as already taken.
+  why_correct: Sign-up and password reset disagree about when two names are the same. Sign-up compared the raw string and saw a
+    new name, while reset folded the full-width letters and case into plain ones and found redfox. Canonicalising each name
+    once, on input, with a defined Unicode normalisation and case folding, and storing and comparing only that form
+    everywhere, makes every code path agree, so ＲＥＤＦＯＸ is refused at sign-up as already taken.
   why_not:
-    A: An ASCII-only rule would remove this variant, but the service lets users choose names in any script, which the rule
-      would break for many of its users.
-    B: Ignoring case at sign-up is a common partial fix, but full-width letters are different characters from plain ones, not
-      a different case, so the full-width name would still pass the sign-up check.
+    A: A single-script rule blocks look-alikes that mix alphabets, but full-width Latin letters are still Latin script, so ＲＥＤＦＯＸ
+      would pass it, and sign-up and reset would still compare names in different ways.
+    B: Ignoring case at sign-up is a common partial fix, but full-width letters are different characters from plain ones, not a
+      different case, so the full-width name would still pass the sign-up check.
     D: Look-alike screening helps stop names that fool people, but it relies on review and on its list of confusable characters,
       and it leaves sign-up and reset comparing names in different ways, so any variant it misses still collides.
 status: published

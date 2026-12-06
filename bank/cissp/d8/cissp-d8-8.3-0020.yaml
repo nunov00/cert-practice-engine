@@ -3,8 +3,8 @@ subdomain: '8.3'
 difficulty: hard
 stem: Two days before a statutory filing deadline, a payroll software firm's year-end release passes every test but one. A
   tester found that its bulk-export screen, used by about 5% of client companies, lets any signed-in clerk download other
-  companies' payslips. Clients need this release to file on time, and the fix needs a week of rework and testing. Which course
-  BEST manages the risk?
+  companies' payslips. Clients need this release to file on time, and the fix needs a week of rework and testing. Which
+  course BEST manages the risk?
 options:
   A: Hold the release until the fix has been reworked and fully tested
   B: Release, with exports limited to a few per clerk each hour at the gateway
@@ -16,12 +16,12 @@ explanation:
     screen off removes the exposure of other companies' payslips entirely and lets clients file on time. The few clients who
     use bulk export lose it for about a week, a far smaller harm than a cross-client leak of pay data.
   why_not:
-    A: Holding the release removes the exposure too, and would be right if the flaw were in the filing function itself, but
-      here it makes every client miss a statutory deadline because of a feature that 5% of them use.
+    A: Holding the release removes the exposure too, and would be right if the flaw were in the filing function itself, but here
+      it makes every client miss a statutory deadline because of a feature that 5% of them use.
     B: Rate limits slow mass downloads, but each export still allowed returns another company's payslips, so the breach continues
       at a lower rate.
-    C: Formal acceptance suits a residual risk within the owner's remit, but this exposure falls on other companies' staff, a
-      personal data breach the owner cannot accept for them, and a cheaper mitigation removes it outright.
+    C: Formal acceptance suits a residual risk within the owner's remit, but the exposure falls on other companies' staff, whose
+      personal data the product owner has no authority to put at risk, and a cheaper mitigation removes it outright.
 status: published
 outline_version: '2024-04-15'
 sample: false
