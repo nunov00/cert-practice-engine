@@ -1,0 +1,33 @@
+id: cissp-d7-7.4-0008
+subdomain: '7.4'
+difficulty: medium
+stem: A retailer's network monitoring platform polls its 900 Windows servers with one domain administrator account, as the
+  vendor's quick-start guide suggests, though its checks only gather CPU, disk and service status. At a peer firm, attackers
+  took over a similar platform and used its stored credential to push ransomware to the servers it monitored. Which change
+  BEST reduces this risk?
+options:
+  A: A non-administrative account granted only the remote read rights the checks use
+  B: A separate administrator account for each server group, stored in the platform
+  C: The platform's servers moved to a management network open only to administrators
+  D: The account restricted so that it can sign in only from the platform's own servers
+answer: A
+explanation:
+  why_correct: The platform only needs to read health data, so least privilege gives it an account that can do that and nothing
+    more. If attackers take over the platform, its credential can no longer install software or run commands on the servers,
+    which removes the path used at the peer firm while monitoring carries on as before.
+  why_not:
+    B: Splitting the account by group limits what one stolen password reaches, but the platform stores each group's credential,
+      so whoever controls the platform still reaches the 900 servers.
+    C: A protected management network makes the platform harder to reach, but once attackers control it, its administrator
+      credential works as before.
+    D: Limiting where the account can sign in stops its use from other machines, but the attack runs from the platform itself,
+      the one place the account is allowed.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

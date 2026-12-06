@@ -1,0 +1,33 @@
+id: cissp-d4-4.1-0041
+subdomain: '4.1'
+difficulty: medium
+stem: An assessment of an engineering firm found that its public DNS servers return the names and private addresses of
+  several hundred servers that nobody outside the firm needs to reach. Testers built the list by querying those servers
+  with a wordlist of common host names. Which design change BEST addresses the finding?
+options:
+  A: Split-horizon DNS, holding those servers' records only on name servers inside the network
+  B: Zone transfers from the public servers limited to the firm's own secondary name servers
+  C: DNSSEC on the public zone, using NSEC3 records so that the zone cannot be walked
+  D: Response rate limiting on the public servers for each querying source address
+answer: A
+explanation:
+  why_correct: The leak exists because records for internal-only servers are published in a zone that anyone on the internet
+    can query, and the testers simply asked for names one at a time. Separate internal and external views keep those
+    records on name servers that only the firm's own network can reach, so the public servers have nothing to give away,
+    whatever method is used to ask.
+  why_not:
+    B: Restricting zone transfers is the classic fix for DNS leaks, but the testers did not use a transfer. They asked for
+      each name directly, and the public servers still answer every such query.
+    C: NSEC3 stops attackers walking a signed zone through its denial records, but it does not stop direct queries for
+      guessed names, which still return the records that exist.
+    D: Rate limiting slows a single source, but a wordlist of common names needs few queries and can be spread across many
+      addresses, and every query that does get through still returns the record.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

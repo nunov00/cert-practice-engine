@@ -1,0 +1,35 @@
+id: cissp-d2-2.1-0016
+subdomain: '2.1'
+difficulty: hard
+stem: A transport authority's classification scheme has six levels. A review found that four of them, from Internal up to
+  Sensitive, carry identical storage, sharing and disposal rules, and no incident or audit has found those rules too weak
+  for any of the four. Staff choose among the four inconsistently, and owners spend hours debating which applies. The authority's
+  labelling and DLP tools can enforce whatever scheme it adopts. Which change BEST fixes the scheme?
+options:
+  A: Six levels kept, with each of the four given stricter handling than the one below
+  B: The four merged into one level, with the other two levels kept as they are
+  C: The four merged into two levels, split by whether the information is personal data
+  D: Six levels kept, with the four redefined so each covers clearly distinct information
+answer: B
+explanation:
+  why_correct: A classification level earns its place by calling for protection that differs from its neighbours. The four
+    levels call for the same handling, and nothing shows that handling falls short, so choosing among them changes nothing
+    about how information is protected. Merging them removes the pointless choice and the debates at their source, and leaves
+    a scheme in which every label tells people and tools something different.
+  why_not:
+    A: Giving each level its own handling would make the levels meaningful, but nothing shows the current rules are too weak
+      for any of the four, so the authority would be adding cost and friction only to justify distinctions it does not need.
+    C: A split by personal data looks useful, as privacy law treats such data differently, but it keeps a choice between two
+      levels whose protection is the same. Duties that attach to personal data, such as breach notice, are better tracked
+      as a separate marking than as a sensitivity level.
+    D: Sharper definitions are the usual fix for inconsistent labelling, but they would only make staff better at a choice
+      that changes nothing about how the information is handled, and owners would still spend time on it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

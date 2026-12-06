@@ -1,0 +1,34 @@
+id: cissp-d3-3.9-0011
+subdomain: '3.9'
+difficulty: hard
+stem: A company is designing a data centre in a region with summer wildfires. To save energy, the halls will be cooled with
+  filtered outside air for most of the year, with chillers able to carry the full load as backup. Aspirating smoke detectors
+  in the halls will trigger a clean-agent release. Smoke drawn in from distant fires could set off a release and harm the
+  servers. Which design feature BEST fits?
+options:
+  A: Intake smoke sensors that raise the hall detectors' alarm levels while smoke lasts
+  B: Clean-agent release only once heat detectors confirm the aspirating detectors' alarm
+  C: Intake smoke sensors that close the outside-air dampers and switch to the chillers
+  D: Carbon and fine-particle filters on the intakes, sized for the full outside air flow
+answer: C
+explanation:
+  why_correct: Both harms come through one path, smoky outside air entering the halls. Sensors at the intakes that close the
+    dampers and move cooling to the chillers on recirculated air stop the smoke at the building edge within seconds, so it
+    neither reaches the servers nor sets off the sensitive aspirating detectors. The chillers can carry the full load, so
+    cooling continues for as long as the fire burns, and the energy saving returns once the air clears.
+  why_not:
+    A: Raising alarm levels automatically while outdoor smoke lasts cuts the chance of a false release, but the smoke still
+      fills the halls and reaches the servers, and a real fire in a hall during that time is detected later.
+    B: Confirmation by a second detector type is a common guard against false release, but heat detectors respond only once
+      a fire is well developed, which defeats the early warning of aspirating detection, and the smoke still reaches the servers.
+    D: Filtration fine enough to strip wildfire smoke would stop both harms, but filters sized for the full outside air flow
+      all year add a large fan load, undoing the energy saving the design is for, and heavy smoke would clog them within hours.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

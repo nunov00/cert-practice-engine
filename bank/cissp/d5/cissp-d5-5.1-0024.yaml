@@ -1,0 +1,34 @@
+id: cissp-d5-5.1-0024
+subdomain: '5.1'
+difficulty: medium
+stem: A car-parts factory's 2,400 production staff badge in and out through six waist-high turnstiles at its only gate, most
+  of them within 20 minutes of each shift change. The site's perimeter is a long chain-link fence. Security found that some
+  staff, once inside, pass their badges back through the turnstile railings to former agency workers, who then enter on them.
+  Which control BEST stops this?
+options:
+  A: Fingerprint readers on the turnstiles, matching each user to the badge presented
+  B: Turnstiles that refuse entry to a badge the system records as already inside
+  C: Full-height turnstiles with solid side panels, so nothing can be passed beside them
+  D: A guard at the turnstiles comparing each badge photo with the person presenting it
+answer: B
+explanation:
+  why_correct: Each borrowed badge is used for a second entry without having left. Staff already badge out through the same
+    turnstiles, so the system knows which badges are inside. Anti-passback refuses entry to a badge recorded as inside until
+    it has been used to leave, so a badge handed back opens nothing, wherever it was passed, and the attempt is logged against
+    its holder. The check adds no time at the gate.
+  why_not:
+    A: A fingerprint match would stop anyone using another person's badge, but with each turnstile passing a person about
+      every three seconds at shift change, the extra step and failed reads on dirty or gloved hands would build long queues.
+    C: Solid full-height turnstiles stop badges being passed beside them, but a badge can still be passed through the chain-link
+      fence anywhere along the perimeter, and it would then open the turnstile as before.
+    D: A guard can compare photos at a quiet entrance, but at shift change the six turnstiles pass about two people a second,
+      far more than one guard can check, and a former worker who resembles the holder would pass.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

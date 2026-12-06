@@ -1,0 +1,35 @@
+id: cissp-d1-1.7-0011
+subdomain: '1.7'
+difficulty: hard
+stem: A parcel carrier's business impact analysis gives its main sorting hub a 24-hour maximum tolerable downtime. The signed-off
+  recovery plan restarts sorting within 12 hours at a standby hall that handles about a quarter of normal volume. Large
+  retail customers move their business to rivals once more than a third of their parcels miss next-day delivery. What
+  should the continuity manager do?
+options:
+  A: Cut the standby hall's recovery time objective to 6 hours, so the backlog starts clearing sooner
+  B: Set a minimum sorting volume that recovery must reach within the 24-hour limit
+  C: Have the hub's owner re-approve the plan, recording the customer losses as an accepted risk
+  D: Re-run the hub's impact analysis, adding interviews with the large retail customers
+answer: B
+explanation:
+  why_correct: The impact analysis sets how soon sorting must restart but not how much of it must restart, so a plan that
+    brings back a quarter of normal volume meets the time limit while most parcels still miss delivery and large customers
+    leave. The customers' tolerance is already known, so the missing requirement is a minimum level of service the recovery
+    must deliver within 24 hours. With it, the plan can be judged and the standby capacity sized.
+  why_not:
+    A: Restarting sooner helps, but at a quarter of normal volume the hall still misses delivery for most parcels each day,
+      so a faster start does not stop the losses. The shortfall is in capacity, not in time.
+    C: The owner decides what risk to accept, but the plan was signed off against a requirement that left capacity out.
+      Recording the loss of the largest customers as accepted risk treats a missing requirement as a choice nobody actually
+      made.
+    D: Customers' views are a valid input to an impact analysis, but their tolerance is already known. Re-running the whole
+      analysis delays the fix when what is missing is one requirement that can be set from facts on hand.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

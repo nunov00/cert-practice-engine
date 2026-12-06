@@ -1,0 +1,34 @@
+id: cissp-d7-7.13-0008
+subdomain: '7.13'
+difficulty: hard
+stem: A retailer is midway through a day-long functional exercise in which its IT team restores systems at the recovery site.
+  The scenario is a ransomware attack, and facilitators send injects to players by email and chat. The SOC now reports a real
+  ransomware alert on a production file server and asks for two engineers who are playing in the exercise. What should the
+  exercise director do FIRST?
+options:
+  A: Release the two engineers to the SOC, carrying on the exercise without them
+  B: Stop the exercise, sending the agreed stop phrase to players and facilitators
+  C: Pause the exercise while the SOC confirms whether the alert is genuine
+  D: Release the two engineers, using the alert as an inject for the other players
+answer: B
+explanation:
+  why_correct: The exercise imitates what may now be happening for real, through the same email and chat channels. While it
+    runs, players can take real messages for injects and injects for real instructions, and exercise work at the recovery
+    site may get in the way of the response. Stopping it with the agreed stop phrase ends that confusion and frees the players,
+    the two engineers included, for the real incident.
+  why_not:
+    A: Releasing the engineers meets the SOC's request, but a ransomware exercise running alongside a real ransomware alert,
+      on the same channels, invites confusion between the two.
+    C: Waiting for confirmation keeps the engineers from the SOC while a possible attack spreads, and the risk of confusing
+      real and exercise messages remains.
+    D: Turning a real alert into an inject is the worst case for confusion, leading players to treat a live incident as part
+      of the exercise.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d6-6.5-0023
+subdomain: '6.5'
+difficulty: medium
+stem: 'An external auditor''s draft report rates a finding high: 18 staff listed by HR as leavers still had active accounts.
+  The security manager''s records show that 11 of them moved to a subsidiary that shares the company''s directory and kept
+  their access by design; the other seven had left. The final report is due in two weeks. What should the security manager
+  do?'
+options:
+  A: Accept the finding as drafted, explaining the 11 transfers in management's response
+  B: Give the auditor the transfer records, asking for the finding to cover the seven
+  C: Disable the 18 accounts now, so that management's response can report it closed
+  D: Ask the auditor to lower the finding's rating, given that most of the 18 moved
+answer: B
+explanation:
+  why_correct: The draft stage exists so that the auditee can correct facts before the report is final. The transfer records
+    are evidence the auditor can check, and if they hold, the finding should describe the seven genuine leavers, which is
+    still a real control failure. The auditor decides the restated finding and its rating; the security manager supplies the
+    evidence.
+  why_not:
+    A: A management response sits beside a finding the report states as fact. Leaving a known factual error in a report that
+      others will rely on misleads them when it could still be corrected.
+    C: Disabling the 11 transferred staff would cut off people who still need their access, and closing accounts does not
+      correct what the report says happened.
+    D: The rating is the auditor's judgment, and seven leavers with live accounts may still merit a high one. The manager's
+      part is to correct the facts with evidence, not to bargain over the rating.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

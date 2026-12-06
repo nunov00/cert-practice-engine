@@ -1,0 +1,34 @@
+id: cissp-d8-8.4-0019
+subdomain: '8.4'
+difficulty: medium
+stem: A port operator is buying terminal-operating software that it will run on its own servers. Its change process needs
+  about eight weeks of regression testing before it can install any of the vendor's quarterly releases, though it can add
+  firewall rules or change settings within a day. Which contract requirement BEST helps the operator manage security flaws
+  in the software?
+options:
+  A: A software bill of materials with each release, listing components and versions
+  B: Fixes for critical flaws shipped within 30 days of the vendor learning of them
+  C: A yearly independent penetration test of the product, with the report shared
+  D: An advisory for each security flaw a release fixes, rated, with any workaround
+answer: D
+explanation:
+  why_correct: With eight weeks between a release and its installation, the operator has to decide which releases to rush
+    and how to protect itself meanwhile. An advisory for each flaw a release fixes, with its severity and any workaround,
+    shows which releases are urgent and lets the operator apply a firewall rule or setting change within a day while testing
+    runs. Without one, a release that fixes a critical flaw looks like any other.
+  why_not:
+    A: A bill of materials shows exposure to flaws in third-party components, but not flaws in the vendor's own code, and
+      it does not say what each release fixes.
+    B: Quick fixes from the vendor help little if the operator cannot tell which release carries them and so waits eight weeks
+      to install it as routine.
+    C: A yearly test gives a snapshot of the product's security, but not the per-release information needed to judge which
+      updates are urgent.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

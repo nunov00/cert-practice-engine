@@ -1,0 +1,33 @@
+id: cissp-d6-6.1-0026
+subdomain: '6.1'
+difficulty: hard
+stem: A software company tests its products through yearly penetration tests, scanning in its build pipeline and a private
+  bug bounty. Findings from all three have fallen each year for three years. The head of testing says this shows the products
+  are getting safer; the board suspects the testing may simply be finding less. Which measure would BEST settle the question?
+options:
+  A: Findings per tester-day, trended by severity over each of the last three years
+  B: Share of the threat model's attack paths that each year's tests have covered
+  C: Share of serious flaws found by the programme, not by incidents or customers
+  D: Share of serious findings fixed within the target time, trended over three years
+answer: C
+explanation:
+  why_correct: Safer products and weaker testing both predict fewer findings, so any measure built only on the programme's
+    own results cannot tell them apart. The flaws that escape the programme, surfacing later through incidents or customer
+    reports, give an outside reference. If the programme still catches most serious flaws first, falling findings mean fewer
+    flaws; if a growing share is found by others, the testing is missing them.
+  why_not:
+    A: Findings per tester-day corrects for changes in testing effort, but it still counts only what the programme finds,
+      and it falls in the same way whether the products have fewer flaws or the testers are missing them.
+    B: Coverage of attack paths shows whether the tests reach what the threat model says matters, but it measures what was
+      tested, not how well, and it cannot show whether flaws were missed along the paths covered.
+    D: Time to fix is a useful measure of remediation, but it describes what happens after a flaw is found and says nothing
+      about whether the programme is finding the flaws that exist.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

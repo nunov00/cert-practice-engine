@@ -1,0 +1,34 @@
+id: cissp-d2-2.6-0017
+subdomain: '2.6'
+difficulty: medium
+stem: An online retailer keeps customers' card numbers in its order database for refunds and repeat orders, and the database's
+  disks are encrypted. A new data standard requires stored card numbers to be unreadable to anyone who can sign in to the
+  database servers or query the database. The payment provider's API supports refunds and repeat charges for any past payment
+  it processed. Which control BEST meets the standard?
+options:
+  A: Transparent database encryption, its master key held in a hardware security module
+  B: Provider-issued tokens kept in place of the card numbers, which are then purged
+  C: Application-level encryption of the card numbers, with keys held in an HSM
+  D: Masking of card numbers to the last four digits for roles other than refunds
+answer: B
+explanation:
+  why_correct: 'The retailer keeps card numbers only for refunds and repeat orders, and its provider can do both for any payment
+    it processed. Storing the provider''s token for each payment and purging the numbers leaves nothing readable to protect:
+    a token is useless outside the provider''s account. It meets the standard for every server and query user, removes the
+    keys the retailer would otherwise manage, and takes the database out of the card data the retailer must protect.'
+  why_not:
+    A: Transparent encryption protects the files and backups if they are copied, but the database decrypts data for any account
+      that can query it, so anyone with query access still reads the card numbers.
+    C: Encryption in the application meets the standard's wording, but the retailer would still hold card numbers it no longer
+      needs, with keys to manage and an application able to decrypt them for anyone who takes it over.
+    D: Masking hides the numbers from most query users, but the full numbers are still stored, readable to administrators
+      on the servers and to anyone using the refunds role.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

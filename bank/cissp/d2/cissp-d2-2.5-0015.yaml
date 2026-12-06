@@ -1,0 +1,35 @@
+id: cissp-d2-2.5-0015
+subdomain: '2.5'
+difficulty: hard
+stem: Three years ago a construction company placed a legal hold on the mailboxes of 25 staff for a contract dispute,
+  suspending the normal two-year deletion of their email. The dispute has now settled, with no appeal possible. The company
+  has two other disputes open, and its privacy policy says email is kept no longer than needed. What should the records
+  manager do about the held email?
+options:
+  A: Keep the held email for six more years, the period in which related claims could still arise
+  B: Keep the held email until counsel confirms that the two open disputes do not need any of it
+  C: Delete the email held for the dispute now, as the duty to preserve it has ended
+  D: Have counsel lift the hold, so each message returns to its schedule and any other hold
+answer: D
+explanation:
+  why_correct: A legal hold suspends the retention schedule only for as long as the matter needs it. With the dispute settled,
+    lifting the hold through counsel returns each message to the rules that would otherwise apply, so older messages are
+    deleted under the two-year rule, recent ones stay until their time, and any message covered by a hold for the other
+    disputes stays preserved under that hold.
+  why_not:
+    A: Keeping records against possible claims can be justified when a specific claim is foreseeable, but nothing suggests
+      one here. Holding three years of email for six more years on speculation breaks the policy of keeping it no longer
+      than needed.
+    B: Checking the other disputes is right, but they have holds of their own that set what they need. Keeping all of this
+      email until counsel reviews it against them holds unrelated mail far beyond its period with no duty to keep it.
+    C: The duty to preserve for this dispute has ended, but deleting everything at once removes recent messages still within
+      their normal period and any that the two open disputes may cover, which could breach those holds.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

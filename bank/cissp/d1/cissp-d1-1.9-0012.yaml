@@ -1,0 +1,34 @@
+id: cissp-d1-1.9-0012
+subdomain: '1.9'
+difficulty: hard
+stem: Last year a food manufacturer's plant director accepted the risk of a packaging line running an unsupported operating
+  system until the line is replaced in 18 months, on a rating that assumed no remote exploit was known. Exploit code for
+  a remotely exploitable flaw in that system has now been published, with no patch. The line exchanges production orders
+  with the plant's scheduling system every few minutes. What should the CISO do FIRST?
+options:
+  A: Cut the line's network links to the rest of the plant until it is replaced
+  B: Add detection for the published exploit on the line's network segment
+  C: Put a revised rating, reflecting the exploit, to the plant director for a decision
+  D: Ask the board to bring the line's replacement forward, funding an earlier date
+answer: C
+explanation:
+  why_correct: The acceptance rested on an assumption that is no longer true, so it no longer covers the risk the line now
+    carries. The plant director owns the risk and the line, and only he can weigh the higher likelihood against the cost
+    of disrupting production. Giving him a revised rating first lets him choose a treatment, such as isolation, extra
+    monitoring or early replacement, knowing what each costs the plant.
+  why_not:
+    A: Isolation is a strong treatment for an unpatchable system, but this line needs the scheduling link every few minutes,
+      so cutting it stops production. That trade-off belongs to the risk owner, not to the CISO acting alone.
+    B: Detection helps whichever treatment is chosen, but it only tells the plant that an attack has happened. On its own it
+      leaves in place an acceptance whose basis has gone, without the owner knowing.
+    D: Earlier replacement may be the right answer, but going to the board for funding skips the owner who accepted the risk
+      and who may prefer a cheaper treatment once he sees the new rating.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

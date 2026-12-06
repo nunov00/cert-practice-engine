@@ -1,0 +1,35 @@
+id: cissp-d6-6.2-0025
+subdomain: '6.2'
+difficulty: medium
+stem: An EV charger maker's design says a charger installs a firmware update only if it carries a valid signature from the
+  maker's release key. Each update package also carries a checksum, which the charger checks before anything else. Before
+  certification, the maker wants evidence that a charger would refuse firmware that an attacker had written. Which test BEST
+  provides it?
+options:
+  A: Firmware built by the testers and signed with their own key, sent as an update
+  B: A genuine release with some bytes altered after signing, sent as an update
+  C: A genuine but older signed release, sent to check that downgrades are refused
+  D: An independent review of the update code that verifies each package's signature
+answer: A
+explanation:
+  why_correct: 'An attacker who writes firmware can sign it too, just not with the maker''s key. Firmware built and signed
+    with the testers'' own key shows whether the charger accepts only the maker''s key: if it installs, the check is missing
+    or trusts any signer; if it is refused, the design holds against attacker-written code. A charger that skipped the signature
+    check entirely would also accept it, so the test covers that failure as well.'
+  why_not:
+    B: The altered bytes no longer match the package's checksum, so the charger rejects the update before the signature is
+      ever checked, and a refusal shows only that the checksum works. Even with the checksum recomputed, it would not show
+      whether the charger accepts a signature made with a key other than the maker's.
+    C: Refusing older releases guards against rollback to firmware with known flaws, a different threat. The older release
+      was genuinely signed by the maker, so the test says nothing about attacker-written firmware.
+    D: A review shows how the check is meant to work, not that the firmware actually running on the chargers enforces it.
+      The evidence needed is how a charger behaves when offered such firmware.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-06-daily-cissp
+  checked_by: 2026-12-06-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
