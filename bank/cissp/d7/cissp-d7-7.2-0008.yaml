@@ -2,23 +2,23 @@ id: cissp-d7-7.2-0008
 subdomain: '7.2'
 difficulty: medium
 stem: At a peer company, intruders used a stolen service account's password to sign in to servers across the network. A
-  manufacturer has about 600 service accounts, each used by one application or scheduled job from a fixed set of servers,
+  manufacturer has about 600 service accounts, each used by one application or scheduled job between a fixed set of servers,
   and each set changes only through approved changes. Which detection BEST fits these accounts?
 options:
   A: Behaviour analytics that learn each account's usual sign-ins and alert on departures
   B: Decoy service accounts, with their credentials planted in scripts and configuration files
-  C: Alerts on each sign-in by a service account from a server outside its approved set
+  C: Alerts on each sign-in by a service account outside its approved set of servers
   D: Alerts on interactive sign-ins by service accounts, such as remote desktop sessions
 answer: C
 explanation:
-  why_correct: "Service accounts here behave in a fixed, known way: each signs in only from its approved servers, and that set
-    changes only through approved changes. An exact rule built from those sets flags any use elsewhere, with almost no
+  why_correct: "Service accounts here behave in a fixed, known way: each signs in only between its approved servers, and that
+    set changes only through approved changes. An exact rule built from those sets flags any use elsewhere, with almost no
     false alarms and no learning period, and the change process keeps it current."
   why_not:
     A: "Behaviour analytics suit accounts whose use varies, such as human administrators. For accounts whose permitted use is
       already known exactly, a learned baseline adds noise, a training period and tolerance for drift without catching more."
-    B: "Decoys catch intruders who go looking for credentials, but they do not alert when an intruder uses one of the 600
-      real accounts, as happened at the peer."
+    B: "Decoys catch intruders who go looking for credentials, but they do not alert when an intruder uses one of the 600 real
+      accounts, as happened at the peer."
     D: "Interactive sign-ins by service accounts are a useful warning sign, but intruders can use a stolen service password for
       network sign-ins just as the application does, which this rule would not flag."
 status: published

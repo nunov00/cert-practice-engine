@@ -1,19 +1,31 @@
 id: cissp-d5-5.2-0025
 subdomain: '5.2'
 difficulty: medium
-stem: "A shipping line's 60 vessels run cargo and maintenance systems that crew sign in to against the company's directory ashore. Satellite links drop for days at a time at sea, while in port vessels have a steady shore link; crews change at each port, with new officers joining every few weeks. Port inspectors require each change to cargo records to name the officer who made it. Which approach BEST fits?"
+stem: "A shipping line's 60 vessels run cargo and maintenance systems that crew sign in to against the company's directory
+  ashore. Satellite links drop for days at a time at sea, while in port vessels have a steady shore link; crews change at
+  each port, with new officers joining every few weeks. Port inspectors require each change to cargo records to name the
+  officer who made it. Which approach BEST fits?"
 options:
-  A: "A read-only directory replica on each vessel, synchronised when the link is up, checking sign-ins on board"
+  A: "A read-only directory replica on each vessel, synchronised in port, checking sign-ins on board"
   B: "Cached sign-in on each onboard PC, so crew who signed in there before can work while offline"
   C: "One local account per vessel for the duty officer, its password changed at each crew change"
   D: "Directory sign-in with a one-time code, with a paper log of changes kept while the link is down"
 answer: A
 explanation:
-  why_correct: "A read-only directory replica on board lets each officer sign in with their own account while the vessel is cut off, so each cargo change is recorded against a named person. It can do this offline only for accounts whose passwords its password replication policy lets it cache, so the policy should allow the fleet's crew accounts and the replica should pre-load them. Because it synchronises while the link is up, which in port is when crews change, new officers' credentials arrive before sailing and leavers' accounts are disabled. Being read-only limits the damage if a vessel's replica is compromised."
+  why_correct: "A read-only directory replica on board lets each officer sign in with their own account while the vessel is cut
+    off, so each cargo change is recorded against a named person. It can do this offline only for accounts whose passwords
+    its password replication policy lets it cache, so the policy should allow the fleet's crew accounts and the replica
+    should pre-load them. Because it synchronises while the link is up, which in port is when crews change, new officers'
+    credentials arrive before sailing and leavers' accounts are disabled. Being read-only limits the damage if a vessel's
+    replica is compromised."
   why_not:
-    B: "Cached sign-in is the usual offline fallback for laptops, but it only unlocks a PC the officer has already used while connected. It does not authenticate the cargo and maintenance systems against the directory, and an officer who moves to another PC at sea cannot sign in there during an outage."
-    C: "A duty-officer account keeps the systems usable offline, but each change would carry the shared account, not the officer, which the inspectors' requirement rules out."
-    D: "A paper log is a recognised fallback, but with outages lasting days it becomes the main record, kept apart from the system and easy to alter, so it is weak evidence of who changed what."
+    B: "Cached sign-in is the usual offline fallback for laptops, but it only unlocks a PC the officer has already used while
+      connected. It does not authenticate the cargo and maintenance systems against the directory, and an officer who moves
+      to another PC at sea cannot sign in there during an outage."
+    C: "A duty-officer account keeps the systems usable offline, but each change would carry the shared account, not the officer,
+      which the inspectors' requirement rules out."
+    D: "A paper log is a recognised fallback, but with outages lasting days it becomes the main record, kept apart from the
+      system and easy to alter, so it is weak evidence of who changed what."
 status: published
 outline_version: '2024-04-15'
 sample: false

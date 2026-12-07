@@ -1,9 +1,10 @@
 id: cissp-d2-2.1-0017
 subdomain: '2.1'
 difficulty: hard
-stem: A company's cloud platform applies encryption, logging and network rules to each resource according to its classification
-  tag. Platform engineers build most resources, such as functions, queues and caches, from shared templates for the 120 applications
-  in the company's catalogue, and resources are created and removed daily. Which approach BEST sets each resource's classification?
+stem: A company's cloud platform applies encryption, logging and network rules to each resource according to its
+  classification tag. Platform engineers build most resources, such as functions, queues and caches, from shared templates,
+  each resource for one of the 120 applications in the company's catalogue, and resources are created and removed daily.
+  Which approach BEST sets each resource's classification?
 options:
   A: Tagged by the engineer who deploys it, with deployment blocked until a tag is chosen
   B: Tagged by a scanner that samples the data each resource stores or passes on
@@ -16,15 +17,15 @@ explanation:
     short-lived, the level its owner chose, with no judgment left to the people building it. A change to the application's
     rating then reaches each of its resources at the next deployment.
   why_not:
-    A: Requiring a tag before deployment makes sure no resource goes untagged, which is good practice when builders own
-      their systems. Here the platform engineers build for 120 applications they do not own, so the tags would be their
-      guesses about other teams' data.
-    B: Content scanning finds sensitive data reliably in stores it can read for a while. Functions, queues and caches hold
-      data briefly or not at all, and resources come and go daily, so a scanner would often have nothing to sample before
-      the resource is removed.
-    D: Defaulting to the highest level is safe when owners can review each exception, but with resources created daily
-      across 120 applications, owners would face a constant stream of approvals, and the strictest rules would apply to
-      everything in the meantime.
+    A: Requiring a tag before deployment makes sure no resource goes untagged, which is good practice when builders own their
+      systems. Here the platform engineers build for 120 applications they do not own, so the tags would be their guesses
+      about other teams' data.
+    B: Content scanning finds sensitive data reliably in stores it can read for a while. Functions, queues and caches hold data
+      briefly or not at all, and resources come and go daily, so a scanner would often have nothing to sample before the
+      resource is removed.
+    D: Defaulting to the highest level is safe when owners can review each exception, but with resources created daily across 120
+      applications, owners would face a constant stream of approvals, and the strictest rules would apply to everything in
+      the meantime.
 status: published
 outline_version: '2024-04-15'
 sample: false

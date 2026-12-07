@@ -1,8 +1,8 @@
 id: cissp-d6-6.3-0023
 subdomain: '6.3'
 difficulty: medium
-stem: A distributor's board asks whether the recovery plans for its 20 critical services list everything each service
-  needs in order to run. Each service's team writes its own plan and records the service's dependencies in the configuration
+stem: A distributor's board asks whether the recovery plans for its 20 critical services list everything each service needs
+  in order to run. Each service's team writes its own plan and records the service's dependencies in the configuration
   database. Both of last year's recoveries stalled for hours on a dependency that the service's own team had not known
   existed. Which data BEST answers the board?
 options:
@@ -12,14 +12,14 @@ options:
   D: Connections each service made in a quarter of network flow records, checked against its plan
 answer: D
 explanation:
-  why_correct: "Last year's gaps were dependencies the teams did not know about, so any data that comes from the teams'
-    own knowledge will miss them. Network flow records show what each service actually talks to, whoever owns it and
-    whether or not anyone wrote it down. Matching those connections to each plan shows the board where plans fall short.
-    A quarter of records catches most regular dependencies; rarely used ones, such as year-end jobs, still need checking
-    by other means."
+  why_correct: "Last year's gaps were dependencies the teams did not know about, so any data that comes from the teams' own
+    knowledge will miss them. Network flow records show what each service actually talks to, whoever owns it and whether or
+    not anyone wrote it down. Matching those connections to each plan shows the board where plans fall short. A quarter of
+    records catches most regular dependencies; rarely used ones, such as year-end jobs, still need checking by other means.
+    Flow data covers network dependencies only; licences, credentials and people still need checking in the plan review."
   why_not:
-    A: "Owner confirmation is the usual review step and catches stale entries, but a team cannot confirm a dependency it does
-      not know exists, which is exactly what stalled both recoveries."
+    A: "Owner confirmation is the usual review step and catches stale entries, but a team cannot confirm a dependency it does not
+      know exists, which is exactly what stalled both recoveries."
     B: "The configuration database is the usual source for dependency maps, but here the same teams fill it in, so it shares
       their blind spots and comparing it with the plans cannot reveal what both leave out."
     C: "Tabletop exercises test whether people can follow the plan, but they walk through the steps the team expects. A

@@ -1,7 +1,10 @@
 id: cissp-d3-3.7-0012
 subdomain: '3.7'
 difficulty: medium
-stem: "A card processor's 9,000 payment terminals each keep one encrypted link to its host open for weeks, carrying tens of gigabytes under a single 3DES session key. The terminals' hardware supports no other cipher, and replacements are two years away. Card numbers and fixed message headers recur constantly in the traffic. Which interim change BEST protects the links?"
+stem: "A card processor's 40 regional concentrators each keep one encrypted link to its data centre open for weeks, carrying
+  tens of gigabytes under a single two-key 3DES session key. The concentrators' hardware supports no other cipher, and
+  replacements are two years away. Card numbers and fixed message headers recur constantly in the traffic. Which interim
+  change BEST protects the links?"
 options:
   A: "Three-key 3DES in place of two-key, keeping each link and its session key as now"
   B: "A new session key agreed on each link after each few megabytes of traffic"
@@ -9,11 +12,18 @@ options:
   D: "A fresh random IV for each message, in place of one CBC chain running for weeks"
 answer: B
 explanation:
-  why_correct: "3DES has a 64-bit block, so after about 2^32 blocks, some 32 GB, under one key, matching ciphertext blocks become likely, and each match reveals the XOR of two plaintext blocks. With headers that recur in known form, such matches expose card data. The risk depends on how much data one key encrypts, not on key length, so rekeying well below that bound closes it. NIST limits 3DES to 2^20 blocks, about 8 MB, per key for this reason."
+  why_correct: "3DES has a 64-bit block, so after about 2^32 blocks, some 32 GB, under one key, matching ciphertext blocks
+    become likely, and each match reveals the XOR of two plaintext blocks. With headers that recur in known form, such
+    matches expose card data. The risk depends on how much data one key encrypts, not on key length, so rekeying well below
+    that bound closes it. NIST SP 800-67 Rev. 2 limits 3DES to 2^20 blocks, about 8 MB, per key for this reason, and SP
+    800-131A Rev. 2 disallows 3DES encryption after 2023, so this is only an interim measure."
   why_not:
-    A: "Three keys raise the effort of a key search, but the block stays 64 bits, so collisions appear after the same amount of traffic."
-    C: "An HMAC stops tampering and replay, but the collision attack only watches the ciphertext and changes nothing, so integrity checks do not slow it."
-    D: "Fresh IVs stop identical messages producing identical ciphertext, but collisions among blocks under one key still arise at the same rate once tens of gigabytes pass, IVs or not."
+    A: "Three keys raise the effort of a key search, but the block stays 64 bits, so collisions appear after the same amount of
+      traffic."
+    C: "An HMAC stops tampering and replay, but the collision attack only watches the ciphertext and changes nothing, so
+      integrity checks do not slow it."
+    D: "Fresh IVs stop identical messages producing identical ciphertext, but collisions among blocks under one key still arise
+      at the same rate once tens of gigabytes pass, IVs or not."
 status: published
 outline_version: '2024-04-15'
 sample: false

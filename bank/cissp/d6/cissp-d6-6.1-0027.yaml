@@ -12,17 +12,17 @@ options:
   D: A review of last year's scope with the assessor, adding new links to the payment segment
 answer: C
 explanation:
-  why_correct: "Scope follows the data, not the network design. Customer service now runs on a cloud service that has no link
-    to the payment segment, yet refund requests are exactly where customers and agents tend to type card numbers. A discovery
-    scan for card numbers across systems and data stores, cloud services included, shows where card data actually sits, so
-    the scope can be set from evidence before the assessor arrives."
+  why_correct: "Scope follows the data, not the network design. Customer service now runs on a cloud service outside the
+    payment segment, which the segmentation tests never reach, yet refund requests are exactly where customers and agents
+    tend to type card numbers. A discovery scan for card numbers across systems and data stores, cloud services included,
+    shows where card data actually sits, so the scope can be set from evidence before the assessor arrives."
   why_not:
     A: "Segmentation tests are the right way to confirm that the known payment segment is isolated, but they only test the
       boundary of the segment already in scope. They cannot show card data that has turned up somewhere else entirely."
     B: "Updated data-flow diagrams are useful, but owners draw the flows the systems are meant to have. Card numbers that
       customers paste into refund tickets are not a designed flow, so the diagrams would miss them."
-    D: "Reviewing the scope with the assessor is good practice, but adding only new links to the payment segment misses the
-      cloud ticketing service, which holds data without ever connecting to that segment."
+    D: "Reviewing the scope with the assessor is good practice, but adding only new links to the payment segment misses the cloud
+      ticketing service, which holds data without ever connecting to that segment."
 status: published
 outline_version: '2024-04-15'
 sample: false
