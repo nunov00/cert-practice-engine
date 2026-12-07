@@ -1,19 +1,19 @@
 id: cissp-d3-3.6-0012
 subdomain: '3.6'
 difficulty: hard
-stem: "A payments firm's fraud appliance reads customer traffic by passively decrypting copies of each TLS session with the web servers' RSA private key. A new requirement says sessions recorded by an attacker must stay unreadable even if that key is stolen later. The fraud checks must continue. Which design BEST fits?"
+stem: "A firm's 400 TB document archive gives each file its own data key, stored wrapped by one master key in a small key table. The master key was generated on premises and imported into the firm's cloud key service. A copy of it has now been found on a former contractor's laptop. Access logs show no reads of the archive or the key table except by the firm's own services. Which response BEST fits?"
 options:
-  A: "ECDHE key exchange, with the appliance still decrypting session copies with the RSA private key"
-  B: "Static Diffie-Hellman key exchange, with the static private key also given to the appliance"
-  C: "ECDHE key exchange, with TLS ended at a gateway that passes decrypted copies to the appliance"
-  D: "ECDHE key exchange, with the RSA private key moved into an HSM and replaced each quarter"
+  A: "Turn on automatic rotation of the master key, keeping old versions for existing data"
+  B: "Re-encrypt each file under a new data key, wrapped by a newly imported master key"
+  C: "Rewrap each data key under a newly imported master key, then delete the old one"
+  D: "Disable the contractor's accounts and alert on any use of the old key in the service"
 answer: C
 explanation:
-  why_correct: "Recorded sessions stay safe after a key theft only with forward secrecy, which needs ephemeral key exchange such as ECDHE: each session key comes from short-lived values that are discarded, so no long-term key can recover it. That same property means no passive device can decrypt copies any more. Ending TLS at a gateway the firm controls, which hands the decrypted traffic to the appliance, keeps the fraud checks while each client session keeps forward secrecy."
+  why_correct: "Only the master key was exposed: the logs show that neither the files nor the wrapped data keys left the firm's services. The data keys are therefore still secret, and the exposed master key matters only because it can unwrap them. Rewrapping each data key under a new master key and then deleting the old one leaves the copy on the laptop unable to unwrap anything, including key table copies stolen later. It touches only the small key table, not the 400 TB of files."
   why_not:
-    A: "With ECDHE the RSA key only signs the handshake, so it cannot recover session keys. The appliance would see only ciphertext, and the fraud checks would stop."
-    B: "A static Diffie-Hellman key, as some enterprise TLS variants use, keeps passive monitoring working, but it is a long-term key. Anyone who steals it can decrypt each recorded session, which the requirement forbids."
-    D: "Keeping the key in an HSM and replacing it makes theft harder, and ECDHE gives forward secrecy, but the appliance can no longer decrypt passively, so the fraud checks stop."
+    A: "Automatic rotation protects new data under a new key version, but it keeps the old version to decrypt what already exists. Every existing data key stays wrapped under the exposed key, so anyone who later obtains the key table can unwrap it."
+    B: "Re-encrypting the files is the right response when the data keys or the data itself may have been copied. Here the logs show they were not, so rewriting 400 TB adds weeks of work and cost and protects nothing that rewrapping does not."
+    D: "Disabling the accounts is sensible, but the copy found on the laptop works outside the cloud key service. An attacker would use it offline on stolen key table entries, so the service would never record its use."
 status: draft
 outline_version: '2024-04-15'
 sample: false
@@ -21,4 +21,3 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
-  options_only: obvious

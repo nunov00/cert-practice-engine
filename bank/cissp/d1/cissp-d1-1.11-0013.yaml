@@ -1,30 +1,29 @@
 id: cissp-d1-1.11-0013
 subdomain: '1.11'
 difficulty: hard
-stem: A retailer approved a SaaS HR provider after reviewing its SOC 2 Type II report, which found no exceptions. Months
-  later, attackers signed in to the platform as an HR administrator who had left the retailer four months earlier, and
-  exported staff records. The retailer relies on assurance reports for about 70 SaaS suppliers. Which change to its
-  supplier risk programme BEST addresses this?
+stem: A mobile operator buys its radio equipment from a vendor that the national security agency warns could be compelled
+  by its home state to disrupt the networks it supplies. The vendor's engineers support the equipment remotely, and it
+  ships software updates every few weeks. Which measure BEST reduces this risk?
 options:
-  A: Require each SaaS supplier to support sign-in through the retailer's own identity provider
-  B: Obtain bridge letters from each SaaS supplier for the months after its latest report
-  C: Reassess the HR provider in depth, with testing of its own account management controls
-  D: Assign owners for the customer-side controls each report relies on, and test them yearly
+  A: Have an independent lab review the vendor's source code before each release goes live
+  B: Monitor the vendor's equipment for unusual traffic, alerting the operations centre
+  C: Contract for audit rights, with penalties for any outage that its equipment causes
+  D: Restrict the vendor to a capped share of radio sites, kept out of the core network
 answer: D
 explanation:
-  why_correct: An assurance report covers the supplier's controls and lists the controls it assumes each customer runs,
-    such as removing access for the customer's own leavers. The leaver's account was the retailer's to remove, so the
-    supplier's clean report was accurate and the gap was on the retailer's side. Giving each of those complementary
-    customer controls an owner, and testing them, closes this gap and the similar ones across the other 70 suppliers,
-    whatever each control is.
+  why_correct: The threat is a supplier that may be made to act against the operator, so the harm to limit is a deliberate
+    outage. Capping the vendor's share of radio sites, with other suppliers covering the rest, and keeping it out of the core
+    network, where one failure stops the whole service, bounds what any action by the vendor could disrupt. It works whether
+    the harm arrives through an update, remote support or a hidden function, and it does not depend on detecting or deterring
+    a state.
   why_not:
-    A: Single sign-on through the retailer's identity provider would have cut off this leaver, and it is a good requirement.
-      But it covers only one kind of customer-side control, and many suppliers' reports rely on others too, such as
-      configuring sharing settings, approving integrations or reviewing access logs, which would stay unowned.
-    B: Bridge letters cover the gap between a report's period and today, which matters when a report is old. The problem
-      here was not a period without assurance, but a control the report left to the retailer.
-    C: A deeper reassessment is the usual reaction to an incident at a supplier, but the report found the provider's controls
-      working, and the account that was misused belonged to a person the retailer itself should have removed.
+    A: An independent review of source code is a real practice for high-risk vendors and can find flaws and planted logic.
+      But with releases every few weeks, the review cannot keep pace, and it checks source code rather than the binaries
+      shipped and the remote access the vendor keeps, so a disruptive change could still reach the network.
+    B: Monitoring the equipment for unusual connections is useful for spotting misuse, but the warning is about disruption,
+      which monitoring reports only once the network is already failing. It does not limit how much of the service is lost.
+    C: Audit rights and penalties suit a supplier that might be careless. A vendor compelled by its own state would not be
+      deterred by contract penalties, and compensation after a national outage does not restore the service.
 status: draft
 outline_version: '2024-04-15'
 sample: false
@@ -32,4 +31,3 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
-  options_only: not_obvious

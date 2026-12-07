@@ -18,8 +18,9 @@ explanation:
   why_not:
     A: "Testing changes together would show the clash, but staging rarely mirrors shared production storage, and integrated
       tests for each window's mix of 150 weekly changes are impractical."
-    B: "Listing dependencies improves each request, but each requester sees only their own change, so neither team would know
-      the other planned to use the same array that night."
+    B: "Listing dependencies improves each request, but a board judging about 150 requests one at a time will not cross-match
+      the lists across a window. The failover request would also name the warehouse database rather than the array it was
+      moving onto, so its list need not have shown any overlap with the firmware upgrade."
     C: "Serialising changes per platform avoids clashes on one platform, but these two changes ran on different platforms,
       storage and database, so the rule would have allowed both."
 status: draft
@@ -29,4 +30,3 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
-  options_only: not_obvious

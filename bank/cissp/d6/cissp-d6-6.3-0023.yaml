@@ -1,27 +1,29 @@
 id: cissp-d6-6.3-0023
 subdomain: '6.3'
 difficulty: hard
-stem: A health insurer's SOC closed about 90,000 alerts last year, 97% of them as benign, and its analysts are measured on
-  alerts handled per shift. After a breach at a peer was traced to an alert closed in error, the audit committee asks how
-  often last year's closures were wrong. Which data BEST answers the committee?
+stem: A distributor's board asks whether the recovery plans for its 20 critical services list everything each service
+  needs in order to run. Each service's team writes its own plan and records the service's dependencies in the configuration
+  database. Both of last year's recoveries stalled for hours on a dependency that the service's own team had not known
+  existed. Which data BEST answers the board?
 options:
-  A: Share of alerts closed as benign each month, trended across the year
-  B: Escalation rate of test alerts seeded into the analysts' queue next quarter
-  C: Findings from hunting last year's logs for intrusions that raised no alert
-  D: Findings from re-examining a random sample of last year's benign closures
+  A: Dependencies in each service's plan, confirmed by its team in this quarter's review
+  B: Dependencies recorded for each service in the configuration database, checked against its plan
+  C: Findings from tabletop exercises walking through each critical service's recovery plan
+  D: Connections each service made in a quarter of network flow records, checked against its plan
 answer: D
 explanation:
-  why_correct: "The committee asks about the accuracy of decisions already made. Having experienced analysts re-examine a
-    random sample of last year's benign closures measures directly how often those closures were wrong, and the sample
-    supports an estimate for the whole year. Pressure to handle alerts quickly is a reason to check this rather than trust
-    the closure figures."
+  why_correct: "Last year's gaps were dependencies the teams did not know about, so any data that comes from the teams'
+    own knowledge will miss them. Network flow records show what each service actually talks to, whoever owns it and
+    whether or not anyone wrote it down. Matching those connections to each plan shows the board where plans fall short.
+    A quarter of records catches most regular dependencies; rarely used ones, such as year-end jobs, still need checking
+    by other means."
   why_not:
-    A: "The share closed as benign shows how alerts were classified, not whether the classification was right. A steady 97%
-      is consistent with both careful and careless triage."
-    B: "Seeded test alerts are a good way to measure triage quality from now on, but they look forward, and analysts may learn
-      to spot them. They cannot say how often last year's real closures were wrong."
-    C: "A retrospective hunt is valuable for finding intrusions that detection missed entirely, but those raised no alert. It
-      does not measure the decisions analysts made on the alerts they did receive."
+    A: "Owner confirmation is the usual review step and catches stale entries, but a team cannot confirm a dependency it does
+      not know exists, which is exactly what stalled both recoveries."
+    B: "The configuration database is the usual source for dependency maps, but here the same teams fill it in, so it shares
+      their blind spots and comparing it with the plans cannot reveal what both leave out."
+    C: "Tabletop exercises test whether people can follow the plan, but they walk through the steps the team expects. A
+      dependency nobody knows about does not come up in discussion; it surfaces only when the real system fails to start."
 status: draft
 outline_version: '2024-04-15'
 sample: false
@@ -29,4 +31,3 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
-  options_only: not_obvious

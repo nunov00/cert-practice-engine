@@ -1,0 +1,31 @@
+id: cissp-d7-7.5-0009
+subdomain: '7.5'
+difficulty: hard
+stem: A health-records platform stores scanned documents in cloud object storage, each encrypted under its own data key,
+  which a master key in the cloud key service wraps. For three months, until it was switched off, a debug setting wrote
+  each data key in unwrapped form to application logs, which are shipped to an outside log-analytics vendor. The documents
+  are also copied nightly to a backup provider. Which action BEST restores the protection of the stored documents?
+options:
+  A: Rotate the master key, re-wrapping each document's data key under the new key version
+  B: Re-encrypt the affected documents under new data keys, replacing their backup copies too
+  C: Delete the logged keys at the log vendor, with the vendor's signed confirmation of erasure
+  D: Disable the old master key version, so the old wrapped data keys can no longer be unwrapped
+answer: B
+explanation:
+  why_correct: "Anyone holding an unwrapped data key can decrypt that document's ciphertext without the key service, so
+    the exposed keys must stop protecting anything. Re-encrypting each affected document under a new data key, in primary
+    storage and at the backup provider, makes the logged keys useless, wherever copies of the logs went."
+  why_not:
+    A: "Rotating the master key is the standard response when a master key is exposed, but it only re-wraps the same data
+      keys. The logged keys were already unwrapped, so they still decrypt the documents."
+    C: "Purging the logs limits further spread, but three months of logs at an outside vendor may already have been copied
+      into its own backups or seen by its staff, and a confirmation cannot prove otherwise."
+    D: "Disabling the old master key version stops anyone unwrapping keys through the service, but the logged data keys need
+      no unwrapping. They still decrypt each document and its backup copy."
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

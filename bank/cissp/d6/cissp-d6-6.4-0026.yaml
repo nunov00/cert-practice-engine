@@ -1,0 +1,35 @@
+id: cissp-d6-6.4-0026
+subdomain: '6.4'
+difficulty: hard
+stem: A software firm maintains an open-source image-decoding library. A researcher reports that crafted images can run
+  code through it, and plans to publish in 90 days. The fix is ready. Most installations of the library come inside the
+  products of about 40 vendors, which license support from the firm and ship their own copies. What should the firm's product
+  security lead do?
+options:
+  A: Release the fixed version now, with an advisory naming the flaw and its severity
+  B: Share the fix with the bundling vendors under embargo, then release it on an agreed date
+  C: Release the fixed version now as a routine update, publishing the advisory after 90 days
+  D: Ask a national CERT to notify the bundling vendors, then release the fix as it advises
+answer: B
+explanation:
+  why_correct: "Most users get the library only through the 40 vendors' products, so they are protected only when those
+    vendors ship updates. Coordinated multi-party disclosure gives the vendors the fix privately first, then publishes the
+    fix and advisory together on a date agreed with them and the researcher, so that products can be updated close to
+    the moment attackers learn of the flaw. The firm already has support relationships with each vendor, so it can run
+    this coordination itself without delay."
+  why_not:
+    A: Publishing the fix and advisory at once is right when users take the library directly, or when the flaw is already
+      being exploited. Here it tells attackers about the flaw while most installations sit in vendors' products that will
+      take weeks to update.
+    C: A quiet fix helps users who update the library directly, but the change in the published code shows attackers where
+      the flaw is, while the vendors, not told, have no reason to treat the update as urgent.
+    D: A national CERT is the right coordinator when the affected vendors are unknown, unreachable or unresponsive. The firm
+      already has a support relationship with each vendor, so handing coordination to a CERT adds delay without reaching
+      anyone it cannot reach itself.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

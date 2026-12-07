@@ -1,19 +1,19 @@
 id: cissp-d3-3.3-0014
 subdomain: '3.3'
 difficulty: hard
-stem: "A defence ministry will place a firewall between two of its classified networks, relying on the firewall's traffic filtering to keep them apart. Its rules accept only products with a Common Criteria certificate. Which candidate BEST meets the requirement?"
+stem: "A carmaker's vehicles download firmware from an internet-facing update server, which also decides which vehicles get which release. An engineering board approves releases about once a month. A new requirement says that an attacker who takes full control of the update server must not be able to make any vehicle install firmware of the attacker's own making. Which control BEST meets this requirement?"
 options:
-  A: "One certified at EAL4+, for a security target covering its administration and audit functions"
-  B: "One whose hardware platform is certified at EAL6, running filtering software outside that evaluation"
-  C: "One certified at EAL4+ against a filtering protection profile, running a newer major release"
-  D: "One certified at EAL2 against a filtering protection profile, running its evaluated version and setup"
+  A: "Images signed with a key held in a hardware security module attached to the update server"
+  B: "Downloads over mutually authenticated TLS, with vehicles pinning the server's certificate"
+  C: "Images signed with a separate key for each vehicle model, held in the server's HSM"
+  D: "Images also signed on an offline system as each release is approved, checked by vehicles"
 answer: D
 explanation:
-  why_correct: "A Common Criteria certificate says that a specific version, in a specific configuration, meets a specific security target, with the depth of checking set by the EAL. The ministry relies on filtering, so what matters first is that filtering is inside the evaluated scope and that the product runs as evaluated. Only this candidate has both. A lower EAL means less depth of assurance, but it is assurance about the function the ministry depends on."
+  why_correct: "The requirement assumes the update server is fully compromised, so nothing the server can use may be enough on its own to make firmware acceptable. Signing each image on an offline system when the board approves it, and having vehicles check that signature, means an attacker on the server can still choose which approved release a vehicle gets, but cannot produce a new image that vehicles will accept. Monthly approvals make offline signing practical."
   why_not:
-    A: "EAL4+ looks stronger, but the certificate covers only what the security target claims. Here that is administration and audit, so the filtering the ministry relies on was never evaluated."
-    B: "An EAL6 platform gives high assurance about the hardware and its separation, but the filtering software running on it is outside the evaluation, so the certificate says nothing about the function relied on."
-    C: "The right protection profile at a higher EAL is attractive, but a certificate applies to the evaluated version. A newer major release is uncertified unless covered by assurance continuity, so it fails the rule."
+    A: "An HSM stops the signing key from being copied, which is its usual purpose. But an attacker who controls the server it is attached to can ask the HSM to sign any image, so the key never needs to leave the hardware to be misused."
+    B: "Pinned mutual TLS stops an attacker who impersonates the server or intercepts the connection. Here the attacker is the server, so vehicles would trust whatever it sends over a perfectly valid channel."
+    C: "Separate keys per model limit how far one stolen key reaches, a sound design against key theft. Every key is still usable by the server that holds them, so its attacker can sign images for each model."
 status: draft
 outline_version: '2024-04-15'
 sample: false
@@ -21,4 +21,3 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
-  options_only: obvious
