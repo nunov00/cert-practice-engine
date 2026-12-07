@@ -1,6 +1,6 @@
 id: cissp-d1-1.11-0013
 subdomain: '1.11'
-difficulty: hard
+difficulty: medium
 stem: A mobile operator buys its radio equipment from a vendor that the national security agency warns could be compelled
   by its home state to disrupt the networks it supplies. The vendor's engineers support the equipment remotely, and it
   ships software updates every few weeks. Which measure BEST reduces this risk?
@@ -24,10 +24,12 @@ explanation:
       which monitoring reports only once the network is already failing. It does not limit how much of the service is lost.
     C: Audit rights and penalties suit a supplier that might be careless. A vendor compelled by its own state would not be
       deterred by contract penalties, and compensation after a national outage does not restore the service.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

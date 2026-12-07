@@ -9,15 +9,17 @@ options:
   D: "Disable the contractor's accounts and alert on any use of the old key in the service"
 answer: C
 explanation:
-  why_correct: "Only the master key was exposed: the logs show that neither the files nor the wrapped data keys left the firm's services. The data keys are therefore still secret, and the exposed master key matters only because it can unwrap them. Rewrapping each data key under a new master key and then deleting the old one leaves the copy on the laptop unable to unwrap anything, including key table copies stolen later. It touches only the small key table, not the 400 TB of files."
+  why_correct: "Only the master key was exposed: the logs show that neither the files nor the wrapped data keys left the firm's services. The data keys are therefore still secret, and the exposed master key matters only because it can unwrap them. Rewrapping each data key under a new master key and then deleting the old one means the copy on the laptop can no longer unwrap the current key table. Older copies and backups of the key table are still wrapped under the old key, so they are replaced or destroyed as part of the same change. It touches only the small key table, not the 400 TB of files."
   why_not:
     A: "Automatic rotation protects new data under a new key version, but it keeps the old version to decrypt what already exists. Every existing data key stays wrapped under the exposed key, so anyone who later obtains the key table can unwrap it."
     B: "Re-encrypting the files is the right response when the data keys or the data itself may have been copied. Here the logs show they were not, so rewriting 400 TB adds weeks of work and cost and protects nothing that rewrapping does not."
     D: "Disabling the accounts is sensible, but the copy found on the laptop works outside the cloud key service. An attacker would use it offline on stolen key table entries, so the service would never record its use."
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

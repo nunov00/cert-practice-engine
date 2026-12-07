@@ -14,11 +14,12 @@ explanation:
     A: "Short lifetimes limit how long a stolen token is useful, but the testers used the tokens as they arrived, well within five minutes."
     B: "This stops forwarding user tokens, but the APIs must then trust checkout to name any customer, so a compromise of checkout lets it act as every customer, not only those signing in at the time."
     D: "Mutual TLS would block this exact path to payments, but the tokens the shipping host captured would still work at the loyalty API, and each new API would need the same patch."
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
   options_only: obvious

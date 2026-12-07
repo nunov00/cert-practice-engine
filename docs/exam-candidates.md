@@ -36,7 +36,7 @@ market; every row is *to verify* until a daily run checks it).
 
 | Rank | Exam (issuer) | Format | Demand | Fit | Calib. | Pay | Synergy | Total | Checked |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | CISM (ISACA) | 150 MCQ, 4 domains (18/20/33/29%, outline in force since 2026-11-03) | 5 | 5 | 5 | 5 | 5 | 30 | 2026-11-26 |
+| 1 | CISM (ISACA) | 150 MCQ, 4 domains (18/20/33/29%, outline in force since 2026-11-03) | 5 | 5 | 5 | 5 | 5 | 30 | 2026-12-07 |
 | 2 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-11-27 |
 | 3 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-11-28 |
 | 4 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-11-29 |
@@ -82,6 +82,12 @@ older Checked date.
   now cite it. The page gives "more than 107,000" holders since 2002. The free
   official 10-question practice quiz is still live, so calibration stays at 5.
   Scores, total and rank unchanged.
+  Re-checked 2026-12-07: the outline page still shows 150 questions over the
+  four domains weighted 18/20/33/29%, with no further change announced and no
+  "will be updated" notice; it still gives "more than 107,000" holders since
+  2002. The free practice quiz page is still live, described as "the same
+  level of difficulty" as the official exam, with results shown after a form,
+  so calibration stays at 5. Scores, total and rank unchanged.
 - **CISA:** ISACA's audit exam; overlaps AAIR on risk and controls. Checked
   2026-10-19: 150 questions over five domains weighted 18/18/12/26/26%, on the
   outline in force since 2024-08-01; more than 207,000 holders since 1978, the
@@ -380,3 +386,4 @@ older Checked date.
 | 2026-12-03 | CySA+ row re-checked: V4 (CS0-004) format (max 85 questions, 165 minutes, 750/900) and weights 34/26/24/16% confirmed; V3 retires in English on 2026-12-22 and in Japanese, Portuguese and Spanish on 2027-03-23; question types still not stated on the V4 page; the 10 free official V4 practice questions with answer key still published; scores, total and rank unchanged | CompTIA [CySA+ V4 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/), [V4 practice questions](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/practice-questions/), [CySA+ V3 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v3/) |
 | 2026-12-04 | SSCP row re-checked: outline effective 2025-10-01 and its seven domains confirmed, no outline change announced; the outline and SSCP pages still show no format, weights or holder count in their text, so the CAT format (100-125 items, 2 hours) and weights rest on the 2025-10-01 outline PDF and earlier checks; DoDM 8140.03 approval still listed; no free knowledge check linked from either page, so demand stays at 2 and calibration at 3; scores and total unchanged, rank 9 to 10 (CGRC now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline), [SSCP page](https://www.isc2.org/certifications/sscp) |
 | 2026-12-06 | CGRC row re-checked: outline effective 2024-06-15 and its seven domains confirmed, no outline change announced; weights, item count, duration and pass mark still not readable from the page, so they rest on the 2026-11-01 check; self-study page lists free flash cards but no free practice quiz, so calibration stays at 3; no new holder figure (5,000 in January 2026), demand stays at 2; scores and total unchanged, rank 9 to 10 (SSCP now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline), [self-study resources](https://www.isc2.org/certifications/cgrc/cgrc-self-study-resources), [5,000 holders post](https://www.isc2.org/insights/2026/01/isc2-cgrc-credential-surpasses-5000-global-members) |
+| 2026-12-07 | CISM row re-checked: 150 questions, weights 18/20/33/29% and the free practice quiz confirmed, no new change announced; scores, total and rank unchanged | ISACA [exam content outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/cism/cism-practice-quiz) |

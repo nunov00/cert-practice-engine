@@ -23,10 +23,12 @@ explanation:
       moving onto, so its list need not have shown any overlap with the firmware upgrade."
     C: "Serialising changes per platform avoids clashes on one platform, but these two changes ran on different platforms,
       storage and database, so the rule would have allowed both."
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

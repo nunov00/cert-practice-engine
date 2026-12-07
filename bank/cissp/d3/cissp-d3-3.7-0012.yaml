@@ -14,11 +14,12 @@ explanation:
     A: "Three keys raise the effort of a key search, but the block stays 64 bits, so collisions appear after the same amount of traffic."
     C: "An HMAC stops tampering and replay, but the collision attack only watches the ciphertext and changes nothing, so integrity checks do not slow it."
     D: "Fresh IVs stop identical messages producing identical ciphertext, but collisions among blocks under one key still arise at the same rate once tens of gigabytes pass, IVs or not."
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
   options_only: not_obvious

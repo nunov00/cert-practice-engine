@@ -1,6 +1,6 @@
 id: cissp-d6-6.4-0026
 subdomain: '6.4'
-difficulty: hard
+difficulty: medium
 stem: A software firm maintains an open-source image-decoding library. A researcher reports that crafted images can run
   code through it, and plans to publish in 90 days. The fix is ready. Most installations of the library come inside the
   products of about 40 vendors, which license support from the firm and ship their own copies. What should the firm's product
@@ -26,10 +26,12 @@ explanation:
     D: A national CERT is the right coordinator when the affected vendors are unknown, unreachable or unresponsive. The firm
       already has a support relationship with each vendor, so handing coordination to a CERT adds delay without reaching
       anyone it cannot reach itself.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

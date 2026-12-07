@@ -11,13 +11,15 @@ answer: A
 explanation:
   why_correct: "A read-only directory replica on board lets each officer sign in with their own account while the vessel is cut off, so each cargo change is recorded against a named person. It can do this offline only for accounts whose passwords its password replication policy lets it cache, so the policy should allow the fleet's crew accounts and the replica should pre-load them. Because it synchronises while the link is up, which in port is when crews change, new officers' credentials arrive before sailing and leavers' accounts are disabled. Being read-only limits the damage if a vessel's replica is compromised."
   why_not:
-    B: "Cached sign-in is the usual offline fallback for laptops, but it works only for people who have signed in on that PC before. Newly joined officers, and crew moving to another PC, could not sign in during an outage."
+    B: "Cached sign-in is the usual offline fallback for laptops, but it only unlocks a PC the officer has already used while connected. It does not authenticate the cargo and maintenance systems against the directory, and an officer who moves to another PC at sea cannot sign in there during an outage."
     C: "A duty-officer account keeps the systems usable offline, but each change would carry the shared account, not the officer, which the inspectors' requirement rules out."
     D: "A paper log is a recognised fallback, but with outages lasting days it becomes the main record, kept apart from the system and easy to alter, so it is weak evidence of who changed what."
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
-  check_verdict: pending
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
