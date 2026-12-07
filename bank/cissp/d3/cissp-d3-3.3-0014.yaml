@@ -1,0 +1,23 @@
+id: cissp-d3-3.3-0014
+subdomain: '3.3'
+difficulty: hard
+stem: "A defence ministry will place a firewall between two of its classified networks, relying on the firewall's traffic filtering to keep them apart. Its rules accept only products with a Common Criteria certificate. Which candidate BEST meets the requirement?"
+options:
+  A: "One certified at EAL4+, for a security target covering its administration and audit functions"
+  B: "One whose hardware platform is certified at EAL6, running filtering software outside that evaluation"
+  C: "One certified at EAL4+ against a filtering protection profile, running a newer major release"
+  D: "One certified at EAL2 against a filtering protection profile, running its evaluated version and setup"
+answer: D
+explanation:
+  why_correct: "A Common Criteria certificate says that a specific version, in a specific configuration, meets a specific security target, with the depth of checking set by the EAL. The ministry relies on filtering, so what matters first is that filtering is inside the evaluated scope and that the product runs as evaluated. Only this candidate has both. A lower EAL means less depth of assurance, but it is assurance about the function the ministry depends on."
+  why_not:
+    A: "EAL4+ looks stronger, but the certificate covers only what the security target claims. Here that is administration and audit, so the filtering the ministry relies on was never evaluated."
+    B: "An EAL6 platform gives high assurance about the hardware and its separation, but the filtering software running on it is outside the evaluation, so the certificate says nothing about the function relied on."
+    C: "The right protection profile at a higher EAL is attractive, but a certificate applies to the evaluated version. A newer major release is uncertified unless covered by assurance continuity, so it fails the rule."
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

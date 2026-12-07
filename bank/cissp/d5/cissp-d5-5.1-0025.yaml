@@ -1,0 +1,23 @@
+id: cissp-d5-5.1-0025
+subdomain: '5.1'
+difficulty: hard
+stem: "A listed company emails board papers as PDFs to its nine directors, who read them on their own tablets, often on long flights. Last quarter a director forwarded a paper to an outside adviser, and a director who left the board in a dispute still holds two years of papers. Which control BEST fits?"
+options:
+  A: "A board portal that shows papers in the browser, with download and printing turned off"
+  B: "PDFs encrypted with a password for each meeting, the password sent to directors by text"
+  C: "A watermark on each page naming the receiving director, on each copy sent"
+  D: "Rights-managed PDFs that open for named directors after sign-in, with rights that can be withdrawn"
+answer: D
+explanation:
+  why_correct: "Rights management keeps protection with the file wherever it goes. A forwarded copy will not open for someone who is not a named recipient, and withdrawing a leaver's rights stops their stored copies opening once their offline licence lapses. Licences can be cached for a set period, so directors can still read on flights."
+  why_not:
+    A: "A view-only portal keeps files off devices and makes withdrawal simple, which suits many boards, but directors reading on long flights would have no access to the papers."
+    B: "A password stops casual readers, but it travels with the forwarded file to whoever is told it, and a leaver keeps both the files and the passwords."
+    C: "Watermarks deter leaks and help trace them, but the forwarded copy still opens for the adviser, and the leaver can still read each paper held."
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

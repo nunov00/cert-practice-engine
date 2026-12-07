@@ -1,0 +1,31 @@
+id: cissp-d7-7.9-0008
+subdomain: '7.9'
+difficulty: hard
+stem: A logistics firm's change board approves about 150 changes a week, judging each on its risk, test evidence and back-out
+  plan. One Saturday, a storage firmware upgrade and a database failover rehearsal, each approved and tested on its own, ran
+  in the same window; the failover moved the warehouse database onto the array being upgraded, and the warehouse stopped for
+  six hours. Which change BEST prevents a repeat?
+options:
+  A: Test each change in staging together with the others scheduled for its window
+  B: Have each request list the systems the change depends on, for the board to review
+  C: Allow one change per production platform in each window, approved in turn
+  D: Check each window's changes against the CMDB dependency map for shared components
+answer: D
+explanation:
+  why_correct: "Each change was sound alone; the outage came from two changes meeting on a shared component in the same window.
+    Checking the schedule against the dependency map finds changes that touch the same components, so the board can re-time
+    or combine them. It works across 150 changes a week without slowing unrelated ones."
+  why_not:
+    A: "Testing changes together would show the clash, but staging rarely mirrors shared production storage, and integrated
+      tests for each window's mix of 150 weekly changes are impractical."
+    B: "Listing dependencies improves each request, but each requester sees only their own change, so neither team would know
+      the other planned to use the same array that night."
+    C: "Serialising changes per platform avoids clashes on one platform, but these two changes ran on different platforms,
+      storage and database, so the rule would have allowed both."
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

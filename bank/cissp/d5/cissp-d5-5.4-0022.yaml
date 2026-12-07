@@ -1,0 +1,23 @@
+id: cissp-d5-5.4-0022
+subdomain: '5.4'
+difficulty: hard
+stem: "A retailer's checkout service calls the payments, loyalty and shipping APIs for each signed-in customer, forwarding the customer's access token, which each API accepts. Each API must apply that customer's own permissions. Testers who took over the shipping API's host used the tokens it received to issue refunds through the payments API. Which change BEST fits?"
+options:
+  A: "Access tokens valid for five minutes, so that captured tokens expire soon after capture"
+  B: "Calls made with checkout's own credential, passing the customer's ID in a signed header"
+  C: "Token exchange by checkout for each call, giving each API a token for itself and that customer"
+  D: "Mutual TLS on the payments API, accepting calls from checkout's certificate alone"
+answer: C
+explanation:
+  why_correct: "The flaw is that one token is good at each API, so any service that receives it can replay it elsewhere. With token exchange, checkout trades the customer's token at the authorization server for a token whose audience is one API and whose scope is what that call needs. A compromised shipping host then holds tokens that the payments API rejects, while each API still sees and applies the customer's own identity."
+  why_not:
+    A: "Short lifetimes limit how long a stolen token is useful, but the testers used the tokens as they arrived, well within five minutes."
+    B: "This stops forwarding user tokens, but the APIs must then trust checkout to name any customer, so a compromise of checkout lets it act as every customer, not only those signing in at the time."
+    D: "Mutual TLS would block this exact path to payments, but the tokens the shipping host captured would still work at the loyalty API, and each new API would need the same patch."
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

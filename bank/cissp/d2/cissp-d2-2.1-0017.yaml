@@ -1,0 +1,32 @@
+id: cissp-d2-2.1-0017
+subdomain: '2.1'
+difficulty: hard
+stem: A retailer must classify each store of customer personal data before a new privacy law takes effect in nine months.
+  Its configuration database lists 300 systems that IT manages. Marketing analysts often export customer lists to analytics
+  and survey tools that they buy on company cards. Which approach BEST identifies the data to be classified?
+options:
+  A: Ask each system owner to list the customer data that their system holds and shares
+  B: Run a discovery scanner across the file shares, databases and mail stores IT manages
+  C: Trace customer data from each point of collection to each place it is sent or copied
+  D: Start from the configuration database, rating each listed system by the data it holds
+answer: C
+explanation:
+  why_correct: Classification can only cover data the organisation knows it has. Here a significant share of customer data
+    leaves the managed systems through users' own exports to tools that IT does not run and the configuration database
+    does not list. Following the data from where it is collected to everywhere it goes, through interviews with the
+    business, system interfaces, egress records and purchases, finds those copies as well as the managed stores, so each
+    can then be classified and given an owner.
+  why_not:
+    A: System owners know their systems' contents and interfaces, so their input is needed, but they rarely know what users
+      export by hand, and the analysts' lists in purchased tools would not appear in their answers.
+    B: Discovery scanning finds personal data reliably and at scale in the stores it can reach, but the scope is the stores
+      IT manages, and the tools bought on company cards sit outside them.
+    D: The configuration database is a sensible starting point for an inventory, but it lists only the 300 systems IT
+      manages, so the tools the analysts bought themselves would be missed from the start.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

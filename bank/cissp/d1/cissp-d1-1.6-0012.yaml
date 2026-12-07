@@ -1,0 +1,36 @@
+id: cissp-d1-1.6-0012
+subdomain: '1.6'
+difficulty: hard
+stem: At an insurer, the logging standard requires API gateways to keep full request bodies for a year so that fraud
+  investigators can replay disputed transactions, and the privacy standard bars storing customers' health details in logs.
+  Claims APIs carry health details in their request bodies, and three teams building claims services have each asked
+  which standard to follow. What should the CISO do?
+options:
+  A: Grant each claims team an exception to the logging standard, approved by its risk owner
+  B: Rule that the privacy standard prevails, under the group's order of precedence for documents
+  C: Have the two standards' owners agree a rule for health data in logs, and amend both
+  D: Issue a procedure for claims teams to mask health details before request bodies are logged
+answer: C
+explanation:
+  why_correct: The teams are not deviating from the standards; the standards contradict each other, so any team that builds
+    a claims service breaches one of them. Each standard protects a real interest, fraud evidence on one side and privacy on
+    the other, and the people who own those requirements are the ones who should settle how health data in logs is handled,
+    for example by keeping the bodies in a separately protected store with tighter access. Writing that rule into both
+    standards fixes the conflict once, for these teams and the next ones.
+  why_not:
+    A: An exception suits one system that cannot meet a standard. Here three teams have already hit the same clash and more
+      claims services will follow, so exceptions would pile up while the standards still contradict each other, and the
+      fraud team would lose its evidence without having agreed to it.
+    B: An order of precedence is a sound way to settle a clash between a higher and a lower document, but these are two
+      standards at the same level protecting different interests. Applying it mechanically drops the fraud investigators'
+      requirement without anyone weighing what that costs.
+    D: Masking looks like it satisfies both, but masked bodies are no longer full request bodies, so the logging standard is
+      still breached and fraud investigators cannot replay what was sent. A procedure says how to meet a standard; it cannot
+      settle a conflict between two of them.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

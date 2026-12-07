@@ -1,0 +1,32 @@
+id: cissp-d4-4.1-0042
+subdomain: '4.1'
+difficulty: hard
+stem: A health trust's 25 clinics reach its central records system and call servers over 50 Mbps WAN links, and their IP
+  phones carry appointment and triage calls. Several times a day calls break up for minutes, and link graphs show the links
+  full at those moments with imaging uploads, staff training videos and software updates. Faster links are a year away.
+  Which change BEST protects the calls?
+options:
+  A: Voice traffic marked and given a capped priority queue on each WAN link
+  B: The phones moved to a voice VLAN, apart from clinical and office devices
+  C: Training video streams limited at each clinic to a fixed share of its link
+  D: Imaging uploads and software updates scheduled outside clinic opening hours
+answer: A
+explanation:
+  why_correct: The calls fail because the WAN link is congested, and the congestion comes from several sources at times
+    nobody controls. Marking voice packets and serving them from a priority queue on each WAN link lets calls through
+    whatever else is filling the link, and capping that queue stops voice from starving the clinical traffic. It protects
+    the calls without waiting for faster links or removing any of the other traffic.
+  why_not:
+    B: A voice VLAN separates and identifies phone traffic on the clinic LAN, which is good practice, but the calls still
+      share the same congested WAN link, where a VLAN gives them no precedence.
+    C: Limiting video removes one source of congestion, but imaging uploads and updates can still fill the link on their
+      own, so calls would still break up whenever those run.
+    D: Moving updates to the night is sensible, but imaging uploads are needed for same-day care and cannot simply wait,
+      and the training videos would still fill the link during the day.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

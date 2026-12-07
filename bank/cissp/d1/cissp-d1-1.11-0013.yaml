@@ -1,0 +1,34 @@
+id: cissp-d1-1.11-0013
+subdomain: '1.11'
+difficulty: hard
+stem: A retailer approved a SaaS HR provider after reviewing its SOC 2 Type II report, which found no exceptions. Months
+  later, attackers signed in to the platform as an HR administrator who had left the retailer four months earlier, and
+  exported staff records. The retailer relies on assurance reports for about 70 SaaS suppliers. Which change to its
+  supplier risk programme BEST addresses this?
+options:
+  A: Require each SaaS supplier to support sign-in through the retailer's own identity provider
+  B: Obtain bridge letters from each SaaS supplier for the months after its latest report
+  C: Reassess the HR provider in depth, with testing of its own account management controls
+  D: Assign owners for the customer-side controls each report relies on, and test them yearly
+answer: D
+explanation:
+  why_correct: An assurance report covers the supplier's controls and lists the controls it assumes each customer runs,
+    such as removing access for the customer's own leavers. The leaver's account was the retailer's to remove, so the
+    supplier's clean report was accurate and the gap was on the retailer's side. Giving each of those complementary
+    customer controls an owner, and testing them, closes this gap and the similar ones across the other 70 suppliers,
+    whatever each control is.
+  why_not:
+    A: Single sign-on through the retailer's identity provider would have cut off this leaver, and it is a good requirement.
+      But it covers only one kind of customer-side control, and many suppliers' reports rely on others too, such as
+      configuring sharing settings, approving integrations or reviewing access logs, which would stay unowned.
+    B: Bridge letters cover the gap between a report's period and today, which matters when a report is old. The problem
+      here was not a period without assurance, but a control the report left to the retailer.
+    C: A deeper reassessment is the usual reaction to an incident at a supplier, but the report found the provider's controls
+      working, and the account that was misused belonged to a person the retailer itself should have removed.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending

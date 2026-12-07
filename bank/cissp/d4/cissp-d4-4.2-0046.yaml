@@ -1,0 +1,32 @@
+id: cissp-d4-4.2-0046
+subdomain: '4.2'
+difficulty: hard
+stem: A distribution centre's conveyor and scanning systems connect through a core of two switches stacked to run as one
+  logical switch, each switch fed from its own power supply. This year the whole core went down twice, once when a software
+  fault crashed it and once during a firmware upgrade, and each outage halted shipping for about an hour. Which change BEST
+  fits?
+options:
+  A: A third switch added to the stack, so that it survives the loss of any one member
+  B: Firmware upgrades done member by member with the vendor's in-service upgrade feature
+  C: Two separately managed core switches, with each access switch linked to both of them
+  D: A preconfigured spare core switch kept on site, for staff to swap in when the stack fails
+answer: C
+explanation:
+  why_correct: A stack gives hardware redundancy, but its members share one control plane and one software image, so a
+    software fault or an upgrade can take down every member at once, which is what happened twice. Two independently
+    managed switches, each linked to each access switch, are separate failure domains. One can crash or be upgraded while
+    the other keeps traffic moving, which covers both kinds of outage seen this year.
+  why_not:
+    A: A third member protects against one switch's hardware failing, but it runs the same shared control software, so the
+      next software fault or upgrade would still take the whole stack down.
+    B: In-service upgrades are designed to avoid exactly the upgrade outage, but they rely on the same shared control plane,
+      and they do nothing for a software fault like the one that crashed the core.
+    D: A cold spare suits a hardware failure, but swapping and bringing a core switch into service takes about as long as
+      the outages already seen, and a software fault in the shared image could recur on the spare.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  check_verdict: pending
