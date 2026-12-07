@@ -1,6 +1,6 @@
 id: cissp-d5-5.4-0022
 subdomain: '5.4'
-difficulty: hard
+difficulty: medium
 stem: "A retailer's checkout service calls the payments, loyalty and shipping APIs for each signed-in customer, forwarding the customer's access token, which each API accepts. Each API must apply that customer's own permissions. Testers who took over the shipping API's host used the tokens it received to issue refunds through the payments API. Which change BEST fits?"
 options:
   A: "Access tokens valid for five minutes, so that captured tokens expire soon after capture"
@@ -21,3 +21,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
+  options_only: obvious

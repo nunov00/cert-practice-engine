@@ -1,6 +1,6 @@
 id: cissp-d3-3.7-0012
 subdomain: '3.7'
-difficulty: hard
+difficulty: medium
 stem: "A card processor's 9,000 payment terminals each keep one encrypted link to its host open for weeks, carrying tens of gigabytes under a single 3DES session key. The terminals' hardware supports no other cipher, and replacements are two years away. Card numbers and fixed message headers recur constantly in the traffic. Which interim change BEST protects the links?"
 options:
   A: "Three-key 3DES in place of two-key, keeping each link and its session key as now"
@@ -21,3 +21,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
+  options_only: not_obvious

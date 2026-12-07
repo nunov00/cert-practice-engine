@@ -1,6 +1,6 @@
 id: cissp-d8-8.5-0019
 subdomain: '8.5'
-difficulty: hard
+difficulty: medium
 stem: "An e-commerce platform lets its 20,000 merchants edit their order-confirmation emails, written in the same server-side template language as the platform's own pages. A tester's template read the platform's database credentials from the server's environment. Merchants use templates only to insert order details and to show or hide sections. Which rule should the secure coding standard set?"
 options:
   A: "HTML-encode each value a merchant template outputs, using the engine's auto-escaping"
@@ -21,3 +21,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-07-daily-cissp
   check_verdict: pending
+  options_only: not_obvious
