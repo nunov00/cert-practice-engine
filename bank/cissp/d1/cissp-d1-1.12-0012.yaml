@@ -1,0 +1,34 @@
+id: cissp-d1-1.12-0012
+subdomain: '1.12'
+difficulty: medium
+stem: A utility's call centre has high staff turnover, and new agents start taking customer calls after two weeks of product
+  training. This year most account takeovers began with callers persuading agents to change a customer's contact details, and
+  most of the agents involved were in their first two months. Security awareness is an e-learning course due within 90 days
+  of joining. Which change is MOST likely to reduce these takeovers?
+options:
+  A: Caller verification practice built into the product training that precedes live calls
+  B: The awareness e-learning made due in each new agent's first week, before they take calls
+  C: Monthly simulated social-engineering calls to each agent, with coaching for those who fail
+  D: An experienced agent listening in on each new agent's calls for their first two months
+answer: A
+explanation:
+  why_correct: The failures come from new agents, at the start of their time on the phones, and the skill they lack is a
+    specific one, holding to verification when a caller pushes. Practising that inside the product training they already
+    complete, with realistic calls before they go live, turns awareness into a trained habit at the moment they need it, and
+    it reaches each new starter however fast turnover runs.
+  why_not:
+    B: Moving the course earlier fixes its timing, but a general e-learning course builds awareness of social engineering, not
+      the practised skill of refusing a persuasive caller, so new agents would still meet the real pressure untrained.
+    C: Simulated calls with coaching suit an established workforce, but here the risk sits in the first weeks, and coaching after
+      a failed monthly test reaches a new agent only after some of their riskiest calls have already been handled.
+    D: Close supervision helps new agents, but it is costly, and with high turnover the experienced agents needed to listen in
+      are scarce. It also leaves new agents without the skill once supervision ends.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,35 @@
+id: cissp-d2-2.3-0020
+subdomain: '2.3'
+difficulty: medium
+stem: An insurer will let 300 partner garages check, before each repair, whether a customer's policy covers it, and see the
+  excess and the approved repair limit. Its existing claims API returns the whole policy record, including the holder's
+  address, driving history and payment details. The garages will make about 5,000 checks a day. Which way of providing the
+  data BEST fits?
+options:
+  A: The claims API, called by the garage network's central system, which passes garages only the cover fields
+  B: A coverage API, called by each garage, returning only cover status, excess and repair limit
+  C: A coverage API, called by each garage, returning the policy record without payment details
+  D: The claims API, called by each garage, with its queries audited monthly against its repair jobs
+answer: B
+explanation:
+  why_correct: The garages need three facts per vehicle, and anything more that the interface returns is exposed at 300 sites,
+    thousands of times a day, to whoever controls a garage's credentials. A coverage API that returns only those fields means
+    a compromised or curious garage can learn no more than it needs, whatever else goes wrong, while each garage still
+    authenticates and can be logged on the new interface.
+  why_not:
+    A: Passing garages only the cover fields protects them from seeing the rest, but the garage network's central system still
+      receives the full record for each of the 5,000 daily checks, so the exposure moves to a third party rather than going
+      away.
+    C: Removing payment details cuts the most sensitive field, but each garage still receives the holder's address and driving
+      history on every check, which it does not need to confirm cover.
+    D: Auditing queries against repair jobs can catch misuse, but only after the full records have been seen, and a garage making
+      checks for real jobs still receives far more than it needs on each one.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

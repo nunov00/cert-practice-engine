@@ -1,0 +1,32 @@
+id: cissp-d7-7.5-0008
+subdomain: '7.5'
+difficulty: hard
+stem: A clinic group's storage arrays hold patient records on unencrypted solid-state drives. Under the support contract,
+  the vendor replaces a failed drive within hours and ships it to its own lab for failure analysis. About a dozen drives fail
+  each year, and the arrays are due for replacement in three years. Which practice BEST protects the data on failed drives?
+options:
+  A: Overwrite each failed drive with a sanitisation tool before the vendor collects it
+  B: Pay for the vendor's drive-retention option, destroying failed drives on site
+  C: Require the vendor's lab to certify each drive's destruction after its analysis
+  D: Degauss each failed drive on site before handing it to the vendor for analysis
+answer: B
+explanation:
+  why_correct: "A failed drive cannot be relied on to accept a wipe, and the records on it stay readable to anyone who repairs
+    or reads its flash chips. Keeping failed drives, which vendors offer for a fee, and destroying them on site means patient
+    data never leaves the group's custody, at a modest cost for a dozen drives a year."
+  why_not:
+    A: "Overwriting is the normal way to sanitise working media, but a failed drive may not accept writes at all, and
+      wear-levelling on solid-state drives leaves data in blocks an overwrite does not reach."
+    C: "A destruction certificate is a common contract control, but the drives are read in the vendor's lab before they are
+      destroyed, so the records leave the group's custody first, and the certificate only attests to what happens later."
+    D: "Degaussing erases magnetic disks, but solid-state drives store data in flash memory, which a degausser does not
+      affect, so the data would survive."
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: fail
+  options_only: not_obvious

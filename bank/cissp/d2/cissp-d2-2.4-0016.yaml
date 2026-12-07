@@ -1,0 +1,37 @@
+id: cissp-d2-2.4-0016
+subdomain: '2.4'
+difficulty: hard
+stem: An HR software provider runs payroll for 400 client companies, acting as their processor under each client's standard
+  processing agreement. Product managers want to sell salary benchmarking reports built from that payroll data, and counsel
+  confirms that suitably aggregated figures would identify no employee or client. What should the provider's privacy lead
+  recommend?
+options:
+  A: Anonymise the payroll records first, and build the reports from the anonymised copy
+  B: Build the reports from aggregates, publishing figures where ten or more clients contribute
+  C: Update the provider's own privacy notice to cover benchmarking, then build the reports
+  D: Seek each client's written agreement, and build the reports from agreeing clients' data
+answer: D
+explanation:
+  why_correct: As a processor, the provider may use the payroll data only on its clients' instructions, for the service they
+    engaged it to run. Building a product of its own from that data is a new purpose that the clients, as controllers, have
+    not authorised. Even if the output identifies no one, anonymising or aggregating the records is itself processing for the
+    provider's own ends. Agreement from each client, for example through a contract amendment, brings the new use within the
+    clients' instructions, lets each client check the use against its own obligations to its employees, and leaves out
+    clients who refuse.
+  why_not:
+    A: Anonymisation reduces the risk of the output, but making the anonymised copy is itself processing of the clients' personal
+      data for a purpose they never instructed, which takes the provider outside its role as processor.
+    B: Minimum group sizes are good practice for publishing aggregates, and counsel has confirmed the figures would be safe, but
+      whether the output is identifying is not the issue. The provider has no authority to use the clients' data for its own
+      product in the first place.
+    C: A privacy notice explains processing that an organisation decides on as controller. The provider is not the controller of
+      this data, and its own notice cannot give it rights over data it processes for clients.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d6-6.1-0027
+subdomain: '6.1'
+difficulty: medium
+stem: A retailer's yearly card data security assessment has used the same scope for three years, the payment network segment
+  and the systems connected to it, each year confirmed by segmentation tests. This year the retailer moved customer service,
+  including refunds, onto a cloud ticketing service. The assessor starts in two months. Which step BEST validates the scope
+  before then?
+options:
+  A: Segmentation tests of the payment segment from each of the other network segments
+  B: Data-flow diagrams updated by each system owner and approved by the CISO
+  C: A discovery scan of systems and data stores, cloud services included, for card numbers
+  D: A review of last year's scope with the assessor, adding new links to the payment segment
+answer: C
+explanation:
+  why_correct: "Scope follows the data, not the network design. Customer service now runs on a cloud service outside the
+    payment segment, which the segmentation tests never reach, yet refund requests are exactly where customers and agents
+    tend to type card numbers. A discovery scan for card numbers across systems and data stores, cloud services included,
+    shows where card data actually sits, so the scope can be set from evidence before the assessor arrives."
+  why_not:
+    A: "Segmentation tests are the right way to confirm that the known payment segment is isolated, but they only test the
+      boundary of the segment already in scope. They cannot show card data that has turned up somewhere else entirely."
+    B: "Updated data-flow diagrams are useful, but owners draw the flows the systems are meant to have. Card numbers that
+      customers paste into refund tickets are not a designed flow, so the diagrams would miss them."
+    D: "Reviewing the scope with the assessor is good practice, but adding only new links to the payment segment misses the cloud
+      ticketing service, which holds data without ever connecting to that segment."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

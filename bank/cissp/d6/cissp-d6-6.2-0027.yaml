@@ -1,0 +1,37 @@
+id: cissp-d6-6.2-0027
+subdomain: '6.2'
+difficulty: hard
+stem: A smart-meter maker wrote its own AES-GCM routine to fit its meters' small microcontroller, and its head-end servers
+  decrypt the meters' messages with a port of the same code. Before certification, the maker wants evidence that the routine
+  implements the standard correctly. Which test BEST provides it?
+options:
+  A: Round-trip tests of each message length up to the maximum, under random keys and nonces
+  B: A review of the routine's source code by an outside cryptography specialist
+  C: An interoperability test of meters with the head-end, covering each message type
+  D: The standard's published test vectors run through the routine, invalid tags included
+answer: D
+explanation:
+  why_correct: "Correctness against a standard needs an independent oracle. Published test vectors give the exact ciphertext
+    and tag that a correct implementation must produce for given keys, nonces, data and associated data, and vectors with
+    altered tags show whether the routine rejects them. Because the head-end runs a port of the same code, any mistake in
+    the routine is shared by both ends, so only an outside reference such as the vectors can expose it. This is how
+    cryptographic module validation programmes check algorithm implementations."
+  why_not:
+    A: Round trips show only that decryption undoes encryption. A routine that computes the counter blocks or the
+      authentication tag wrongly, but consistently, passes every round trip while producing output no standard
+      implementation would accept or verify.
+    B: A specialist review is valuable, especially for side channels and nonce handling, but it is an expert's judgement
+      on reading the code. Subtle arithmetic errors in the tag computation are easy to miss by reading, and a review does
+      not give the reproducible evidence of conformance that known-answer tests do.
+    C: Interoperability testing is the usual proof of correctness when the other end is an independent implementation. Here
+      the head-end runs a port of the meters' own code, so a shared error makes meter and head-end agree with each other
+      while both depart from the standard.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: fail
+  options_only: obvious

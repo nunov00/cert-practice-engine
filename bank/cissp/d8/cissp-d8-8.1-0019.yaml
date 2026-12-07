@@ -1,0 +1,32 @@
+id: cissp-d8-8.1-0019
+subdomain: '8.1'
+difficulty: hard
+stem: A maker of hospital infusion pumps is starting the design of a new model. Hospitals keep pumps in service for about 15
+  years, connected to their clinical networks, and rarely take them out of use for maintenance. Which security practice is
+  MOST important to build in at the design stage?
+options:
+  A: Firmware that can be updated in the field, accepting only updates the maker has signed
+  B: A penetration test of the finished design before it goes for regulatory approval
+  C: A software bill of materials for each firmware release, shared with hospitals
+  D: A secure coding standard for the firmware, enforced by static analysis on each build
+answer: A
+explanation:
+  why_correct: "Over 15 years on hospital networks, new flaws will be found in the pump's software however carefully it is
+    built. Only a design-time decision can make them fixable: a field update path that accepts only firmware the maker has
+    signed so that it cannot become an attack route itself. Adding this after launch would mean new hardware."
+  why_not:
+    B: "A pre-approval penetration test finds flaws present at launch, but it cannot prevent the ones discovered over the
+      following 15 years, which the pump would then have no safe way to receive fixes for."
+    C: "A software bill of materials lets hospitals see quickly whether a new flaw affects their pumps, but knowing about a flaw
+      does not help if the pump cannot be patched."
+    D: "A secure coding standard with static analysis reduces the flaws that ship, and it is good practice, but no standard
+      removes them all, and the remaining ones need a way to be fixed in the field."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

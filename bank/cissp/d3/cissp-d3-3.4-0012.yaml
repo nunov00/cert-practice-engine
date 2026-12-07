@@ -1,0 +1,25 @@
+id: cissp-d3-3.4-0012
+subdomain: '3.4'
+difficulty: medium
+stem: "A broker's order gateway, written in C++, runs with address randomisation and non-executable data memory. In one connection, testers used a bug to read where the gateway's code was loaded and another to overwrite a saved return address, chaining short fragments of the gateway's own code that submitted orders in other clients' sessions. Which capability BEST blocks this technique?"
+options:
+  A: "Hardware shadow stacks, so that each return must match a protected copy of its address"
+  B: "Re-randomisation of the gateway's code layout at short intervals while it runs"
+  C: "Control-flow guard, checking each indirect call against a list of valid targets"
+  D: "A system-call filter limiting the gateway to the calls it makes in normal use"
+answer: A
+explanation:
+  why_correct: "This is return-oriented programming: the attacker runs no new code, so non-executable memory does not apply, and the address leak defeats randomisation. The chain works by corrupting return addresses. A hardware shadow stack, such as Intel CET, keeps a copy of each return address in memory that ordinary writes cannot change, and faults when a return does not match it, so the first corrupted return stops the chain."
+  why_not:
+    B: "Re-randomising while running shortens the time a leaked address stays valid, but here the leak and the overwrite came in the same connection, well inside any practical re-randomisation interval."
+    C: "Control-flow guard protects forward edges, indirect calls and jumps. The chain here is built from corrupted returns, the backward edge, which it does not check."
+    D: "A system-call filter is strong when an exploit needs unusual calls, such as starting a shell. Submitting orders uses exactly the network and file calls the gateway makes every day, so the filter lets them through."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,38 @@
+id: cissp-d1-1.5-0016
+subdomain: '1.5'
+difficulty: hard
+stem: After a conveyor outage, a logistics firm ran a blameless post-incident review, telling participants their statements
+  would be used to fix causes and for nothing else. The statements show that an engineer disabled a safety interlock after
+  his change request to do so had been refused. The operations director now wants him disciplined. What should the security
+  manager recommend?
+options:
+  A: Open a separate HR investigation that gathers its own evidence, without the review statements
+  B: Give HR the review statements, telling the participants in writing that their use has changed
+  C: Have the review's facilitator brief HR on the facts found, without passing on the statements
+  D: Close the matter within the review, keeping to the terms that participants were given
+answer: A
+explanation:
+  why_correct: The review is an operational investigation, run to find and fix causes, and it got candid statements by
+    promising they would serve no other purpose. Disciplining someone is an administrative investigation with a different
+    purpose and its own fairness requirements, such as telling the employee what is alleged and hearing his side. A separate
+    HR inquiry can gather its own evidence, including the refused change request, system records and an interview with the
+    engineer, so a deliberate breach can still be dealt with while the review keeps the trust it depends on.
+  why_not:
+    B: Being open about a change of use is better than using statements quietly, but the statements were given on the terms that
+      they would be used to fix causes and for nothing else. Changing those terms afterwards is unfair to the people who gave
+      them, and staff will stop speaking freely in future reviews once they see a promise of that kind withdrawn.
+    C: Having the facilitator pass on the findings looks like a middle way, but it still feeds what participants said under the
+      review's promise into a disciplinary case, only second-hand, so the case rests on evidence HR cannot test and the
+      review's terms are broken all the same.
+    D: Blameless reviews rightly keep honest mistakes out of discipline, but disabling a safety interlock after the change was
+      refused is a deliberate breach, not an error, and the review's promise covers how its statements are used, not whether
+      misconduct can be pursued by other means.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

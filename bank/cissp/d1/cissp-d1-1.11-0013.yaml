@@ -1,0 +1,35 @@
+id: cissp-d1-1.11-0013
+subdomain: '1.11'
+difficulty: medium
+stem: A mobile operator buys its radio equipment from a vendor that the country's cyber security agency warns could be
+  compelled by its home state to disrupt the networks it supplies. The vendor's engineers support the equipment remotely, and
+  it ships software updates every few weeks. Which measure BEST reduces this risk?
+options:
+  A: Have an independent lab review the vendor's source code before each release goes live
+  B: Monitor the vendor's equipment for unusual traffic, alerting the operations centre
+  C: Contract for audit rights, with penalties for any outage that its equipment causes
+  D: Restrict the vendor to a capped share of radio sites, kept out of the core network
+answer: D
+explanation:
+  why_correct: The threat is a supplier that may be made to act against the operator, so the harm to limit is a deliberate
+    outage. Capping the vendor's share of radio sites, with other suppliers covering the rest, and keeping it out of the core
+    network, where one failure stops the whole service, bounds what any action by the vendor could disrupt. It works whether
+    the harm arrives through an update, remote support or a hidden function, and it does not depend on detecting or deterring
+    a state.
+  why_not:
+    A: An independent review of source code is a real practice for high-risk vendors and can find flaws and planted logic. But
+      with releases every few weeks, the review cannot keep pace, and it checks source code rather than the binaries shipped
+      and the remote access the vendor keeps, so a disruptive change could still reach the network.
+    B: Monitoring the equipment for unusual connections is useful for spotting misuse, but the warning is about disruption, which
+      monitoring reports only once the network is already failing. It does not limit how much of the service is lost.
+    C: Audit rights and penalties suit a supplier that might be careless. A vendor compelled by its own state would not be
+      deterred by contract penalties, and compensation after a national outage does not restore the service.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

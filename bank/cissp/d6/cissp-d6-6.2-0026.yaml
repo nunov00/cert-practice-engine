@@ -1,0 +1,33 @@
+id: cissp-d6-6.2-0026
+subdomain: '6.2'
+difficulty: medium
+stem: A health insurer's new mobile app shows members their claims and lets them photograph receipts. It embeds third-party
+  libraries for analytics, crash reporting and document scanning, supplied in compiled form. Before launch, the privacy
+  officer wants evidence of what claim data and images the app leaves on a phone after a member signs out. Which test BEST
+  provides it?
+options:
+  A: Sessions run on test phones through sign-out, then each phone's storage examined forensically
+  B: Static analysis of the app's source code, tracing where claim data and images are written
+  C: A review of the app's storage design and of each library's published privacy notes
+  D: Dynamic tests of the backend API, checking what it returns once a member signs out
+answer: A
+explanation:
+  why_correct: "The question is what actually ends up on the device, and much of the code that writes data there is compiled
+    third-party code the team cannot read. Using the app as members would, then examining the phones' storage forensically,
+    shows every cache, temporary image, log and database file left behind, whichever component wrote it."
+  why_not:
+    B: "Static analysis traces the team's own code well, but the analytics, crash-reporting and scanning libraries arrive
+      compiled, so whatever they cache or log would not appear in the source being analysed."
+    C: "A design review shows what the app is meant to store, and published privacy notes show what each supplier says its
+      library does. Neither is evidence of what is actually written to the phone."
+    D: "Checking that the backend refuses requests after sign-out is a sound test of session handling, but it looks at the
+      server. It says nothing about data and images already saved on the phone itself."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

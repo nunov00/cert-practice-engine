@@ -1,0 +1,33 @@
+id: cissp-d7-7.1-0008
+subdomain: '7.1'
+difficulty: hard
+stem: A furniture retailer finds a copycat website using its brand, taking orders and card payments for goods that never
+  arrive. Its lawyers intend to sue the operators and to give the police a file. The site's payment page and the bank details
+  it shows have changed twice this week. What should the retailer's investigator do FIRST?
+options:
+  A: Capture the site's pages and payment details with a web-capture tool, hashing each capture
+  B: Report the site to its hosting provider and registrar, asking for it to be taken down
+  C: Send the hosting provider a request to preserve the site's account and access records
+  D: Warn customers through the retailer's channels, describing the site and how to report losses
+answer: A
+explanation:
+  why_correct: "What the site shows now, including the bank details victims paid into, is evidence for both the lawsuit and
+    the police, and it keeps changing. A documented, hashed capture takes minutes and fixes that content in a form a court
+    can rely on, before a takedown removes it or the operators change it again. Takedown and preservation requests follow at
+    once."
+  why_not:
+    B: "Taking the site down limits harm and should follow quickly, but once it is gone, the pages and bank details customers
+      saw can no longer be captured, and a takedown request also warns the operators."
+    C: "A preservation request secures records only the provider holds, such as account details and access logs, and is an
+      important next step. It does not record what the site displayed, which has already changed twice this week."
+    D: "Warning customers reduces further losses and is part of the response, but it does nothing to secure the evidence the
+      lawyers and police will need."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

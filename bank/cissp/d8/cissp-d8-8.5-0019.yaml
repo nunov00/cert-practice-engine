@@ -1,0 +1,25 @@
+id: cissp-d8-8.5-0019
+subdomain: '8.5'
+difficulty: medium
+stem: "An e-commerce platform lets its 20,000 merchants edit their order-confirmation emails, written in the same server-side template language as the platform's own pages. A tester's template read the platform's database credentials from the server's environment. Merchants use templates only to insert order details and to show or hide sections. Which rule should the secure coding standard set?"
+options:
+  A: "HTML-encode each value a merchant template outputs, using the engine's auto-escaping"
+  B: "Reject merchant templates containing known dangerous names, such as class or environment references"
+  C: "Render merchant templates in the engine's sandboxed mode, which blocks access to internal objects"
+  D: "Render merchant templates with a logic-less engine that can fill in named fields and sections alone"
+answer: D
+explanation:
+  why_correct: "This is server-side template injection: a full template language can reach objects inside the server, and from there the environment or code execution. Merchants need only field substitution and conditional sections, which a logic-less engine provides with no expressions or object access at all, so there is nothing to escape from. Fitting the engine's power to what untrusted authors need removes the attack surface instead of guarding it."
+  why_not:
+    A: "Auto-escaping protects email readers from injected HTML, but the attack runs on the server while the template is rendered, before any output exists to escape."
+    B: "Blocklists of dangerous names are routinely bypassed through string building, attribute lookups and alternative paths to the same objects in expressive template languages."
+    C: "A sandboxed mode is a reasonable control when authors need a full language, but sandboxes in expressive engines have repeatedly been escaped, and these merchants need none of that power."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

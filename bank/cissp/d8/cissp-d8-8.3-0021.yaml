@@ -1,0 +1,34 @@
+id: cissp-d8-8.3-0021
+subdomain: '8.3'
+difficulty: medium
+stem: A bank's mobile app backend passes static analysis, a dynamic scan and dependency checks on each fortnightly release,
+  plus a yearly penetration test. A researcher found an undocumented diagnostics endpoint, added by a developer last spring,
+  that returned other customers' session data; the code did just what its author intended. Which assessment would BEST catch
+  such additions before future releases ship?
+options:
+  A: A dynamic scan seeded with the API specification, so each documented endpoint is tested
+  B: Runtime monitoring that alerts on calls to endpoints missing from the API specification
+  C: A review of each release's attack-surface changes, such as new routes and permissions
+  D: A penetration test of each release, focused on the features listed in its release notes
+answer: C
+explanation:
+  why_correct: "The endpoint was not a coding slip that tools flag; it was an unplanned addition to what the backend exposes.
+    Comparing each release's attack surface with the previous one, from routes, parameters and permissions in the code
+    and build, surfaces each new entry point, documented or not, so someone can ask whether it should exist before the
+    release ships."
+  why_not:
+    A: "Seeding a scan with the specification fixes a crawler's blind spots for documented endpoints, but this endpoint was
+      undocumented, so it would still go untested."
+    B: "Alerting on calls to unlisted endpoints is a useful detective control, but it fires only once the endpoint is live and
+      someone is calling it, which is after the release has shipped."
+    D: "Focused testing of each release is valuable, but it follows the release notes, and an undocumented diagnostics
+      endpoint would not appear in them."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

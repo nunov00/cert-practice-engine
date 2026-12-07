@@ -1,0 +1,25 @@
+id: cissp-d5-5.6-0019
+subdomain: '5.6'
+difficulty: medium
+stem: "A bank requires its 200 cloud administrators to sign in with FIDO2 security keys that it issues, whose private keys cannot leave the hardware. Its identity provider accepts any passkey at registration, and a review found that many administrators had registered passkeys saved in personal password managers, which sync them to their other devices. Which change BEST enforces the requirement?"
+options:
+  A: "Require user verification, by PIN or biometric, at each passkey sign-in"
+  B: "Accept at registration only passkeys whose verified attestation names an approved key model"
+  C: "Allow passkey registration only from the bank's managed laptops, after an MFA sign-in"
+  D: "Have each administrator's manager approve each new passkey registered to their account"
+answer: B
+explanation:
+  why_correct: "At registration an authenticator can send an attestation statement, signed by its maker, that identifies its model (its AAGUID). If the identity provider verifies that signature and accepts only the bank's approved key models, a synced passkey, which carries no such attestation, cannot be registered. The AAGUID alone is not enough, because without a verified attestation any authenticator could claim one."
+  why_not:
+    A: "User verification proves the person unlocked the authenticator, but synced passkeys in password managers support it too, so it says nothing about where the key is stored."
+    C: "Managed laptops narrow where registration happens, but a personal password manager running on a managed laptop can still create and sync a passkey there."
+    D: "Manager approval adds oversight of new registrations, but the manager sees the same registration request and cannot tell a hardware key from a synced passkey."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

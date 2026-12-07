@@ -1,0 +1,35 @@
+id: cissp-d1-1.8-0012
+subdomain: '1.8'
+difficulty: medium
+stem: A drug maker's research director copied clinical trial data to her personal cloud storage to work while travelling,
+  breaching the data handling policy. The data has been recovered, with no sign that anyone else saw it. Last year two lab
+  technicians were dismissed through HR for the same act. Her division head asks to handle it himself, as she leads a
+  regulatory filing due next month. What should the CISO recommend?
+options:
+  A: Refer it to HR under the disciplinary process once next month's regulatory filing is submitted
+  B: Refer it to HR under the disciplinary process now, noting the data's recovery as mitigation
+  C: Refer it to her division head, who manages her conduct and knows what the filing needs
+  D: Refer it to the ethics committee, as a case involving a senior member of staff
+answer: B
+explanation:
+  why_correct: Personnel security policies only deter if they are enforced the same way for everyone. The technicians' cases
+    went through HR's disciplinary process, so this one should too, and promptly, while the facts are fresh. The CISO's role
+    is to report the breach and the facts, not to set the sanction; HR can weigh the recovery and the lack of any further
+    disclosure as mitigation, so consistency does not mean the outcome must be the same.
+  why_not:
+    A: A month's delay looks harmless, but it is granted because of who she is and what she is working on, which is exactly
+      the different treatment staff will notice. The technicians got no such wait, and a delayed process is harder to
+      defend as fair.
+    C: Line managers often deal with minor conduct issues, but her manager has an interest in keeping her on the filing and
+      has already asked to keep it out of the normal route, and the same breach was handled through HR for junior staff.
+    D: An ethics committee advises on ethical questions and conflicts of interest. Sending a policy breach there because the
+      person is senior creates a separate track for senior staff, which is the inconsistency the process should avoid.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-07-daily-cissp
+  checked_by: 2026-12-07-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
