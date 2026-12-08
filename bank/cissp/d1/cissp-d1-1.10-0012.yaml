@@ -1,0 +1,33 @@
+id: cissp-d1-1.10-0012
+subdomain: '1.10'
+difficulty: hard
+stem: A bank's product teams threat model each new service and record a mitigation for each threat found. A service may go
+  live once its developers mark each mitigation done. A penetration test of three recent services found that a third of the
+  mitigations marked done were missing or worked differently from the model's description. Teams release changes weekly.
+  Which change BEST closes this gap?
+options:
+  A: A security architect's review of each model and its mitigations before go-live
+  B: A penetration test of each new service before it first goes live
+  C: An automated test for each mitigation, linked to its threat and run on each release
+  D: Evidence such as a code link, attached by developers to each mitigation marked done
+answer: C
+explanation:
+  why_correct: Threat modelling ends with checking that the mitigations work, not only that they were planned. A test for each
+    mitigation, traced to the threat it answers and run in the pipeline, shows on each release that the control exists and
+    behaves as the model says, and it catches a mitigation that a later weekly change breaks.
+  why_not:
+    A: An architect's review improves the model and the choice of mitigations, but it reads documents. It cannot see that a
+      control was left out of the code or built differently, which is what the penetration test found.
+    B: A penetration test checks the real service, but only at first go-live. With weekly releases a mitigation that worked at
+      launch can be broken a week later, and a test may not probe each mitigation the model lists.
+    D: Evidence attached at sign-off makes the claim more concrete, but it is still the developers checking their own work once,
+      and a code link does not show that the control behaves as described, or that it still does after later changes.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

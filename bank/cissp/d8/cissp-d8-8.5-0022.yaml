@@ -1,0 +1,34 @@
+id: cissp-d8-8.5-0022
+subdomain: '8.5'
+difficulty: medium
+stem: A debt-advice charity's online service lets clients sign up, sign in and reset passwords using their email address.
+  Many clients keep their debts private from family members. Testers confirmed whether a given address held an account
+  through the service's own pages, both one address at a time and in bulk from rotating home IP addresses. Which coding
+  requirement BEST addresses this?
+options:
+  A: Sign-in and reset pages giving one message whether or not the address is registered
+  B: Rate limits on the three pages per address and per source, with a challenge after failures
+  C: The three pages answering alike for each address, with outcomes sent only by email
+  D: A CAPTCHA on each of the three pages, with failed lookups logged and reviewed
+answer: C
+explanation:
+  why_correct: An account's existence leaks whenever any page answers differently for a registered address, in its message,
+    status code or response time. Making sign-up, sign-in and reset respond the same way, in similar time, and telling the
+    address's owner the outcome by email, such as a reset link or a note that an account already exists, removes the signal
+    for both a single targeted check and bulk lists. Genuine clients still learn what they need through their own inbox.
+  why_not:
+    A: Generic messages on sign-in and reset are standard advice, but the sign-up page still says when an address is taken, so
+      the check simply moves to that page.
+    B: Rate limits slow bulk checking, but rotating home addresses spread the load, and a family member checking one address
+      needs only a single request.
+    D: A CAPTCHA raises the cost of automation, but solving services exist, and one person checking one address solves it easily.
+      Logging records the lookups without stopping them.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

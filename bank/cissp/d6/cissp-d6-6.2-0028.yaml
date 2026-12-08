@@ -1,0 +1,35 @@
+id: cissp-d6-6.2-0028
+subdomain: '6.2'
+difficulty: medium
+stem: "An online broker's clients trade through its own binary protocol over TCP. The broker pays a scrubbing service that,
+  once the network team declares an attack, takes over the broker's traffic by changing route announcements, filters it and
+  passes on the rest. The broker has never switched over. Before renewing the contract, the board wants evidence that trading
+  would continue through a large flood. Which test BEST provides it?"
+options:
+  A: The provider's audited report of its platform's capacity and the floods it has absorbed
+  B: A switchover drill, routing normal traffic through the provider for an hour
+  C: A flood from a test firm, out of hours, with test trades sent through the switchover
+  D: A load test of the trading platform from the broker's cloud servers at ten times peak
+answer: C
+explanation:
+  why_correct: "The board's question has three parts that have never been tried together: whether the team can declare and
+    complete the switchover, whether the provider absorbs a real flood, and whether its filters, once mitigating, still pass
+    the broker's own binary trading protocol, which they may treat as suspect. A controlled flood from a specialist firm,
+    agreed with the provider and run out of trading hours, while test trades go through, exercises each part under the
+    conditions the board asked about."
+  why_not:
+    A: "The provider's audited report shows its capacity in general, but not how its filters treat this broker's unusual protocol
+      or whether the broker's own team can make the switchover work."
+    B: "A switchover drill tests the step the broker has never taken, and is a sensible first exercise, but with normal traffic
+      the provider's attack filters are not engaged, so it shows nothing about trades getting through during a flood."
+    D: "A load test shows how much the trading platform itself can handle, but a large flood is stopped upstream or not at all.
+      It does not exercise the switchover or the provider's filtering."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

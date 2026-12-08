@@ -1,0 +1,34 @@
+id: cissp-d7-7.3-0008
+subdomain: '7.3'
+difficulty: hard
+stem: 'A bottling company''s engineers change the logic on its 60 line controllers from their laptops several times a month,
+  each change under an approved ticket, and a tool backs up each controller''s running program weekly. One line recently
+  filled bottles short for a week: during an approved change, an engineer had loaded an outdated copy of the program kept on
+  his laptop. Which change BEST addresses this?'
+options:
+  A: Controller key switches held by shift leads, turned to program mode only for ticketed changes
+  B: Logic changes made only from two engineering stations that record each session
+  C: Each program's released version held in a repository, compared daily with running logic
+  D: Daily backups of each controller's program, each compared with the previous day's copy
+answer: C
+explanation:
+  why_correct: 'Configuration management needs a known-good baseline for each controller: a versioned copy of its program that
+    changes only when a new version is released. Comparing the running logic with that version each day flags any difference
+    within a day, whether it comes from an outdated file, a mistake or an unauthorised change, and shows exactly what to
+    restore. Engineers can also load from the repository instead of from copies on their laptops.'
+  why_not:
+    A: Key switches limit when logic can change and stop changes outside approved work, which is common practice, but this load
+      happened during an approved change, when the switch would have been turned for the engineer.
+    B: Fixed, recorded stations show who connected and what they did, but the engineer would still load whichever file he chose,
+      and nothing compares the result with the intended version.
+    D: Comparing each day with the day before flags each change quickly, but on a change day a difference is expected.
+      Yesterday's copy shows what ran, not what should run, so an outdated load looks the same as an approved change.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

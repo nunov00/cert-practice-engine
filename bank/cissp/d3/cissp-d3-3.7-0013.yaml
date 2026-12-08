@@ -1,0 +1,37 @@
+id: cissp-d3-3.7-0013
+subdomain: '3.7'
+difficulty: hard
+stem: "A payments fintech signs its payment instructions to partner banks with a private key that a signing service holds in
+  memory. The service runs in containers on the same cloud hosts as the fintech's web front ends. Testers who took over one
+  web container recovered the key within an hour through a processor cache side channel. Researchers publish new processor
+  side channels several times a year. Which change BEST counters this attack?"
+options:
+  A: Dedicated cloud hosts for the cluster, shared with no other cloud customer
+  B: Signing inside a cloud HSM, so that the key stays out of host memory
+  C: A signing library rebuilt to run in constant time, whatever the key
+  D: A new signing key each day, its public key sent to the banks in advance
+answer: B
+explanation:
+  why_correct: "A cache side channel lets code on the same processor infer secrets from how shared hardware behaves, so the
+    attack works wherever the key is used on hardware that an attacker's code also runs on. Here that attacker was the
+    fintech's own web container, and new processor channels keep appearing, so fixes aimed at one channel will not last.
+    Moving signing into an HSM takes the key off the shared processors altogether: the service sends data to be signed and
+    gets back a signature, and no host memory or cache ever holds the key. That ends the whole class of attack rather than
+    the one channel the testers used."
+  why_not:
+    A: "Dedicated hosts are the usual answer to cross-tenant side channels, but the testers attacked from the fintech's own web
+      container on the same hosts. Removing other customers leaves that path open."
+    C: "Constant-time code closes leaks that come from key-dependent timing and memory lookups, and it is good practice, but the
+      stem notes that new processor side channels appear several times a year. Some read memory across boundaries whatever
+      the code does, so the key would stay exposed to the next one."
+    D: "Daily keys limit how long a stolen key is useful, but the testers needed under an hour. An attacker who can repeat the
+      extraction each day still signs payment instructions the banks will accept."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

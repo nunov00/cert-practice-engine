@@ -1,0 +1,33 @@
+id: cissp-d7-7.14-0007
+subdomain: '7.14'
+difficulty: medium
+stem: A port's container yard has two night guards who must patrol 25 points around the yard each hour and sign a logbook
+  after each round. After a break-in, camera footage showed that they had stayed in their hut for five hours while the
+  logbook recorded hourly rounds. The yard's cameras cover only the gates and the hut. Which change BEST ensures the patrols
+  happen?
+options:
+  A: Tags read at each point on each round, missed rounds alerting a monitoring centre
+  B: Unannounced night visits by a supervisor, who checks the logbook against camera footage
+  C: Remote video patrols of the yard by a monitoring centre, in place of the foot patrols
+  D: A weekly review by the security manager of the hut camera's footage against the logbook
+answer: A
+explanation:
+  why_correct: "The logbook relies on the guards' own word, which failed. A tag read at each point records that a guard was
+    physically there and when, and a missed or late round raises an alert straight away, so a skipped patrol is dealt with
+    that night instead of being found after a loss."
+  why_not:
+    B: Surprise visits deter skipped rounds on the nights they happen, but a supervisor can visit only occasionally, so most
+      nights go unchecked.
+    C: Remote video patrols suit yards with full camera coverage, but these cameras cover only the gates and the hut, so the
+      containers would go unwatched until cameras were added across the yard.
+    D: Comparing hut footage with the logbook would show guards staying inside, but up to a week later, after any break-in the
+      gap allowed.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,35 @@
+id: cissp-d7-7.8-0008
+subdomain: '7.8'
+difficulty: medium
+stem: An accountancy firm's endpoint tool installs operating system patches on its 1,200 laptops within a week of release.
+  Scans show that most critical findings now sit in browsers, PDF readers and conferencing apps, whose built-in updaters fail
+  because staff lack administrator rights. Last month a PDF reader flaw was exploited through a client's invoice. The
+  partners review patch compliance each month from the endpoint tool's reports. Which change BEST reduces this exposure?
+options:
+  A: Remove applications not on an approved list from each laptop at its next check-in
+  B: Deliver third-party app updates through the endpoint tool, in rings like OS patches
+  C: Switch each app to its vendor's machine-wide updater, which needs no user rights
+  D: Open email attachments and downloads in an isolated sandbox on each laptop
+answer: B
+explanation:
+  why_correct: "The firm already has a channel that patches laptops within a week; the third-party apps simply fall outside it.
+    Packaging their updates in the same tool, with the same rings and compliance reporting, brings browsers, readers and
+    conferencing apps under one tested process, and a failed update shows up centrally instead of failing silently on each
+    laptop."
+  why_not:
+    A: Removing unapproved software shrinks the attack surface, but browsers, PDF readers and conferencing apps are tools staff
+      need, so the vulnerable apps stay.
+    C: Machine-wide updaters solve the rights problem for apps that offer them, and many firms rely on them. But each runs on its
+      vendor's schedule, outside the rings that let the firm catch a bad update early, and outside the tool whose reports the
+      partners review, so a failed or stalled update would not show in the monthly compliance review.
+    D: Sandboxing attachments makes exploitation through documents harder, but the flaws stay unpatched, and browsers and
+      conferencing apps are reached in other ways.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

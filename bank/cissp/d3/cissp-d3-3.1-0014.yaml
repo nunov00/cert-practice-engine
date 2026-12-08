@@ -1,0 +1,36 @@
+id: cissp-d3-3.1-0014
+subdomain: '3.1'
+difficulty: medium
+stem: A paint maker's ERP, run by its group IT team abroad on the group's own release schedule, sends batch recipes to each
+  plant's manufacturing execution system, which passes the quantities straight to the mixing controllers. After a group ERP
+  release changed one field's unit from kilograms to grams, a plant mixed 40 tonnes of unusable paint before anyone noticed.
+  Which design change BEST prevents a repeat?
+options:
+  A: Signed recipe messages from the ERP, verified by the plant system before each batch
+  B: Range checks in the plant system on each recipe value, against limits the plant sets
+  C: Plant sign-off on each group ERP release, after tests with the plant's own recipes
+  D: Two-person approval in the ERP for each recipe change before it is sent to plants
+answer: B
+explanation:
+  why_correct: 'The plant system trusted whatever the ERP sent, although the plant bears the consequences. Checking each value
+    where it enters the plant, against plausible ranges that the plant''s process engineers set for each ingredient and batch
+    size, stops a wrong value whatever its cause: a unit change, a software fault, a mistyped entry or a compromised upstream
+    system. It applies trust but verify at the boundary and does not depend on how the group builds, tests or releases its
+    ERP.'
+  why_not:
+    A: Signing proves that a recipe came from the ERP and was not altered on the way, which is worth having, but these recipes
+      did come from the ERP. The ERP itself produced the wrong value, and a signature would have verified it.
+    C: Testing releases with the plant's recipes would probably have caught this change, but tests catch only the cases they
+      include and protect only at release time. A check on each value as it arrives is more direct and keeps guarding against
+      wrong upstream values, from any cause, between releases.
+    D: Two-person approval guards against a wrong or malicious recipe edit, but no recipe was edited here. The release changed
+      how a field was read, so each properly approved recipe still went out wrong.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

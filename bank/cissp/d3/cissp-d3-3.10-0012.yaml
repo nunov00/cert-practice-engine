@@ -1,0 +1,37 @@
+id: cissp-d3-3.10-0012
+subdomain: '3.10'
+difficulty: hard
+stem: "A rail operator bought a crew-rostering system built to its own specification. At acceptance, its testers found that
+  sessions stay open indefinitely and accounts do not lock after repeated failed sign-ins, and rejected the system under the
+  requirement that 'access to rosters shall be adequately protected'. The vendor says the system meets that wording, and the
+  dispute has delayed go-live by four months. Which change to the operator's lifecycle practice BEST prevents a repeat?"
+options:
+  A: Review of each specification by the security team before the tender is issued
+  B: Security requirements drawn from a recognised control catalogue, cited by clause
+  C: An independent security test of each delivered system before acceptance
+  D: Each security requirement stated with the measure and value that satisfy it
+answer: D
+explanation:
+  why_correct: "The testers found the weakness; what failed was the requirement, which gave no way to decide whether the system
+    met it. Requirements analysis should turn each security need into something verifiable, such as 'sessions end after 15
+    minutes idle' or 'an account locks after five failed sign-ins'. Stated that way, the vendor knows what to build, the
+    testers know what to check, and acceptance becomes a pass or fail instead of an argument. The fix sits at the stage where
+    the gap was created, before the contract is signed."
+  why_not:
+    A: "A security review of the specification is useful, but a reviewer can approve wording like 'adequately protected' just as
+      the operator did. Unless the review demands measurable criteria, the next contract carries the same gap."
+    B: "Citing a catalogue helps with coverage, but a cited clause decides acceptance only if it carries the value to test. Most
+      catalogue controls, such as session timeout or lockout, leave that value for the organisation to define, so the vendor
+      could again argue what was meant. Where a standard does fix testable values, it works because the requirement then
+      states a measure and value; choosing a catalogue does not by itself supply them, and that was the step missing here."
+    C: "Testing before acceptance is what found the problem this time. More or better testing cannot settle a dispute that arises
+      because the requirement gives the test nothing to measure against."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

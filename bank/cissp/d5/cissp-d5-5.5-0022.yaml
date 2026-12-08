@@ -1,0 +1,36 @@
+id: cissp-d5-5.5-0022
+subdomain: '5.5'
+difficulty: hard
+stem: "A grocery chain's identity system grants each job code's rights automatically when HR records change, from till access
+  to supplier payment release in finance. Store managers key their own staff's job changes in HR self-service, about 3,000 a
+  month. Last quarter a store manager moved a cashier into a finance job code, and for two weeks the cashier released
+  supplier payments to an account he controlled. Which change BEST addresses this?"
+options:
+  A: A second HR approver for each job change before it reaches the identity system
+  B: Automatic grants kept for store roles, with finance rights approved by their owner
+  C: A monthly review by the finance director of each holder of payment release rights
+  D: An alert to the security team each time a job change grants payment release rights
+answer: B
+explanation:
+  why_correct: "Driving rights from HR job codes works well for the many low-risk store roles, but it lets whoever can edit HR
+    data grant any right, here including the power to move money. Keeping automation for store roles and routing finance
+    rights to their owner for approval puts the decision with someone who knows whether the person really joined finance. A
+    store manager cannot then grant payment release by editing a job code, and the 3,000 routine changes a month still flow
+    without delay."
+  why_not:
+    A: "Checking the HR data at source sounds like fixing the cause, but an HR approver sees only that a manager moved a staff
+      member into another job; with 3,000 changes a month the check becomes routine, and HR cannot tell whether the person
+      truly joined finance."
+    C: "A monthly review would find the cashier's rights eventually, but here the payments ran for two weeks, so it could come
+      after the money had gone. It detects misuse rather than preventing the grant."
+    D: "An alert is faster than a review, but it still fires only after the rights are granted, and it relies on the security
+      team judging from outside whether each finance job change is genuine, which the finance owner is placed to know."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

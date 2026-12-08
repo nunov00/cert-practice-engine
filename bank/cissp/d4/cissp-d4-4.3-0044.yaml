@@ -1,0 +1,36 @@
+id: cissp-d4-4.3-0044
+subdomain: '4.3'
+difficulty: hard
+stem: "A commodities broker must record each trader's calls under its regulator's rules, and its recorders capture call audio
+  from mirrored switch ports. After a contractor on the trading-floor network recorded calls between traders and clients, the
+  broker will encrypt call audio with SRTP. Its phones already protect their signalling to the call server with TLS 1.3.
+  Which approach BEST keeps the recording compliant?"
+options:
+  A: Recorders that decrypt the mirrored signalling to read each call's SRTP keys
+  B: SRTP on WAN links and carrier trunks only, with floor calls left clear for the taps
+  C: The call platform sending a copy of each call's audio to the recorders, encrypted
+  D: Recording by the carrier on the broker's trunks, under a contract with the carrier
+answer: C
+explanation:
+  why_correct: "Once call audio is encrypted with SRTP, a passive tap sees only ciphertext. Active recording solves this: an
+    authorised recording source on the call platform, such as a session border controller that terminates the media or a
+    recording fork from the phones, sends a copy of the audio to the recorders over its own separately protected session,
+    typically using the standard SIP session recording protocol (SIPREC).
+    Every call is still captured, including calls between traders, and no one on the floor network can listen in."
+  why_not:
+    A: "Passive recorders can read SRTP keys from signalling only if they can decrypt that signalling. TLS 1.3 uses ephemeral key
+      exchange in its normal certificate handshake, so even holding the call server's private key does not let a passive
+      observer decrypt the mirrored sessions."
+    B: "Encrypting only the WAN and trunks would keep the taps working, but the eavesdropper was a contractor on the trading
+      floor network itself, where these calls would stay in the clear."
+    D: "Carrier recording captures only calls that cross the broker's trunks. Calls between traders stay on the broker's own
+      system, and the rules require each trader's calls to be recorded."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
