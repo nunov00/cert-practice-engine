@@ -37,7 +37,7 @@ market; every row is *to verify* until a daily run checks it).
 | Rank | Exam (issuer) | Format | Demand | Fit | Calib. | Pay | Synergy | Total | Checked |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | CISM (ISACA) | 150 MCQ, 4 domains (18/20/33/29%, outline in force since 2026-11-03) | 5 | 5 | 5 | 5 | 5 | 30 | 2026-12-07 |
-| 2 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-11-27 |
+| 2 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-12-08 |
 | 3 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-11-28 |
 | 4 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-11-29 |
 | 5 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-11-30 |
@@ -105,6 +105,11 @@ older Checked date.
   10-question practice quiz is still live, at "the same level of difficulty"
   as the exam per ISACA, with results after a form, so calibration stays at 5.
   Scores, total and rank unchanged.
+  Re-checked 2026-12-08: the outline page still lists 150 questions over the
+  same five domains and weights (18/18/12/26/26%), with no outline change
+  announced, and still says "more than 200,000" holders since 1978. The free
+  practice quiz is still live, at "the same level of difficulty" as the exam
+  per ISACA, so calibration stays at 5. Scores, total and rank unchanged.
 - **CRISC:** ISACA's IT risk exam; smaller audience but strong overlap with AAIR.
   Checked 2026-10-24: 150 questions over four domains (Governance 26%, Risk
   Assessment 22%, Risk Response and Reporting 32%, Technology and Security
@@ -387,3 +392,4 @@ older Checked date.
 | 2026-12-04 | SSCP row re-checked: outline effective 2025-10-01 and its seven domains confirmed, no outline change announced; the outline and SSCP pages still show no format, weights or holder count in their text, so the CAT format (100-125 items, 2 hours) and weights rest on the 2025-10-01 outline PDF and earlier checks; DoDM 8140.03 approval still listed; no free knowledge check linked from either page, so demand stays at 2 and calibration at 3; scores and total unchanged, rank 9 to 10 (CGRC now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline), [SSCP page](https://www.isc2.org/certifications/sscp) |
 | 2026-12-06 | CGRC row re-checked: outline effective 2024-06-15 and its seven domains confirmed, no outline change announced; weights, item count, duration and pass mark still not readable from the page, so they rest on the 2026-11-01 check; self-study page lists free flash cards but no free practice quiz, so calibration stays at 3; no new holder figure (5,000 in January 2026), demand stays at 2; scores and total unchanged, rank 9 to 10 (SSCP now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline), [self-study resources](https://www.isc2.org/certifications/cgrc/cgrc-self-study-resources), [5,000 holders post](https://www.isc2.org/insights/2026/01/isc2-cgrc-credential-surpasses-5000-global-members) |
 | 2026-12-07 | CISM row re-checked: 150 questions, weights 18/20/33/29% and the free practice quiz confirmed, no new change announced; scores, total and rank unchanged | ISACA [exam content outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/cism/cism-practice-quiz) |
+| 2026-12-08 | CISA row re-checked: 150 questions, weights 18/18/12/26/26%, more than 200,000 holders and the free practice quiz confirmed, no outline change announced; scores, total and rank unchanged | ISACA [exam content outline](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/cisa/cisa-practice-quiz) |

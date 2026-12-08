@@ -1,0 +1,35 @@
+id: cissp-d4-4.2-0047
+subdomain: '4.2'
+difficulty: hard
+stem: "A distributor's internet firewall has failed and will not power on. The vendor has shipped a replacement under
+  warranty and requires the failed unit back. Its storage holds the site-to-site VPN keys, the RADIUS shared secret and the
+  local admin accounts. Last week the vendor's support engineers diagnosed the fault from the configuration backup that the
+  distributor uploaded to their portal. Which action BEST protects the distributor?"
+options:
+  A: Replacing each key, secret and admin password that the unit's configuration held
+  B: Removing the unit's storage and destroying it on site, paying the no-return fee
+  C: Returning the unit under a contract term that the vendor wipes it and certifies this
+  D: Enabling encryption of stored secrets, under a master key, on the replacement unit
+answer: A
+explanation:
+  why_correct: "The secrets have already left the distributor's control: the configuration backup uploaded for diagnosis
+    carries the same VPN keys, RADIUS secret and admin credentials as the dead unit, and it now sits in the vendor's support
+    systems. Whatever happens to the hardware, those copies remain. Replacing each key, secret and password makes every copy
+    worthless, on the unit and in the portal alike, and the replacement unit has to be configured anyway, so the change fits
+    the recovery work."
+  why_not:
+    B: "Keeping and destroying failed storage is the right practice when the hardware is the only copy of the data. Here the same
+      secrets are already in the vendor's portal, so destroying the unit protects only one of the copies."
+    C: "A wipe-and-certify term is a sound way to return hardware that holds secrets, but it covers only the unit. It does
+      nothing about the configuration backup the vendor's support engineers already hold."
+    D: "Encrypting stored secrets under a master key hardens the new unit against future loss, but it does nothing for the
+      secrets already on the failed unit and in the uploaded backup, which stay valid."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,35 @@
+id: cissp-d1-1.4-0012
+subdomain: '1.4'
+difficulty: medium
+stem: A building society finds that a domain differing from its own by one letter was registered last week through a
+  registrar abroad, and that it now hosts a copy of the society's sign-in page. Members have been reporting phishing emails
+  that link to it since this morning. The registrant's details are hidden by a privacy service. What should the society do
+  FIRST?
+options:
+  A: File a domain dispute complaint asking for the domain to be transferred to the society
+  B: Send a cease-and-desist letter to the registrant through the registrar's privacy service
+  C: Report the phishing to the hosting provider and registrar, asking them to suspend the site
+  D: Report the site to the police cybercrime unit, giving them the emails and the page copy
+answer: C
+explanation:
+  why_correct: 'The harm is happening now: each hour the page stays up, more members may hand over their credentials. Hosting
+    providers and registrars act against phishing under their own abuse terms, often within hours and without a court or
+    panel decision, so an abuse report with evidence is the quickest lawful way to take the page down. Slower remedies, such
+    as a domain dispute to stop the name being reused, can follow.'
+  why_not:
+    A: A domain dispute under the registrar's dispute policy is the standard remedy for a name that infringes a trade mark, and
+      it can transfer the domain for good, but a decision usually takes weeks, while the page keeps collecting members'
+      credentials.
+    B: A cease-and-desist letter is a normal first step against an infringer who may comply, but a phishing operator hiding
+      behind a privacy service has no reason to answer, and the letter does nothing to stop the page in the meantime.
+    D: Reporting to the police is right, and the evidence will help any prosecution, but a criminal investigation of a registrant
+      abroad runs on its own timescale and is not a fast way to take the page down.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

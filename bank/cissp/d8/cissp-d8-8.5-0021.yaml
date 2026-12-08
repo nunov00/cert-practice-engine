@@ -1,0 +1,33 @@
+id: cissp-d8-8.5-0021
+subdomain: '8.5'
+difficulty: hard
+stem: A fintech's 30 teams encrypt data in their services by calling low-level cryptographic primitives directly. Reviews
+  have found ECB mode in one service, reused nonces in another and unauthenticated CBC in a third; each was fixed, and a new
+  kind of misuse then turned up elsewhere. Teams add encryption to new features most months. Which rule should the secure
+  coding standard set?
+options:
+  A: Encrypt only through a vetted library's high-level API that picks the mode and nonces
+  B: Use AES-GCM with a random nonce for each message, as listed in an approved-modes table
+  C: Pass static analysis rules that flag weak modes and fixed IVs on each pull request
+  D: Have a security architect review each new use of encryption before it is merged
+answer: A
+explanation:
+  why_correct: "Each fix closed one mistake while the cause, teams assembling encryption from primitives, remained. A
+    high-level authenticated-encryption interface from a vetted library chooses the mode and generates nonces itself, which
+    takes those decisions away from developers, so neither the misuses seen so far nor new kinds can be written in the first
+    place."
+  why_not:
+    B: GCM with random nonces is a sound choice, but developers would still handle nonces, keys and tags themselves, and GCM
+      fails badly when a nonce repeats, a mistake already made here.
+    C: Static rules catch known patterns, but the misuse here keeps taking new forms, which rules written for past mistakes miss.
+    D: Expert review catches misuse, but with new encryption most months across 30 teams it becomes a queue, and subtle errors
+      such as nonce handling are easy to miss in review.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

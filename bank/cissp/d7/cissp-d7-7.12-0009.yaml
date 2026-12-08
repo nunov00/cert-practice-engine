@@ -1,0 +1,34 @@
+id: cissp-d7-7.12-0009
+subdomain: '7.12'
+difficulty: hard
+stem: A games publisher's yearly DR test moves its player platform to a cloud recovery region, carries live traffic there for
+  a day, and passes when the platform meets its recovery time and response-time targets. The plan allows the region to run
+  production for weeks. Attacks on the platform rise sharply during outages, which players publicise within minutes. How
+  should the next test change?
+options:
+  A: Run a full interruption test, keeping production in the recovery region for a week
+  B: Compare the two regions' security settings with a scripted review before the test
+  C: Add a pass criterion that the SOC detects a simulated intrusion in that region
+  D: Commission a penetration test of the recovery region, separate from the DR test
+answer: C
+explanation:
+  why_correct: "Each test proves the platform runs in the recovery region, but not that it is defended there, at the time
+    attackers are most active. Making the SOC's detection of a simulated intrusion part of passing shows, end to end, that
+    logging, endpoint agents, alert routing and responders all work for the recovery region under the conditions of a real
+    failover."
+  why_not:
+    A: A week in the region tests endurance, but with the same pass criteria, a week without working security monitoring would
+      still count as a pass.
+    B: A scripted comparison finds the differences it was written to check, which is useful, but it does not show that alerts
+      from the region reach the SOC and are acted on.
+    D: A penetration test finds weaknesses in the region's build, but run apart from the failover it neither shows the controls
+      working while the region carries production nor tests whether the SOC sees an attack there.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

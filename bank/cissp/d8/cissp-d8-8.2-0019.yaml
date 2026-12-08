@@ -1,0 +1,34 @@
+id: cissp-d8-8.2-0019
+subdomain: '8.2'
+difficulty: hard
+stem: A software firm's 300 repositories each hold their own pipeline file, which teams edit freely to suit their builds, and
+  each pipeline builds and publishes its own releases. Policy requires a dependency scan and a signing step on each release
+  build. A quarterly audit found that 40 repositories had removed or commented out one of these steps, mostly while fixing
+  broken builds, and their releases had shipped. Which control BEST fixes this?
+options:
+  A: Platform team code-owner review of each change to a repository's pipeline file
+  B: A nightly check of each pipeline file for the required steps, ticketing gaps
+  C: Required steps run from a central template applied outside the teams' files
+  D: A final stage in each pipeline that refuses to publish an unscanned, unsigned release
+answer: C
+explanation:
+  why_correct: The steps were lost because they lived in files that the teams own and edit under pressure. Running the required
+    steps from a central definition that the CI platform applies to each release build, which team files can add to but not
+    remove, keeps them in place whatever a team changes, while teams still shape the rest of their builds.
+  why_not:
+    A: Review by the platform team is common for sensitive files, but 300 teams edit these files often, many times to fix a
+      broken build in a hurry. The review would become a bottleneck, and a reviewer approving many build fixes can miss one
+      commented-out line.
+    B: A nightly check finds a removed step within a day, but only after the fact. Each pipeline publishes as soon as it builds,
+      so a release can ship without its scan or signature before anyone acts on the ticket.
+    D: A gate on the outcome is sound in principle, but it sits in the same team-edited file, so it can be removed or commented
+      out in the same way as the steps it is meant to enforce.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

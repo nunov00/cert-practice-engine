@@ -1,0 +1,35 @@
+id: cissp-d6-6.5-0024
+subdomain: '6.5'
+difficulty: hard
+stem: "A payments start-up's regulator now requires a yearly independent review of its information security programme, with
+  results reported to the board. Its two internal auditors report to the CFO, who also runs IT and security and sets the
+  auditors' pay and objectives. The CISO reports to the CFO and holds a budget for outside assessments. How should the review
+  be arranged?"
+options:
+  A: Internal audit performs it, disclosing its reporting line to the CFO in the report
+  B: Internal audit performs it, reporting this review straight to the audit committee
+  C: An outside firm performs it, engaged by the CISO and reporting to the audit committee
+  D: An outside firm performs it, engaged by the audit committee and reporting to it
+answer: D
+explanation:
+  why_correct: "Independence depends on who chooses the reviewer, sets the scope and receives the results, as well as on who
+    does the work. Here the CFO runs the programme under review and controls both the internal auditors and the CISO, so any
+    arrangement that passes through that line leaves the audited party able to shape the review. When the audit committee
+    engages the outside firm, agrees its scope and receives its report, the review answers to the board, as the regulator
+    requires."
+  why_not:
+    A: "Disclosure makes the conflict visible but does not remove it. The auditors would still be reviewing the work of the
+      person who sets their pay and objectives."
+    B: "A direct reporting line to the audit committee is a common safeguard for internal audit, but changing where one report
+      goes leaves the auditors dependent on the CFO, whose area they are reviewing, for their pay and objectives."
+    C: "Using an outside firm and reporting to the committee looks independent, but the CISO, part of the area under review,
+      would choose the firm, set its scope and manage the engagement, so the auditee would shape what is examined."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

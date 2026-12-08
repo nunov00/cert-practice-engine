@@ -1,0 +1,34 @@
+id: cissp-d2-2.5-0016
+subdomain: '2.5'
+difficulty: hard
+stem: A hotel group deletes loyalty members' data two years after their last stay, or sooner when a member asks. Each night
+  it sends new and changed member records to an analytics firm that models booking trends for it, under a processing contract
+  binding the firm to the group's retention schedule. An audit finds that the firm still holds records of thousands of
+  members the group deleted long ago. What should the group put in place?
+options:
+  A: A yearly certificate from the firm confirming that it has applied the group's retention schedule
+  B: Member records pseudonymised in the nightly files, with the re-identification key kept by the group
+  C: A yearly reconciliation of the firm's member records against the group's list of current members
+  D: A deletion notice in each nightly file for each member the group deletes, acted on by the firm
+answer: D
+explanation:
+  why_correct: 'The firm receives only new and changed records, so a deletion never reaches it: in its data a deleted member
+    simply stops changing, and deletions made on request cannot be worked out from dates at all. Sending a deletion notice
+    for each member the group deletes, in the same nightly feed, carries each retention decision to the processor''s copy as
+    it happens, so both copies end together.'
+  why_not:
+    A: A certificate restates the obligation the contract already contains, but the firm receives no signal when the group
+      deletes a member, so it would be certifying a schedule it has no means to apply.
+    B: Pseudonymisation lowers the risk of the data the firm holds, but pseudonymised records are still personal data about
+      members the group has deleted, and they would keep building up in the same way.
+    C: A reconciliation would find and remove the stale records, which is useful, but it runs yearly, so each deleted member's
+      data stays at the firm for up to a year after the group deleted it, requests included.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

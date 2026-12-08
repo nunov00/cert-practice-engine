@@ -1,0 +1,35 @@
+id: cissp-d1-1.7-0012
+subdomain: '1.7'
+difficulty: medium
+stem: A chemicals distributor's business impact analysis records each process's maximum tolerable downtime and the systems
+  and suppliers it relies on. During a flu outbreak, customs declarations stopped for three days, past their one-day limit.
+  The two clerks who file them were ill, and the four colleagues who prepare the same declarations daily could not submit
+  them, as each filer must hold a personal customs licence. Which change to the analysis BEST addresses this?
+options:
+  A: Record for each process the minimum number of staff it needs to keep running
+  B: Record for each process a named deputy for each role it relies on
+  C: Record for each process the skills that only one or two of its staff hold
+  D: Record for each process the external authorisations its staff need to perform it
+answer: D
+explanation:
+  why_correct: An impact analysis should capture each resource a process needs at its minimum level, and for people that
+    includes any outside licence or registration without which they may not act. Such authorisations take time to obtain, so
+    a process can stop even when enough skilled staff are at work. Recording them would have shown that customs filing rested
+    on two licence holders, so the continuity plan could provide for it in advance, for example by licensing more clerks or
+    arranging a licensed customs agent.
+  why_not:
+    A: Minimum staffing is a standard entry, but the team had six people and four were at work, so the count looked met while
+      nobody present could submit a declaration.
+    B: Named deputies are a sound part of a plan, but the natural deputy is one of the colleagues who prepare the declarations.
+      Without a licence that deputy cannot file, so the analysis would show cover that does not exist.
+    C: Recording rare skills finds single points of knowledge, but the skill here was spread across six people. What was scarce
+      was the licence, which a record of skills would not show.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

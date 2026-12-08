@@ -1,0 +1,34 @@
+id: cissp-d6-6.3-0024
+subdomain: '6.3'
+difficulty: medium
+stem: "A software firm is training its 30 development teams in secure coding, five teams a month from January to June. In
+  April it replaced its static analysis tool with one that finds about twice as many flaws. The board asks whether the
+  training has reduced the flaws that developers write. Which data BEST answers this?"
+options:
+  A: Flaws found across the code base each month, trended from January to December
+  B: Flaws per change in trained and untrained teams' code, compared month by month
+  C: Flaws per change in each team's code, before and after its own training
+  D: Completion rates and end-of-course assessment scores for each team, by month
+answer: B
+explanation:
+  why_correct: "Two things changed at once: teams were being trained, and in April the measuring tool began finding about twice
+    as many flaws. Comparing, in the same month, teams already trained with teams still waiting holds the tool constant,
+    because both groups are measured by the same scanner, and dividing by changes allows for teams of different output. The
+    staggered rollout gives the firm a comparison group for free until June. If trained teams write fewer flaws per change
+    than untrained ones under the same tool, the training is working."
+  why_not:
+    A: "A firm-wide trend mixes trained and untrained code, and the April tool change roughly doubles the count, which could hide
+      any real improvement or make a worsening look like the tool."
+    C: "Before-and-after per team is the usual design, but for many teams the 'before' was measured by the old tool and the
+      'after' by the new one, which finds twice as much, so the comparison measures the tool as much as the training."
+    D: "Completion and assessment scores show that developers took and understood the course, not whether the code they write has
+      fewer flaws, which is what the board asked."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d1-1.6-0013
+subdomain: '1.6'
+difficulty: hard
+stem: A consultancy's board wants staff to try generative AI tools over the next six months, to learn where they help. The
+  CISO cannot yet say which tools or uses are safe. The existing data handling standard already bars putting client data into
+  any outside service not approved for it, and staff are trained on that standard. Which document should the CISO issue now?
+options:
+  A: A standard listing the approved AI tools, with other tools blocked by the web filter
+  B: A guideline on safe ways to use AI tools, citing the data handling standard
+  C: A policy statement of management's intent on AI use, approved by the board
+  D: A procedure for staff to request approval of each AI tool before using it
+answer: B
+explanation:
+  why_correct: At this stage the company is still learning, so the right document gives advice that staff can apply with
+    judgment while they experiment, and points to the mandatory rule that already protects client data. A guideline does that
+    without making untested rules binding, and what the pilot teaches can later become a standard whose requirements the CISO
+    can justify and enforce.
+  why_not:
+    A: A list of approved tools is the usual way to control new software, but the CISO cannot yet say which tools are safe, so
+      the list would be guesswork, and blocking the rest would cut short the experimentation the board asked for.
+    C: A policy states management's intent and will be needed once the company knows its position, but a high-level statement
+      gives staff no practical help on how to experiment safely now, and the board has already set the intent for the pilot.
+    D: An approval step is a common gate for new software, but it routes each trial through a central decision that the CISO
+      cannot yet make on evidence, slowing the pilot while the client-data rule already covers the main risk.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cissp-d3-3.4-0013
+subdomain: '3.4'
+difficulty: medium
+stem: A firm admits laptops to its remote access service only when an agent on each laptop reports that secure boot is on and
+  the disk is encrypted. Red-teamers who gained administrator rights on a company laptop installed an implant that loads
+  before the operating system, and patched the agent so that it kept reporting the laptop healthy. Which capability BEST
+  closes this gap?
+options:
+  A: Remote attestation, with the service checking TPM-signed boot measurements from each laptop
+  B: A device certificate in each laptop's TPM, checked by the service at each connection
+  C: An integrity check in which the agent verifies its own code before sending each report
+  D: Endpoint detection and response on each laptop, reporting to the security operations centre
+answer: A
+explanation:
+  why_correct: The service trusts a report produced by software that anyone with administrator rights can change. With remote
+    attestation, each boot stage is measured into the TPM before it runs, the TPM signs those measurements with a key that
+    never leaves the chip, and the service checks them against known-good values. The implant is measured before it can hide,
+    so it shows up as a mismatch however the agent has been altered.
+  why_not:
+    B: A TPM-held certificate proves that the request comes from a genuine company laptop, which is worth having, but this was a
+      genuine company laptop, and the certificate says nothing about what it booted.
+    C: A self-check is carried out by the same agent that the attackers patched, and code with administrator rights, or running
+      below the operating system, can patch the check or its result too.
+    D: EDR watches the running operating system and is a strong detective layer, but an implant that loads before the operating
+      system can hide from tools running inside it, and EDR does not decide which laptops the service admits.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

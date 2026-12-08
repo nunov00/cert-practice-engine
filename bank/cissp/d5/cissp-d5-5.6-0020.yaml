@@ -1,0 +1,33 @@
+id: cissp-d5-5.6-0020
+subdomain: '5.6'
+difficulty: hard
+stem: "A retailer built its staging identity provider by restoring a backup of the production one, so that staging would have
+  realistic settings. About thirty contractors administer staging. In a test, one of them set staging to issue a token naming
+  a production administrator, and the production applications accepted it. Which change BEST closes this?"
+options:
+  A: A new production signing key, made in production, with apps trusting only it
+  B: Production apps accepting only tokens whose issuer names the production provider
+  C: Staging administration limited to two named staff engineers, with MFA
+  D: The production signing key moved into an HSM, its certificate left unchanged
+answer: A
+explanation:
+  why_correct: "The restored backup carried production's token-signing key, so staging can sign tokens that production
+    applications cannot tell apart from real ones. The trust that matters is the signature, and the only way to break it is a
+    new production key that exists only in production, with the applications updated to trust that key alone. Staging then
+    needs its own key and configuration, so that tokens it signs fail validation in production."
+  why_not:
+    B: "Checking the issuer is good practice, but a restored copy carries production's issuer name, and anyone administering
+      staging can set the issuer to whatever value they like. The signature is what proves a token came from production."
+    C: "Fewer administrators lowers the chance of misuse, but the production key would still sit in staging and in its backups,
+      and two people with that access could still sign production tokens."
+    D: "An HSM protects a key from being copied in future, but this key has already been copied into staging. Moving it while
+      keeping the same certificate leaves the copy in staging just as valid."
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

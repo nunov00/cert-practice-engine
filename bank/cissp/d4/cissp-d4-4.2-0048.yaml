@@ -1,0 +1,33 @@
+id: cissp-d4-4.2-0048
+subdomain: '4.2'
+difficulty: medium
+stem: A food manufacturer will enforce 802.1X on the wired ports of its 12 plants, where production lines include scales,
+  label printers and controllers that many teams have added over the years. Its asset register lists about half of these
+  devices. A line stop costs about $20,000 an hour. What should the network team do FIRST?
+options:
+  A: Load the devices in the asset register into a MAC bypass list, then enforce at each plant
+  B: Enforce on the office ports first, where each laptop is managed, then move to the plants
+  C: Run active discovery scans of each plant network to fingerprint the devices on it
+  D: Turn on 802.1X in monitor mode at each plant, logging which devices would fail
+answer: D
+explanation:
+  why_correct: With half the devices unknown and line stops expensive, the team first needs to know exactly what enforcement
+    would block. Monitor mode runs the real authentication on each port but admits every device, logging each one that would
+    fail. That gives an accurate list to work through, with certificates for devices that can use them and bypass entries in
+    a restricted role for those that cannot, before any port enforces, at no risk to production.
+  why_not:
+    A: Bypass entries for known devices are a normal step, but the register misses half the devices, so enforcing after loading
+      it would block the rest and stop lines.
+    B: Starting with managed office ports is sensible phasing for the company, but it does not answer the plants' problem. When
+      the plants' turn comes, the unknown devices are still unknown, and the office rollout reveals nothing about them.
+    C: Discovery helps build an inventory, but active scans can disrupt older industrial controllers, some of which fail under
+      unexpected traffic, and a fingerprint says what a device is, not whether it will pass the port policy.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

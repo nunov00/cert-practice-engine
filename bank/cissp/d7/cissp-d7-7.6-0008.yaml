@@ -1,0 +1,34 @@
+id: cissp-d7-7.6-0008
+subdomain: '7.6'
+difficulty: hard
+stem: A freight company's IT provider manages its 300 servers through a remote monitoring and management platform, whose
+  agents run on each server with system rights. The provider has just warned that attackers held access to the platform's
+  console for an unknown period, and its investigation has only begun. Nothing unusual has yet been seen on the company's
+  servers. What should the company do FIRST?
+options:
+  A: Block the platform's agents from reaching the provider's console
+  B: Rotate each credential the provider holds for the company's systems
+  C: Hunt on the servers for the indicators the provider has shared
+  D: Image the servers the platform ran scripts on this month
+answer: A
+explanation:
+  why_correct: "The console can still send commands to 300 servers with system rights, and nobody knows yet whether the
+    attackers still hold it, so the management channel itself is the exposure. Blocking the agents' connections to the
+    console, at the firewall or by stopping the agent service, closes that path at once while the provider investigates. The
+    provider's routine monitoring and patching pause, a cost the company can carry for a while; rotation and hunting follow."
+  why_not:
+    B: Rotating a supplier's credentials is a standard step after it is compromised, but the agents take commands from the
+      console itself, so an attacker holding the console needs no stored password to reach the servers.
+    C: Hunting shows whether the attackers have already acted, which matters next, but while the console stays connected they can
+      still act during or after the hunt.
+    D: Images preserve evidence for later analysis, but nothing unusual has been seen yet, and imaging servers does nothing to
+      stop the console being used against them now.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

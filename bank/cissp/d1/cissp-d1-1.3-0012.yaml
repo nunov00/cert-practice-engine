@@ -1,0 +1,36 @@
+id: cissp-d1-1.3-0012
+subdomain: '1.3'
+difficulty: medium
+stem: A manufacturer's security steering committee of five executives meets monthly. Its agenda holds about 60 items a
+  meeting, nearly all requests to accept risks on single plant systems, rated low or medium against the board's risk
+  criteria, mostly to defer a fix until a planned line stop. The CISO's team prepares each item with a recommendation. Items
+  wait two months, and strategy has not been discussed in a year. Which change BEST restores the committee's governance role?
+options:
+  A: Delegate these items to the plant managers whose lines the systems serve, within the committee's limits
+  B: Delegate these items to the CISO, who already reviews each one, within the committee's limits
+  C: Delegate these items to the site IT managers who run the systems, within the committee's limits
+  D: Delegate these items to the enterprise risk manager, who maintains the criteria, within the committee's limits
+answer: A
+explanation:
+  why_correct: A governing committee sets appetite and limits and oversees how they are applied; it should not take each
+    routine acceptance itself. These items weigh the exposure of a deferred fix against the cost of stopping a line, and the
+    plant managers own both sides of that trade-off and decide when lines stop. Delegating items within the board's criteria
+    to them, with a summary reported back so the committee can spot patterns and adjust the limits, clears the agenda for
+    strategy and for the few items above the limits.
+  why_not:
+    B: Many policies let the CISO approve exceptions to security standards, but these are decisions to tolerate production risk.
+      The CISO's team already writes the recommendation on each item, so it would be approving its own advice, and it neither
+      bears the production loss nor controls when a line can stop.
+    C: Site IT managers run the systems and know what each fix involves, so they are a common choice, but the trade-off between a
+      deferred fix and a line stop is a business decision. IT would be accepting risk on behalf of the plants that bear it.
+    D: The enterprise risk function sets the criteria and challenges how risks are rated, as an oversight role. Making it the
+      decision-maker would have it accept the risks it is meant to oversee, and it has no say over plant schedules.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-08-daily-cissp
+  checked_by: 2026-12-08-daily-cissp-check
+  check_verdict: fail
+  options_only: not_obvious
