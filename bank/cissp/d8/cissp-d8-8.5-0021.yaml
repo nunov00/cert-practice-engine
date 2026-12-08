@@ -1,6 +1,6 @@
 id: cissp-d8-8.5-0021
 subdomain: '8.5'
-difficulty: hard
+difficulty: medium
 stem: A fintech's 30 teams encrypt data in their services by calling low-level cryptographic primitives directly. Reviews
   have found ECB mode in one service, reused nonces in another and unauthenticated CBC in a third; each was fixed, and a new
   kind of misuse then turned up elsewhere. Teams add encryption to new features most months. Which rule should the secure
@@ -14,8 +14,8 @@ answer: A
 explanation:
   why_correct: "Each fix closed one mistake while the cause, teams assembling encryption from primitives, remained. A
     high-level authenticated-encryption interface from a vetted library chooses the mode and generates nonces itself, which
-    takes those decisions away from developers, so neither the misuses seen so far nor new kinds can be written in the first
-    place."
+    takes those decisions away from developers. The mode and nonce mistakes seen so far can no longer be written, and the room
+    for new kinds of misuse shrinks, though key handling still needs care."
   why_not:
     B: GCM with random nonces is a sound choice, but developers would still handle nonces, keys and tags themselves, and GCM
       fails badly when a nonce repeats, a mistake already made here.
@@ -30,4 +30,4 @@ provenance:
   run_id: 2026-12-08-daily-cissp
   checked_by: 2026-12-08-daily-cissp-check
   check_verdict: pass
-  options_only: not_obvious
+  options_only: obvious

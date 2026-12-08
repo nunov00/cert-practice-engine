@@ -3,7 +3,7 @@ subdomain: '7.12'
 difficulty: hard
 stem: A games publisher's yearly DR test moves its player platform to a cloud recovery region, carries live traffic there for
   a day, and passes when the platform meets its recovery time and response-time targets. The plan allows the region to run
-  production for weeks. Attacks on the platform rise sharply during outages, which players publicise within minutes. How
+  production for weeks, and both regions are built from the same infrastructure templates. Attacks on the platform rise sharply during outages, which players publicise within minutes. How
   should the next test change?
 options:
   A: Run a full interruption test, keeping production in the recovery region for a week
@@ -19,7 +19,7 @@ explanation:
   why_not:
     A: A week in the region tests endurance, but with the same pass criteria, a week without working security monitoring would
       still count as a pass.
-    B: A scripted comparison finds the differences it was written to check, which is useful, but it does not show that alerts
+    B: Both regions come from the same templates, so a settings comparison would mostly confirm what is already known, and it does not show that alerts
       from the region reach the SOC and are acted on.
     D: A penetration test finds weaknesses in the region's build, but run apart from the failover it neither shows the controls
       working while the region carries production nor tests whether the SOC sees an attack there.

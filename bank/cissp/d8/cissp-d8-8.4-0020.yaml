@@ -7,22 +7,22 @@ stem: A distributor's ERP is hosted and run by a managed service provider, whose
   application patch must be tested. Which step BEST prevents a repeat?
 options:
   A: Monthly scans of the hosted ERP by the distributor, with findings tracked to closure
-  B: A contract schedule naming who patches each layer, with severity-based deadlines
+  B: A contract schedule assigning each layer's patch testing and deployment, with deadlines
   C: A contract term making the provider patch each layer, with severity-based deadlines
   D: Monthly service reports extended to the ERP application, reviewed with the provider
 answer: B
 explanation:
-  why_correct: 'The flaw stayed open because no party clearly owned the application layer: the provider read ''maintains'' as
-    its servers, and the distributor assumed otherwise. A schedule naming the party responsible for each layer, such as
-    operating system, database and ERP application, with deadlines by severity, leaves no layer unowned. It also lets the
-    distributor place application patching where the testing sits, with its own team or with the provider under a defined
-    test hand-off, and the hosting layers with the provider.'
+  why_correct: 'The flaw stayed open because no party clearly owned the application layer: the reports suggest the provider treated
+    ''maintains'' as its servers, while the distributor assumed more. A schedule assigning, for each layer such as
+    operating system, database and ERP application, who tests and who deploys its patches, with deadlines, leaves no layer
+    or hand-off unowned. Application patches can then pass from the provider to the distributor''s testers and back under
+    agreed times, while the hosting layers stay with the provider.'
   why_not:
     A: Scanning finds such a flaw sooner, and tracking keeps it visible, but tracking to closure needs a party obliged to close
       it. With ownership still unclear, each finding returns to the same stand-off.
-    C: Giving each layer to one party is simple and common, but each application patch depends on testing against workflows the
-      distributor's team builds. The provider would carry deadlines for work it cannot finish alone, so responsibility would
-      again be split in practice.
+    C: Making the provider patch each layer settles who deploys, but each application patch must first be tested against
+      workflows the distributor's team builds. The term sets no duty or deadline for that testing, so the provider's deadline
+      can stall on a step it does not control, and the hand-off stays unowned.
     D: Reporting on the application would have shown the gap, but a report does not make anyone responsible for closing it, so
       the open flaw could simply appear month after month.
 status: published

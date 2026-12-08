@@ -1,10 +1,10 @@
 id: cissp-d7-7.7-0008
 subdomain: '7.7'
-difficulty: hard
-stem: An online travel agency put a web application firewall in front of its booking site 14 months ago in detection mode,
-  meaning to switch it to blocking once tuned. A trial switch last spring stopped a third of real bookings within minutes and
-  was reversed. Last month attackers extracted customer records through an injection flaw; the WAF logged each request but
-  let it through. Which change BEST improves the WAF's protection?
+difficulty: medium
+stem: An online travel agency's web application firewall has run in detection mode for 14 months; a trial switch to
+  blocking last spring stopped a third of real bookings and was reversed. Last month attackers extracted customer records
+  through an injection flaw that the WAF logged but let through. Replays show its standard injection rules flagged every
+  attack request and never fired on legitimate traffic. Which change BEST improves the WAF's protection?
 options:
   A: Send WAF alerts to the SOC, which blocks each offending source address
   B: Add a blocking rule that matches the exploited flaw's request pattern
@@ -13,14 +13,14 @@ options:
 answer: D
 explanation:
   why_correct: "The WAF already holds more than a year of logs showing which rules fire on normal traffic. Turning on blocking
-    for the rules that have not fired on legitimate requests, which may well include many of the injection rules, gives real
-    protection now with little risk to bookings, while the noisy rules stay in detection until they are tuned. Protection
+    for the rules that have not fired on legitimate requests, which replays show include the injection rules that caught this
+    attack, gives real protection now against this exploit, its variants and other attacks, with little risk to bookings, while the noisy rules stay in detection until they are tuned. Protection
     then grows rule by rule instead of waiting for one switch of the whole WAF."
   why_not:
     A: SOC response to alerts is detective; records leave before an analyst acts, and attackers change source addresses easily.
-    B: A rule for the exploited pattern is a sound virtual patch for this flaw, but it leaves the WAF in detection mode for every
-      other attack, including other injection variants.
-    C: Tuning from blocked requests is real tuning, but a trial of a few minutes shows only a sliver of normal traffic, so
+    B: A rule for the exploited pattern is a sound virtual patch for this flaw, but the existing injection rules already catch
+      it, and a single new rule leaves the WAF in detection mode for every other attack, including other injection variants.
+    C: Tuning from blocked requests is real tuning, but a short trial covered only a sliver of normal traffic, so
       switching every rule to blocking would likely break bookings again.
 status: published
 outline_version: '2024-04-15'
