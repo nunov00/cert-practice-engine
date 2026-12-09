@@ -19,8 +19,9 @@ explanation:
       later as missed or duplicated shipments instead of being found and filled first.
     C: Integrity checks and checksums show that the database is consistent and matches what was replicated, but orders that never replicated
       leave a database that is both consistent and matching, so these checks cannot reveal the gap.
-    D: A full reconciliation would find each missing order, but it cannot finish in fifty minutes, so it would breach the recovery time
-      objective. A quick business check now, with fuller reconciliation after opening, fits better.
+    D: Payment records cover only paid orders and say nothing about what the warehouse has picked or shipped, and a line-by-line pass
+      over the whole day puts most of its effort on orders the replication lag cannot have affected. The leads' check of the most recent
+      orders covers both the order and warehouse sides where a gap can be; fuller reconciliation can follow after opening.
 status: published
 outline_version: '2024-04-15'
 sample: false

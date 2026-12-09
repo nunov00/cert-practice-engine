@@ -14,9 +14,10 @@ answer: D
 explanation:
   why_correct: The rating should reflect the risk that remains, and that depends on whether the compensating control actually operates.
     Re-performing the release manager's check for sampled weeks, matching each logged deployment to an approved change and seeing that
-    mismatches were raised and resolved, shows whether an unapproved deployment would be caught. If the check works, the finding is
-    a lower-rated policy deviation; if it does not, the gap is significant. Either result gives the committee a sound basis for its
-    funding decision.
+    mismatches were raised and resolved, shows whether an unapproved deployment would be caught. That evidence informs the rating
+    rather than settling it. Even a working weekly check leaves up to a week in which an unapproved change runs in production, so the
+    auditor still weighs that delay, the harm such a change could do, and whether the log is complete and protected from the
+    deployers. Either way the committee gets a rating based on tested evidence.
   why_not:
     A: Rating on the breach alone ignores a control that may reduce the risk considerably, so the rating could overstate the risk, or
       understate it if the check turns out not to work. Either way the committee would decide on an untested rating.

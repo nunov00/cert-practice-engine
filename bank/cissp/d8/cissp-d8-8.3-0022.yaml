@@ -15,10 +15,12 @@ explanation:
   why_correct: 'The clean scans reflect the lack of advisories, not the absence of flaws: scanners match versions against advisories,
     and the vendor no longer assesses version 4. The flaws fixed in the supported versions since support ended are the best list of
     what version 4 may share, and checking which of them affect the parts of the framework the portal uses shows what is exposed now
-    with no fix coming, which is what the board needs to weigh.'
+    with no fix coming. That gap, and the rate at which it has grown since support ended, is the best basis the board has for judging
+    another year, though no assessment can list future flaws.'
   why_not:
-    A: A penetration test shows what testers can exploit in a few weeks, and may find some of these flaws, but it is a snapshot that
-      does not draw on the known fixes in later versions, nor show the flow of unfixed flaws over the coming year.
+    A: A penetration test shows what testers can exploit in a few weeks, and testers may use known fixes as leads, but its scope does
+      not guarantee a systematic check of every fix since support ended against version 4, and as a snapshot it says little about how
+      the gap grows over the coming year.
     C: A second scanner draws on the same advisories, which do not list version 4 as affected, so it is likely to come back clean as
       well.
     D: Reports of exploitation show attacks already seen, but attackers can work from the published fixes in versions 6 and 7 to target

@@ -1,24 +1,26 @@
 id: cissp-d1-1.12-0013
 subdomain: '1.12'
 difficulty: medium
-stem: A retailer revises its security awareness course each January. In April, phishing emails carrying QR codes began reaching staff,
-  and in October fake e-signature requests did. Each led to account takeovers within weeks, and the course covered neither until the
-  next January. Phishing tests show few errors on the lure types the course covers. Which change BEST addresses this?
+stem: A retailer revises its security awareness course each January. In April, QR-code phishing began reaching staff, and in October
+  fake e-signature requests did. The SOC emailed staff an alert with examples of each lure the day it appeared, yet both led to account
+  takeovers starting about a month later, and the course covered neither until January. Phishing tests show few errors on lure types
+  the course covers. Which change BEST addresses this?
 options:
-  A: A short course module issued to all staff within weeks of the SOC reporting a new lure type
+  A: A short course module issued to all staff within two weeks of the SOC reporting a new lure type
   B: Update the course each quarter instead of each year, drawing on the SOC's lure reports
-  C: Send staff an alert with examples whenever the SOC reports a new lure type reaching staff
+  C: Have managers brief their teams on each new lure type at their next team meeting
   D: Add each new lure type to the monthly simulations once the SOC reports it reaching staff
 answer: A
 explanation:
-  why_correct: The course works for the lures it covers; the failure is that its content lagged new lures by months, while each new
-    lure did its damage within weeks. Issuing a short module to all staff within weeks of the SOC seeing a new lure type reach them ties the content review to the threat itself, so the form of training that works reaches staff while the lure is still
-    new, including staff who already took this year's course.
+  why_correct: The course works for the lures it covers, while the SOC's same-day alerts did not prevent the takeovers. The failure
+    is that the course lagged new lures by months, and each lure did its damage about a month after it appeared. A short module issued
+    to all staff within two weeks of the SOC reporting a new lure ties the course to the threat itself, so the form of teaching that
+    works reaches everyone before the harm typically starts.
   why_not:
     B: Reviewing more often, with the SOC's reports as input, shortens the lag. But a new lure can still wait up to three months for
-      the next review, and each of this year's new lures did its damage within weeks of appearing.
-    C: A quick alert reaches staff fast, and it is a sensible stopgap. But an alert is read once, without the practice and explanation
-      that the course gives, and the stem shows that it is the course that changes how staff handle a lure.
+      the next review, well past the month in which this year's lures did their damage.
+    C: Briefings reach staff quickly, but their content and depth vary by manager and they reach only those who attend. The stem shows
+      that quick messages alone, such as the SOC's alerts, did not change how staff handled the lures, while the course did.
     D: Simulating new lures tests whether staff spot them, and the teaching that follows a click helps those who fall for one. But it
       reaches most staff only as a test, not as teaching, and it measures the gap rather than closing it for everyone.
 status: published
