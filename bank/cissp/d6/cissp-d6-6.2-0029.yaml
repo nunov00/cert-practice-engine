@@ -1,0 +1,33 @@
+id: cissp-d6-6.2-0029
+subdomain: '6.2'
+difficulty: hard
+stem: A bank's mobile app pins its API servers' public keys. Its developers have rewritten the app's networking code on a different
+  library, and before the release the security team wants evidence that the new build still enforces the pinning. Which test BEST
+  provides it?
+options:
+  A: Interception through a proxy whose root certificate the test phone has been set to trust
+  B: Interception through a proxy presenting a self-signed certificate the phone does not trust
+  C: A scan of the API servers' TLS settings, certificate chains and supported cipher suites
+  D: A review of the new code's pinning settings against the servers' current public keys
+answer: A
+explanation:
+  why_correct: 'Pinning exists to make the app refuse a certificate that its ordinary validation would otherwise accept. The test
+    that separates pinning from ordinary certificate checks is one in which the app itself would trust the interceptor''s certificate:
+    the proxy''s root is installed in the test phone''s system trust store, so the release build''s ordinary validation accepts it
+    (a control run with pinning switched off should then connect through the proxy). If the new build talks to the API through that proxy, pinning is not enforced; if it refuses, it is.'
+  why_not:
+    B: A certificate the phone does not trust is refused by ordinary certificate validation, with or without pinning, so the app
+      refusing it says nothing about whether the new library pins.
+    C: A server scan shows how the servers are configured, but pinning is enforced inside the app, so the scan cannot show whether
+      the new build enforces it.
+    D: A review can confirm that the right keys are configured, but not that the new library applies them when it runs, for instance
+      that no default trust setting overrides them. Only exercising the build shows what it does.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

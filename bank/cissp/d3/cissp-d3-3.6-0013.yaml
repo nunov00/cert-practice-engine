@@ -1,0 +1,35 @@
+id: cissp-d3-3.6-0013
+subdomain: '3.6'
+difficulty: hard
+stem: A security firm's 600 guards wear body cameras that have no screen, start recording at a button press and upload their clips
+  over the depot network at the end of each shift. A few cameras go missing mid-shift each month, and testers who took one apart
+  read its flash storage and recovered keys from its processor. Which approach BEST protects the clips held on a camera?
+options:
+  A: Storage encrypted under a key in a secure element on each camera, used without a PIN
+  B: Clips encrypted under a key sent at each docking, held in memory and lost at power-off
+  C: Each clip encrypted under a fresh key, wrapped with the evidence system's public key
+  D: Clips sent over mutual TLS and erased from the camera once each upload succeeds
+answer: C
+explanation:
+  why_correct: The cameras never play clips back, so they never need a key that can decrypt them. Encrypting each clip under a
+    fresh symmetric key, wrapping that key with the evidence system's public key and then discarding the clear copy leaves only
+    a public key on the camera. Once each clip closes and its key is discarded, someone who takes a lost camera apart, as the
+    testers did, finds nothing that decrypts the finished clips; only the evidence system's private key can.
+  why_not:
+    A: A secure element resists key extraction better than the processor did, but the camera must record without a PIN, so its
+      firmware can have the key used at any time. An attacker who controls the camera's processor, as the testers did, can ask
+      the secure element to decrypt the storage.
+    B: A key held only in memory is lost when the camera powers off, but a camera lost mid-shift is still running with the key
+      loaded, and the testers have already read secrets from the processor. A camera restarted mid-shift would also have no key
+      to record with until it docked again.
+    D: Erasing clips once uploaded protects cameras that have docked, but the losses happen mid-shift, while that shift's clips
+      are still on the camera. Mutual TLS protects only the transfer, not the clips stored before it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

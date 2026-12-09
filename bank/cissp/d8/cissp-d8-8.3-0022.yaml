@@ -1,0 +1,34 @@
+id: cissp-d8-8.3-0022
+subdomain: '8.3'
+difficulty: hard
+stem: A logistics firm's customer portal runs on version 4 of a web framework, whose vendor support ended two years ago; the vendor
+  now publishes advisories only for versions 6 and 7. Dependency scans of the portal find no known flaws in the framework. Migration
+  would take nine months, and the board asks how much risk staying on version 4 another year carries. Which assessment BEST answers
+  the board?
+options:
+  A: A penetration test of the portal, focused on how the framework handles requests
+  B: Flaws fixed in versions 6 and 7 since support ended, each checked against version 4
+  C: A dependency scan with a second scanning tool, its findings compared with the first
+  D: A search of threat intelligence for exploitation of version 4 reported in the wild
+answer: B
+explanation:
+  why_correct: 'The clean scans reflect the lack of advisories, not the absence of flaws: scanners match versions against advisories,
+    and the vendor no longer assesses version 4. The flaws fixed in the supported versions since support ended are the best list of
+    what version 4 may share, and checking which of them affect the parts of the framework the portal uses shows what is exposed now
+    with no fix coming, which is what the board needs to weigh.'
+  why_not:
+    A: A penetration test shows what testers can exploit in a few weeks, and may find some of these flaws, but it is a snapshot that
+      does not draw on the known fixes in later versions, nor show the flow of unfixed flaws over the coming year.
+    C: A second scanner draws on the same advisories, which do not list version 4 as affected, so it is likely to come back clean as
+      well.
+    D: Reports of exploitation show attacks already seen, but attackers can work from the published fixes in versions 6 and 7 to target
+      version 4 without reports naming it, so a quiet search says little about the risk.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

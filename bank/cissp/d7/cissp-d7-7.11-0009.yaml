@@ -1,0 +1,32 @@
+id: cissp-d7-7.11-0009
+subdomain: '7.11'
+difficulty: hard
+stem: A wholesaler's order system has been brought up at its recovery site after a storage failure, from asynchronous replication that
+  can lag by up to 15 minutes. Fifty minutes remain before the recovery time objective, and customer service and warehouse staff are
+  waiting to sign in. What should the DR manager do before opening the system to them?
+options:
+  A: Open it now, logging any data problems users report as incidents to fix
+  B: Have order and warehouse leads check recent orders against their own records
+  C: Run the database's integrity checks and compare its checksums with the replica's
+  D: Reconcile the day's orders with the payment provider's records, line by line
+answer: B
+explanation:
+  why_correct: A restore can be technically sound yet lack the last minutes of orders. A quick check by business leads of the most recent
+    orders, against their emails, pick lists and payment confirmations, shows whether the data is usable and where any gap starts. Staff
+    then know which orders to re-enter before customers and the warehouse act on incomplete data, and the check fits in the time left.
+  why_not:
+    A: Opening at once protects the objective, but staff would start acting on data that may lack recent orders, so any gap shows up
+      later as missed or duplicated shipments instead of being found and filled first.
+    C: Integrity checks and checksums show that the database is consistent and matches what was replicated, but orders that never replicated
+      leave a database that is both consistent and matching, so these checks cannot reveal the gap.
+    D: A full reconciliation would find each missing order, but it cannot finish in fifty minutes, so it would breach the recovery time
+      objective. A quick business check now, with fuller reconciliation after opening, fits better.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

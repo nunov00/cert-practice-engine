@@ -1,0 +1,35 @@
+id: cissp-d2-2.3-0021
+subdomain: '2.3'
+difficulty: easy
+stem: Engineers at a design consultancy were given local administrator rights on their laptops after waiting up to two weeks each time
+  the service desk installed a modelling plugin for them. Most requests are for plugins that other engineers already use. Last month
+  an engineer installed a plugin from a lookalike download site, and it carried a remote-access trojan. Which way of provisioning software
+  BEST fits?
+options:
+  A: Remove local admin rights, with the service desk installing each plugin on request
+  B: Remove local admin rights, with engineers elevating themselves after stating a reason
+  C: Keep local admin rights, with downloads allowed only from vendor sites security vetted
+  D: Remove local admin rights, with vetted plugins installed from a self-service catalogue
+answer: D
+explanation:
+  why_correct: Most requests are for plugins already in use, so once each has been vetted it can be packaged and offered in a self-service
+    catalogue that installs it without the engineer holding admin rights. Engineers get those plugins in minutes rather than weeks,
+    a new plugin is vetted once before it joins the catalogue, and software comes from a checked source instead of wherever an engineer
+    finds it.
+  why_not:
+    A: Installs by the service desk keep software under control, and that was the setup before. But it brought back the two-week waits
+      that led to admin rights being granted, so it invites the same pressure and workarounds again.
+    B: Self-elevation removes standing admin rights and keeps installs quick, with a recorded reason for each. But the engineer still
+      chooses where the software comes from, so the plugin from the lookalike site would have been installed just the same.
+    C: Restricting downloads to vetted vendor sites would have stopped this lookalike site. But it checks the site, not the package,
+      and with admin rights kept, any malicious installer that gets through, such as one from a compromised vendor site, runs with full
+      control of the laptop.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

@@ -1,0 +1,35 @@
+id: cissp-d5-5.2-0026
+subdomain: '5.2'
+difficulty: medium
+stem: A distributor's warehouse releases loaded pallets to any driver who shows a collection note naming the customer's booking number
+  and haulier. Customers book their own hauliers, often on the day through online freight exchanges where they post the load with
+  its booking number, so many hauliers are new to the warehouse and some pass loads to subcontracted drivers. Thieves who read the
+  postings forged notes for three loads last quarter. Which check BEST fits?
+options:
+  A: Driver's licence checked against the drivers each haulier registers with the warehouse beforehand
+  B: A call to the named haulier's office before loading, confirming the driver's name and vehicle
+  C: A one-time code issued to the customer for each load, which the collecting driver must quote
+  D: Driver's photo ID and vehicle plate recorded at the gate, with a copy kept for each load
+answer: C
+explanation:
+  why_correct: The note fails because everything on it, booking number included, is public once the load is posted. A code the warehouse
+    sends to the customer for each load reaches only the haulier the customer actually books, and through it the driver that haulier
+    sends, subcontracted or not, so it ties the collection to the load's owner without the warehouse needing to know the haulier
+    in advance.
+  why_not:
+    A: A register of each haulier's drivers works with regular carriers, but many hauliers here are new to the warehouse and pass loads
+      to subcontracted drivers at short notice, so genuine drivers would often be missing from it.
+    B: A call-back works where the warehouse holds a trusted number, but it has none for a haulier new to it, and a haulier
+      that has passed the load on may not know which subcontracted driver is coming, so the check cannot tie the driver at the gate to
+      the load.
+    D: Recording the driver and vehicle helps an investigation afterwards, but a thief with a real or forged ID passes it, since nothing
+      links that person to the load.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

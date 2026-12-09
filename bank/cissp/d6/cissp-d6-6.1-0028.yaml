@@ -1,0 +1,33 @@
+id: cissp-d6-6.1-0028
+subdomain: '6.1'
+difficulty: medium
+stem: An energy company's board has approved a red-team test to learn whether attackers could reach its trading systems the way a
+  state-backed group reached a rival's, starting with messages to engineers on their personal social-media accounts. HR and legal
+  point out that the company has no rights over staff's personal accounts or home devices. How should the test's social-engineering
+  scope BEST be set?
+options:
+  A: Lures to engineers' personal accounts, authorised in writing by the board as test sponsor
+  B: Lures by work email and chat, plus a planted foothold standing in for the personal route
+  C: Lures to the personal accounts of engineers who volunteer and sign consent beforehand
+  D: Social engineering left out, with the test starting from a foothold on a workstation
+answer: B
+explanation:
+  why_correct: The company can authorise testing only of what it controls, so the personal-account route has to be represented rather
+    than attacked. Lures through work channels still test how engineers respond to approaches, and a foothold planted where the rival's
+    attackers landed lets the test go on to the board's real question, whether trading systems can be reached from there.
+  why_not:
+    A: The board can authorise tests of the company's own systems, but not of accounts and devices it has no rights over, so its approval
+      would not make attacking them lawful or acceptable.
+    C: Consent may settle the legal question for those engineers, but volunteers know they are targets, so their responses say little
+      about how engineers react to a real approach, and their home devices may be shared with family who gave no consent.
+    D: Starting from a foothold answers the question of reach, but drops social engineering altogether, though it is how the rival's
+      attackers got in and can still be tested through work channels.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

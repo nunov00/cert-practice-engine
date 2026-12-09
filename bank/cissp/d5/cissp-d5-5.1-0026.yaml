@@ -1,0 +1,34 @@
+id: cissp-d5-5.1-0026
+subdomain: '5.1'
+difficulty: hard
+stem: A chemicals group has sold its coatings division to a rival of its other divisions. Under a 12-month transitional services
+  agreement, the division's 800 staff keep their group accounts and use the group's network, email and ERP while the buyer builds
+  its own systems. Over the years, many of the group's file shares and intranet sites were opened to all signed-in staff. Which
+  control BEST protects the group's information during the transition?
+options:
+  A: Divisional accounts moved to a separate directory, which only the agreed services accept
+  B: Divisional accounts moved into a group of their own, granted only the agreed services
+  C: A clause in the agreement barring the division from using group data beyond the services
+  D: Alerts on divisional accounts opening group shares or sites outside the agreed services
+answer: A
+explanation:
+  why_correct: The shares and sites that were opened to all signed-in staff admit anyone who signs in to the group's directory,
+    whatever groups they belong to. Moving the division's accounts to a separate directory, trusted only by the services the agreement
+    covers, means its staff are no longer signed-in group users, so those broad grants stop reaching them without the group having
+    to find and fix every share first.
+  why_not:
+    B: A dedicated group limits what is granted to the division by role, but the division's accounts would still sign in to the group's
+      directory, so every share and site opened to all signed-in staff would remain open to them.
+    C: A contract clause gives the group a remedy, but it does not stop access, and the information now matters to a competitor whose
+      staff hold working accounts on the group's network.
+    D: Alerts show misuse after it has happened, and with many shares opened to all staff, routine opening of them by 800 people would
+      be hard to separate from deliberate collection.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: fail
+  options_only: not_obvious

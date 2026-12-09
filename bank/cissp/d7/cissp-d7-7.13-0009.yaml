@@ -1,0 +1,33 @@
+id: cissp-d7-7.13-0009
+subdomain: '7.13'
+difficulty: medium
+stem: A maker of industrial scales buys a custom sensor chip from a single supplier, whose two plants sit in the same earthquake zone.
+  A major quake could stop supply for six months or more, and the business can go about three months without the chip. Holding more
+  than eight weeks of stock is hard to justify, and qualifying another maker would take about a year. Which continuity strategy should
+  the planning group recommend?
+options:
+  A: Qualify a second maker outside that region, and buy part of the volume from it
+  B: Hold eight weeks of stock, backed by a priority supply clause in the contract
+  C: Require the supplier to hold a continuity certification covering both its plants
+  D: Insure against lost sales from a supply stoppage, with cover for six months
+answer: A
+explanation:
+  why_correct: The risk is a regional event that stops both plants at once for longer than the business can wait. Only a second source
+    outside that region keeps chips coming through such an event, and buying part of the volume from it keeps that source qualified
+    and able to scale up. The year needed to qualify it is a reason to start now.
+  why_not:
+    B: Stock and a priority clause help with short disruptions, but eight weeks of stock falls well short when both plants may be down
+      for six months or more, and a priority clause cannot deliver chips that closed plants are not making.
+    C: A certification shows that the supplier plans for disruption, but both plants share the earthquake risk, so it cannot keep supply
+      going when the region is hit.
+    D: Insurance pays for lost sales, but customers still go without scales for months, and lost customers and market share are seldom
+      fully covered. It funds the loss instead of keeping the business running.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

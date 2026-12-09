@@ -1,0 +1,36 @@
+id: cissp-d1-1.3-0013
+subdomain: '1.3'
+difficulty: hard
+stem: An insurer's investment committee funds projects on business cases that sponsors prepare with the PMO. The CISO's team assesses
+  each project once it is built and reports its findings before go-live. Most high findings are then accepted at go-live, as sponsors
+  say that fixing them would overrun budgets the committee has already set. Which change BEST addresses this?
+options:
+  A: Move the security assessment to the design stage, while designs can still change cheaply
+  B: Require each business case to carry a security risk rating and the cost of its controls
+  C: Require the investment committee to approve each high finding accepted at go-live
+  D: Hold back a fixed share of each project's budget for fixing the CISO's findings
+answer: B
+explanation:
+  why_correct: 'The findings are accepted because the cost of security was never part of what the committee funded. Putting a security
+    risk rating and the cost of the controls each project needs into its business case builds security into the organisation''s own
+    investment process: the committee funds each project with its controls, or knowingly decides otherwise, and sponsors own those costs
+    from the start instead of meeting them at go-live.'
+  why_not:
+    A: Assessing designs earlier is sound practice, and it makes each fix cheaper. But the budget is still set before the assessment,
+      without the cost of controls in it, so sponsors facing an unfunded change are likely to resist it at the design stage as they
+      do at go-live.
+    C: Taking acceptance to the committee makes the risk visible at the right level. But it still happens at go-live, when the only
+      choices are a costly late fix or acceptance, and it leaves the cost of security out of the funding decision where the problem
+      starts.
+    D: A security reserve gives sponsors money to fix findings, which answers their objection. But a fixed share is not sized to each
+      project's risk, so it is too much for some and too little for others, and the committee still funds projects without seeing their
+      security risk or cost.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,35 @@
+id: cissp-d7-7.4-0009
+subdomain: '7.4'
+difficulty: hard
+stem: A retailer's in-house SOC commits to the business to contain confirmed attacks within one hour. In three incidents this year containment
+  took over six hours, each time while analysts waited for the network team to block attacker addresses at the perimeter firewalls.
+  The network team is accountable for the firewalls' availability and handles all requests from a general queue with a five-day target.
+  Which change BEST addresses this?
+options:
+  A: An agreement with the network team on response times for containment requests
+  B: Firewall administrator rights for the SOC's analysts, limited to adding block rules
+  C: An escalation route from the SOC manager to the CIO for each containment that runs late
+  D: A priority category for security requests in the network team's general queue
+answer: A
+explanation:
+  why_correct: The SOC's one-hour commitment depends on a step that another internal team performs, under a target that cannot support
+    it. An operational level agreement with the network team sets how quickly containment requests must be actioned, at any hour, so
+    the SOC's service level rests on a commitment beneath it. The firewalls stay with the team accountable for their availability, and
+    both teams know what is expected of them.
+  why_not:
+    B: Letting analysts add block rules is a common way to speed containment, but it splits control of devices whose availability the
+      network team answers for. A mistaken block, such as a partner's or a cloud service's address, becomes an outage caused outside
+      the accountable team, and the network team's own process for such requests still has no time commitment.
+    C: Escalation acts only once a containment is already late, and depends on reaching the CIO each time. It may speed individual cases,
+      but it sets no response time the SOC can plan around.
+    D: A priority category helps security requests move ahead in the queue, but without an agreed response time they still compete with
+      other urgent work, so the SOC's one-hour commitment still rests on nothing the network team has agreed to.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

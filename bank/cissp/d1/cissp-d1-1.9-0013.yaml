@@ -1,0 +1,34 @@
+id: cissp-d1-1.9-0013
+subdomain: '1.9'
+difficulty: hard
+stem: 'A retail bank''s eight business units rate their own security risks on five-point scales, from rare to almost certain and
+  from minor to severe, and the board funds fixes from the combined register. A review found near-identical risks rated two
+  levels apart by different units. Each unit''s assessors change yearly, and the central risk team of two receives about 400
+  ratings a quarter. Which change BEST makes the ratings comparable?'
+options:
+  A: A joint workshop each year where the units' assessors rate sample risks together
+  B: Re-rating of each unit's risks by the central risk team before they reach the board
+  C: A yearly internal audit review of a sample of each unit's ratings and their reasons
+  D: A definition of each scale level in measurable terms, such as hours down or customers hit
+answer: D
+explanation:
+  why_correct: 'Words such as "possible" or "major" mean different things to different people, which is why similar risks land on
+    different levels. Defining each level in measurable terms, such as hours of outage, number of customers affected or expected
+    frequency, gives every assessor the same yardstick. The definitions stay in place as assessors change, and the central team
+    can check a rating against them quickly.'
+  why_not:
+    A: Calibration workshops do build a shared sense of the scale and are worth running, but the understanding they build stays
+      with the people who attended. With assessors changing yearly, it fades unless the levels themselves are defined.
+    B: Central re-rating would give consistent results, but a team of two cannot properly rework about 400 ratings a quarter,
+      and it moves the judgment away from the units that know the risks.
+    C: An audit sample would show that ratings differ, as the review already has, but it finds inconsistency after the board has
+      used the ratings and gives assessors nothing to rate against.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

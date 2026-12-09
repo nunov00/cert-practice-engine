@@ -1,0 +1,36 @@
+id: cissp-d6-6.5-0026
+subdomain: '6.5'
+difficulty: hard
+stem: 'Auditing change management at an online broker, an auditor finds that 14 developers can deploy code straight to production, which
+  the change policy forbids. Management says a compensating control covers this: each week the release manager, who cannot deploy, checks
+  every production deployment in the pipeline''s log against an approved change. The audit committee will use the finding''s rating
+  to decide whether to fund a separate release team. What should the auditor do before rating the finding?'
+options:
+  A: Rate it on the policy breach, with the weekly check noted in management's response
+  B: Trace a sample of this year's deployments by the 14 developers to approved changes
+  C: Confirm with the developers' managers that each of the 14 needs the right to deploy
+  D: Test the weekly check for sampled weeks, re-performing it and its follow-up
+answer: D
+explanation:
+  why_correct: The rating should reflect the risk that remains, and that depends on whether the compensating control actually operates.
+    Re-performing the release manager's check for sampled weeks, matching each logged deployment to an approved change and seeing that
+    mismatches were raised and resolved, shows whether an unapproved deployment would be caught. If the check works, the finding is
+    a lower-rated policy deviation; if it does not, the gap is significant. Either result gives the committee a sound basis for its
+    funding decision.
+  why_not:
+    A: Rating on the breach alone ignores a control that may reduce the risk considerably, so the rating could overstate the risk, or
+      understate it if the check turns out not to work. Either way the committee would decide on an untested rating.
+    B: 'Tracing sampled deployments tests outcomes: it can show that those deployments had approvals, but not that anyone checks them,
+      so it gives no basis for relying on the weekly check in the rating. A sample can also easily miss the rare unapproved deployment
+      that the check exists to catch.'
+    C: Business need explains why the access exists and may support keeping it, but it does not show whether the risk the access creates
+      is controlled, which is what the rating depends on.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

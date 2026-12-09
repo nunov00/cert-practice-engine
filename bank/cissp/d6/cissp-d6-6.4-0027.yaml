@@ -1,0 +1,35 @@
+id: cissp-d6-6.4-0027
+subdomain: '6.4'
+difficulty: hard
+stem: A logistics firm's monthly internal scan reports a critical remote code execution flaw on a Windows server that the asset inventory
+  has listed as decommissioned for eight months. The server still answers on its old address, accepts remote desktop sign-ins and exchanges
+  steady traffic with several warehouse terminals. The server team says it took the server out of service and no longer manages it.
+  What should the analyst do FIRST?
+options:
+  A: Report it to the server team as a critical finding, due by the standard deadline
+  B: Isolate the server from the network until someone comes forward to claim it
+  C: Find out who uses and runs the server, from its sign-in and traffic records
+  D: Return the server to the inventory under the server team, then report the finding
+answer: C
+explanation:
+  why_correct: A critical finding needs someone who can fix it or accept the risk, and the server's traffic shows that it is still doing
+    work for someone, though the team on record says it no longer runs it. Its sign-in records and the terminals it talks to point to
+    the people and process that rely on it. That gives the finding a real owner, shows what patching or isolating the server would disrupt,
+    and lets the firm decide quickly whether to patch it, replace it or retire it properly.
+  why_not:
+    A: Routing the finding the usual way sends it to a team that has said it does not manage the server, so it is likely to bounce back
+      or sit unowned while the flaw stays open. Nobody yet knows what a patch might break on a server whose current use is unknown.
+    B: Isolating an unknown host is a reasonable containment step in many cases, but this server exchanges steady traffic with warehouse
+      terminals. Cutting it off before anyone knows what it does may stop a live warehouse process, with nobody ready to restore it.
+      Once its users are known, containment can be planned with them, quickly if need be.
+    D: Putting the server back in the inventory corrects the record, but assigning it to a team that does not run it gives the finding
+      a nominal owner, not one who knows what the server does or can change it safely.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious
