@@ -1,0 +1,35 @@
+id: cissp-d1-1.2-0014
+subdomain: '1.2'
+difficulty: medium
+stem: 'A grain cooperative pays farmers on load weights that intake clerks copy from the weighbridge display into the settlement
+  system, correcting entries when farmers query them. Each intake point has one clerk per shift. An audit found that one clerk
+  had keyed weights higher than the weighbridge tickets showed for loads delivered by two of his relatives. Which control BEST
+  protects the integrity of the recorded weights?'
+options:
+  A: A second clerk keys each ticket again later, with any mismatch held for checking
+  B: A supervisor approves each change made to a weight after it is first entered
+  C: Each farmer gets a load-by-load statement to check against their own tickets
+  D: Weights flow from the weighbridge into the system, with corrections approved
+answer: D
+explanation:
+  why_correct: 'The weights lost integrity at the point where a person copied them from one system into another. Sending each
+    reading from the weighbridge straight into the settlement system removes that manual step, so the recorded weight is the
+    measured one, and the genuine need to correct entries is kept under a second person''s approval. This protects integrity at
+    the source instead of trying to catch bad entries afterwards.'
+  why_not:
+    A: Independent double keying is a sound integrity check where data must be keyed by hand, and in this case a second
+      keying from the ticket would flag the inflated weights. But it catches them only after a first manual entry, adds a second
+      keying step at each intake, and keeps manual copying as the source of the record, which a direct feed removes.
+    B: Approving changes is the natural reflex after tampering, and it does control corrections. But the false weights were
+      keyed at first entry, not changed afterwards, so this control would not have seen them.
+    C: Statements let affected parties spot errors, which works when an error harms them. The inflated loads belonged to the
+      clerk's relatives, who benefit from the higher weights and have no reason to report them.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

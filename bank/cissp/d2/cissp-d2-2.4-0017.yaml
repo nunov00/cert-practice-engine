@@ -1,0 +1,35 @@
+id: cissp-d2-2.4-0017
+subdomain: '2.4'
+difficulty: medium
+stem: 'An investment firm records calls on one platform and keeps them all for seven years, the period its regulator sets for
+  calls in which clients give trading instructions. The dealing desk takes those instructions on its own recorded lines. The
+  firm''s client service and complaints lines are also recorded, and its privacy notice limits their recordings to one year.
+  Which change BEST fits the data lifecycle?'
+options:
+  A: Keep each line's recordings seven years, with access outside dealing limited to compliance staff
+  B: Label each recording at capture by the line it came from, applying that line's retention
+  C: Delete each line's recordings after one year, keeping trade confirmations as the lasting record
+  D: Have compliance staff review recordings at one year, keeping those that hold instructions
+answer: B
+explanation:
+  why_correct: 'Two kinds of recording with different retention rules share one platform, and only one rule is being applied.
+    Since instructions come in on the dealing desk''s own lines, labelling each recording by its line when it is captured lets the
+    platform keep dealing calls for seven years and delete client service and complaints calls at one year, automatically and
+    without anyone listening to them.'
+  why_not:
+    A: Restricting access lowers the risk of keeping the extra recordings, but the privacy notice limits how long they are kept,
+      not only who sees them, so keeping them seven years still breaks it.
+    C: Deleting everything at one year meets the privacy notice, but the regulator requires the instruction calls themselves for
+      seven years, and trade confirmations do not replace a recording of what the client said.
+    D: Review by content would catch an instruction given on an unexpected line, but listening to every recording is costly and
+      slow, and keeping recordings while they wait for review holds them past their limit, when the line a call came in on
+      already separates the two kinds.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cissp-d1-1.8-0013
+subdomain: '1.8'
+difficulty: easy
+stem: 'A software firm''s cloud servers are run by a managed service provider whose administrators work in a country where law
+  bars employers from running criminal record checks. The firm''s policy requires such a check for anyone holding administrator
+  rights on its systems. Which control BEST addresses the personnel risk?'
+options:
+  A: Admin rights only for provider staff the firm approves by name, in sessions it brokers and records
+  B: A contract term making the provider screen its staff on the account to the firm's own standard
+  C: A yearly audit of the provider's personnel files for the staff working on the firm's account
+  D: A signed confidentiality and acceptable-use agreement from each provider employee on the account
+answer: A
+explanation:
+  why_correct: 'Where the required screening cannot lawfully be done, the firm needs compensating controls that limit and watch
+    what unscreened people can do. Approving each administrator by name keeps the group small and known, and brokering and
+    recording their sessions means privileged actions pass through a point the firm controls and can review. This reduces the
+    risk the missing check was meant to address without asking anyone to break local law.'
+  why_not:
+    B: Flowing screening requirements down by contract is the usual approach with suppliers, but the provider cannot lawfully run
+      the criminal record checks the firm's standard calls for, so the term cannot be met as written.
+    C: Auditing a supplier's personnel files verifies that agreed screening happened. Here the checks the policy needs cannot be
+      in those files, so the audit would confirm the gap without reducing it.
+    D: Signed agreements set expectations and support sanctions after misuse, which is a real personnel control. They do not tell
+      the firm whether a person can be trusted or limit what they can do with administrator rights.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

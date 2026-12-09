@@ -1,0 +1,35 @@
+id: cissp-d1-1.1-0014
+subdomain: '1.1'
+difficulty: medium
+stem: A certified security manager sits on a panel hiring a senior analyst. The leading candidate's CV gives his security certification
+  with its member number, but the issuer's online registry, from which members may choose to be left out, shows no one of his name.
+  The panel decides tomorrow, and HR checks credentials only after an offer. What should she do?
+options:
+  A: Ask the candidate, before the panel meets, for the issuer's confirmation of his credential
+  B: Report the claim to the issuer's ethics committee, with the CV and the registry result
+  C: Tell the panel the credential is unconfirmed, and score him as not holding it for now
+  D: Tell the panel of the mismatch, and ask HR to confirm the credential after any offer
+answer: A
+explanation:
+  why_correct: Members may leave themselves out of the registry, so a missing entry is not evidence that the claim is false. Asking
+    the candidate for the issuer's confirmation before the panel meets gives him a fair chance to show the credential, and lets the
+    panel decide tomorrow on a checked fact instead of an assumption either way. This treats the candidate honestly and justly while
+    still protecting the employer and the profession from a false claim.
+  why_not:
+    B: A false claim to hold the credential would be a matter for the issuer, and raising one is part of protecting the profession.
+      But nothing yet shows the claim is false, since members may be left out of the registry, so a report now would accuse him on an
+      unchecked assumption.
+    C: Treating an unconfirmed credential as missing sounds cautious and even-handed towards the other candidates. But it marks him
+      down on a registry gap that has an innocent explanation and that he could probably clear up before tomorrow, which does not treat
+      him justly.
+    D: Telling the panel is honest, and HR's checks would settle the question in time. But the panel decides tomorrow, so its decision
+      would rest on a claim nobody has checked, and a mismatch raised without his answer may count against him unfairly.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

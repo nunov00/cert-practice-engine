@@ -1,0 +1,34 @@
+id: cissp-d1-1.12-0013
+subdomain: '1.12'
+difficulty: medium
+stem: A retailer revises its security awareness course each January. In April, QR-code phishing began reaching staff, and in October
+  fake e-signature requests did. The SOC emailed staff an alert with examples of each lure the day it appeared, yet both led to account
+  takeovers starting about a month later, and the course covered neither until January. Phishing tests show few errors on lure types
+  the course covers. Which change BEST addresses this?
+options:
+  A: A short course module issued to all staff within two weeks of the SOC reporting a new lure type
+  B: Update the course each quarter instead of each year, drawing on the SOC's lure reports
+  C: Have managers brief their teams on each new lure type at their next team meeting
+  D: Add each new lure type to the monthly simulations once the SOC reports it reaching staff
+answer: A
+explanation:
+  why_correct: The course works for the lures it covers, while the SOC's same-day alerts did not prevent the takeovers. The failure
+    is that the course lagged new lures by months, and each lure did its damage about a month after it appeared. A short module issued
+    to all staff within two weeks of the SOC reporting a new lure ties the course to the threat itself, so the form of teaching that
+    works reaches everyone before the harm typically starts.
+  why_not:
+    B: Reviewing more often, with the SOC's reports as input, shortens the lag. But a new lure can still wait up to three months for
+      the next review, well past the month in which this year's lures did their damage.
+    C: Briefings reach staff quickly, but their content and depth vary by manager and they reach only those who attend. The stem shows
+      that quick messages alone, such as the SOC's alerts, did not change how staff handled the lures, while the course did.
+    D: Simulating new lures tests whether staff spot them, and the teaching that follows a click helps those who fall for one. But it
+      reaches most staff only as a test, not as teaching, and it measures the gap rather than closing it for everyone.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

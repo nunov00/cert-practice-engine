@@ -1,0 +1,34 @@
+id: cissp-d8-8.2-0020
+subdomain: '8.2'
+difficulty: medium
+stem: A company's SOAR platform runs a playbook that, for each phishing email staff report, extracts the linked domains and blocks them
+  at the web proxy. Last week attackers sent emails linking both to a malicious site and to the company's payroll provider's login page;
+  staff reported them, and payroll was blocked for a day. Two analysts handle about 400 reports a day. Which change BEST prevents a
+  repeat?
+options:
+  A: Analyst approval for each block that the playbook proposes, before it is applied
+  B: Blocks applied only to domains that a threat-intelligence feed lists as malicious
+  C: Each block lifted automatically after 24 hours unless an analyst confirms it
+  D: Critical business domains routed to an analyst, with others blocked automatically
+answer: D
+explanation:
+  why_correct: The playbook's value is blocking new phishing domains within minutes; its failure was acting on attacker-chosen input
+    that included a domain the business depends on. Sending only domains on a list of critical services to an analyst keeps automatic
+    blocking for everything else, at a volume two analysts can handle, and takes away the attacker's lever for cutting off a critical
+    service.
+  why_not:
+    A: Approving each block would have stopped this, but 400 reports a day, each with several links, is far more than two analysts can
+      review promptly. Blocks would lag, losing the speed that makes the playbook useful.
+    B: Blocking only listed domains avoids blocking legitimate ones, but newly registered phishing domains are often not yet on feeds,
+      so the playbook would miss much of what staff report.
+    C: Expiry limits how long a wrong block lasts, but a critical service could still be cut off for up to a day, and attackers could
+      repeat it at will. Lifting each real block unless an analyst confirms it also brings back the review load.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,35 @@
+id: cissp-d3-3.3-0015
+subdomain: '3.3'
+difficulty: medium
+stem: A bank is specifying its next ATMs, most of which will stand at unstaffed sites such as petrol stations. At other banks,
+  criminals reached the cable between an ATM's computer and its cash dispenser, through the upper cabinet's lock or a small hole
+  drilled in the fascia, and connected their own device, which made the dispenser pay out within minutes. Which control BEST meets
+  the bank's requirement that its new ATMs resist this attack?
+options:
+  A: Application allowlisting on the ATM's computer, blocking programs not approved
+  B: High-security locks on the upper cabinet, with a sensor that raises an alarm when it opens
+  C: Full-disk encryption and locked firmware settings on the ATM's computer, with USB boot off
+  D: A dispenser that obeys only commands authenticated with a key paired to its own ATM
+answer: D
+explanation:
+  why_correct: 'The attack goes around the ATM''s computer: the criminals'' device talks to the dispenser directly. Only a control
+    in the dispenser itself can refuse those commands. A dispenser that accepts only commands authenticated with a key set up when
+    it was paired with its own ATM''s computer ignores a device attached to the cable, since that device has no valid key, however
+    the cable was reached.'
+  why_not:
+    A: Allowlisting stops unapproved programs from running on the ATM's computer, which defeats malware-based attacks. Here the
+      criminals disconnect the dispenser from that computer, so nothing running on it takes part in the payout.
+    B: Better locks and an opening alarm defeat picked or copied keys, but some criminals reached the cable through a drilled hole without
+      opening the cabinet. At unstaffed sites, an alarm is also unlikely to bring anyone within the few minutes the attack takes.
+    C: Disk encryption and locked boot settings stop attackers tampering with the ATM's computer or booting it from their own media.
+      The attackers' device takes that computer's place on the cable, so hardening the computer does not stop the dispenser obeying
+      the device.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

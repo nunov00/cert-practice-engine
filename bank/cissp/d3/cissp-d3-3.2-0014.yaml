@@ -1,0 +1,36 @@
+id: cissp-d3-3.2-0014
+subdomain: '3.2'
+difficulty: medium
+stem: 'A defence agency''s document server enforces Bell-LaPadula labels kept in a separate label database. After each restart
+  it serves files on their ordinary file permissions for about two minutes while the labels load, and a test showed Unclassified
+  users opening Secret files in that window. Security officers reclassify files during the day, and IT staff set file
+  permissions. Which change BEST fixes this?'
+options:
+  A: Serve no files after a restart until the label database has fully loaded
+  B: Load labels at restart from a local copy, then refresh it from the label database
+  C: Set each Secret file's permissions to match its label, checked in a monthly review
+  D: Alert security officers at each restart, and review access logs from the window
+answer: A
+explanation:
+  why_correct: 'A model such as Bell-LaPadula only guarantees security if the system starts in a secure state and every
+    transition keeps it secure. Serving files before the labels are loaded is a state the model does not cover. Withholding
+    access until the labels are in place means the system never passes through an insecure state, at the cost of two minutes''
+    availability after each restart.'
+  why_not:
+    B: A local copy shortens the unavailable window, which matters for staff, but files are reclassified during the day. Until the
+      refresh, a file raised to a higher level would be served under its old, lower label, so the restart state can still be
+      insecure.
+    C: Matching permissions to labels adds a second layer, but permissions are set by IT and labels by security officers, and
+      reclassification happens daily. Between monthly checks the two drift, and the startup window opens again for any file
+      whose permissions lag its label.
+    D: Alerting and log review would show who opened what in the window, but only after the Secret files have been read. It
+      detects the exposure instead of preventing it.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

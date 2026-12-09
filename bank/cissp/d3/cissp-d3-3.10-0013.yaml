@@ -1,0 +1,35 @@
+id: cissp-d3-3.10-0013
+subdomain: '3.10'
+difficulty: hard
+stem: A software firm discontinued a desktop product three years ago and has released nothing for it since. The product's code-signing
+  certificate kept renewing automatically each year, and its signing key stayed on the product's old build server, which nobody
+  maintained. Attackers who took over that server signed malware with the key, and it passed as the firm's own software. Which
+  lifecycle practice BEST prevents a repeat?
+options:
+  A: Signing keys held in an HSM, each released to its own product's build pipeline
+  B: Signing keys destroyed and their certificates left to lapse when a product is retired
+  C: Retired products' build servers kept in the patching and monitoring programme
+  D: A yearly review of the code-signing certificates the firm holds, each with a named owner
+answer: B
+explanation:
+  why_correct: Once the product was retired, its signing key had no legitimate use left, yet it stayed live and trusted for three
+    years. Making key destruction and the end of certificate renewal part of retiring a product removes the asset the attackers
+    wanted at the moment its need ends. Releases signed with a trusted timestamp stay valid after the certificate lapses, so existing
+    customers are not affected.
+  why_not:
+    A: An HSM stops the key being copied, but a pipeline on a neglected server that can still reach the HSM would sign the attackers'
+      code just as readily. The key would remain usable for a product that no longer needs it.
+    C: Keeping old build servers patched and monitored makes a takeover less likely, but it spends effort guarding a key that should
+      no longer exist, and a server compromised despite it can still sign.
+    D: A yearly review may catch an unneeded certificate, but it can act up to a year late, and only if the named owner, often
+      from a team that has moved on, sees that the key is no longer needed. Ending the key as a retirement step removes it when
+      its need ends.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

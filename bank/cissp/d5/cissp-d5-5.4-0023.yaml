@@ -1,0 +1,34 @@
+id: cissp-d5-5.4-0023
+subdomain: '5.4'
+difficulty: easy
+stem: A media group's document platform grants access by attribute rules, such as finance reports to users whose department is Finance,
+  because its 200 departments are reorganised several times a year. The rules read department from the directory, which the HR feed
+  updates nightly, service desk staff edit on request and staff can change on their own profile pages. An audit found 30 people outside
+  finance reading finance reports. Which change BEST fits?
+options:
+  A: A finance-reports role, which finance managers grant to their own staff on request
+  B: The department field made read-only on staff profile pages, with each edit logged
+  C: A monthly review in which finance confirms each user who has opened its reports
+  D: Rules that read department only from the HR system's record of each employee
+answer: D
+explanation:
+  why_correct: An attribute rule is only as trustworthy as the attribute it reads. Here department can be changed by the person it
+    describes and by service desk staff, so anyone who changes it gains another department's documents. Reading department only from
+    the HR record, which neither staff nor the service desk edit, fixes every rule on the platform at once while keeping the attribute
+    model that copes with frequent reorganisations.
+  why_not:
+    A: A role managed by finance would protect its reports, but it fixes one rule among many that read the same editable attribute,
+      and returns to manual grants that the attribute model was chosen to avoid.
+    B: Locking the profile field closes one way to change department, but service desk staff still edit it on request, so a convincing
+      call could still move someone into Finance.
+    C: A monthly review would catch some misuse after the reports have been read, and it leaves the editable attribute in place for
+      every other department.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious

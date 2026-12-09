@@ -1,0 +1,33 @@
+id: cissp-d7-7.5-0010
+subdomain: '7.5'
+difficulty: hard
+stem: A payroll bureau's calculation servers hold employees' pay and bank details, and the keys that decrypt the bureau's database,
+  in memory while they run. After rare crashes, the software vendor asks for full memory dumps, which its engineers examine with
+  their own debuggers over several days, reading the program's data structures as they were at the crash. Which handling of the dumps
+  BEST fits?
+options:
+  A: Dumps sent once the vendor signs an addendum covering their handling and deletion
+  B: Dumps encrypted to a key held by the vendor's named engineer, deleted at case closure
+  C: Dumps kept on an isolated in-house host, examined by vendor engineers in supervised sessions
+  D: Dumps passed through a scrubbing tool that blanks pay, bank and key values before sending
+answer: C
+explanation:
+  why_correct: A dump holds the database keys as well as personal data, so any copy that leaves the bureau puts the whole database's
+    protection in the vendor's hands until the keys are changed. Keeping the dumps on an isolated host, with the vendor's debuggers installed
+    and its engineers working there under supervision, gives them the full dump they need while the data and keys never leave.
+  why_not:
+    A: An addendum sets out the vendor's duties and remedies, but the dumps, keys included, would still sit on the vendor's systems for
+      days, protected only by its practices.
+    B: Encryption protects the dumps in transit, but the engineer decrypts them to work on them, so the keys and personal data still sit
+      on the vendor's systems for the length of the case.
+    D: Scrubbing raw memory is unreliable, as values are scattered through structures and copies that a tool may not recognise, and
+      blanking them can also corrupt the very data structures the engineers need to read.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: not_obvious

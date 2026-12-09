@@ -1,0 +1,32 @@
+id: cissp-d3-3.9-0012
+subdomain: '3.9'
+difficulty: easy
+stem: A regional newspaper's server room is cooled from its building's chilled-water loop, which also serves the offices. Facilities
+  drain the loop for a day of planned maintenance twice a year, giving a month's notice. Last summer a valve on the loop split on a
+  Saturday night, and the room passed 40°C within an hour. Publishing systems run around the clock. Which measure BEST fits?
+options:
+  A: Temperature alerts that shut servers down in order before they reach their limits
+  B: Portable cooling units hired in for each planned maintenance of the building loop
+  C: A standby chiller added to the building plant, feeding the same chilled-water loop
+  D: Dedicated cooling units for the server room, independent of the building's loop
+answer: D
+explanation:
+  why_correct: Both the planned draining and the split valve took out the room's cooling because it depends on the building's shared
+    loop. Cooling units dedicated to the server room remove that dependency, so the room stays cool through planned maintenance and
+    unplanned failures of the building system alike, and the round-the-clock publishing systems keep running.
+  why_not:
+    A: Orderly shutdown protects the hardware from heat damage, and it is a sensible last line of defence. But the publishing systems
+      must run around the clock, and this measure stops them whenever the loop fails.
+    B: Hiring portable units covers the planned maintenance days, for which facilities give a month's notice. It does nothing for a
+      failure that comes without warning, like the valve that split on a Saturday night.
+    C: A standby chiller covers the failure of a chiller, which is a common cause of lost cooling. But the split valve and the planned
+      draining both take out the loop itself, which the standby chiller would share.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-09-daily-cissp
+  checked_by: 2026-12-09-daily-cissp-check
+  check_verdict: pass
+  options_only: obvious
