@@ -1,0 +1,34 @@
+id: cissp-d4-4.1-0043
+subdomain: '4.1'
+difficulty: hard
+stem: A fintech runs 40 teams' services on one Kubernetes cluster, each team in its own namespace, and to keep costs down
+  the platform team packs pods from different teams onto shared nodes. Any pod can open connections to any other. An
+  attacker who exploited a reporting service connected from its pod to another team's payments database proxy. Teams
+  deploy many times a day, and pod addresses change with each deployment. Which change BEST limits such movement?
+options:
+  A: Mutual TLS between pods through a service mesh, with a certificate issued to each service
+  B: Default-deny network policies in each namespace, allowing the flows each service declares by label
+  C: A node pool for each team, with cloud firewall rules between the node pools' subnets
+  D: Runtime monitoring on each node, alerting on connections between pods of different namespaces
+answer: B
+explanation:
+  why_correct: Default-deny policies per namespace stop any pod from reaching another unless a declared flow allows it,
+    and because the rules select pods by label rather than address, they keep working as pods are redeployed with new
+    addresses. The reporting pod would have had no allowed path to the payments proxy, and the nodes can stay shared.
+  why_not:
+    A: Mutual TLS authenticates and encrypts each connection, but the compromised reporting service holds a valid
+      certificate of its own, so without rules on which services may call which, its connection to the proxy still
+      succeeds.
+    C: Separate node pools behind subnet firewall rules would split the teams, but it ends the shared packing of pods
+      that keeps the platform's costs down, multiplying the nodes needed across 40 teams.
+    D: Alerts on connections across namespaces help find an attack, but they do not stop the connection, and with many
+      legitimate cross-team calls they would also be hard to act on.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-10-daily-cissp-check
+  options_only: not_obvious

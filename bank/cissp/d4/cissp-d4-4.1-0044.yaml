@@ -1,0 +1,33 @@
+id: cissp-d4-4.1-0044
+subdomain: '4.1'
+difficulty: hard
+stem: At a food plant, corporate analysts query the process historian on the control network through a firewall rule, and
+  the corporate manufacturing system sends recipe changes to the control network's batch servers several times a day.
+  Ransomware that spread from a corporate laptop reached the historian through the analysts' rule. Production needs both
+  data flows to continue. Which design BEST limits the control network's exposure?
+options:
+  A: Firewall rules narrowed so that only the analysts' subnet reaches the historian's query port
+  B: A unidirectional gateway copying historian data out to the corporate network each minute
+  C: A zone between two firewalls holding a historian replica and a transfer server, with no flow passing straight through
+  D: Analysts reaching the historian through a VPN that requires MFA and individual accounts
+answer: C
+explanation:
+  why_correct: With a demilitarised zone between the corporate and control networks, analysts query a replica there, and
+    recipe changes are left on a transfer server that the control side collects. Each network connects only to the zone,
+    so no corporate host holds a path into the control network, while both flows the plant needs keep working.
+  why_not:
+    A: Narrowing the rule reduces who can reach the historian, but the analysts' laptops, where ransomware arrives, still
+      connect straight into the control network.
+    B: A one-way gateway protects the historian data flow strongly, but it physically cannot carry the recipe changes that
+      must travel from the corporate side into the control network.
+    D: MFA and named accounts tie each session to a person, but an infected analyst laptop still opens a direct path into
+      the control network once its user signs in.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-10-daily-cissp-check
+  options_only: not_obvious
