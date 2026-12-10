@@ -4,7 +4,7 @@ difficulty: hard
 stem: An office's Wi-Fi runs in WPA3 transition mode, so that 40 older barcode scanners, which support only WPA2 with a
   passphrase, can share one network with staff laptops. Testers set up an access point offering the same network name
   with WPA2 only, captured the handshakes of laptops that joined it, and recovered the shared passphrase offline. Which
-  change BEST prevents this?
+  change BEST keeps the passphrase from being recovered this way?
 options:
   A: A WPA3-only network for laptops, and a WPA2 network with its own passphrase and VLAN for the scanners
   B: Laptop Wi-Fi profiles that join the shared network only with WPA3, keeping transition mode for the scanners
@@ -23,10 +23,12 @@ explanation:
       own WPA2 handshakes on the real network still give away the shared passphrase.
     D: Monthly changes limit how long a cracked passphrase works, but each new one is exposed through WPA2 handshakes in
       the same way, and attackers keep access for up to a month each time.
-status: draft
+status: published
 outline_version: '2024-04-15'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-10-daily-cissp
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-10-daily-cissp-check
+  options_only: not_obvious
