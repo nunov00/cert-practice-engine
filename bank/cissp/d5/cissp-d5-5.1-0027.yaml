@@ -1,0 +1,31 @@
+id: cissp-d5-5.1-0027
+subdomain: '5.1'
+difficulty: hard
+stem: A hotel chain's lobbies have self-service check-in kiosks, each running a locked-down desktop that shows only the
+  check-in app, which can issue room keys. Testers unscrewed a rear panel on one kiosk, plugged a device that presents
+  itself as a keyboard into a USB port, and opened a command shell with the app's rights within seconds. Such devices can
+  copy any hardware ID. Lobby staff are often busy at the desk. Which control BEST prevents this?
+options:
+  A: Locked kiosk housings with tamper switches that shut the kiosk down when a panel is opened
+  B: Device control on the kiosks, blocking USB storage devices while leaving input devices working
+  C: Device control on the kiosks, allowing only the hardware IDs of the kiosk's own reader and printer
+  D: Cameras covering each kiosk, with the live view shown on a screen at the front desk
+answer: A
+explanation:
+  why_correct: The attack needs physical access to a port inside the kiosk. A locked housing removes the easy access the
+    screwed panel gave, and a tamper switch that shuts the kiosk down when a panel is opened denies an attacker the running
+    session even if the lock is defeated. It works whatever the device claims to be.
+  why_not:
+    B: Blocking storage devices stops data copying and some malware, but the testers' device acts as a keyboard, which
+      this setting deliberately leaves working.
+    C: An allow-list of hardware IDs stops most unknown devices, but the stem says these devices can copy any hardware
+      ID, so one set to match the kiosk's own reader or printer would still be accepted.
+    D: A live view helps staff notice tampering, but the attack takes seconds and staff are often busy at the desk, so it
+      would usually be over before anyone looked.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: pending

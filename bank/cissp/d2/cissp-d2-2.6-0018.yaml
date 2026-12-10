@@ -1,0 +1,31 @@
+id: cissp-d2-2.6-0018
+subdomain: '2.6'
+difficulty: hard
+stem: A retailer will send its nightly backups to a cloud storage service. Its backup appliance deduplicates data from 400
+  servers before sending it, and the storage budget assumes the eightfold saving this gives. A new data standard requires
+  that neither the provider's staff nor any order served on the provider can expose the backups' contents. Which approach
+  BEST meets the standard within the budget?
+options:
+  A: Encryption by an agent on each server before its data reaches the appliance, with keys kept on premises
+  B: Encryption by the provider's storage service, under a retailer-managed key held in the provider's key service
+  C: Encryption on the appliance after it deduplicates the data, with keys kept on premises
+  D: Encryption by the provider's storage service, using a key the retailer sends with each request and the provider does not store
+answer: C
+explanation:
+  why_correct: The provider must never hold a usable key, so encryption has to happen on the retailer's side with keys that
+    stay on premises. Doing it on the appliance after deduplication keeps the eightfold saving, because the appliance still
+    sees the plain data when it removes duplicates, and only encrypted, already-deduplicated data leaves the building.
+  why_not:
+    A: Keys on premises keep the data from the provider, but data encrypted separately on each server no longer shows
+      identical blocks to the appliance, so the deduplication saving the budget depends on is largely lost.
+    B: A retailer-managed key in the provider's key service is still used by the provider's own systems to decrypt, so
+      the provider's staff or an order served on the provider could expose the backups.
+    D: The provider does not store the key, but it receives the key with each request and decrypts the data on its own
+      systems, so its staff or an order served on it could still capture the key or the plain data.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: pending

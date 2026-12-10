@@ -1,0 +1,31 @@
+id: cissp-d4-4.3-0045
+subdomain: '4.3'
+difficulty: hard
+stem: Each of a bank's 300 branches has a UPS and power distribution units whose management cards accept only Telnet and
+  plain HTTP. Facilities engineers manage them from head office across the WAN, and a tester who took over one branch's
+  router captured their passwords from that traffic. The cards are due for replacement in three years. Which change BEST
+  protects this management traffic until then?
+options:
+  A: Long, unique passwords for each card, rotated monthly from the bank's password vault
+  B: Access lists on each card, accepting Telnet and HTTP only from the engineers' subnet
+  C: IPsec tunnels from the head-office engineering subnet to each branch's router
+  D: Sessions to the cards opened from a branch server on the cards' own VLAN, which engineers reach over SSH
+answer: D
+explanation:
+  why_correct: The cards cannot encrypt, so the clear-text leg must be kept as short as possible. With engineers reaching a
+    branch server over SSH and opening the Telnet or HTTP session from there, the clear text stays on the cards' own VLAN
+    and never passes through the router or the WAN, where the tester captured it.
+  why_not:
+    A: Unique, rotated passwords limit how long and how widely a captured password works, but each one still crosses the
+      router and the WAN in clear text at each use and can be captured again.
+    B: Limiting the source subnet stops others from connecting, but the sessions still cross the WAN in clear text, so a
+      compromised router on the path still reads the passwords.
+    C: Tunnels protect the WAN, but they end at each branch router, which decrypts the traffic and forwards it in clear
+      text to the cards, so a compromised router like the one in the test still reads it.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: pending

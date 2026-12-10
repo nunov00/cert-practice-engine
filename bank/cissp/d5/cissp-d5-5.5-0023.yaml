@@ -1,0 +1,32 @@
+id: cissp-d5-5.5-0023
+subdomain: '5.5'
+difficulty: hard
+stem: At an insurer, 70 IT administrators each hold a separate administrator account, created by hand by the directory
+  team, beside their everyday account. Leaver processing driven by HR disables everyday accounts on the last day. An audit
+  found eleven administrator accounts of people who had left, one of them used a month after its owner's exit. The
+  administrator accounts also hold rights in several cloud consoles. Which change BEST addresses this?
+options:
+  A: Administrator accounts disabled automatically after 30 days without a sign-in
+  B: A quarterly review of administrator accounts by each administrator's line manager
+  C: Each administrator account linked to its owner's HR record, so that leaver events disable it too
+  D: Administrator account passwords changed each month by the directory team
+answer: C
+explanation:
+  why_correct: The leaver process already works for the accounts it knows about; it misses administrator accounts because
+    nothing ties them to a person in HR. Linking each one to its owner's HR record lets the same leaver event disable it on
+    the last day, closing the gap at its cause, and the change reaches the cloud consoles because they use the same
+    accounts.
+  why_not:
+    A: An inactivity rule tidies up forgotten accounts, but it waits 30 days, and an account that a leaver keeps using,
+      as one was here, never goes inactive.
+    B: Reviews catch orphaned accounts eventually, but up to a quarter late, and the account in the audit was misused
+      within a month of its owner leaving.
+    D: Monthly changes limit how long a known password stays valid, but a leaver could keep access for weeks, and the
+      change does nothing to tie the accounts to the leaver process.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: pending
