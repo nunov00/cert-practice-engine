@@ -2,7 +2,7 @@ id: cissp-d8-8.4-0021
 subdomain: '8.4'
 difficulty: hard
 stem: A logistics firm runs a vendor's warehouse software as container images that the vendor builds and supports only as
-  shipped. For each monthly release, the firm's scanner lists about 300 known vulnerabilities in the images' components.
+  shipped. For each monthly release, the firm's scanner lists about 250 known vulnerabilities in the images' components.
   Vendor support says most sit in code the product never runs, but gives no detail, and the firm's engineers spend days
   each month working out which ones matter. Which contract requirement BEST helps?
 options:
@@ -20,7 +20,7 @@ explanation:
     A: A bill of materials lists the components, which the firm's scanner already finds in the images, so it adds little
       and still does not say which vulnerabilities affect the product.
     C: Deadlines for fixes push the vendor to patch, but they would make it patch unreachable code too, and they do not
-      tell the firm which of the 300 findings it needs to act on while it waits.
+      tell the firm which of the 250 findings it needs to act on while it waits.
     D: Rebuilding on its own base image could remove some component findings, but the vendor supports the images only as
       shipped, so this is unlikely to be agreed, and it still would not say which findings matter.
 status: draft
@@ -30,3 +30,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-10-daily-cissp
   check_verdict: pending
+  options_only: not_obvious

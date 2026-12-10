@@ -1,0 +1,31 @@
+id: cissp-d5-5.5-0024
+subdomain: '5.5'
+difficulty: hard
+stem: An airline's loyalty programme has 12 million member accounts, a third of them unused for over two years. Last quarter
+  attackers using passwords leaked from other sites took over thousands of accounts and redeemed their points for gift
+  cards, nearly all from accounts dormant for more than a year, whose owners noticed months later. The programme's own
+  research shows active members abandon sign-ins that add a step. Which change BEST addresses this?
+options:
+  A: MFA at each sign-in, with a code sent to the member's phone or email on file
+  B: Accounts unused for a year suspended, and reopened once the member confirms a code sent to their contact details on file
+  C: Sign-in limits per source address, with a CAPTCHA after repeated failed attempts
+  D: Points expiring after two years without activity, with members warned by email first
+answer: B
+explanation:
+  why_correct: The losses come from dormant accounts, whose owners do not notice misuse. Suspending accounts after a year
+    of disuse and reopening them only after the member proves control of the contact details on file closes those accounts
+    to someone holding a leaked password, while active members sign in as before.
+  why_not:
+    A: MFA at each sign-in would stop most of these takeovers, but it adds a step for every active member, which the
+      programme's research shows drives them away; the risk sits almost entirely in dormant accounts.
+    C: Rate limits and CAPTCHAs slow guessing, but attackers with valid leaked passwords need very few attempts per account
+      and can spread them across many addresses.
+    D: Expiry removes points from long-dormant accounts, but accounts dormant for one to two years, where most of the
+      takeovers happened, would keep their points open to theft.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: pending

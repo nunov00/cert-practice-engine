@@ -14,7 +14,8 @@ answer: C
 explanation:
   why_correct: The provider must never hold a usable key, so encryption has to happen on the retailer's side with keys that
     stay on premises. Doing it on the appliance after deduplication keeps the eightfold saving, because the appliance still
-    sees the plain data when it removes duplicates, and only encrypted, already-deduplicated data leaves the building.
+    sees the plain data when it removes duplicates, and only encrypted, already-deduplicated data leaves the building. The keys then need a protected copy at a second site of the retailer's own, so that
+    losing the main site does not make the cloud backups unreadable.
   why_not:
     A: Keys on premises keep the data from the provider, but data encrypted separately on each server no longer shows
       identical blocks to the appliance, so the deduplication saving the budget depends on is largely lost.
@@ -29,3 +30,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-10-daily-cissp
   check_verdict: pending
+  options_only: not_obvious
