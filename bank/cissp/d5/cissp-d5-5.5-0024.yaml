@@ -7,14 +7,15 @@ stem: An airline's loyalty programme has 12 million member accounts, a third of 
   research shows active members abandon sign-ins that add a step. Which change BEST addresses this?
 options:
   A: MFA at each sign-in, with a code sent to the member's phone or email on file
-  B: Accounts unused for a year suspended, and reopened once the member confirms a code sent to their contact details on file
+  B: Accounts unused for a year suspended until the member confirms a code sent to them
   C: Sign-in limits per source address, with a CAPTCHA after repeated failed attempts
   D: Points expiring after two years without activity, with members warned by email first
 answer: B
 explanation:
   why_correct: The losses come from dormant accounts, whose owners do not notice misuse. Suspending accounts after a year
     of disuse and reopening them only after the member proves control of the contact details on file closes those accounts
-    to someone holding a leaked password, while active members sign in as before.
+    to someone holding a leaked password, while active members sign in as before. Contact details changed shortly before an account went quiet need
+    checking first, as an attacker may already have changed them.
   why_not:
     A: MFA at each sign-in would stop most of these takeovers, but it adds a step for every active member, which the
       programme's research shows drives them away; the risk sits almost entirely in dormant accounts.
@@ -29,3 +30,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-10-daily-cissp
   check_verdict: pending
+  options_only: not_obvious

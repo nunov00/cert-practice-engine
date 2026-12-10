@@ -1,0 +1,30 @@
+id: cissp-d5-5.1-0029
+subdomain: '5.1'
+difficulty: hard
+stem: A retail chain's 300 store safes have mechanical combination locks. Managers share each combination with their shift
+  leaders, who often open or close the store alone, and staff turnover is high. Cash shortages at several stores could not
+  be traced to anyone, and combinations are changed only when a manager leaves. Which control BEST fits?
+options:
+  A: Electronic safe locks that give each keyholder a personal code and record each opening
+  B: Two keyholders present for each opening of the safe, each signing the safe log
+  C: Combinations changed each month and whenever any keyholder leaves the store
+  D: Cash counted at each shift change, with the count signed by both shift leaders
+answer: A
+explanation:
+  why_correct: The safes give no accountability because everyone opens them with the same combination. Personal codes with
+    an audit trail tie each opening to one person, work when a leader is alone in the store, and let a leaver's code be
+    removed at once without changing anyone else's.
+  why_not:
+    B: Dual control is strong where two people are present, but shift leaders often open or close alone, so it would
+      either stop them working or be bypassed.
+    C: More frequent changes shorten how long former staff can open the safe, but current keyholders still share one
+      combination, so shortages still cannot be traced to anyone.
+    D: Counts at each shift change narrow a shortage to a shift, but the safe can be opened by any keyholder during it, and
+      a leader alone in the store has no second signer.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: pending

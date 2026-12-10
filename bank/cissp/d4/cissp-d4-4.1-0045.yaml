@@ -1,0 +1,32 @@
+id: cissp-d4-4.1-0045
+subdomain: '4.1'
+difficulty: hard
+stem: An office's Wi-Fi runs in WPA3 transition mode, so that 40 older barcode scanners, which support only WPA2 with a
+  passphrase, can share one network with staff laptops. Testers set up an access point offering the same network name
+  with WPA2 only, captured the handshakes of laptops that joined it, and recovered the shared passphrase offline. Which
+  change BEST prevents this?
+options:
+  A: A WPA3-only network for the laptops, and a separate WPA2 network on its own VLAN, with another passphrase, for the scanners
+  B: Laptop Wi-Fi profiles that join the shared network only with WPA3, keeping transition mode for the scanners
+  C: Wireless intrusion prevention that detects and contains access points imitating the network's name
+  D: The shared passphrase changed each month and pushed to the scanners through their management tool
+answer: A
+explanation:
+  why_correct: Transition mode lets one passphrase serve both WPA2 and WPA3, so any WPA2 handshake with it, real or lured,
+    can be cracked offline and then used on the WPA3 side too. Splitting the networks gives the laptops a WPA3-only network
+    that cannot be downgraded, and keeps the scanners' weaker WPA2 network on its own VLAN with a different passphrase, so
+    cracking it exposes only the scanners' segment.
+  why_not:
+    B: Pinning laptops to WPA3 stops the downgrade lure, but the scanners still use the same passphrase over WPA2 on the
+      real network, so their handshakes can be captured and cracked, which then opens the laptops' network as well.
+    C: Detecting and containing imitation access points helps, but it does not remove the weakness, and the scanners'
+      own WPA2 handshakes on the real network still give away the shared passphrase.
+    D: Monthly changes limit how long a cracked passphrase works, but each new one is exposed through WPA2 handshakes in
+      the same way, and attackers keep access for up to a month each time.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-10-daily-cissp
+  check_verdict: pending
