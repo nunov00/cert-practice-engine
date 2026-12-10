@@ -1,13 +1,13 @@
 id: cissp-d8-8.4-0021
 subdomain: '8.4'
-difficulty: hard
+difficulty: medium
 stem: A logistics firm runs a vendor's warehouse software as container images that the vendor builds and supports only as
   shipped. For each monthly release, the firm's scanner lists about 250 known vulnerabilities in the images' components.
   Vendor support says most sit in code the product never runs, but gives no detail, and the firm's engineers spend days
   each month working out which ones matter. Which contract requirement BEST helps?
 options:
-  A: A software bill of materials with each release, listing its components and their versions
-  B: A machine-readable statement with each release, saying for each listed vulnerability whether the product is affected
+  A: A yearly reachability analysis of the product's images by an independent assessor, shared with the firm
+  B: A machine-readable statement with each release of which found vulnerabilities affect the product
   C: Vendor fixes within 30 days for each critical or high vulnerability found in the images' components
   D: Permission for the firm to rebuild the images on its own hardened base image, with vendor support kept
 answer: B
@@ -17,12 +17,13 @@ explanation:
     lets the scanner set aside the vulnerabilities the vendor declares not affecting the product, so engineers spend their
     time on the ones that do.
   why_not:
-    A: A bill of materials lists the components, which the firm's scanner already finds in the images, so it adds little
-      and still does not say which vulnerabilities affect the product.
+    A: An independent analysis can say which findings are reachable, but done once a year it covers one release in
+      twelve, so the firm is back to its own triage for every other monthly release.
     C: Deadlines for fixes push the vendor to patch, but they would make it patch unreachable code too, and they do not
       tell the firm which of the 250 findings it needs to act on while it waits.
-    D: Rebuilding on its own base image could remove some component findings, but the vendor supports the images only as
-      shipped, so this is unlikely to be agreed, and it still would not say which findings matter.
+    D: Rebuilding on its own base image could remove some findings in base components, but it does nothing for those in
+      the vendor's own application components, still would not say which remaining findings affect the product, and adds
+      the work of maintaining and testing those builds every month.
 status: published
 outline_version: '2024-04-15'
 sample: false

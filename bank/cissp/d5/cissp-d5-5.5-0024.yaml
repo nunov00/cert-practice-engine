@@ -1,6 +1,6 @@
 id: cissp-d5-5.5-0024
 subdomain: '5.5'
-difficulty: hard
+difficulty: medium
 stem: An airline's loyalty programme has 12 million member accounts, a third of them unused for over two years. Last quarter
   attackers using passwords leaked from other sites took over thousands of accounts and redeemed their points for gift
   cards, nearly all from accounts dormant for more than a year, whose owners noticed months later. The programme's own
@@ -14,15 +14,15 @@ answer: B
 explanation:
   why_correct: The losses come from dormant accounts, whose owners do not notice misuse. Suspending accounts after a year
     of disuse and reopening them only after the member proves control of the contact details on file closes those accounts
-    to someone holding a leaked password, while active members sign in as before. Contact details changed shortly before an account went quiet need
-    checking first, as an attacker may already have changed them.
+    to someone holding a leaked password, while active members sign in as before. Contact details changed shortly before
+    an account went quiet need checking first, as an attacker may already have changed them.
   why_not:
     A: MFA at each sign-in would stop most of these takeovers, but it adds a step for every active member, which the
       programme's research shows drives them away; the risk sits almost entirely in dormant accounts.
     C: Rate limits and CAPTCHAs slow guessing, but attackers with valid leaked passwords need very few attempts per account
       and can spread them across many addresses.
-    D: Expiry removes points from long-dormant accounts, but accounts dormant for one to two years, where most of the
-      takeovers happened, would keep their points open to theft.
+    D: Expiry removes points only from accounts dormant for two years, so accounts dormant for between one and two years,
+      which the takeovers also hit, would keep their points open to theft.
 status: published
 outline_version: '2024-04-15'
 sample: false
