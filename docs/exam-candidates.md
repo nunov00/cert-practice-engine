@@ -40,7 +40,7 @@ market; every row is *to verify* until a daily run checks it).
 | 2 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-12-08 |
 | 3 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-09 |
 | 4 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
-| 5 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-11-30 |
+| 5 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-12-11 |
 | 6 | CC (ISC2) | Adaptive (CAT), 5 domains (outline from 2026-09-01; weights to confirm from the outline) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-01 |
 | 7 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-02 |
 | 8 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-03 |
@@ -189,6 +189,15 @@ older Checked date.
   calibration stays at 3 for a V8 recipe. CompTIA says Security+ was one of
   the first certifications approved under DoD 8140, a statement about V7; no
   V8 approval statement was found. Scores, total and rank unchanged.
+  Re-checked 2026-12-11: the V8 page still lists SY0-801, launched
+  2026-11-17, a maximum of 90 multiple-choice and performance-based items in
+  90 minutes, pass mark 750/900, and the same five domains and weights
+  (16/24/19/27/14%), with V8's retirement estimated about three years after
+  launch. The free 10-question practice page is still labelled V7 (retiring
+  version) and no V8 set is mentioned; the V8 page offers only paid
+  CertMaster Practice and the exam objectives, so calibration stays at 3. No
+  V8 DoD 8140 statement found. Scores, total and rank unchanged (5th, above
+  CC on the higher demand score).
 - **CC:** very large candidate pool from ISC2's free-exam programmes, so
   learners are less likely to pay. Checked 2026-10-27: ISC2 delivers CC as an
   adaptive (CAT) exam, and a refreshed outline took effect on 2026-09-01 with
@@ -401,3 +410,4 @@ older Checked date.
 | 2026-12-08 | CISA row re-checked: 150 questions, weights 18/18/12/26/26%, more than 200,000 holders and the free practice quiz confirmed, no outline change announced; scores, total and rank unchanged | ISACA [exam content outline](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/cisa/cisa-practice-quiz) |
 | 2026-12-09 | CRISC row re-checked: 150 questions and four domains at 26/22/32/20% confirmed on the outline page, no outline update notice; still "more than 46,000" certified since 2010, so demand stays at 3; the free 10-question practice quiz (same difficulty as the exam, per ISACA) is still published; scores, total and rank unchanged | ISACA [exam content outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/crisc/crisc-practice-quiz), [CRISC page](https://www.isaca.org/credentialing/crisc) |
 | 2026-12-10 | CCSP row re-checked: outline dated 2026-08-01 now readable in the page text, confirming CAT delivery, 100-150 items in 3 hours, 700/1000, multiple choice and advanced item types, and weights 17/20/17/16/17/13%; no outline change announced, no holder count or readable quiz, so demand stays at 4 and calibration at 3; scores, total and rank unchanged | ISC2 [outline page](https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline), [CCSP page](https://www.isc2.org/certifications/ccsp) |
+| 2026-12-11 | Security+ row re-checked: SY0-801 format (max 90 MCQ and performance-based items, 90 minutes, 750/900) and weights 16/24/19/27/14% confirmed; free practice questions still only for the retiring V7, so calibration stays at 3; scores, total and rank unchanged | CompTIA [Security+ V8 page](https://www.comptia.org/en-us/certifications/security/v8/), [practice questions](https://comptia.org/en-us/certifications/security/practice-questions) |

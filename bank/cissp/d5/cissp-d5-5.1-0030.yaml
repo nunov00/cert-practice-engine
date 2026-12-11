@@ -1,0 +1,36 @@
+id: cissp-d5-5.1-0030
+subdomain: '5.1'
+difficulty: easy
+stem: A national library lends its bound 18th-century atlases to registered researchers in a special-collections reading
+  room. Researchers show photo ID, leave bags in lockers and work under CCTV, and staff count volumes out and back in. A
+  researcher who had visited weekly for two years was found to have cut more than 40 maps from the atlases, which later
+  surfaced at auction. Fewer than one request in 20 concerns the paper, binding or inks rather than the maps themselves, and
+  the whole atlas collection was scanned at high resolution last year. Which control BEST prevents a repeat?
+options:
+  A: Serve the scans by default, and fetch an original atlas only for a stated need to examine the physical object
+  B: Check each atlas leaf by leaf against a recorded inventory before the researcher may leave the reading room
+  C: Seat researchers who use atlases at a table in direct view of a staff member throughout each visit
+  D: Re-vet long-standing researchers each year, with fresh references and a check for links to the map trade
+answer: A
+explanation:
+  why_correct: Most researchers need only the content of the maps, which the scans already give them, so the originals no
+    longer need to reach most readers at all. Limiting physical access to the few who must handle the object is least
+    privilege applied to a physical asset, and it shrinks both the number of people and the hours in which a map can be cut
+    out, whoever the reader is.
+  why_not:
+    B: A leaf-by-leaf check catches a theft before the reader leaves, but it is slow for volumes with hundreds of plates, is
+      easy to skimp on a busy day, and still puts every original in every requester's hands when scans would serve nearly
+      all of them.
+    C: Close supervision deters cutting, but one member of staff cannot watch every page of every reader all the time, and
+      it leaves the originals exposed to all requesters rather than removing the need to hand them over.
+    D: Re-vetting targets the trusted insider, but the thief passed two years of scrutiny as a regular reader, and vetting
+      cannot reveal future intent; the originals would still go to every vetted reader.
+status: draft
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-11-daily-cissp
+  check_verdict: fail
+  checked_by: 2026-12-11-daily-cissp-check
+  options_only: obvious
