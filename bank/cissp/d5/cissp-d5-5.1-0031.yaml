@@ -1,0 +1,34 @@
+id: cissp-d5-5.1-0031
+subdomain: '5.1'
+difficulty: hard
+stem: An online marketplace's 300 support agents can open a 'view as seller' session, which shows a seller's admin panel
+  exactly as the seller sees it, with the seller's full rights. Agents use these sessions to reproduce problems with how
+  listings, orders and reports display; account fixes go through the support console's own audited tools. One agent used a
+  session to redirect a seller's payouts to his own bank account. Which control BEST prevents a repeat?
+options:
+  A: Make view-as sessions read-only, so agents can see the panel but change nothing in it
+  B: Have the seller approve each view-as session in their account before the agent can open it
+  C: Have a second agent approve each view-as session before it opens, recording the ticket number
+  D: Hold any change to a payout account for 72 hours and email the seller to confirm it first
+answer: A
+explanation:
+  why_correct: Agents need to see what the seller sees, not to act as the seller, because display problems can be reproduced
+    by viewing and account fixes already have their own audited tools. A read-only session gives exactly the access the
+    work needs and removes the power to change payouts, prices or anything else under the seller's name.
+  why_not:
+    B: Seller approval adds consent and a record, but once approved the session still carries the seller's full rights, so
+      an agent can redirect payouts in a session the seller agreed to, believing it was for a display problem.
+    C: A second approver checks that a session has a ticket, not what the agent does inside it, and the session still
+      carries full rights for any change.
+    D: A hold on payout changes guards this one route of fraud but leaves agents able to change prices, listings, refunds
+      or contact details as the seller, including the email address that the confirmation would go to; it treats the symptom
+      rather than the excess access.
+status: published
+outline_version: '2024-04-15'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-11-daily-cissp
+  check_verdict: pass
+  checked_by: 2026-12-11-daily-cissp-check
+  options_only: not_obvious
