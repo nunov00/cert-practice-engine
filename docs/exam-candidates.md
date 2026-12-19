@@ -41,7 +41,7 @@ market; every row is *to verify* until a daily run checks it).
 | 3 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-09 |
 | 4 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
 | 5 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-12-11 |
-| 6 | CC (ISC2) | Adaptive (CAT), 5 domains (outline from 2026-09-01; weights to confirm from the outline) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-19 |
+| 6 | CC (ISC2) | Adaptive (CAT), 100-125 items, 2 h, 5 domains (outline from 2026-09-01: 24/17.3/20/21.3/17.3) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-19 |
 | 7 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-02 |
 | 8 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-03 |
 | 9 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-04 |
@@ -221,9 +221,12 @@ older Checked date.
   unchanged.
   Re-checked 2026-12-19: the outline page is still headed "effective
   September 1, 2026" with the same five domains and no outline change
-  announced; its weights, item count, duration, pass mark and delivery panels
-  still do not render in the page text, so they need confirming from the
-  outline PDF before a recipe. The CC page still sells "Exam Only" (365-day
+  announced. Its weights and format panels did not render in the page text,
+  but the official English outline PDF (page 3, [CC outline PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/2026/EXAMS-CC_Exam_Outline-English-Revised-01-2026-Final.pdf))
+  confirms them: CAT, 100-125 items in 2 hours, multiple choice and advanced
+  item types, pass mark 700/1000, average weights 24 / 17.3 / 20 / 21.3 /
+  17.3 percent (closes the earlier "weights to confirm" gap; the earlier
+  page-rendering failures above stay as history). The CC page still sells "Exam Only" (365-day
   window, one attempt) or two attempts, links the CC Knowledge Check and flash
   cards, and mentions no free-exam programme or holder count. Calibration
   stays at 4 and pay at 2. Scores, total and rank unchanged (6th, below
@@ -420,4 +423,4 @@ older Checked date.
 | 2026-12-09 | CRISC row re-checked: 150 questions and four domains at 26/22/32/20% confirmed on the outline page, no outline update notice; still "more than 46,000" certified since 2010, so demand stays at 3; the free 10-question practice quiz (same difficulty as the exam, per ISACA) is still published; scores, total and rank unchanged | ISACA [exam content outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/crisc/crisc-practice-quiz), [CRISC page](https://www.isaca.org/credentialing/crisc) |
 | 2026-12-10 | CCSP row re-checked: outline dated 2026-08-01 now readable in the page text, confirming CAT delivery, 100-150 items in 3 hours, 700/1000, multiple choice and advanced item types, and weights 17/20/17/16/17/13%; no outline change announced, no holder count or readable quiz, so demand stays at 4 and calibration at 3; scores, total and rank unchanged | ISC2 [outline page](https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline), [CCSP page](https://www.isc2.org/certifications/ccsp) |
 | 2026-12-11 | Security+ row re-checked: SY0-801 format (max 90 MCQ and performance-based items, 90 minutes, 750/900) and weights 16/24/19/27/14% confirmed; free practice questions still only for the retiring V7, so calibration stays at 3; scores, total and rank unchanged | CompTIA [Security+ V8 page](https://www.comptia.org/en-us/certifications/security/v8/), [practice questions](https://comptia.org/en-us/certifications/security/practice-questions) |
-| 2026-12-19 | CC row re-checked: outline effective 2026-09-01 and its five domains confirmed, no outline change announced; weights, item count, duration, pass mark and delivery still not readable in the page text; exam still sold as one or two attempts, CC Knowledge Check and flash cards still linked, no free-exam programme or holder count mentioned; scores, total and rank unchanged | ISC2 [CC exam outline](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), [CC page](https://www.isc2.org/certifications/cc) |
+| 2026-12-19 | CC row re-checked: outline effective 2026-09-01 and its five domains confirmed, no outline change announced; format and weights confirmed from the official outline PDF (CAT, 100-125 items, 2 h, multiple choice and advanced items, 700/1000, weights 24/17.3/20/21.3/17.3), pending-weights note removed; exam still sold as one or two attempts, CC Knowledge Check and flash cards still linked, no free-exam programme or holder count mentioned; scores, total and rank unchanged | ISC2 [CC exam outline](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), [CC outline PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/2026/EXAMS-CC_Exam_Outline-English-Revised-01-2026-Final.pdf), [CC page](https://www.isc2.org/certifications/cc) |
