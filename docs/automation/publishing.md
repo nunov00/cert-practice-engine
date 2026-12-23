@@ -4,7 +4,8 @@
 
 ## The PR
 
-- Title: `Content: <exam> <domain> (<run-id>)`
+- For a daily batch, use the [draft PR, title and review sequence](daily-batch.md#batch-run) instead of the manual title.
+- Manual title: `Content: <exam> <domain> (<run-id>)`
 - Uses `.github/pull_request_template.md`, filling the content section:
   - counts per subdomain and difficulty
   - checker rejects with reasons

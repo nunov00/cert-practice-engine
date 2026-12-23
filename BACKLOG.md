@@ -16,8 +16,8 @@ None.
 
 ## Proposed
 
-- **Request independent review when a batch is ready** — Reduce three scheduled runs to one by having Claude request a blind Codex review before publication through the existing communication channel. First test a fictional batch, duplicate requests, stale revisions and missing replies. Preserve final checks and separate private feedback review. Keep current tasks until the owner approves a switch.
+None.
 
 ## Done
 
-None.
+- **Request independent review when a batch is ready** — Claude requests review on the draft and retains final checks and release. A fictional batch exposed all six planted faults. Missing replies held publication. Offline checks cover revisions, duplicates and the round limit. Feedback stays separate.

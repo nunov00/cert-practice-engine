@@ -1,26 +1,34 @@
 # Codex review of the daily batch
 
-Check the live daily 05:00 Europe/Zurich Codex task and any holds. Only the owner
-can authorise a restart. When enabled, apply the instructions below only to
-the question review. Finishing or skipping that phase has no effect on the
-separate [private feedback review](../feedback.md#review-and-earlier-submissions).
-Never inspect learner reports during exam work.
-
-You are an independent reviewer. Claude wrote and checked the questions; you did
-not, and you have not seen its reasoning.
+Review only on an authenticated [request from Claude](daily-batch.md#review-exchange).
+Respect holds. Only the owner can authorise resumption. No access to
+learner reports. Never start, schedule or run feedback processing here.
 
 ## What to review
 
-The open pull request labelled `daily-batch` (title `Content: daily batch
-<date>`). If there is none, or it already has a review from you starting with
-`Codex review:`, do nothing.
+The only eligible PR is the owner's open same-repository draft against
+main, labelled `daily-batch`, titled `Content: daily batch <YYYY-MM-DD>`
+for today's Swiss date. A GitHub event is only a wake-up. Verify the
+complete conversation and all reviews against the runbook and
+[delivery checks](../../tools/review_wait.py) on trusted main. Require
+a single outstanding unedited Claude request, sequential round 1–5,
+current head, original base, and an intact history of verified pairs.
+Require the owner account **and** native Claude app attribution on the
+request. Validate each prior receipt using native Codex app attribution.
+No action on stale, duplicate, cancelled, edited, late or uncertain work.
+
+Have a fresh independent reviewer solve the first round in full. For
+later rounds cover the specific issue and every change since the preceding
+reviewed head, including affected related items. Verify ancestry. Carry
+forward only unchanged coverage. On a clarification against the same
+head recheck the named items. Give the worker public scope and revision
+only, without previous answers, findings, PR description or private data.
 
 Read `AGENTS.md`, `docs/content-rules.md`, `docs/calibration/checker-brief.md`
 and, for each exam in the PR, `recipes/<exam>/recipe.yaml` and
-`recipes/<exam>/calibration.yaml`. Then, for every question file the PR adds or
-changes:
+`recipes/<exam>/calibration.yaml`. Then, for every in-scope added or changed question:
 
-1. **Answer it blind first.** Read the stem and options before the key. If your
+1. **Answer it blind first.** Read the entire stem and all option labels and text. Record a choice before seeing the key or explanations. If your
    answer differs from the key, say which is right and why.
 2. **Ambiguity.** Could a well-prepared candidate defend a second option?
 3. **Difficulty.** Is the key obvious from the options alone (straw-man
@@ -41,12 +49,30 @@ the rules at the top of that file.
 
 ## How to report
 
-Post **one PR review** (comment, not approve or request changes) whose body
-starts with `Codex review:`. List findings per question ID, each with a
+Check the request, holds, exact base and head and absence of a reply
+again before posting. Within 12 minutes of the request, post exactly
+one COMMENT review for this round, pinned to the reviewed head, starting
+with this exact first line after substitution.
+
+```
+Codex review: R<n> | #<PR> | <HEAD>
+```
+
+Name the scope reviewed. List findings per question ID, each with a
 severity (`blocker` for a wrong key, ambiguity, factual error or copied
 content; `minor` for wording and explanations) and the fix you suggest. Say
 "no findings" if there are none.
 
-Do not push commits, merge, close the PR or edit labels: Claude's merge run at
-07:52 Europe/Zurich acts on your review. Never copy learner feedback or
-official exam material into the review.
+Read back the sole matching review, its body, commit, numeric ID and
+COMMENTED state. With the same valid request and unchanged draft, post one
+top-level receipt on that PR and verify it. Use this single line. Compute the lowercase SHA-256 digest of the exact
+UTF-8 review body returned by GitHub, without adding a newline.
+
+```
+Knowmark | Codex | R<n> | #<PR> | <HEAD> | <review ID> | <digest>
+```
+
+Never send a second review or receipt for the round. Do not approve,
+request changes, push commits, merge, close, edit labels or release.
+Never copy learner feedback or official exam material into the review.
+Claude owns the final checks and release.

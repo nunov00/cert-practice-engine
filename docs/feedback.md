@@ -38,9 +38,9 @@ to the old destination. Only a confirmed save reports success.
 ## Review and earlier submissions
 
 The owner may request a private review. When the existing 05:00 Europe/Zurich
-Codex task is enabled with owner approval, review Knowmark feedback once
-at the end of each scheduled run, including
-days without an eligible question batch. Respect separate holds. Skip a
+Codex task is enabled with owner approval, it handles only Knowmark feedback.
+Review once per scheduled run, including days without a batch. A request
+for exam review must never start feedback processing. Respect separate holds. Skip a
 duplicate or uncertain run. Never start, resume or expand a task from this file.
 
 Run exam work and private review in separate fresh contexts without
