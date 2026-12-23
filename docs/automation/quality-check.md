@@ -42,4 +42,5 @@ phases (options only, full questions blind, then compare) with
   held back for difficulty balance.
 
 Then run `pnpm check` and `pnpm validate --since origin/main`, and open the PR
-as described in `publishing.md`.
+as described in `publishing.md`. Daily batches stay in draft through the
+[review exchange](daily-batch.md#review-exchange).
