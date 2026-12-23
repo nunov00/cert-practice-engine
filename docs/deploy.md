@@ -21,7 +21,14 @@ It runs `pnpm check`, builds the app, checks it against the Cloudflare Free limi
 (`docs/platform-limits.md`; the deploy stops if one would be crossed), and publishes the Worker at
 `cert-practice-engine.<your-subdomain>.workers.dev`.
 
-The feedback form needs no secret: messages are stored in D1 (`docs/feedback.md`).
+Before deploying the new feedback route, register Knowmark in the shared
+service and set `FEEDBACK_SUBMIT_TOKEN` as a production Worker secret. Use 32
+random bytes encoded as unpadded base64url, unique to this app. Keep the
+matching service grant private. Never expose the value to previews, browser
+code, build logs or version control. Missing configuration leaves submission
+unavailable. Check [feedback launch and recovery](feedback.md#launch-and-recovery)
+before activating collection. The existing D1 binding still serves stats,
+quota counters and archived messages.
 The deploy API token needs D1 Edit (added on 2026-10-13).
 
 When the brand domain (knowmark.app, decision 0003; bought in roadmap phase 8) exists, add it as a custom domain on the Worker.

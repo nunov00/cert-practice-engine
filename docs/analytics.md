@@ -37,7 +37,7 @@ or Do Not Track on send nothing. Code: `app/src/lib/track.ts` (browser),
 
 ## What we store, and what we don't
 
-D1 database `knowmark-feedback` (the same one as feedback, so no new database),
+D1 database `knowmark-feedback` (also used for feedback quotas),
 table `stats_daily`: day, event, exam, domain, count. That is all. No visitor
 ID, IP address, user agent, cookie, referrer or time finer than the day. Exam
 and domain must exist in the published content, so junk can't add rows.

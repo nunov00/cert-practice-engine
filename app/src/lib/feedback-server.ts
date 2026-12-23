@@ -6,9 +6,10 @@ interface RateLimiter {
   limit(options: { key: string }): Promise<{ success: boolean }>;
 }
 
-/** Bindings from app/wrangler.jsonc (docs/feedback.md). No secrets. */
+/** Bindings from app/wrangler.jsonc and the production-only submission secret (docs/feedback.md). */
 export interface FeedbackEnv {
   FEEDBACK_DB?: Db;
+  FEEDBACK_SUBMIT_TOKEN?: string;
   FEEDBACK_LIMITER?: RateLimiter;
   /** Per-visitor burst limit for anonymous usage counts (docs/analytics.md). */
   STATS_LIMITER?: RateLimiter;
