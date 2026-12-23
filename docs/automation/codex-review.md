@@ -1,8 +1,10 @@
 # Codex review of the daily batch
 
-Instructions for Codex's scheduled review, set up by the owner in Codex.
-Schedule: every day at 05:00 Europe/Zurich, on `nunov00/cert-practice-engine`.
-Point the task at this file, for example: "Follow docs/automation/codex-review.md."
+The existing daily 05:00 Europe/Zurich Codex task is paused. Only the owner
+can authorise a restart. When enabled, apply the instructions below only to
+the question review. Finishing or skipping that phase has no effect on the
+separate [private feedback review](../feedback.md#review-and-earlier-submissions).
+Never inspect learner reports during exam work.
 
 You are an independent reviewer. Claude wrote and checked the questions; you did
 not, and you have not seen its reasoning.
