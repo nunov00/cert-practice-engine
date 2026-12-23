@@ -8,12 +8,10 @@
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
   "observability": { "enabled": true },
-  // D1 stores the anonymous feedback messages (docs/feedback.md; no token, nothing
-  // to renew) and the anonymous daily counters, for feedback limits and for the
-  // owner's stats page (docs/analytics.md). Wrangler creates the database on the
-  // first deploy (the API token needs D1 Edit); the table is created on first use.
+  // D1 retains earlier reports, anonymous quota counters and usage stats.
+  // Set FEEDBACK_SUBMIT_TOKEN only as a production secret (docs/feedback.md).
   "d1_databases": [{ "binding": "FEEDBACK_DB", "database_name": "knowmark-feedback" }],
-  // Per-visitor limit on feedback posts and inbox attempts. namespace_id must be
+  // Per-visitor limit on feedback posts. namespace_id must be
   // unique per pilot on the account (docs/platform-limits.md).
   // STATS_LIMITER: bursts of anonymous usage counts (docs/analytics.md).
   "ratelimits": [

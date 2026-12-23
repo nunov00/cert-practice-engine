@@ -1,32 +1,39 @@
-// Anonymous feedback (docs/feedback.md). Pure logic, so it is testable without
-// Cloudflare: the API route passes in the D1 binding and the request data.
-//
-// Privacy: we keep the message, a category, the page it was sent from (path
-// only) and the time. Never a name, email, IP address, user agent or cookie.
-// Messages stay in the private D1 database (table `feedback`) until an agent
-// deletes them with the owner's OK; there is no token and no copy elsewhere.
-// Nothing goes to the public repo.
+// Only screened, confirmed comments leave the browser. Keep the same screen in
+// the form and API. Recheck it against the shared service when filters change.
+export function screenExample(value: string): string {
+    const cleaned=value.normalize('NFKC').replace(/[\u0000-\u0009\u000b-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/g,' ').trim()
+      .replace(/(?:https?:\/\/|www\.)[^\s]+/gi,'[link removed]')
+      .replace(/[^\s@]+\s*@\s*[^\s@]+/gu,'[email removed]')
+      .replace(/(?:\+?\d[\s().-]*){7,}/gu,'[number removed] ')
+      .replace(/@[a-z\d_.-]{2,}/ig,'[handle removed]')
+      .replace(/\b(password|passcode|secret|token|key)\s*[=:]\s*\S+/ig,'[secret removed]')
+      .replace(/[\da-z_=-]{32,}/ig,'[long code removed]').trim();
+    return cleaned
+      .replace(/\b(?:my name is|i am called|call me)\s+\p{L}+(?:[ \t]+\p{Lu}\p{L}+)?/giu,'[name removed]')
+      .replace(/\b(?:[a-z0-9._%+-]+)\s+(?:at|\[at\])\s+[a-z0-9.-]+\s+(?:dot|\[dot\])\s+[a-z]{2,}\b/ig,'[email removed]');
+  }
 
 export const CATEGORIES = [
-  { id: "idea", label: "Idea or suggestion" },
-  { id: "problem", label: "Something isn't working" },
-  { id: "question", label: "A question looks wrong" },
-  { id: "other", label: "Something else" },
+  { id: "idea", category: "Feature", label: "Idea or suggestion" },
+  { id: "problem", category: "Bug", label: "Something isn't working" },
+  { id: "question", category: "Bug", label: "A question looks wrong" },
+  { id: "praise", category: "Praise", label: "Something I liked" },
+  { id: "other", category: "Other", label: "Something else" },
 ] as const;
 export type Category = (typeof CATEGORIES)[number]["id"];
 
-export const MIN_MESSAGE = 5;
-export const MAX_MESSAGE = 2000;
-const MAX_PAGE = 200;
+export const MIN_MESSAGE = 1;
+export const MAX_MESSAGE = 500;
+
 /** Whole-site cap per UTC day. Keeps D1 writes tiny even under abuse (Free: 100,000 a day per account). */
 export const DAILY_CAP = 200;
 /** Messages one visitor can send per UTC day (owner's choice, 2026-10-13). */
 export const VISITOR_DAILY_LIMIT = 5;
 
 export interface FeedbackInput {
-  category: Category;
-  message: string;
-  page: string | null;
+  category: (typeof CATEGORIES)[number]["category"];
+  text: string;
+  ref: string;
 }
 
 export type Parsed = { ok: true; value: FeedbackInput } | { ok: true; spam: true } | { ok: false; error: string };
@@ -37,22 +44,24 @@ export function parseFeedback(body: unknown): Parsed {
   const b = body as Record<string, unknown>;
   if (typeof b.website === "string" && b.website.trim() !== "") return { ok: true, spam: true };
 
-  const category = CATEGORIES.find((c) => c.id === b.category)?.id;
+  const category = CATEGORIES.find((c) => c.id === b.category)?.category;
   if (!category) return { ok: false, error: "Pick a category." };
-
-  const message = typeof b.message === "string" ? b.message.replace(/\r\n/g, "\n").trim() : "";
-  if (message.length < MIN_MESSAGE) return { ok: false, error: "Write a few words of feedback." };
-  if (message.length > MAX_MESSAGE) return { ok: false, error: `Keep it under ${MAX_MESSAGE} characters.` };
-
-  return { ok: true, value: { category, message, page: cleanPage(b.page) } };
+  if (typeof b.ref !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(b.ref)) {
+    return { ok: false, error: "Please reload the feedback page and preview your message." };
+  }
+  const text = b.text;
+  if (typeof text !== "string" || !text.trim() || text.length > MAX_MESSAGE || screenExample(text) !== text) {
+    return { ok: false, error: "Edit and preview your message again before sending." };
+  }
+  return { ok: true, value: { category, text, ref: b.ref } };
 }
 
-/** Keeps a same-site path only: no origin, query string or fragment, which could carry personal data. */
+/** Only for the local Back to practice link. Never attach this path to a report. */
 export function cleanPage(page: unknown): string | null {
   if (typeof page !== "string" || !page.startsWith("/") || page.startsWith("//")) return null;
   const path = page.split(/[?#]/)[0] ?? "";
   if (!/^\/[\w\-./]*$/.test(path)) return null;
-  return path.slice(0, MAX_PAGE);
+  return path.slice(0, 200);
 }
 
 // ---- Storage (Cloudflare D1) ----
@@ -70,16 +79,7 @@ export interface Stmt {
 }
 
 const SCHEMA = [
-  `CREATE TABLE IF NOT EXISTS feedback (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    created_at TEXT NOT NULL,
-    day TEXT NOT NULL,
-    category TEXT NOT NULL,
-    message TEXT NOT NULL,
-    page TEXT,
-    status TEXT NOT NULL DEFAULT 'new'
-  )`,
-  `CREATE INDEX IF NOT EXISTS feedback_day ON feedback (day)`,
+  // Leave the pre-existing feedback archive untouched.
   // Per-visitor daily limit without keeping IP addresses: a visitor is
   // SHA-256(today's random salt + IP). Both tables only ever hold today's rows;
   // once yesterday's salt is deleted, yesterday's hashes can't be linked to anyone.
@@ -124,35 +124,35 @@ async function visitorId(db: Db, day: string, ip: string): Promise<string> {
     db.prepare("INSERT OR IGNORE INTO feedback_salt (day, salt) VALUES (?, ?)").bind(day, randomHex(32)),
   ]);
   const row = await db.prepare("SELECT salt FROM feedback_salt WHERE day = ?").bind(day).first<{ salt: string }>();
-  return sha256Hex(`${row?.salt ?? ""}:${ip}`);
+  if (!row?.salt) throw new Error("Quota unavailable");
+  return sha256Hex(`${row.salt}:${ip}`);
 }
 
-export type SaveResult = "saved" | "daily-cap" | "visitor-limit";
+export type QuotaResult = "allowed" | "daily-cap" | "visitor-limit";
 
-/** `ip` is used only to derive today's anonymous visitor id; it is never stored. */
-export async function saveFeedback(db: Db, input: FeedbackInput, now: Date, ip: string): Promise<SaveResult> {
+/**
+ * Count a submission once even if the response gets lost. Use today's salted
+ * visitor key with a hashed suffix for each random retry reference. Also
+ * count unsuffixed counters from before rollout for the rest of the UTC day.
+ */
+export async function reserveFeedback(db: Db, ref: string, now: Date, ip: string): Promise<QuotaResult> {
   await ensureSchema(db);
-  const iso = now.toISOString();
-  const day = iso.slice(0, 10);
+  const day = now.toISOString().slice(0, 10);
   const visitor = await visitorId(db, day, ip);
-  // The site-wide count comes from today's counters, so deleting reviewed rows can't reopen the cap.
-  const count = await db
-    .prepare("SELECT COALESCE(SUM(n), 0) AS n FROM feedback_quota WHERE day = ?")
-    .bind(day)
-    .first<{ n: number }>();
-  if ((count?.n ?? 0) >= DAILY_CAP) return "daily-cap";
-  // Counts and checks in one statement: no row back means the visitor is at the limit.
-  const used = await db
-    .prepare(
-      `INSERT INTO feedback_quota (day, visitor, n) VALUES (?, ?, 1)
-       ON CONFLICT (day, visitor) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n`,
-    )
-    .bind(day, visitor, VISITOR_DAILY_LIMIT)
-    .first<{ n: number }>();
-  if (!used) return "visitor-limit";
-  await db
-    .prepare("INSERT INTO feedback (created_at, day, category, message, page) VALUES (?, ?, ?, ?, ?)")
-    .bind(iso, day, input.category, input.message, input.page)
-    .run();
-  return "saved";
+  const key = visitor + ":" + await sha256Hex(visitor + ":" + ref);
+  // One conditional insert prevents simultaneous sends from exceeding either cap.
+  const row = await db.prepare(
+    `INSERT OR IGNORE INTO feedback_quota (day, visitor, n)
+     SELECT ?, ?, 1 WHERE
+       (SELECT COALESCE(SUM(n), 0) FROM feedback_quota WHERE day = ?) < ? AND
+       (SELECT COALESCE(SUM(n), 0) FROM feedback_quota
+        WHERE day = ? AND (visitor = ? OR visitor GLOB ?)) < ?
+     RETURNING n`
+  ).bind(day, key, day, DAILY_CAP, day, visitor, visitor + ":*", VISITOR_DAILY_LIMIT).first<{ n: number }>();
+  if (row) return "allowed";
+  const check = await db.prepare(
+    "SELECT MAX(visitor = ?) AS retry, SUM(n) AS total FROM feedback_quota WHERE day = ?"
+  ).bind(key, day).first<{ retry: number; total: number }>();
+  if (check?.retry) return "allowed";
+  return (check?.total ?? 0) >= DAILY_CAP ? "daily-cap" : "visitor-limit";
 }

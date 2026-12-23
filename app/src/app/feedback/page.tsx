@@ -3,7 +3,7 @@ import { FeedbackForm } from "@/components/FeedbackForm";
 
 export const metadata: Metadata = {
   title: "Send feedback",
-  description: "Tell us what to improve. Feedback is anonymous.",
+  description: "Tell us what to improve. No account needed.",
 };
 
 export default function FeedbackPage() {
@@ -11,8 +11,7 @@ export default function FeedbackPage() {
     <>
       <h1>Send feedback</h1>
       <p className="lead">
-        Ideas, problems, or a question that looks wrong: tell us what would make practice better. It is anonymous and
-        private: only the site owner and the assistants they use to review it read it.
+        Share a problem, suggestion or something you liked. You’ll see a private preview before you choose to send.
       </p>
       <FeedbackForm />
     </>
