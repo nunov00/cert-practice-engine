@@ -19,7 +19,7 @@ batch, ahead of the normal rotation.
 ## 2. Currency re-check (rolling, every published question once a year)
 
 Each quarter, per exam, take the quarter of published questions that were
-checked longest ago (questions flagged by §1 or by learners go first). A
+checked longest ago (questions flagged by §1 go first). A
 checker session that did not write them re-runs `quality-check.md` and adds:
 
 - **Current practice.** Are the standards, laws, frameworks and version numbers
@@ -58,10 +58,10 @@ weekly digest). The audit itself changes no questions.
 
 ## 4. Learner signals (continuous, once phase 5 ships)
 
-The report-question button and the stats flags in the recipe
-(`retire_if_report_rate_above`, `flag_if_common_wrong_answer_above`) raise
-individual questions between rotations. Each becomes a `fix/<question-id>` PR
-(`publishing.md`) and is listed in the weekly digest.
+Handle learner reports only under the [private feedback rules](../feedback.md).
+Reports and statistical flags cannot automatically prioritise or trigger a PR.
+For authorised fixes, verify the defect independently and follow
+[the publication checks](publishing.md).
 
 ## What has to be built first
 

@@ -1,8 +1,8 @@
 # Daily question batch
 
-**Status:** The Codex review is paused. The timetable below describes the
-agreed sequence. Check live task status before relying on it. Do not resume a task or bypass a
-missing review. Private learner feedback remains separate from this workflow.
+Check the live tasks and any holds before relying on the timetable. Never
+resume a task or bypass a review. The full independent review in merge
+steps 4–5 cannot override a pause or hold. Keep learner feedback separate.
 
 Approved by the owner on 2026-10-18: "schedule a daily
 task for this project ... for each existing exam, if it is under the ideal
@@ -21,7 +21,7 @@ with two, 15 each; with one, all 30. The owner watches usage and may change it.
 questions will need remapping to the real domains; a paused exam counts as at
 target for step 4.
 
-The original daily schedule uses Europe/Zurich time.
+The timetable uses Europe/Zurich time. Check the live schedule at clock changes.
 
 | Time | Who | Run |
 |---|---|---|
