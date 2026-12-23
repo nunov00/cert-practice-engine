@@ -18,16 +18,14 @@
 
 ## Owner spot-check
 
-The owner reads the sample (and anything else they like) and either:
-
-- **merges**, which publishes them, or
-- **requests changes** on specific questions; the agent fixes or drops them.
-
-Merging to `main` is the only way a question goes live. After the app exists,
-a deploy step syncs `bank/` into the database on every merge.
+The owner may spot-check any sample and request fixes or exclusions.
+Follow the [daily runbook](daily-batch.md) for batch reviews and the
+[project delegations](../../PROJECT.md) for merge and release authority.
+Publishing requires a separate deployment after merge.
 
 ## Fixes to published questions
 
-Branch `fix/<question-id>`, change the file, say in the PR what was wrong
-(learner report, stats flag, owner note) and what changed. If the change alters
+Branch `fix/<question-id>`, change the file and describe the independently
+verified defect and fix in the PR. Keep learner reports private under the
+[feedback rules](../feedback.md). If the change alters
 the tested concept, retire the old question and add a new ID instead.

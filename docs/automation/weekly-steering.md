@@ -9,8 +9,8 @@ One digest per week for the owner, short enough to read in five minutes.
 
 1. **Content:** PRs waiting for review, questions published this week,
    `pnpm coverage` totals per exam, checker reject rate per run.
-2. **Quality:** new auto-flags and learner reports, each with a link to the
-   proposed `fix/` PR or a note that one is needed.
+2. **Quality:** independently verified issues and links to authorised fixes.
+   Keep learner reports in [private review](../feedback.md).
 3. **Outline watch and bank review:** any outline changes, and the quarterly
    review PR when one is open (`bank-review.md`).
 4. **Sales and usage:** unlocks per exam, active learners, refunds.

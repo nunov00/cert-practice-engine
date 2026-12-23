@@ -1,6 +1,6 @@
 # Codex review of the daily batch
 
-The existing daily 05:00 Europe/Zurich Codex task is paused. Only the owner
+Check the live daily 05:00 Europe/Zurich Codex task and any holds. Only the owner
 can authorise a restart. When enabled, apply the instructions below only to
 the question review. Finishing or skipping that phase has no effect on the
 separate [private feedback review](../feedback.md#review-and-earlier-submissions).

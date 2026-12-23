@@ -1,7 +1,9 @@
 # Roadmap
 
-Single place to track what's done and what's next. Each phase starts only on the
-owner's go-ahead. Update this file in the same PR that finishes a phase.
+Track phase milestones here and actionable product work in the
+[backlog](../BACKLOG.md). Each phase starts only on the owner's go-ahead.
+Update this file in the same PR that finishes a phase. For current content
+work and holds, use the [daily runbook](automation/daily-batch.md).
 
 Order revised 2026-10-12 by the owner: **accounts and payments come last**; AAIR
 moves up, then the user experience. Everything must fit the free plans (below).

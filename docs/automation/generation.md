@@ -10,7 +10,10 @@
   exam's difficulty profile and how to write to it.
 - `pnpm coverage -- <exam>`: which subdomains have the largest gaps.
 - `docs/content-rules.md`: the rules every question must follow.
-- Existing questions in the target subdomain (stems only), to avoid repeating topics.
+- Read every existing question in the target subdomain in full, including
+  drafts, before writing. Follow the [daily runbook](daily-batch.md) for
+  scheduled batch sizes, allocation and branches. The defaults below apply
+  only to manual runs.
 
 ## One run
 
