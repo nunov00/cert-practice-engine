@@ -1,0 +1,52 @@
+# CISM difficulty calibration profile. Format: recipes/_schema/calibration.schema.json
+# Standard and procedure: docs/calibration/standard.md. Official sources only;
+# structure was recorded, never wording.
+
+format_version: "0.1"
+exam: cism
+outline_version: "2026-11-03"
+calibrated_on: "2026-12-23"
+
+sources:
+  - kind: outline
+    url: "https://www.isaca.org/credentialing/cism/cism-exam-content-outline"
+    used_for: "Scope per subdomain, supporting tasks and the security-manager viewpoint"
+  - kind: official_samples
+    url: "https://www.isaca.org/credentialing/cism/cism-practice-quiz"
+    used_for: "Structural profile of the 10 free items, and their options-only score as a baseline"
+  - kind: official_guidance
+    url: "https://www.isaca.org/credentialing/exam-candidate-guides"
+    used_for: "Exam format: 150 questions, 4 hours, scaled 200-800, 450 to pass"
+
+method: >-
+  Profiled ISACA's 10 free CISM practice-quiz items for structure only and ran
+  the options-only test on them with a fresh checker who had seen neither the
+  stems nor the keys: 1/10 obvious (picked the key and was sure), 5/10 keys
+  picked at all. The target is set at that baseline, well below the 0.40
+  default, so CISM questions are pitched slightly harder than the official
+  items (owner rule, 2026-10-16). Questions go through the writer and
+  independent checker loop in docs/calibration.
+
+official_profile:
+  - "Stems mostly 8 to 25 words; about a third are short scenarios (one of about 55 words), the rest direct questions or sentence completions"
+  - "Seven of ten carry a capitalised qualifier (BEST, MOST, GREATEST)"
+  - "Options short (1 to 12 words), parallel in form, with no qualifiers or absolute words"
+  - "Mostly management judgment (who is accountable, where risk management belongs, how to settle a risk disagreement); a few apply a technical control concept at the level of which control fits"
+  - "Distractors fail by wrong role or owner, an unwarranted redo, a true but secondary benefit, or a control that does not reach the threat in the stem"
+  - "Official items are 1/10 obvious from the options alone under our test (5/10 keys found), so options rarely give the key away"
+
+targets:
+  options_only_obvious_max: 0.10
+  hard_share_min: 0.30
+  key_only_longest_max: 0.25
+  stem_words: { min: 12, max: 80 }
+
+writer_notes:
+  - "Viewpoint is the information security manager: governance, risk, program and incident management, always tied to business objectives and senior-management accountability"
+  - "The obvious-from-options cap is 10%, the official baseline: options must stay parallel, and the 'integrate with the business' or 'senior management' answer must not be the only option of its kind"
+  - "Include the answer a well-read candidate would pick on reflex as a wrong option, ruled out by a stem fact"
+  - "Hard means two or more strong wrong answers that only a stem detail separates"
+  - "Overlap with AAISM and AAIR is fine (cross-exam reuse of a topic); dedupe within CISM only, and never reuse another exam's stem"
+  - "Watch option length: the key must not be the only longest option more often than chance (25%)"
+
+history: []
