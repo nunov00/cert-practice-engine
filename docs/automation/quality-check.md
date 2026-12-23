@@ -34,11 +34,12 @@ phases (options only, full questions blind, then compare) with
 
 - **Pass:** set `status: published`, `provenance.checked_by: <run-id>-check`,
   `check_verdict: pass`. Small wording fixes are allowed; note them in the PR.
-  Merging the PR is the owner's approval, so `published` on a branch is not live yet.
+  A passing verdict grants no release authority. Follow [publishing](publishing.md).
 - **Unsure:** set `status: in_review`, leave `check_verdict: pending`, and list it
   in the PR with the open question for the owner to decide.
-- **Fail:** delete the draft file from the branch and record its ID, subdomain
-  and reason in the PR's rejects table. The ID is not reused.
+- **Fail:** keep the file as a draft and record its ID, subdomain and reason
+  in the PR's rejects table. Never reuse its ID or count it as a draft
+  held back for difficulty balance.
 
 Then run `pnpm check` and `pnpm validate --since origin/main`, and open the PR
 as described in `publishing.md`.

@@ -85,8 +85,9 @@ means a PR whose description says what changed and why.
 
 IDs: `<exam>-<domain>-<subdomain>-<4 digits>`, e.g. `cissp-d1-1.9-0042`. Take the
 next free number in that subdomain, above both the files in `bank/` and the IDs in
-`bank/_reserved-ids.yaml`. A PR that drops a question before merge adds its ID to
-that list; `pnpm validate` fails any question that reuses one.
+`bank/_reserved-ids.yaml`. Reserve an allocated ID in that list if no file for
+it reaches `main`. Retained drafts keep their IDs in their files. Never put
+an existing question's ID in both places.
 
 ## Git and PRs
 

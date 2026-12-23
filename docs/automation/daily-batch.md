@@ -70,9 +70,9 @@ published questions than the target.
    `recipes/<exam>/calibration.yaml`. Spread them over the domains furthest
    below their weighted share of the target (largest `gap` first), so empty
    domains fill first. Run ID: `<YYYY-MM-DD>-daily-<exam>`. Number new
-   questions above both the files in `bank/` and `bank/_reserved-ids.yaml`;
-   when a question is deleted before merge, add its ID to that list in the same
-   PR. Never more than 30 in total per night, top-ups in step 6 aside.
+   questions above both the files in `bank/` and `bank/_reserved-ids.yaml`.
+   Follow the [ID rules](../../AGENTS.md#question-lifecycle) in the same PR.
+   Never more than 30 in total per night, top-ups in step 6 aside.
    - **Read the subdomain first** (owner, 2026-10-26). Before writing into a
      subdomain, the writer reads every existing question in it in full (stem,
      options, key and explanations, drafts included), not just the stems, and
