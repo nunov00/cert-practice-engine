@@ -1,6 +1,10 @@
 # Daily question batch
 
-**Status: scheduled.** Approved by the owner on 2026-10-18: "schedule a daily
+**Status:** The Codex review is paused. The timetable below describes the
+agreed sequence. Check live task status before relying on it. Do not resume a task or bypass a
+missing review. Private learner feedback remains separate from this workflow.
+
+Approved by the owner on 2026-10-18: "schedule a daily
 task for this project ... for each existing exam, if it is under the ideal
 question pool size, add 10 questions; if all exams already have the ideal pool
 size, suggest a new exam, at the moment only security related." The owner also
@@ -17,8 +21,7 @@ with two, 15 each; with one, all 30. The owner watches usage and may change it.
 questions will need remapping to the real domains; a paused exam counts as at
 target for step 4.
 
-Two Claude scheduled tasks and one Codex scheduled task run every day
-(times are Europe/Zurich):
+The original daily schedule uses Europe/Zurich time.
 
 | Time | Who | Run |
 |---|---|---|
