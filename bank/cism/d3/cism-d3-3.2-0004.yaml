@@ -1,0 +1,27 @@
+id: cism-d3-3.2-0004
+subdomain: '3.2'
+difficulty: hard
+stem: An upgrade to a security monitoring tool broke a payment interface for four hours. The security team had approved and
+  tested the change itself, as it does for all its own tools. What should the information security manager do to prevent recurrence?
+options:
+  A: Test security tool changes against the interfaces they feed
+  B: Send security tool changes to the change advisory board
+  C: Schedule security tool changes outside business hours
+  D: Prepare rollback plans for security team changes
+answer: B
+explanation:
+  why_correct: The security team approved its own change, so no one with a view of dependent systems assessed it. Enterprise
+    change management brings in that view, along with scheduling and rollback, and applies the same discipline the security
+    team expects of others.
+  why_not:
+    A: Broader testing helps, but the team cannot test against dependencies it does not know about; the gap is independent
+      oversight.
+    C: Off-hours scheduling reduces the effect of a failure but does not prevent the next one.
+    D: Rollback shortens outages but does not stop the next untested dependency from breaking.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  check_verdict: pending

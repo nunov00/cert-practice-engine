@@ -1,0 +1,26 @@
+id: cism-d3-3.1-0004
+subdomain: '3.1'
+difficulty: hard
+stem: A new programme requires security assessment of suppliers before contracts are signed. Procurement reports that business
+  units buy low-cost cloud subscriptions by company card, so these never pass through procurement. What should the information
+  security manager do FIRST?
+options:
+  A: Ask finance to block company card payments to cloud vendors
+  B: Extend the assessment requirement in policy to card purchases
+  C: Identify cloud services already in use and their data
+  D: Run an awareness campaign on approved purchasing routes
+answer: C
+explanation:
+  why_correct: 'Before choosing a control, the manager needs to know the exposure: which services are already in use and what
+    data they hold. That shows how much risk sits outside the process and where to act first.'
+  why_not:
+    A: Blocking payments may disrupt services the business depends on and does nothing about data already in those services.
+    B: A policy change is likely needed, but on its own it does not reveal the existing exposure or change behaviour.
+    D: Awareness helps future purchases, but it leaves the services already bought unknown and unassessed.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  check_verdict: pending

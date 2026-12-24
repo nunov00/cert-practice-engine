@@ -1,0 +1,26 @@
+id: cism-d3-3.1-0002
+subdomain: '3.1'
+difficulty: hard
+stem: A security policy requires sensitive data to be protected in transit. Engineering teams interpret it differently, choosing
+  their own protocols and key lengths, and some choices are weak. What should the information security manager develop?
+options:
+  A: A revised policy naming the protocols teams must use
+  B: A procedure describing each team's configuration steps
+  C: A guideline describing the preferred protocols and settings
+  D: A standard listing approved protocols and key lengths
+answer: D
+explanation:
+  why_correct: Standards make a policy's intent specific and mandatory. Listing approved protocols and key lengths removes
+    the room for weak interpretations while leaving the policy stable as technology changes.
+  why_not:
+    A: Naming protocols in the policy ties a high-level document to details that change often and need frequent board-level
+      revision.
+    B: Procedures describe how to perform tasks; without an agreed standard behind them, each team's steps would still differ.
+    C: A guideline is advisory, so teams could keep their weak choices, which is the problem to solve.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  check_verdict: pending

@@ -1,0 +1,25 @@
+id: cism-d4-4.2-0004
+subdomain: '4.2'
+difficulty: hard
+stem: 'An incident was first classed as low severity: a lost laptop with an encrypted disk. Two days later, the team learns
+  its encryption had been disabled and it held a file of customer health claims. What should the incident manager do FIRST?'
+options:
+  A: Notify affected customers of the possible exposure
+  B: Ask legal counsel whether regulators must be told
+  C: Reclassify the incident and follow the escalation it requires
+  D: Wipe the laptop remotely as soon as it reconnects to the network
+answer: C
+explanation:
+  why_correct: The new facts change the severity. Reclassifying triggers the escalation, roles and timelines the plan sets
+    for a sensitive data breach, which then drive notification and legal decisions in the right order.
+  why_not:
+    A: Customer notification may be needed, but it follows the decisions that escalation brings, including legal input.
+    B: Legal advice is part of the escalated response, but asking in isolation skips the rest of what the new severity requires.
+    D: A remote wipe is a useful containment step, but it does not address the possible exposure that has already happened.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  check_verdict: pending

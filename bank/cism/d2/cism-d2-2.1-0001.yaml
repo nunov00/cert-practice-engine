@@ -1,0 +1,27 @@
+id: cism-d2-2.1-0001
+subdomain: '2.1'
+difficulty: hard
+stem: A risk assessment rates credential stuffing against the customer portal as unlikely, because no such attacks appear
+  in last year's records. The portal started logging failed logins two months ago. What should the information security manager
+  do?
+options:
+  A: Reassess likelihood with threat data on similar portals
+  B: Accept the rating as the best estimate the records support
+  C: Raise the rating to high until a year of logs exists
+  D: Commission a penetration test of the portal's login page
+answer: A
+explanation:
+  why_correct: The absence of recorded attacks only reflects the absence of logging. External data on how often comparable
+    portals are targeted gives a defensible likelihood estimate now, without waiting for internal history to build up.
+  why_not:
+    B: The records cannot show an attack that was never logged, so the rating rests on missing evidence rather than real history.
+    C: Inflating the rating by default distorts priorities just as much as understating it; the estimate should be evidence-based.
+    D: A penetration test shows whether the login can be abused, which informs impact and controls, but it does not show how
+      often attackers try.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  check_verdict: pending

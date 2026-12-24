@@ -1,0 +1,28 @@
+id: cism-d2-2.1-0003
+subdomain: '2.1'
+difficulty: hard
+stem: Three business units each rate an unpatched file-transfer server as a moderate risk within their own appetite. The information
+  security manager notices that all three rely on the same server for daily payment settlement. What should the manager do
+  NEXT?
+options:
+  A: Record the three moderate ratings as each unit's accepted risk
+  B: Assess combined impact and report to an enterprise-level owner
+  C: Ask each unit to schedule patching within its own change window
+  D: Transfer ownership of the server to the largest of the three units
+answer: B
+explanation:
+  why_correct: Each unit judged only its own share of the impact. Because they all depend on one asset for a critical process,
+    the aggregated risk may exceed the enterprise appetite, so it needs to be assessed as one risk and owned at a level that
+    can decide for all three.
+  why_not:
+    A: Accepting three partial views misses the aggregated exposure that none of the units can see on its own.
+    C: Patching may well be the eventual fix, but leaving it to three separate windows bypasses the decision on how much risk
+      the enterprise is carrying.
+    D: Picking one unit as owner leaves a single unit to judge an impact that falls on all three and on the enterprise.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  check_verdict: pending

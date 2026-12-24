@@ -1,0 +1,28 @@
+id: cism-d2-2.2-0003
+subdomain: '2.2'
+difficulty: hard
+stem: Marketing wants to use a free file-sharing service to exchange large files with agencies. The service lacks the encryption
+  policy requires for confidential files, and nearly all the files exchanged are already-published campaign material. What
+  should the information security manager recommend?
+options:
+  A: Block the service and offer the approved transfer tool
+  B: Grant an exception once the marketing director accepts the risk
+  C: Require agencies to sign confidentiality agreements first
+  D: Allow it for non-confidential files, with usage monitoring
+answer: D
+explanation:
+  why_correct: The control requirement applies to confidential files, and the stem shows most of the files are public. Allowing
+    the service for that data, with monitoring to catch misuse, meets the business need while keeping the policy intact for
+    the files it protects.
+  why_not:
+    A: Blocking applies a confidential-data control to public material and pushes staff towards workarounds.
+    B: An exception would also cover confidential files, accepting the very exposure the policy exists to prevent when a narrower
+      answer is available.
+    C: Agreements bind the agencies, but they do not protect confidential files while they sit unencrypted on the service.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  check_verdict: pending
