@@ -42,7 +42,7 @@ market; every row is *to verify* until a daily run checks it).
 | 4 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
 | 5 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-12-11 |
 | 6 | CC (ISC2) | Adaptive (CAT), 100-125 items, 2 h, 5 domains (outline from 2026-09-01: 24/17.3/20/21.3/17.3) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-19 |
-| 7 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-02 |
+| 7 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-24 |
 | 8 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-03 |
 | 9 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-04 |
 | 10 | CGRC (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 7 domains (16/10/14/17/16/14/13%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-06 |
@@ -267,6 +267,14 @@ older Checked date.
   CEH graduates" (an issuer survey, not job-posting data) and 45+ mapped job
   roles, so demand stays at 4 on the earlier evidence. No free samples on the
   page. Scores, total and rank unchanged.
+  Re-checked 2026-12-24: the CEH page again shows the format ("Currently on
+  Version 13", releases every 12 to 18 months, no v14 announced): a 125-question
+  multiple-choice knowledge exam in 4 hours, pass mark 60% to 85% by form, and
+  the optional 6-hour, 20-challenge practical. Topics are listed without
+  weights, so blueprint v5 is still the only weight source. The page again
+  cites over 22,000 LinkedIn listings (September 2024), so demand stays at 4.
+  No free sample questions; mock questions come only with official training,
+  so calibration stays at 2. Scores, total and rank unchanged.
 - **CySA+:** CompTIA's analyst-level exam. Checked 2026-10-29: V4 (CS0-004)
   launched on 2026-06-23 with up to 85 multiple-choice and performance-based
   items in 165 minutes, pass mark 750/900, over four domains (Security
@@ -424,3 +432,4 @@ older Checked date.
 | 2026-12-10 | CCSP row re-checked: outline dated 2026-08-01 now readable in the page text, confirming CAT delivery, 100-150 items in 3 hours, 700/1000, multiple choice and advanced item types, and weights 17/20/17/16/17/13%; no outline change announced, no holder count or readable quiz, so demand stays at 4 and calibration at 3; scores, total and rank unchanged | ISC2 [outline page](https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline), [CCSP page](https://www.isc2.org/certifications/ccsp) |
 | 2026-12-11 | Security+ row re-checked: SY0-801 format (max 90 MCQ and performance-based items, 90 minutes, 750/900) and weights 16/24/19/27/14% confirmed; free practice questions still only for the retiring V7, so calibration stays at 3; scores, total and rank unchanged | CompTIA [Security+ V8 page](https://www.comptia.org/en-us/certifications/security/v8/), [practice questions](https://comptia.org/en-us/certifications/security/practice-questions) |
 | 2026-12-19 | CC row re-checked: outline effective 2026-09-01 and its five domains confirmed, no outline change announced; format and weights confirmed from the official outline PDF (CAT, 100-125 items, 2 h, multiple choice and advanced items, 700/1000, weights 24/17.3/20/21.3/17.3), pending-weights note removed; exam still sold as one or two attempts, CC Knowledge Check and flash cards still linked, no free-exam programme or holder count mentioned; scores, total and rank unchanged | ISC2 [CC exam outline](https://www.isc2.org/certifications/cc/cc-certification-exam-outline), [CC outline PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/2026/EXAMS-CC_Exam_Outline-English-Revised-01-2026-Final.pdf), [CC page](https://www.isc2.org/certifications/cc) |
+| 2026-12-24 | CEH row re-checked: v13 still current, no v14 announced; 125 MCQ in 4 hours, pass mark 60-85% by form, optional practical confirmed; no published weights (blueprint v5 still the only source); 22,000 LinkedIn listings figure back on the page, demand stays at 4; no free samples, calibration stays at 2; scores, total and rank unchanged | EC-Council [CEH page](https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/) |
