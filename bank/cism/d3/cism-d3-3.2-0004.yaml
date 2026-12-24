@@ -1,8 +1,9 @@
 id: cism-d3-3.2-0004
 subdomain: '3.2'
 difficulty: hard
-stem: An upgrade to a security monitoring tool broke a payment interface for four hours. The security team had approved and
-  tested the change itself, as it does for all its own tools. What should the information security manager do to prevent recurrence?
+stem: An upgrade to a security monitoring tool broke a payment interface for four hours; the team had not known the interface
+  depended on the tool. The security team had approved and tested the change itself, as it does for all its own tools. What
+  should the information security manager do to prevent recurrence?
 options:
   A: Test security tool changes against the interfaces they feed
   B: Send security tool changes to the change advisory board
@@ -18,11 +19,12 @@ explanation:
       oversight.
     C: Off-hours scheduling reduces the effect of a failure but does not prevent the next one.
     D: Rollback shortens outages but does not stop the next untested dependency from breaking.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-24-daily-cism
-  check_verdict: pending
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: pass
   options_only: not_obvious
