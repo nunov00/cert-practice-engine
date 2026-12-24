@@ -37,11 +37,13 @@ to the old destination. Only a confirmed save reports success.
 
 ## Review and earlier submissions
 
-The owner may request a private review. When the existing 05:00 Europe/Zurich
-Codex task is enabled with owner approval, it handles only Knowmark feedback.
-Review once per scheduled run, including days without a batch. A request
-for exam review must never start feedback processing. Respect separate holds. Skip a
-duplicate or uncertain run. Never start, resume or expand a task from this file.
+The owner may request a private review. The owner-approved Centralised
+Feedback Review covers Knowmark at 05:00 Europe/Zurich every day, including
+days without a batch. Only its isolated Knowmark reviewer can open this
+inbox during the run. Verify a single enabled occurrence for the Swiss
+date and respect all local holds. Skip duplicate, overlapping or uncertain
+runs. Exam requests never start feedback processing. Never start, resume
+or expand a task from this file.
 
 Run exam work and private review in separate fresh contexts without
 inheriting earlier conversations. The exam agent has no inbox access. The
