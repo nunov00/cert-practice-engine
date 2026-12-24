@@ -1,0 +1,31 @@
+id: cism-d1-1.1-0003
+subdomain: '1.1'
+difficulty: medium
+stem: The information security function reports to the IT director, who also owns delivery deadlines for system projects.
+  Internal audit finds that security findings on IT projects are often deferred without the affected risk owners being told.
+  Which change BEST addresses the underlying issue?
+options:
+  A: Require project managers to log deferred findings in the risk register
+  B: Give the security function a veto over go-live with open findings
+  C: Add closure of security findings to the IT director's objectives
+  D: Move security reporting to an executive independent of IT delivery
+answer: D
+explanation:
+  why_correct: The person who decides whether to defer a finding is also measured on delivery dates, so the conflict of interest
+    is the cause. An independent reporting line lets security risks reach their owners without passing through someone who
+    benefits from hiding them.
+  why_not:
+    A: Logging records the deferrals, but the people deciding them still report to someone measured on delivery dates, so
+      the conflict of interest that causes the deferrals stays in place.
+    B: A veto makes security a blocker and takes the risk decision away from business owners instead of informing them.
+    C: Objectives add pressure, but they set security against delivery inside one role, which is the conflict that created
+      the problem.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

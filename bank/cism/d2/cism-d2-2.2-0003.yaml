@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0003
+subdomain: '2.2'
+difficulty: medium
+stem: Marketing wants a free file-sharing service to send large, already-published campaign videos to agencies, because the
+  approved transfer tool rejects files that size. The service passed vendor review for public data but lacks the encryption
+  policy requires for confidential files, which already go through the approved tool. What should the information security
+  manager recommend?
+options:
+  A: Ask IT to raise the approved tool's file-size limit first
+  B: Grant an exception once the marketing director accepts the risk
+  C: Require agencies to sign confidentiality agreements first
+  D: Allow it for published material, with usage monitoring
+answer: D
+explanation:
+  why_correct: The encryption requirement protects confidential files, which already use the approved tool. The videos are
+    public, and the service is approved for public data, so allowing it for them, with monitoring to catch misuse, meets the
+    business need without weakening protection of the data the policy covers.
+  why_not:
+    A: 'Raising the limit could help later, but it delays a need that carries little risk: the videos are public and the service
+      has passed vendor review for public data.'
+    B: The policy's encryption rule covers confidential files, not published videos, so there is nothing to except; an exception
+      would add a risk decision where no policy deviation exists.
+    C: Agreements protect confidential information, but the videos are already public, so they add effort without reducing
+      risk.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: fail
+  options_only: not_obvious

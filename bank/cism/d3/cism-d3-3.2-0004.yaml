@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0004
+subdomain: '3.2'
+difficulty: easy
+stem: An upgrade to a security monitoring tool broke another team's payment interface for four hours. The security team had
+  approved and tested the change itself, as it does for its own tools, and did not know the interface depended on the tool.
+  What would BEST prevent similar failures in other teams' systems?
+options:
+  A: Test future tool changes against the payment interface
+  B: Send security tool changes through enterprise change review
+  C: Schedule security tool changes outside business hours
+  D: Prepare rollback plans for security team changes
+answer: B
+explanation:
+  why_correct: The security team approved its own change, so nobody who knew the other systems assessed its cross-system impact.
+    Enterprise change review brings in the owners of dependent systems, along with scheduling and rollback, and applies the
+    same discipline the security team expects of others.
+  why_not:
+    A: Testing against the payment interface prevents a repeat of this one failure, but not failures in other systems whose
+      dependencies the security team still does not know.
+    C: Off-hours scheduling reduces the effect of a failure but does not prevent the next one.
+    D: Rollback shortens outages but does not stop the next untested dependency from breaking.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

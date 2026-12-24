@@ -1,0 +1,28 @@
+id: cism-d4-4.1-0005
+subdomain: '4.1'
+difficulty: hard
+stem: A company outsources hosting of its HR system to a provider. The company's incident response plan covers internally
+  hosted systems only. What should the information security manager ensure FIRST?
+options:
+  A: The plan lists the provider's contact details
+  B: The provider tests its own incident response plan each year
+  C: The contract sets the provider's duty to report incidents
+  D: HR can process payroll manually during an outage
+answer: C
+explanation:
+  why_correct: Without a contractual duty to notify and cooperate, the company may never learn of an incident at the provider
+    in time to respond. That obligation is the foundation the internal plan can then build on.
+  why_not:
+    A: Contact details help, but they do not make the provider tell the company about an incident.
+    B: A tested provider plan protects the provider's response, not the company's ability to learn of and act on an incident.
+    D: Manual workarounds address availability but not breaches of the HR data, and they assume the company knows something
+      has happened.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,27 @@
+id: cism-d4-4.1-0004
+subdomain: '4.1'
+difficulty: medium
+stem: Analysts at a utility escalate nearly every alert to the on-call security manager, who has started ignoring pages. Detection
+  rules were tuned last quarter, and false positives are now low. What should the information security manager do FIRST?
+options:
+  A: Tune the detection rules again to reduce alert volume
+  B: Define severity criteria that decide when to escalate
+  C: Add a second on-call manager to share the paging load
+  D: Retrain the analysts on general alert triage skills
+answer: B
+explanation:
+  why_correct: With false positives already low, the problem is that analysts have no rule for which true alerts need a manager.
+    Severity-based escalation criteria give them that rule and make each page meaningful again.
+  why_not:
+    A: The stem says tuning was done and false positives are low, so more tuning will not address the escalation habit.
+    C: A second manager halves the load but still sends low-severity alerts to managers who should not receive them.
+    D: General triage training helps, but without defined criteria the analysts still lack a standard for when to escalate.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0003
+subdomain: '3.2'
+difficulty: hard
+stem: A cloud provider hosting the company's billing system gets a qualified opinion on change management in its annual assurance
+  report. The provider confirms the finding covers the billing platform and states it will not remediate before next year's
+  audit. What should the information security manager do NEXT?
+options:
+  A: Ask the provider for an interim remediation plan
+  B: Invoke the contract's right to audit the provider
+  C: Add internal checks on provider changes to billing
+  D: Begin selecting an alternative billing provider
+answer: C
+explanation:
+  why_correct: The weakness is confirmed and will last a year, so the company needs to reduce its own exposure now. Its own
+    checks on changes that reach billing, such as reconciliations or change notifications, compensate for the provider's gap
+    while it remains.
+  why_not:
+    A: The provider will not remediate before next year, so an interim plan from it would not reduce the company's exposure
+      in the meantime.
+    B: An audit would confirm a weakness that is already known and confirmed, without lowering the risk.
+    D: Switching providers is a large, slow decision for a control gap that can be compensated for more cheaply.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,27 @@
+id: cism-d4-4.2-0003
+subdomain: '4.2'
+difficulty: medium
+stem: A phishing-led breach has been contained and its scope confirmed. The lessons-learned review finds that the detection
+  alert fired two days before anyone acted on it. What should the follow-up focus on PRIMARILY?
+options:
+  A: Which user clicked the phishing link first
+  B: Why the alert was not acted on in time
+  C: How email filtering could be strengthened
+  D: Whether the attacker reached other systems
+answer: B
+explanation:
+  why_correct: Detection worked, but response did not. Finding why a valid alert waited two days addresses the failure that
+    let the attacker stay, which is the most valuable lesson from this incident.
+  why_not:
+    A: Identifying the user may help targeted training, but it does not fix the slow response that made the incident worse.
+    C: Better filtering reduces future phishing, but this incident's main failure came after detection.
+    D: Scope has already been confirmed, so this is no longer the open question.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-24-daily-cism
+  checked_by: 2026-12-24-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious
