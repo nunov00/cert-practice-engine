@@ -1,21 +1,23 @@
 id: cism-d3-3.1-0001
 subdomain: '3.1'
 difficulty: hard
-stem: A company operating in four jurisdictions must show customers in each that it meets local security requirements. The
-  information security manager is designing the security programme's control framework. What is the BEST approach?
+stem: A security programme depends on one engineer who alone understands the company's key management system. The engineer
+  has resigned with four weeks' notice, and a replacement will take about four months to hire. What should the information
+  security manager do FIRST?
 options:
-  A: A separate control set maintained for each jurisdiction
-  B: One control set mapped to each jurisdiction's requirements
-  C: The strictest jurisdiction's controls applied company-wide
-  D: Certification of each site to the standard its customers prefer
+  A: Engage the vendor's support service for key management
+  B: Have the engineer document the system and train a colleague
+  C: Offer the engineer a bonus to stay until a hire is made
+  D: Freeze changes to the key management system until hiring
 answer: B
 explanation:
-  why_correct: A single control set, mapped to each set of requirements, avoids duplicated effort, lets one control satisfy
-    several obligations and still produces evidence in the form each customer group expects.
+  why_correct: The risk is loss of knowledge that only one person holds, and the window to capture it closes in four weeks.
+    Documentation and handover to a colleague keep that knowledge in the company whatever happens next.
   why_not:
-    A: Separate sets multiply cost, drift apart over time and make enterprise-wide assurance harder.
-    C: The strictest rules may overspend where they are not needed and can still miss a requirement that exists only elsewhere.
-    D: Site-by-site certification answers customers but builds no common framework, so the programme ends up managing four.
+    A: Vendor support covers the product, not the company's own configuration and practices that only the engineer knows.
+    C: A bonus may delay the departure, but the engineer has already resigned, and the single point of knowledge remains.
+    D: A freeze reduces change risk, but key management still needs routine operation, and the knowledge still leaves with
+      the engineer.
 status: draft
 outline_version: '2026-11-03'
 sample: false

@@ -1,24 +1,25 @@
 id: cism-d2-2.2-0003
 subdomain: '2.2'
 difficulty: hard
-stem: Marketing wants to use a free file-sharing service to exchange large files with agencies. The service lacks the encryption
-  policy requires for confidential files, and nearly all the files exchanged are already-published campaign material. What
-  should the information security manager recommend?
+stem: Marketing wants to use a free file-sharing service to send large, already-published campaign videos to agencies. The
+  service lacks the encryption policy requires for confidential files. Marketing's confidential files already go through the
+  approved transfer tool. What should the information security manager recommend?
 options:
-  A: Block the service and offer the approved transfer tool
+  A: Block the service and keep using the approved tool
   B: Grant an exception once the marketing director accepts the risk
   C: Require agencies to sign confidentiality agreements first
-  D: Allow it for non-confidential files, with usage monitoring
+  D: Allow it for published material, with usage monitoring
 answer: D
 explanation:
-  why_correct: The control requirement applies to confidential files, and the stem shows most of the files are public. Allowing
-    the service for that data, with monitoring to catch misuse, meets the business need while keeping the policy intact for
-    the files it protects.
+  why_correct: The encryption requirement protects confidential files, and those already use the approved tool. Allowing the
+    service for published videos, with monitoring to catch misuse, meets the business need without weakening protection of
+    the data the policy covers.
   why_not:
     A: Blocking applies a confidential-data control to public material and pushes staff towards workarounds.
-    B: An exception would also cover confidential files, accepting the very exposure the policy exists to prevent when a narrower
-      answer is available.
-    C: Agreements bind the agencies, but they do not protect confidential files while they sit unencrypted on the service.
+    B: No exception is needed for data the policy does not cover, and a broad exception could later be read as covering confidential
+      files.
+    C: Agreements protect confidential information, but the videos are already public, so they add effort without reducing
+      risk.
 status: draft
 outline_version: '2026-11-03'
 sample: false
