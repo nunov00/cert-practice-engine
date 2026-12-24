@@ -14,7 +14,8 @@ explanation:
   why_correct: Risk above appetite can only be accepted by whoever holds that authority. The manager's role is to make sure
     the decision reaches that level with the facts, not to decide it personally either way.
   why_not:
-    B: The security manager does not own the risk and cannot accept it, with or without conditions.
+    B: Neither the security manager nor the product owner can accept a risk above appetite, so neither can grant a conditional
+      acceptance.
     C: Postponing may be right, but recommending it in place of escalation still leaves the decision with people who lack
       the authority.
     D: Interim controls reduce the risk, but the stem says they would still leave it above appetite, so launching with them
@@ -27,3 +28,4 @@ provenance:
   run_id: 2026-12-24-daily-cism
   checked_by: 2026-12-24-daily-cism-check
   check_verdict: pass
+  options_only: not_obvious

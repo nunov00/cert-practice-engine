@@ -1,6 +1,6 @@
 id: cism-d2-2.2-0003
 subdomain: '2.2'
-difficulty: hard
+difficulty: medium
 stem: Marketing wants a free file-sharing service to send large, already-published campaign videos to agencies, because the
   approved transfer tool rejects files that size. The service passed vendor review for public data but lacks the encryption
   policy requires for confidential files, which already go through the approved tool. What should the information security
@@ -18,8 +18,8 @@ explanation:
   why_not:
     A: 'Raising the limit could help later, but it delays a need that carries little risk: the videos are public and the service
       has passed vendor review for public data.'
-    B: No exception is needed for data the policy does not cover, and a broad exception could later be read as covering confidential
-      files.
+    B: The policy's encryption rule covers confidential files, not published videos, so there is nothing to except; an exception
+      would add a risk decision where no policy deviation exists.
     C: Agreements protect confidential information, but the videos are already public, so they add effort without reducing
       risk.
 status: published
@@ -30,3 +30,4 @@ provenance:
   run_id: 2026-12-24-daily-cism
   checked_by: 2026-12-24-daily-cism-check
   check_verdict: pass
+  options_only: not_obvious
