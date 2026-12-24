@@ -1,22 +1,22 @@
 id: cism-d3-3.2-0004
 subdomain: '3.2'
-difficulty: hard
-stem: An upgrade to a security monitoring tool broke a payment interface for four hours; the team had not known the interface
-  depended on the tool. The security team had approved and tested the change itself, as it does for all its own tools. What
-  should the information security manager do to prevent recurrence?
+difficulty: medium
+stem: An upgrade to a security monitoring tool broke another team's payment interface for four hours. The security team had
+  approved and tested the change itself, as it does for its own tools, and did not know the interface depended on the tool.
+  What would BEST prevent similar failures in other teams' systems?
 options:
-  A: Test security tool changes against the interfaces they feed
-  B: Send security tool changes to the change advisory board
+  A: Test future tool changes against the payment interface
+  B: Send security tool changes through enterprise change review
   C: Schedule security tool changes outside business hours
   D: Prepare rollback plans for security team changes
 answer: B
 explanation:
-  why_correct: The security team approved its own change, so no one with a view of dependent systems assessed it. Enterprise
-    change management brings in that view, along with scheduling and rollback, and applies the same discipline the security
-    team expects of others.
+  why_correct: The security team approved its own change, so nobody who knew the other systems assessed its cross-system impact.
+    Enterprise change review brings in the owners of dependent systems, along with scheduling and rollback, and applies the
+    same discipline the security team expects of others.
   why_not:
-    A: Broader testing helps, but the team cannot test against dependencies it does not know about; the gap is independent
-      oversight.
+    A: Testing against the payment interface prevents a repeat of this one failure, but not failures in other systems whose
+      dependencies the security team still does not know.
     C: Off-hours scheduling reduces the effect of a failure but does not prevent the next one.
     D: Rollback shortens outages but does not stop the next untested dependency from breaking.
 status: published
@@ -27,4 +27,3 @@ provenance:
   run_id: 2026-12-24-daily-cism
   checked_by: 2026-12-24-daily-cism-check
   check_verdict: pass
-  options_only: not_obvious

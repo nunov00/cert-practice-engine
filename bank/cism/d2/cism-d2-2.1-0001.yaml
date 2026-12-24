@@ -11,10 +11,11 @@ options:
   D: Commission a penetration test of the portal's login page
 answer: A
 explanation:
-  why_correct: The absence of recorded attacks only reflects the absence of logging. External data on how often comparable
-    portals are targeted gives a defensible likelihood estimate now, without waiting for internal history to build up.
+  why_correct: With only two months of failed-login logging, last year's records cannot show whether attacks happened in the
+    months that were not logged, so they are no basis for a low rating. External data on how often comparable portals are
+    targeted gives a defensible likelihood estimate now.
   why_not:
-    B: The records cannot show an attack that was never logged, so the rating rests on missing evidence rather than real history.
+    B: Two months of logs cannot support an annual estimate, so the rating rests on missing evidence rather than real history.
     C: Inflating the rating by default distorts priorities just as much as understating it; the estimate should be evidence-based.
     D: A penetration test shows whether the login can be abused, which informs impact and controls, but it does not show how
       often attackers try.

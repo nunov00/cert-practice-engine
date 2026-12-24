@@ -10,12 +10,14 @@ options:
   D: Replace the controller with a supported model this year
 answer: C
 explanation:
-  why_correct: The vulnerability stays, but its exposure can shrink. Because the controller only talks to two workstations,
-    network isolation removes almost every path an attacker could use, at low cost and without disrupting production.
+  why_correct: The vulnerability stays, but its exposure can shrink. Because the controller only needs to reach two workstations,
+    restricting its network access to them closes most other paths to it, a proportionate step for the 18 months until it
+    can be patched.
   why_not:
     A: Accepting leaves the exposure unchanged for 18 months when a cheap, effective mitigation is available.
     B: Liability terms move some financial loss but do nothing to stop the line being disrupted.
-    D: Early replacement removes the risk but at a cost and disruption that the narrow, mitigable exposure does not justify.
+    D: Early replacement removes the vulnerability, but it is a large, disruptive step compared with limiting the controller's
+      exposure until it can be patched.
 status: published
 outline_version: '2026-11-03'
 sample: false

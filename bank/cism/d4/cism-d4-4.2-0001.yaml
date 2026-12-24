@@ -1,21 +1,23 @@
 id: cism-d4-4.2-0001
 subdomain: '4.2'
 difficulty: medium
-stem: A file server showing signs of compromise holds data needed for tomorrow's month-end close. Legal counsel says the incident
-  may lead to criminal prosecution. What should the incident response team do FIRST?
+stem: A file server showing signs of compromise has been isolated, and its memory has already been captured. It holds data
+  needed for tomorrow's month-end close, and legal counsel says the incident may lead to criminal prosecution. What should
+  the incident response team do FIRST?
 options:
   A: Capture a forensic image before restoring the service
   B: Restore the server from backup to meet the deadline
   C: Copy the month-end files to a clean server for use
-  D: Disconnect the server and wait for law enforcement
+  D: Hand the server to law enforcement and wait
 answer: A
 explanation:
-  why_correct: Prosecution depends on evidence that has not been altered. Imaging first preserves it, after which the service
-    can be restored in time for the close.
+  why_correct: Prosecution depends on evidence that has not been altered. With the server contained and memory captured, imaging
+    the disk before anything else touches it preserves the remaining evidence; the service for the close can then be restored
+    from backup.
   why_not:
     B: Restoring first overwrites the evidence legal has said may be needed.
     C: Copying files touches the compromised system and may move tainted data to a clean one, before evidence is preserved.
-    D: Waiting for law enforcement risks missing the business deadline when the team can preserve evidence itself.
+    D: Waiting puts the close at risk when the team can preserve the evidence itself under proper chain of custody.
 status: published
 outline_version: '2026-11-03'
 sample: false
@@ -24,4 +26,3 @@ provenance:
   run_id: 2026-12-24-daily-cism
   checked_by: 2026-12-24-daily-cism-check
   check_verdict: pass
-  options_only: not_obvious
