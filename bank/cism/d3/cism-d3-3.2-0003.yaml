@@ -1,23 +1,24 @@
 id: cism-d3-3.2-0003
 subdomain: '3.2'
 difficulty: hard
-stem: A cloud provider hosting the company's billing system delivers its annual independent assurance report with a qualified
-  opinion on change management controls. What should the information security manager do NEXT?
+stem: A cloud provider hosting the company's billing system gets a qualified opinion on change management in its annual assurance
+  report. The provider confirms the finding covers the billing platform and offers no fix before next year's audit. What should
+  the information security manager do NEXT?
 options:
-  A: Ask the provider for a remediation plan with target dates
-  B: Review the company's own monitoring of provider changes
-  C: Assess whether the qualification affects the billing service
-  D: Raise the finding at the next provider service review
+  A: Ask the provider for an interim remediation plan
+  B: Invoke the contract's right to audit the provider
+  C: Add our own checks on provider changes to billing
+  D: Begin selecting an alternative billing provider
 answer: C
 explanation:
-  why_correct: A qualified opinion may concern systems or periods that do not touch the company. Assessing its relevance to
-    the billing service shows how exposed the company is and which follow-up, if any, is needed.
+  why_correct: The weakness is confirmed and will last a year, so the company needs to reduce its own exposure now. Its own
+    checks on changes that reach billing, such as reconciliations or change notifications, compensate for the provider's gap
+    while it remains.
   why_not:
-    A: A remediation plan is a likely follow-up, but without knowing the impact the manager cannot judge whether the plan
-      is enough.
-    B: The company's own monitoring may offset the weakness, but checking it only makes sense once the weakness is known to
-      affect billing.
-    D: Raising it at a routine review delays the response to a finding whose impact is still unknown.
+    A: The provider has already said no fix is coming before next year, so asking again does not reduce the exposure in the
+      meantime.
+    B: An audit would confirm a weakness that is already known and confirmed, without lowering the risk.
+    D: Switching providers is a large, slow decision for a control gap that can be compensated for more cheaply.
 status: draft
 outline_version: '2026-11-03'
 sample: false

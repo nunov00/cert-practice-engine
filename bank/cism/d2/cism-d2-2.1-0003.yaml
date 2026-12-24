@@ -7,8 +7,8 @@ stem: Three business units each rate an unpatched file-transfer server as a mode
 options:
   A: Ask the three units to agree one joint risk rating
   B: Assess combined impact and report to an enterprise-level owner
-  C: Have IT patch the server in the next shared change window
-  D: Record the risk once, under the unit with most transactions
+  C: Add the server to the enterprise risk register as moderate
+  D: Escalate the patching delay to the IT steering committee
 answer: B
 explanation:
   why_correct: Each unit judged only its own share of the impact. Because one asset supports a critical process for all three,
@@ -17,9 +17,10 @@ explanation:
   why_not:
     A: A joint rating still adds up unit views and leaves the decision with owners who each lack authority over the whole
       exposure.
-    C: Patching may be the eventual fix, but it skips the decision on how much risk the enterprise is carrying and who owns
-      it.
-    D: Assigning the risk to one unit leaves a single unit to judge an impact that falls on the other two as well.
+    C: Registering it at enterprise level is a step forward, but carrying over the moderate rating skips the aggregated assessment
+      the rating needs.
+    D: The steering committee can push patching, but it treats the issue as an IT delay rather than a business risk with an
+      accountable owner.
 status: draft
 outline_version: '2026-11-03'
 sample: false
