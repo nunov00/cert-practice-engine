@@ -1,0 +1,27 @@
+id: cism-d4-4.2-0008
+subdomain: '4.2'
+difficulty: hard
+stem: A review of recent incidents shows that analysts identify threats quickly, but containment is delayed for hours while
+  they wait for system owners to approve isolating affected hosts. The security operations centre proposes buying an orchestration
+  tool. What should the information security manager do?
+options:
+  A: Buy an orchestration tool to automate containment steps
+  B: Add analysts so containment is covered around the clock
+  C: Shorten the approval deadline set for system owners
+  D: Pre-agree set containment actions with owners by incident type
+answer: D
+explanation:
+  why_correct: The delay comes from needing approval in the moment. Agreeing in advance which containment actions analysts
+    may take for each incident type removes the wait while keeping owners in control of the decision.
+  why_not:
+    A: Automation speeds up steps once approved, but the delay is the approval itself, which the tool would still wait for.
+    B: More analysts do not help when the analysts are already waiting for owners.
+    C: A shorter deadline may help, but containment still waits for an owner to respond each time, which can be slow out of
+      hours.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

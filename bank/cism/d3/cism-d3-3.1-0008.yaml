@@ -1,0 +1,27 @@
+id: cism-d3-3.1-0008
+subdomain: '3.1'
+difficulty: hard
+stem: A bank's security programme objective, agreed with the business, is to protect online banking against attacks that use
+  publicly known weaknesses. The information security manager is defining a metric to show whether vulnerability management
+  supports this objective. Which metric is BEST?
+options:
+  A: Time actively exploited flaws stay open on internet-facing systems
+  B: Number of vulnerabilities closed each month across the estate
+  C: Mean time to patch critical-rated flaws estate-wide
+  D: Share of systems covered by the monthly vulnerability scan
+answer: A
+explanation:
+  why_correct: The objective concerns attacks on online banking through known weaknesses. How long flaws that attackers are
+    actually exploiting stay open on internet-facing systems measures that exposure directly.
+  why_not:
+    B: A count of closures measures activity, not whether the exposure that matters to online banking is falling.
+    C: Mean time to patch is a useful operational metric, but averaging across the estate mixes internal systems with the
+      ones that face attackers.
+    D: Scan coverage is a precondition for finding flaws, but it does not show whether the exposed ones are fixed in time.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

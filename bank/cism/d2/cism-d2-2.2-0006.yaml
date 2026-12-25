@@ -1,0 +1,27 @@
+id: cism-d2-2.2-0006
+subdomain: '2.2'
+difficulty: hard
+stem: A weakness in the company's shared single sign-on platform exposes 30 business applications. Each application owner
+  argues that the platform team should treat it, while the platform owner argues that each application should add its own
+  controls. Who should own the treatment of this risk?
+options:
+  A: The owner of the single sign-on platform
+  B: Each owner of an affected application
+  C: The information security manager
+  D: The chief information officer
+answer: A
+explanation:
+  why_correct: The weakness sits in the shared platform, and its owner has the authority over its configuration and roadmap.
+    Treating it at the source once protects all 30 applications, so that owner should own the treatment.
+  why_not:
+    B: Each application owner can add local controls for its own exposure, but 30 separate treatments of a platform weakness
+      are costly and inconsistent.
+    C: The information security manager advises on and monitors the treatment, but does not own the business risk or the platform.
+    D: The CIO may settle the dispute, but ownership should sit with the role that controls the asset, not move up a level.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

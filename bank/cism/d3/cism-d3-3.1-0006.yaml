@@ -1,0 +1,26 @@
+id: cism-d3-3.1-0006
+subdomain: '3.1'
+difficulty: hard
+stem: A company assigns each system a classification, and data takes the level of the system that holds it. A spreadsheet
+  of customer account balances, exported from the finance system to a reporting tool classed as internal, was then shared
+  with a partner. Which change BEST addresses the cause?
+options:
+  A: Raise the reporting tool's classification to confidential
+  B: Classify data by its content and carry the label into copies
+  C: Add a data loss rule blocking account balances in email
+  D: Train reporting tool users to check content before sharing
+answer: B
+explanation:
+  why_correct: The data lost its protection because its classification came from where it was stored, not from what it was.
+    Classifying by content, with the label following exports and copies, keeps the right protection wherever the data goes.
+  why_not:
+    A: Raising this tool fixes one route, but the same loss happens the next time data moves to a system with a lower level.
+    C: A data loss rule catches one data type in one channel; it treats a symptom and leaves the classification scheme unchanged.
+    D: Users cannot reliably judge what to protect when the scheme itself tells them the data is internal.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

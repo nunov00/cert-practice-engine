@@ -1,0 +1,29 @@
+id: cism-d2-2.2-0005
+subdomain: '2.2'
+difficulty: hard
+stem: A business owner accepted a risk on a legacy order system for 12 months while an upgrade was delivered. With one month
+  left, the upgrade has slipped by six months, and a working exploit for the system's main weakness has since been published.
+  What should the information security manager do?
+options:
+  A: Extend the acceptance by six months in the risk register
+  B: Escalate the slipped upgrade date to senior management
+  C: Have the business owner decide again on current risk data
+  D: Apply the compensating control rejected at acceptance
+answer: C
+explanation:
+  why_correct: 'The acceptance was based on a risk level that has changed: a working exploit raises the likelihood. The decision
+    belongs to the business owner, who must re-decide with the current information before the acceptance runs out.'
+  why_not:
+    A: Extending the date keeps a decision made on risk data that is now out of date, so the owner would be accepting a risk
+      they have not assessed.
+    B: Escalation may follow if the owner's authority no longer covers the risk, but the first step is to give the accountable
+      owner the new facts.
+    D: Treatment decisions belong to the risk owner; applying a control the owner rejected bypasses that decision, although
+      the owner may choose it again.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

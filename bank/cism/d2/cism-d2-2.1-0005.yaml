@@ -1,0 +1,30 @@
+id: cism-d2-2.1-0005
+subdomain: '2.1'
+difficulty: hard
+stem: Last year's risk assessment of the payroll system assumed in-house processing. Payroll processing has since moved to
+  a provider's platform; the company keeps the file interface and the payroll data owner. The provider supplies an annual
+  independent assurance report. What should the information security manager do?
+options:
+  A: Reassess payroll risk across the provider's processing and the interface
+  B: Rely on the provider's assurance report for the outsourced processing
+  C: Update last year's assessment for the file interface on its own
+  D: Move ownership of payroll risk to the provider in the contract
+answer: A
+explanation:
+  why_correct: The data owner, and so the accountability for payroll risk, stays with the company, and the way the data is
+    processed has changed. The assessment must be redone for the new arrangement as a whole, using the provider's assurance
+    report as one input.
+  why_not:
+    B: The assurance report is useful evidence, but it covers what the provider chose to have audited, against its own scope;
+      it does not replace the company's assessment of its own risk.
+    C: The interface is only part of the change. Processing now happens on another party's platform, which last year's assessment
+      never considered.
+    D: A contract can transfer some financial consequences, but accountability for the payroll data and its risk stays with
+      the company's data owner.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

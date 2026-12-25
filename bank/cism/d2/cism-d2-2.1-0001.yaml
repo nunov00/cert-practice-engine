@@ -6,8 +6,8 @@ stem: A risk assessment rates credential stuffing against the customer portal as
   do?
 options:
   A: Reassess likelihood with threat data on similar portals
-  B: Accept the rating as the best estimate the records support
-  C: Raise the rating to high until a year of logs exists
+  B: Keep the rating until a full year of logs is available
+  C: Estimate likelihood from the two months of logged failures
   D: Commission a penetration test of the portal's login page
 answer: A
 explanation:
@@ -15,8 +15,10 @@ explanation:
     months that were not logged, so they are no basis for a low rating. External data on how often comparable portals are
     targeted gives a defensible likelihood estimate now.
   why_not:
-    B: Two months of logs cannot support an annual estimate, so the rating rests on missing evidence rather than real history.
-    C: Inflating the rating by default distorts priorities just as much as understating it; the estimate should be evidence-based.
+    B: Keeping the rating for ten more months leaves a likelihood estimate that rests on missing evidence, not on real history,
+      while decisions are made on it.
+    C: Two months of internal logs are a useful input, but they are too short a period to support an annual likelihood estimate
+      on their own.
     D: A penetration test shows whether the login can be abused, which informs impact and controls, but it does not show how
       often attackers try.
 status: draft
@@ -25,6 +27,4 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-24-daily-cism
-  checked_by: 2026-12-24-daily-cism-check
-  check_verdict: pass
-  options_only: not_obvious
+  check_verdict: pending

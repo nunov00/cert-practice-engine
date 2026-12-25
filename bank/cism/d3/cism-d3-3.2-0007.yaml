@@ -1,0 +1,26 @@
+id: cism-d3-3.2-0007
+subdomain: '3.2'
+difficulty: hard
+stem: Six months after a data loss prevention tool was rolled out, it reports almost no blocked transfers. The steering committee
+  asks whether the control is working as intended. What would give the BEST evidence?
+options:
+  A: The vendor's review of the tool's current configuration
+  B: Monthly trends in blocked and allowed transfers
+  C: Controlled tests sending sample data over each channel
+  D: An audit of the data loss policy and procedures
+answer: C
+explanation:
+  why_correct: Few blocks could mean little sensitive data is leaving or that the tool is missing it. Sending sample sensitive
+    data over each channel tests whether the control actually detects and blocks it.
+  why_not:
+    A: A configuration review shows how the tool is set up, not whether it catches real transfers, and the vendor is not independent
+      of its own product.
+    B: Trends come from the tool's own output, so they cannot reveal what it fails to see.
+    D: A policy audit checks the design on paper, not whether the tool operates effectively.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

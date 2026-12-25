@@ -1,0 +1,29 @@
+id: cism-d4-4.1-0007
+subdomain: '4.1'
+difficulty: hard
+stem: A ransomware readiness review finds that backups replicate every hour to a second data centre and that restores are
+  tested each quarter. Both data centres are run with the same domain administrator accounts. Which improvement would MOST
+  strengthen recovery from a ransomware attack?
+options:
+  A: Replicate the backups to the second site at 15-minute intervals
+  B: Encrypt the backup data at rest in both data centres
+  C: Test restores monthly rather than quarterly
+  D: Keep a backup copy that production administrators cannot alter
+answer: D
+explanation:
+  why_correct: Ransomware operators commonly take over administrator accounts and delete or encrypt backups. With one set
+    of administrator accounts for both sites, a copy that those accounts cannot alter or delete is what keeps recovery possible.
+  why_not:
+    A: More frequent replication reduces data loss, but it also copies encrypted or deleted data faster when the attacker
+      controls both sites.
+    B: Encryption protects confidentiality; it does not stop an attacker with administrator rights from deleting or encrypting
+      the backups again.
+    C: More frequent tests confirm restores work, but they do not protect the backups from an attacker who holds the administrator
+      accounts.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

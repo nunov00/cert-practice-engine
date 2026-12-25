@@ -6,8 +6,8 @@ stem: A company's ransomware response playbook has never been exercised, and thr
   to start with?
 options:
   A: A parallel restoration test in an isolated environment
-  B: A document review by the playbook's original authors
-  C: A full interruption test during a weekend window
+  B: A checklist review of the playbook by its current role holders
+  C: A simulation exercise run against the live environment
   D: A tabletop walk-through with the current role holders
 answer: D
 explanation:
@@ -16,15 +16,14 @@ explanation:
   why_not:
     A: A parallel restoration tests technical recovery, but not whether the new role holders know their part, which is the
       larger gap.
-    B: A document review can update names, but the original authors cannot show that the current holders can perform.
-    C: A full interruption test risks production disruption, which leadership has ruled out, and is premature for an untested
-      playbook.
+    B: A checklist review confirms that the steps and contacts are listed, but it does not test whether the current role holders
+      can make the decisions the playbook expects under pressure.
+    C: A simulation against live systems risks the production disruption leadership has ruled out, and it is a later step
+      for a playbook that has never been walked through.
 status: draft
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-24-daily-cism
-  checked_by: 2026-12-24-daily-cism-check
-  check_verdict: pass
-  options_only: not_obvious
+  check_verdict: pending

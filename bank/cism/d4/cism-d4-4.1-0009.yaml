@@ -1,0 +1,27 @@
+id: cism-d4-4.1-0009
+subdomain: '4.1'
+difficulty: hard
+stem: A supplier reports a breach of its systems that exposed the company's customer data. The company's incident classification
+  scheme considers only incidents on its own systems, so the security operations centre logged the report as informational.
+  What should the information security manager change?
+options:
+  A: Classify incidents by impact on company data and services, wherever they occur
+  B: Ask suppliers to report incidents using their own severity scales
+  C: Treat supplier-reported incidents as high severity by default
+  D: Record supplier breaches in the risk register instead
+answer: A
+explanation:
+  why_correct: The harm to the company comes from its data being exposed, wherever the systems are. Classifying by impact
+    on the company's data and services makes supplier incidents receive the response their impact needs.
+  why_not:
+    B: A supplier's scale reflects the supplier's impact, not the company's, so it does not fix the company's own classification.
+    C: A fixed high rating over-reacts to minor supplier events and still ignores actual impact.
+    D: The risk register tracks potential events; a breach that has happened needs incident response, including any notification
+      duties.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

@@ -1,0 +1,28 @@
+id: cism-d2-2.1-0006
+subdomain: '2.1'
+difficulty: hard
+stem: A risk assessment credits multi-factor authentication with reducing the likelihood of account takeover for remote access.
+  An audit sample now shows that 30% of remote accounts are exempt from it under legacy exceptions. How should the information
+  security manager treat the risk rating?
+options:
+  A: Keep the current rating, as the MFA policy is in force
+  B: Rate remote access at inherent risk until the exceptions close
+  C: Keep the rating and log each exception as a separate risk
+  D: Base the residual rating on MFA's actual coverage of accounts
+answer: D
+explanation:
+  why_correct: Residual risk should reflect how the control actually operates. MFA protects most remote accounts but not the
+    exempt ones, so the rating should credit it only for the coverage it really has.
+  why_not:
+    A: A policy in force is not a control in operation; crediting full coverage overstates the protection for the exempt accounts.
+    B: Treating the risk as if MFA did not exist ignores the protection it gives the majority of accounts, so the rating would
+      overstate the risk.
+    C: Tracking exceptions is good practice, but keeping the original rating still overstates MFA's effect on remote access
+      as a whole.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

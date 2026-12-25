@@ -1,0 +1,27 @@
+id: cism-d3-3.2-0011
+subdomain: '3.2'
+difficulty: hard
+stem: A newly deployed web application firewall in blocking mode stopped legitimate checkout traffic twice in its first week.
+  The e-commerce owner wants it removed before the peak sales season. What should the information security manager do?
+options:
+  A: Remove the firewall and rely on code reviews of the checkout
+  B: Keep blocking mode and fix each faulty rule as it is reported
+  C: Run it in detection mode while tuning rules on live traffic
+  D: Ask the e-commerce owner to formally accept the risk of removal
+answer: C
+explanation:
+  why_correct: Detection mode keeps visibility of attacks without stopping sales, and tuning on real traffic removes the false
+    positives before blocking is switched back on. This integrates the control with the business process instead of choosing
+    one over the other.
+  why_not:
+    A: Removing the firewall gives up protection, and code reviews do not stop attacks on flaws that are already live.
+    B: Fixing rules after customers are blocked keeps losing sales during peak season and erodes the owner's support for the
+      control.
+    D: Removal may not be necessary; asking for acceptance first skips a way to keep the control without harming sales.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending
