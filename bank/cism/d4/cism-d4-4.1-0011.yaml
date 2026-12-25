@@ -1,0 +1,31 @@
+id: cism-d4-4.1-0011
+subdomain: '4.1'
+difficulty: medium
+stem: A hospital's impact analysis says medicine dispensing cannot stop for more than four hours. A tested paper-based process
+  lets the pharmacy dispense safely for up to 48 hours without its system. The pharmacy system's disaster recovery plan restores
+  it within 12 hours. What should the information security manager recommend?
+options:
+  A: Fund a hot site so the system recovers within four hours
+  B: Shorten the system's recovery time to under four hours
+  C: Keep the current plan, with the paper process as the bridge
+  D: Ask the business owner to formally accept the eight-hour gap
+answer: C
+explanation:
+  why_correct: The four-hour limit applies to dispensing, not to the system. The tested paper process keeps dispensing going
+    for 48 hours, well beyond the 12 hours the system needs to recover, so the business requirement is already met without
+    extra spending.
+  why_not:
+    A: A hot site would close a gap between system recovery and the four-hour limit, but dispensing does not depend on the
+      system for 48 hours, so the cost buys nothing the business needs.
+    B: Faster recovery treats the system's recovery time as if it were the dispensing limit, when the paper process already
+      covers the dispensing requirement.
+    D: There is no gap for dispensing to accept, as the tested paper process covers the 12 hours of system recovery.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  checked_by: 2026-12-25-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

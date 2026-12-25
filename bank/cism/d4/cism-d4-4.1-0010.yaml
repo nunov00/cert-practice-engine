@@ -1,0 +1,28 @@
+id: cism-d4-4.1-0010
+subdomain: '4.1'
+difficulty: hard
+stem: An information security manager is reviewing the order in which a disaster recovery plan restores systems after a site
+  loss. On what basis should that order MAINLY be set?
+options:
+  A: The technical dependencies between the systems
+  B: The time each system takes to restore
+  C: The volume of data each system holds
+  D: The business priorities in the impact analysis
+answer: D
+explanation:
+  why_correct: Recovery exists to restore the business processes that matter most within their tolerances, which the business
+    impact analysis sets. Technical dependencies then shape the detailed sequence within those priorities.
+  why_not:
+    A: Dependencies must be respected, but they follow from which business processes come first; on their own they do not
+      say what matters most.
+    B: Restoring quick systems first gives early progress but may leave critical processes down longer.
+    C: Data volume affects how long a restore takes, not how important the system is to the business.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: fail
+  options_only: obvious
+  checked_by: 2026-12-25-daily-cism-check

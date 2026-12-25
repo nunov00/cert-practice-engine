@@ -1,0 +1,28 @@
+id: cism-d4-4.2-0005
+subdomain: '4.2'
+difficulty: hard
+stem: During peak holiday trading, analysts find malware on point-of-sale servers in 40 stores sending card data to two external
+  addresses. Taking the servers offline would stop card sales in those stores. What should the incident manager do FIRST?
+options:
+  A: Take the affected point-of-sale servers offline
+  B: Block traffic to the two addresses at the network edge
+  C: Monitor the malware to learn the full scope of the attack
+  D: Reimage the affected servers overnight after trading
+answer: B
+explanation:
+  why_correct: Blocking the two destinations stops the card data leaving at once while stores keep trading, which contains
+    the harm and buys time to investigate and eradicate.
+  why_not:
+    A: Taking servers offline also stops the leak, but it halts card sales in 40 stores at peak season when a narrower containment
+      is available.
+    C: Watching the malware lets card data keep leaving, harming customers while the scope is studied.
+    D: Waiting until after trading leaves the leak running all day, and reimaging before investigation can destroy evidence.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  checked_by: 2026-12-25-daily-cism-check
+  check_verdict: fail
+  options_only: not_obvious

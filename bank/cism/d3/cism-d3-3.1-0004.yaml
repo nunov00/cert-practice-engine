@@ -5,7 +5,7 @@ stem: A new programme requires security assessment of suppliers before contracts
   units buy low-cost cloud subscriptions by company card, so these never pass through procurement. What should the information
   security manager do FIRST?
 options:
-  A: Ask finance to block company card payments to cloud vendors
+  A: Ask business units to register the cloud services they buy
   B: Extend the assessment requirement in policy to card purchases
   C: Identify cloud services already in use and their data
   D: Run an awareness campaign on approved purchasing routes
@@ -14,7 +14,8 @@ explanation:
   why_correct: 'Before choosing a control, the manager needs to know the exposure: which services are already in use and what
     data they hold. That shows how much risk sits outside the process and where to act first.'
   why_not:
-    A: Blocking payments may disrupt services the business depends on and does nothing about data already in those services.
+    A: Self-registration may help with future purchases, but it relies on units knowing and reporting what they use, so it
+      does not reliably show the services and data already outside the process.
     B: A policy change is likely needed, but on its own it does not reveal the existing exposure or change behaviour.
     D: Awareness helps future purchases, but it leaves the services already bought unknown and unassessed.
 status: draft
@@ -23,6 +24,6 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-24-daily-cism
-  checked_by: 2026-12-24-daily-cism-check
-  check_verdict: pass
-  options_only: not_obvious
+  check_verdict: fail
+  options_only: obvious
+  checked_by: 2026-12-25-daily-cism-check

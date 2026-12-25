@@ -182,12 +182,36 @@ held:
   # distractor; fix explanations in 2.1-0002 (penalties), 3.1-0002 (policy
   # vs standard), 3.2-0006 (unstated training gap), 4.1-0002 (state the
   # maximum tolerable interruption) and 4.2-0003 (unstated impact of delay).
+  # Daily batch 2026-12-25: all nine re-checked after the Codex R2 fixes above.
+  # All passed except cism-d3-3.1-0004, which failed
+  # (key the only "identify first" option) and stays a draft off this list.
+  # The eight that passed stay on the list (below).
+  # Daily batch 2026-12-25 (PR #122): after Codex R1 and R2, six hard labels
+  # were lowered, one hard question failed and one hard top-up survived R1
+  # but was lowered in R2, leaving 2 hard to carry 4 non-hard at 30%. These
+  # passed the independent check and the Codex rounds (fixes applied) and
+  # stay or go back on the list. The eight earlier holds keep `pr: 121`.
+  # Final review notes for the recheck before release: 3.1-0010 gives the key
+  # away by "must use" against C's "may choose to adopt" (make C mandatory
+  # too); 4.1-0011 repeats the decision of 4.1-0008 (vary one before both
+  # are released).
   - { id: cism-d2-2.1-0001, pr: 121 }
   - { id: cism-d2-2.1-0002, pr: 121 }
   - { id: cism-d2-2.2-0002, pr: 121 }
   - { id: cism-d3-3.1-0002, pr: 121 }
-  - { id: cism-d3-3.1-0004, pr: 121 }
   - { id: cism-d3-3.2-0006, pr: 121 }
   - { id: cism-d4-4.1-0002, pr: 121 }
   - { id: cism-d4-4.1-0003, pr: 121 }
   - { id: cism-d4-4.2-0003, pr: 121 }
+  - { id: cism-d1-1.1-0004, pr: 122 }
+  - { id: cism-d1-1.2-0004, pr: 122 }
+  - { id: cism-d3-3.1-0007, pr: 122 }
+  - { id: cism-d3-3.1-0008, pr: 122 }
+  - { id: cism-d3-3.1-0010, pr: 122 }
+  - { id: cism-d3-3.1-0011, pr: 122 }
+  - { id: cism-d3-3.2-0010, pr: 122 }
+  - { id: cism-d3-3.2-0011, pr: 122 }
+  - { id: cism-d4-4.1-0006, pr: 122 }
+  - { id: cism-d4-4.1-0007, pr: 122 }
+  - { id: cism-d4-4.1-0008, pr: 122 }
+  - { id: cism-d4-4.1-0011, pr: 122 }

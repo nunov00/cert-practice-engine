@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0010
+subdomain: '3.1'
+difficulty: medium
+stem: About forty development teams each build their own login handling for internal applications, and penetration tests keep
+  finding weak implementations. Teams release new applications most weeks. Which control design would BEST reduce this risk
+  over time?
+options:
+  A: A secure coding standard for application login handling
+  B: A shared identity service that applications must use
+  C: A shared authentication library that teams may choose to adopt
+  D: A central review gate for login code before each release
+answer: B
+explanation:
+  why_correct: The weakness comes from forty teams each writing the same login logic. A shared identity service, built and
+    tested once, removes that duplicated logic, leaving teams only to integrate with it, and it scales as new applications
+    appear.
+  why_not:
+    A: A standard improves consistency, but forty teams still write their own code, so weak implementations keep appearing.
+    C: A shared library helps the teams that adopt it, but adoption is optional, so the teams writing their own code can carry
+      on doing so.
+    D: A review gate catches weak code after each team has written it, and it becomes a bottleneck when releases happen most
+      weeks.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  checked_by: 2026-12-25-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

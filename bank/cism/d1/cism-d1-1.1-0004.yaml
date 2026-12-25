@@ -1,0 +1,33 @@
+id: cism-d1-1.1-0004
+subdomain: '1.1'
+difficulty: medium
+stem: After an acquisition, an independent assessment finds that the acquired company's security procedures meet the control
+  objectives in the parent's policy, though they use different tools and steps. The integration plan keeps the acquired company's
+  IT platforms separate for three years. The parent's CIO wants the parent's procedures adopted there. What should the information
+  security manager recommend?
+options:
+  A: Roll out the parent's procedures there on a phased timeline
+  B: Keep the acquired procedures, monitored against the policy
+  C: Grant the acquired company a time-limited policy exception
+  D: Reassess the acquired company against the parent's procedures
+answer: B
+explanation:
+  why_correct: Policy sets the control objectives; procedures are how each environment meets them. The acquired procedures
+    already meet the objectives, and the platforms stay separate for three years, so keeping them and monitoring them against
+    the policy gives the same assurance without retooling.
+  why_not:
+    A: Standardising procedures has value, but here it means retooling platforms that stay separate for three years, with
+      no reduction in risk, as the policy's objectives are already met.
+    C: An exception is for falling short of policy. These procedures comply with it, so an exception would misstate the position
+      and add administration.
+    D: Compliance is judged against the policy's control objectives, which the independent assessment already covered. Measuring
+      against the parent's procedures confuses how a control is done with what it must achieve.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  checked_by: 2026-12-25-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

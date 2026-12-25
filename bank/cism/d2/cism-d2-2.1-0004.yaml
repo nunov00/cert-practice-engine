@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0004
+subdomain: '2.1'
+difficulty: medium
+stem: The board wants to compare security risks with financial and operational risks in the enterprise risk register, which
+  rates risks on a five-by-five scale with impact bands in currency. The security team rates its risks high, medium or low
+  from technical vulnerability severity scores. What should the information security manager do?
+options:
+  A: Map the severity ratings onto the five-by-five scale by a fixed rule
+  B: Build a quantitative loss model for each security risk first
+  C: Rate likelihood and impact again on the enterprise scales
+  D: Rate the security risks' impact again in the currency bands
+answer: C
+explanation:
+  why_correct: Technical severity scores measure how bad a weakness is, not how likely a business loss is or what it would
+    cost. Rating each security risk again for likelihood and impact on the enterprise scales gives results that can be compared
+    with the other risks in the register.
+  why_not:
+    A: A fixed mapping is quick, but it carries technical severity into a scale built on business likelihood and impact, so
+      the comparison the board wants would still be misleading.
+    B: A full quantitative model for each risk is far more effort than the enterprise scale needs, and it is not required
+      to compare risks on the five-by-five scale.
+    D: Restating impact in currency fixes one axis, but likelihood would still come from technical severity, which says how
+      bad a flaw is, not how likely a business loss is.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  checked_by: 2026-12-25-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

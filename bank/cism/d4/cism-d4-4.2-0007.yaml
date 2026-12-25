@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0007
+subdomain: '4.2'
+difficulty: hard
+stem: A company restored its servers after ransomware from backups taken three days before the encryption. The investigation
+  then shows that the attacker first got in three weeks earlier, using stolen VPN credentials that are still valid. What should
+  the response team do before reconnecting the servers?
+options:
+  A: Revoke the stolen credentials and close the VPN access path
+  B: Add MFA to the VPN once the servers have reconnected
+  C: Reset VPN passwords at the next scheduled cycle
+  D: Restore again from backups older than three weeks
+answer: A
+explanation:
+  why_correct: The attacker's way in is still open. Until the stolen credentials are revoked and the access path is closed,
+    reconnected servers can be re-entered and encrypted again, whichever backup was used.
+  why_not:
+    B: MFA would block reuse of the stolen credentials, but adding it after reconnection leaves a window in which the attacker
+      can return.
+    C: Waiting for the scheduled cycle leaves the stolen credentials valid while the servers are back online.
+    D: Older backups may avoid any implants, but the attacker could still log in with the valid credentials, and the restore
+      loses three weeks of data.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: fail
+  options_only: obvious
+  checked_by: 2026-12-25-daily-cism-check

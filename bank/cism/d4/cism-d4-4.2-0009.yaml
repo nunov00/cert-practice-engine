@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0009
+subdomain: '4.2'
+difficulty: hard
+stem: Logs show that a database administrator exported a large set of customer records to a personal cloud account last night.
+  Legal counsel says criminal charges are possible. The administrator is at work today and still holds privileged access to
+  the customer database. What should the incident manager do FIRST?
+options:
+  A: Revoke the administrator's access and preserve the related logs
+  B: Interview the administrator to hear an explanation for the export
+  C: Image the administrator's workstation before any other action
+  D: Monitor the administrator covertly to build a stronger case
+answer: A
+explanation:
+  why_correct: The administrator can still reach the customer data, so the harm could grow at any moment. Revoking access
+    contains it, and preserving the logs keeps the evidence that counsel needs; both can be done without alerting the administrator
+    first.
+  why_not:
+    B: An interview may come later with HR and legal, but doing it first warns the administrator while privileged access is
+      still in place.
+    C: Imaging the workstation preserves evidence, but the export went to a cloud account and the administrator can keep taking
+      data while the imaging is done.
+    D: Covert monitoring can strengthen a case, but it leaves privileged access to customer data in the hands of someone who
+      has already exported it.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: fail
+  options_only: obvious
+  checked_by: 2026-12-25-daily-cism-check

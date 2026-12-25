@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0004
+subdomain: '2.2'
+difficulty: medium
+stem: Ransomware risk at a manufacturing site is rated above appetite. Its largest impact would be halted production, and
+  a key customer's contract allows termination after two weeks of missed deliveries. The security team's assessment shows
+  that its proposed network segmentation would bring the risk within appetite. The CFO proposes cyber insurance covering ransom
+  and interruption costs instead, which is cheaper. What should the information security manager recommend?
+options:
+  A: Buy the insurance and record the risk as transferred
+  B: Fund the proposed network segmentation
+  C: Buy the insurance and formally accept the residual risk
+  D: Negotiate a longer delay allowance in the customer contract
+answer: B
+explanation:
+  why_correct: Insurance pays money after the event, but it does not stop production halting or keep the key customer, which
+    is the largest impact. Segmentation limits how far ransomware can spread, and the assessment shows it brings the risk
+    within appetite.
+  why_not:
+    A: Insurance transfers part of the financial cost, but it leaves the production halt and the loss of the key customer
+      unresolved, and it has not been shown to bring the risk within appetite.
+    C: Formally accepting the remainder after insurance would accept an interruption and customer exposure that have not been
+      shown to be within appetite, when an assessed treatment that meets appetite exists.
+    D: A longer allowance may soften one consequence, but it does nothing to reduce the chance of a halt, and the customer
+      may not agree.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  checked_by: 2026-12-25-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

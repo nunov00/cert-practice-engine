@@ -1,8 +1,9 @@
 id: cism-d4-4.1-0002
 subdomain: '4.1'
 difficulty: medium
-stem: An online retailer's incident plan restores its order database within 24 hours. The business impact analysis states
-  that orders lost after four hours of downtime cannot be recovered from customers. What should be addressed FIRST?
+stem: An online retailer's incident plan restores its order database within 24 hours. The business impact analysis sets the
+  maximum tolerable interruption for order taking at four hours, after which lost orders cannot be recovered from customers.
+  What should be addressed FIRST?
 options:
   A: Add a database replica in a second data centre
   B: Ask the business owner to revalidate the impact analysis
@@ -10,8 +11,9 @@ options:
   D: Test the existing 24-hour restoration procedure
 answer: C
 explanation:
-  why_correct: The plan and the business requirement disagree. Setting the recovery objective to match the impact analysis
-    comes first, because it defines what any technical solution must achieve.
+  why_correct: The plan's 24-hour restoration exceeds the four-hour maximum tolerable interruption in the impact analysis.
+    Setting the recovery objective to match that analysis comes first, because it defines what any technical solution must
+    achieve.
   why_not:
     A: A replica may be the eventual solution, but choosing it before setting the objective risks building the wrong thing.
     B: Revalidation is only needed if there is a reason to doubt the analysis, and the stem gives none.
@@ -22,6 +24,6 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-24-daily-cism
-  checked_by: 2026-12-24-daily-cism-check
+  checked_by: 2026-12-25-daily-cism-check
   check_verdict: pass
   options_only: not_obvious
