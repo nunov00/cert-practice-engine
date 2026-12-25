@@ -1,6 +1,6 @@
 id: cism-d3-3.1-0010
 subdomain: '3.1'
-difficulty: hard
+difficulty: medium
 stem: About forty development teams each build their own login and session handling for internal applications, and penetration
   tests keep finding weak implementations. Teams release new applications most weeks. Which control design would BEST reduce
   this risk over time?
@@ -19,11 +19,12 @@ explanation:
       on doing so.
     D: A review gate catches weak code after each team has written it, and it becomes a bottleneck when releases happen most
       weeks.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-25-daily-cism
-  check_verdict: pending
+  checked_by: 2026-12-25-daily-cism-check
+  check_verdict: pass
   options_only: not_obvious
