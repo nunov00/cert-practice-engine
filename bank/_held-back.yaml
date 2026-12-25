@@ -183,6 +183,25 @@ held:
   # vs standard), 3.2-0006 (unstated training gap), 4.1-0002 (state the
   # maximum tolerable interruption) and 4.2-0003 (unstated impact of delay).
   # Daily batch 2026-12-25: all nine re-checked after the Codex R2 fixes above.
-  # Released eight (10 hard carry 23 non-hard at 30%). cism-d3-3.1-0004 failed
-  # the recheck (key the only "identify first" option) and stays a draft off
-  # this list. No CISM drafts are held now.
+  # All passed except cism-d3-3.1-0004, which failed
+  # (key the only "identify first" option) and stays a draft off this list.
+  # The eight that passed went back on the list after Codex R1 (below).
+  # Daily batch 2026-12-25 (PR #122), after Codex R1: one hard label was
+  # dropped with its question, four were lowered on recheck and only one of
+  # four hard top-ups stayed hard, so 4 hard carry 9 non-hard at 30%. These
+  # passed the independent check and Codex R1 (fixes applied) and go back on
+  # the list: the eight released held drafts first, then the five new mediums
+  # with the weakest distractors per the checkers' notes.
+  - { id: cism-d2-2.1-0001, pr: 122 }
+  - { id: cism-d2-2.1-0002, pr: 122 }
+  - { id: cism-d2-2.2-0002, pr: 122 }
+  - { id: cism-d3-3.1-0002, pr: 122 }
+  - { id: cism-d3-3.1-0008, pr: 122 }
+  - { id: cism-d3-3.1-0011, pr: 122 }
+  - { id: cism-d3-3.2-0006, pr: 122 }
+  - { id: cism-d3-3.2-0011, pr: 122 }
+  - { id: cism-d4-4.1-0002, pr: 122 }
+  - { id: cism-d4-4.1-0003, pr: 122 }
+  - { id: cism-d4-4.1-0007, pr: 122 }
+  - { id: cism-d4-4.1-0008, pr: 122 }
+  - { id: cism-d4-4.2-0003, pr: 122 }
