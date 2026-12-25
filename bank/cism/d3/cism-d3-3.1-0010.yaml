@@ -11,15 +11,16 @@ options:
   D: A central review gate for login code before each release
 answer: B
 explanation:
-  why_correct: The weakness comes from forty teams each building the same login function. A shared identity service, built
-    and tested once, removes the need for each team to get login right and scales as new applications appear.
+  why_correct: The weakness comes from forty teams each writing the same login logic. A shared identity service, built and
+    tested once, removes that duplicated logic, leaving teams only to integrate with it, and it scales as new applications
+    appear.
   why_not:
     A: A standard improves consistency, but forty teams still write their own code, so weak implementations keep appearing.
     C: A shared library helps the teams that adopt it, but adoption is optional, so the teams writing their own code can carry
       on doing so.
     D: A review gate catches weak code after each team has written it, and it becomes a bottleneck when releases happen most
       weeks.
-status: published
+status: draft
 outline_version: '2026-11-03'
 sample: false
 provenance:
