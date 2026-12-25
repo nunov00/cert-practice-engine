@@ -191,6 +191,10 @@ held:
   # but was lowered in R2, leaving 2 hard to carry 4 non-hard at 30%. These
   # passed the independent check and the Codex rounds (fixes applied) and
   # stay or go back on the list. The eight earlier holds keep `pr: 121`.
+  # Final review notes for the recheck before release: 3.1-0010 gives the key
+  # away by "must use" against C's "may choose to adopt" (make C mandatory
+  # too); 4.1-0011 repeats the decision of 4.1-0008 (vary one before both
+  # are released).
   - { id: cism-d2-2.1-0001, pr: 121 }
   - { id: cism-d2-2.1-0002, pr: 121 }
   - { id: cism-d2-2.2-0002, pr: 121 }
