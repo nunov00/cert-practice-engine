@@ -1,25 +1,26 @@
 id: cism-d2-2.1-0004
 subdomain: '2.1'
-difficulty: hard
+difficulty: medium
 stem: The board wants to compare security risks with financial and operational risks in the enterprise risk register, which
   rates risks on a five-by-five scale with impact bands in currency. The security team rates its risks high, medium or low
   from technical vulnerability severity scores. What should the information security manager do?
 options:
   A: Map the severity ratings onto the five-by-five scale by a fixed rule
   B: Build a quantitative loss model for each security risk first
-  C: Rate the security risks again against the enterprise impact bands
-  D: Keep the security scale and add a conversion table to the register
+  C: Rate likelihood and impact again on the enterprise scales
+  D: Rate the security risks' impact again in the currency bands
 answer: C
 explanation:
-  why_correct: Technical severity scores measure how bad a weakness is, not what it would cost the business. Rating the security
-    risks against the enterprise scale's currency impact bands gives results that can be compared with the other risks in
-    the register.
+  why_correct: Technical severity scores measure how bad a weakness is, not how likely a business loss is or what it would
+    cost. Rating each security risk again for likelihood and impact on the enterprise scales gives results that can be compared
+    with the other risks in the register.
   why_not:
-    A: A fixed mapping is quick, but it carries technical severity into a scale built on business impact, so the comparison
-      the board wants would still be misleading.
+    A: A fixed mapping is quick, but it carries technical severity into a scale built on business likelihood and impact, so
+      the comparison the board wants would still be misleading.
     B: A full quantitative model for each risk is far more effort than the enterprise scale needs, and it is not required
       to compare risks on the five-by-five scale.
-    D: A conversion table keeps the security ratings on a technical basis, so the register would still compare unlike measures.
+    D: Restating impact in currency fixes one axis, but likelihood would still come from technical severity, which says how
+      bad a flaw is, not how likely a business loss is.
 status: published
 outline_version: '2026-11-03'
 sample: false

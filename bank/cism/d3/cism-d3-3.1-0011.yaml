@@ -1,0 +1,29 @@
+id: cism-d3-3.1-0011
+subdomain: '3.1'
+difficulty: hard
+stem: A law firm will store client case files with a cloud storage provider. Its client contracts require that no third party,
+  including the provider, can read the files. Staff only upload and download the files; no processing happens in the cloud.
+  Which encryption design BEST meets this requirement?
+options:
+  A: Provider-managed encryption at rest, enabled by default
+  B: Keys the firm creates and manages in the provider's key service
+  C: Keys the firm generates and imports into the provider's key service
+  D: Encryption on the firm's devices before upload, with keys kept in-house
+answer: D
+explanation:
+  why_correct: Only encryption before the data leaves the firm, with keys the provider never holds, stops the provider from
+    reading the files. Because nothing is processed in the cloud, the service never needs the plaintext, so this design costs
+    the firm no function.
+  why_not:
+    A: Default provider encryption protects stored media, but the provider holds the keys and can decrypt the files.
+    B: Customer-managed keys give the firm control over key policy and revocation, but the provider's service still uses the
+      keys to decrypt, so the provider could read the files.
+    C: Importing its own key gives the firm control of key generation, but once the key sits in the provider's key service,
+      the provider's systems can use it to decrypt.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-25-daily-cism
+  check_verdict: pending

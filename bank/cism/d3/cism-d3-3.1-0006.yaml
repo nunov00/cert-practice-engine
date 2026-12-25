@@ -1,9 +1,10 @@
 id: cism-d3-3.1-0006
 subdomain: '3.1'
-difficulty: hard
-stem: A company assigns each system a classification, and data takes the level of the system that holds it. A spreadsheet
-  of customer account balances, exported from the finance system to a reporting tool classed as internal, was then shared
-  with a partner. Which change would BEST prevent a repeat?
+difficulty: medium
+stem: A company assigns each system a classification, and data takes the level of the system that holds it; handling rules
+  then follow that level. A spreadsheet of customer account balances, exported from the finance system to a reporting tool
+  classed as internal, was shared with a partner as internal data, which finance data rules would not allow. Which change
+  would BEST prevent a repeat?
 options:
   A: Raise the reporting tool's classification to confidential
   B: Classify data by its content and carry the label into copies
@@ -12,11 +13,12 @@ options:
 answer: B
 explanation:
   why_correct: The data lost its protection because its classification came from where it was stored, not from what it was.
-    Classifying by content, with the label following exports and copies, keeps the right protection wherever the data goes.
+    Classifying by content, with the label and its handling rules following exports and copies, keeps the right protection
+    wherever the data goes.
   why_not:
     A: Raising this tool fixes one route, but the same loss happens the next time data moves to a system with a lower level.
-    C: Classifying systems by the most sensitive data they might receive pushes most systems to the top level, overprotecting
-      routine data, and still ties protection to location rather than content.
+    C: Classifying systems by the most sensitive data they might receive risks pushing many systems to the top level, overprotecting
+      routine data, and it still ties protection to location rather than content.
     D: Users cannot reliably judge what to protect when the scheme itself tells them the data is internal.
 status: published
 outline_version: '2026-11-03'

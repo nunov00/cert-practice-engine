@@ -1,25 +1,24 @@
 id: cism-d1-1.2-0004
 subdomain: '1.2'
-difficulty: hard
-stem: A security strategy approved by the board calls for 24-hour monitoring of critical systems. The company has two security
-  analysts working office hours, and experienced analysts take about a year to hire locally. Its regulator requires security
-  logs to be stored and processed in the country. Which approach BEST delivers this part of the strategy?
+difficulty: medium
+stem: A security strategy approved by the board calls for analysts to monitor critical systems around the clock. The company
+  has two security analysts working office hours, and experienced analysts take about a year to hire locally. Its regulator
+  requires security logs to be stored and processed in the country. Which approach BEST delivers this part of the strategy?
 options:
   A: Recruit enough analysts to staff an internal centre around the clock
-  B: Contract a global managed provider for round-the-clock monitoring
+  B: Contract a managed provider that monitors from overseas centres
   C: Extend the SIEM with automated responses to out-of-hours alerts
   D: Contract an in-country managed provider for out-of-hours monitoring
 answer: D
 explanation:
-  why_correct: An in-country managed service covers the hours the two analysts cannot, keeps logs inside the country as the
-    regulator requires, and can start without waiting a year for hires.
+  why_correct: An in-country managed service puts analysts on the hours the two staff cannot cover, keeps log processing inside
+    the country as the regulator requires, and can start without waiting a year for hires.
   why_not:
     A: An internal round-the-clock centre would meet the requirement eventually, but hiring takes about a year locally, leaving
       the strategy undelivered in the meantime.
-    B: A global provider can monitor around the clock, but processing the logs outside the country would breach the regulator's
-      requirement.
-    C: Automated responses help with known patterns, but they do not provide the human monitoring and judgement the strategy
-      calls for outside office hours.
+    B: Monitoring from overseas centres would mean processing the logs outside the country, which the regulator does not allow.
+    C: Automated responses help with known patterns, but the strategy calls for analysts to monitor around the clock, which
+      automation does not provide.
 status: published
 outline_version: '2026-11-03'
 sample: false
