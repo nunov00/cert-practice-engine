@@ -6,18 +6,19 @@ stem: A company restored its servers after ransomware from backups taken three d
   the response team do before reconnecting the servers?
 options:
   A: Revoke the stolen credentials and close the VPN access path
-  B: Restore again from backups older than three weeks
-  C: Scan the restored servers with updated antivirus signatures
-  D: Reconnect the servers under closer monitoring
+  B: Add MFA to the VPN once the servers have reconnected
+  C: Reset VPN passwords at the next scheduled cycle
+  D: Restore again from backups older than three weeks
 answer: A
 explanation:
   why_correct: The attacker's way in is still open. Until the stolen credentials are revoked and the access path is closed,
     reconnected servers can be re-entered and encrypted again, whichever backup was used.
   why_not:
-    B: Older backups may avoid any implants, but the attacker could still log in with the valid credentials, and the restore
+    B: MFA would block reuse of the stolen credentials, but adding it after reconnection leaves a window in which the attacker
+      can return.
+    C: Waiting for the scheduled cycle leaves the stolen credentials valid while the servers are back online.
+    D: Older backups may avoid any implants, but the attacker could still log in with the valid credentials, and the restore
       loses three weeks of data.
-    C: Scanning looks for malware on the servers, but the attacker does not need malware to return with valid credentials.
-    D: Monitoring may spot the attacker's return, but it does not stop the re-entry that an open access path allows.
 status: draft
 outline_version: '2026-11-03'
 sample: false

@@ -5,19 +5,19 @@ stem: A bank's security programme objective, agreed with the business, is to pro
   publicly known weaknesses. The information security manager is defining a metric to show whether vulnerability management
   supports this objective. Which metric is BEST?
 options:
-  A: Time actively exploited flaws stay open on internet-facing systems
-  B: Number of vulnerabilities closed each month across the estate
-  C: Mean time to patch critical-rated flaws estate-wide
-  D: Share of systems covered by the monthly vulnerability scan
+  A: Time actively exploited flaws stay open on online banking systems
+  B: Number of flaws closed each month on online banking systems
+  C: Mean time to patch critical-rated flaws on online banking systems
+  D: Share of online banking systems scanned each month
 answer: A
 explanation:
-  why_correct: The objective concerns attacks on online banking through known weaknesses. How long flaws that attackers are
-    actually exploiting stay open on internet-facing systems measures that exposure directly.
+  why_correct: The objective concerns attacks on online banking that use publicly known weaknesses. How long flaws that attackers
+    are actually exploiting stay open on those systems measures that exposure directly.
   why_not:
-    B: A count of closures measures activity, not whether the exposure that matters to online banking is falling.
-    C: Mean time to patch is a useful operational metric, but averaging across the estate mixes internal systems with the
-      ones that face attackers.
-    D: Scan coverage is a precondition for finding flaws, but it does not show whether the exposed ones are fixed in time.
+    B: A count of closures measures activity, not whether the flaws attackers use are being closed quickly.
+    C: Severity ratings describe potential damage, not whether a flaw is being exploited, so this mixes flaws attackers use
+      with many they do not, and averages can hide the ones that matter.
+    D: Scan coverage is a precondition for finding flaws, but it does not show whether exploited ones are fixed in time.
 status: draft
 outline_version: '2026-11-03'
 sample: false

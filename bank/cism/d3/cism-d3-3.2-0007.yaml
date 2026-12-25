@@ -4,19 +4,18 @@ difficulty: hard
 stem: Six months after a data loss prevention tool was rolled out, it reports almost no blocked transfers. The steering committee
   asks whether the control is working as intended. What would give the BEST evidence?
 options:
-  A: The vendor's review of the tool's current configuration
+  A: A review of the tool's configuration by internal audit
   B: Monthly trends in blocked and allowed transfers
   C: Controlled tests sending sample data over each channel
-  D: An audit of the data loss policy and procedures
+  D: A test of the tool on the email channel used most
 answer: C
 explanation:
   why_correct: Few blocks could mean little sensitive data is leaving or that the tool is missing it. Sending sample sensitive
     data over each channel tests whether the control actually detects and blocks it.
   why_not:
-    A: A configuration review shows how the tool is set up, not whether it catches real transfers, and the vendor is not independent
-      of its own product.
+    A: A configuration review shows how the tool is set up, not whether it actually catches transfers in operation.
     B: Trends come from the tool's own output, so they cannot reveal what it fails to see.
-    D: A policy audit checks the design on paper, not whether the tool operates effectively.
+    D: Testing one channel gives evidence only for email; few blocks could still mean other channels are not being monitored.
 status: draft
 outline_version: '2026-11-03'
 sample: false
