@@ -195,8 +195,15 @@ held:
   # away by "must use" against C's "may choose to adopt" (make C mandatory
   # too); 4.1-0011 repeats the decision of 4.1-0008 (vary one before both
   # are released).
+  # Daily batch 2026-12-26 (PR #123): rechecked all 20 CISM holds. 3.1-0010's
+  # C is now mandatory too ("teams must embed"); it passed. cism-d2-2.1-0002 and
+  # cism-d3-3.1-0008 were still obvious from the options after a rewrite and
+  # leave the list as failed drafts. The other 18 passed and stay: only 5
+  # hard survived, carrying 11 non-hard, all
+  # filled by tonight's lowered hard-pass questions (runbook step 5). 4.1-0011
+  # still repeats 4.1-0008's decision: vary one before both are released.
+  # Ten new passing drafts join the list with `pr: 123`.
   - { id: cism-d2-2.1-0001, pr: 121 }
-  - { id: cism-d2-2.1-0002, pr: 121 }
   - { id: cism-d2-2.2-0002, pr: 121 }
   - { id: cism-d3-3.1-0002, pr: 121 }
   - { id: cism-d3-3.2-0006, pr: 121 }
@@ -206,7 +213,6 @@ held:
   - { id: cism-d1-1.1-0004, pr: 122 }
   - { id: cism-d1-1.2-0004, pr: 122 }
   - { id: cism-d3-3.1-0007, pr: 122 }
-  - { id: cism-d3-3.1-0008, pr: 122 }
   - { id: cism-d3-3.1-0010, pr: 122 }
   - { id: cism-d3-3.1-0011, pr: 122 }
   - { id: cism-d3-3.2-0010, pr: 122 }
@@ -215,3 +221,13 @@ held:
   - { id: cism-d4-4.1-0007, pr: 122 }
   - { id: cism-d4-4.1-0008, pr: 122 }
   - { id: cism-d4-4.1-0011, pr: 122 }
+  - { id: cism-d1-1.1-0006, pr: 123 }
+  - { id: cism-d1-1.2-0006, pr: 123 }
+  - { id: cism-d1-1.2-0007, pr: 123 }
+  - { id: cism-d2-2.2-0009, pr: 123 }
+  - { id: cism-d2-2.2-0010, pr: 123 }
+  - { id: cism-d3-3.1-0014, pr: 123 }
+  - { id: cism-d3-3.1-0016, pr: 123 }
+  - { id: cism-d3-3.1-0019, pr: 123 }
+  - { id: cism-d3-3.2-0015, pr: 123 }
+  - { id: cism-d4-4.2-0015, pr: 123 }
