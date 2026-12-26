@@ -1,0 +1,32 @@
+id: cism-d1-1.2-0008
+subdomain: '1.2'
+difficulty: medium
+stem: At a logistics company, an investment committee funds new business initiatives from short proposals, and security requirements
+  are first defined at the design review that follows. Many initiatives then overrun their approved budgets on security work late in delivery.
+  What should the information security manager do to address this?
+options:
+  A: Move the security design review to project kickoff
+  B: Fund late security work from a central security budget
+  C: Require security sign-off before supplier contracts are signed
+  D: Add security cost estimates to investment proposals
+answer: D
+explanation:
+  why_correct: The committee decides and funds each initiative before anyone has defined its security needs, so it approves
+    budgets that leave them out. Putting security cost estimates into the proposals means the committee sees the full cost
+    when it decides, and initiatives start with the security they need funded.
+  why_not:
+    A: An earlier review finds requirements sooner in delivery, but kickoff still comes after the committee has approved the
+      proposal and its budget, so the money is still missing.
+    B: A central budget pays for the work, but the committee still approves initiatives without seeing their full cost, and
+      security ends up funding decisions made by the business.
+    C: A sign-off before contracts catches requirements before suppliers are bound, but by then the committee has already
+      approved a budget without them.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

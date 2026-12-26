@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0018
+subdomain: '3.1'
+difficulty: medium
+stem: A software firm sells a hosted payroll service and also runs an on-site IT consulting arm with its own staff and systems.
+  Payroll customers now ask the firm for a certified information security management system. How should the information security
+  manager set the scope of the management system?
+options:
+  A: The whole firm, covering both businesses
+  B: The payroll platform and its hosting site
+  C: The payroll service and the functions it relies on
+  D: The payroll service's development and support teams
+answer: C
+explanation:
+  why_correct: 'The scope should match what customers rely on: the payroll service, together with the people, processes and
+    suppliers that support it. The consulting arm has its own staff and systems, so leaving it out does not weaken the assurance
+    payroll customers receive.'
+  why_not:
+    A: A firm-wide scope suits a business whose units share staff and systems, but here it adds a separate consulting business
+      that payroll customers do not depend on, adding cost and time with no gain for them.
+    B: The platform and hosting site are central, but a scope limited to technology leaves out the staff, processes and suppliers
+      that also protect the payroll data.
+    D: The teams that build and run the service matter, but a scope drawn around them omits the platform and the other functions
+      the service relies on.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

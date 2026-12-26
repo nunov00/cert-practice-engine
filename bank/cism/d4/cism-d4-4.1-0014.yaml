@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0014
+subdomain: '4.1'
+difficulty: medium
+stem: A ransomware exercise at an engineering firm assumed attackers controlled the corporate directory behind email, chat
+  and the conference bridge. Responders at three sites need to share logs and agree decisions as a group. What should be added
+  to the response plan?
+options:
+  A: A backup email domain hosted in the same cloud tenant
+  B: A messaging service with accounts outside the directory
+  C: End-to-end encrypted channels in the existing chat tool
+  D: A printed list of responders' mobile phone numbers
+answer: B
+explanation:
+  why_correct: In the scenario, attackers control the directory, so any channel it grants access to may be watched or shut
+    off. A messaging service with separate accounts gives the three sites a group channel for logs and decisions that the
+    attackers do not control.
+  why_not:
+    A: A backup domain helps if the mail service fails, but in the same tenant its accounts still depend on the directory
+      the attackers hold.
+    C: Encryption protects messages in transit, but access to the chat tool still runs through the directory the attackers
+      hold.
+    D: Mobile numbers work without the directory, but phone calls do not let three sites share logs and agree decisions as
+      a group.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cism-d1-1.1-0007
+subdomain: '1.1'
+difficulty: hard
+stem: A holding company owns five subsidiaries in different industries, each with its own board, regulator and IT. The group
+  board now answers to its lenders for any serious security failure in a subsidiary. Which security governance structure should
+  the information security manager propose?
+options:
+  A: Group baseline policy, run by group staff in each subsidiary
+  B: Subsidiary policies, audited by group against local regulations
+  C: Subsidiary security functions, coordinated through a group forum
+  D: Group minimum policy, with security functions in each subsidiary
+answer: D
+explanation:
+  why_correct: The group board answers for failures anywhere in the group, so it needs a minimum it sets itself and can hold
+    every subsidiary to. Each subsidiary has its own board, regulator and IT, so security is best run locally by people who
+    know those conditions. A group minimum policy with local security functions gives both.
+  why_not:
+    A: A group baseline gives the board its minimum, but having group staff run security inside five businesses with their
+      own boards, regulators and IT takes the work away from the companies that remain responsible for it and that know their
+      own conditions.
+    B: Group audits add oversight, but they test each subsidiary against its own regulator's rules, which differ by industry.
+      The group board still has no minimum of its own to hold all five to, though it answers for failures in any of them.
+    C: A forum helps local functions share practice and align, but coordination sets no requirement. The group board would
+      answer for failures without a minimum it can require.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

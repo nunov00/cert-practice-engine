@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0017
+subdomain: '3.1'
+difficulty: hard
+stem: A retailer's analytics team is joining loyalty-card purchases, store Wi-Fi visit logs and delivery addresses in one
+  data lake. Each source dataset is classified as internal. Once joined, the data shows where and when named customers shop
+  and what they buy. How should the joined data be classified?
+options:
+  A: At the highest classification of its source datasets
+  B: By the content of the joined dataset as a whole
+  C: At its sources' level, with lake access limited by role
+  D: Field by field, with sensitive fields masked in the lake
+answer: B
+explanation:
+  why_correct: Joined, the datasets reveal the movements and habits of named customers, which none of them shows alone. Classifying
+    the joined data by what it reveals gives it the handling rules that profile needs, wherever it is copied or shared.
+  why_not:
+    A: Taking the highest source level is the usual rule for combined data, but every source here is internal, so the profile
+      would be handled as internal data.
+    C: Role-based access narrows who can query the lake, but the data keeps an internal label, so extracts and reports built
+      from it would follow internal handling rules.
+    D: Field-level classification suits data whose sensitivity sits in particular fields, but here no single field is sensitive;
+      the risk comes from joining them.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: not_obvious

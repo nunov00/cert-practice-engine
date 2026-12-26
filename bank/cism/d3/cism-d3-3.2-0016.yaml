@@ -1,0 +1,31 @@
+id: cism-d3-3.2-0016
+subdomain: '3.2'
+difficulty: medium
+stem: A red team worked undetected for three weeks in a hospital group's network. The managed security provider's monthly
+  reports show every contracted service level met; those levels cover how fast it acknowledges and escalates alerts. What
+  should the information security manager do?
+options:
+  A: Replace the provider at the next contract break point
+  B: Add detection outcome measures to the provider's contract
+  C: Repeat the red team exercise after the provider retunes rules
+  D: Tighten the acknowledgement and escalation time targets
+answer: B
+explanation:
+  why_correct: The service levels measure speed of handling alerts, so they were all met while the attack went undetected. Measures
+    of detection outcomes, such as coverage of agreed attack techniques tested regularly, make the provider accountable for
+    what the hospital group actually needs.
+  why_not:
+    A: Changing provider is a large step, and a new provider measured on the same service levels could fail the same way without
+      it showing.
+    C: A repeat test would show whether retuning helped this time, but the contract would still not hold the provider to detecting
+      attacks.
+    D: Faster targets improve handling of alerts that are raised, but the attack went undetected for three weeks, so faster handling of alerts did not help.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

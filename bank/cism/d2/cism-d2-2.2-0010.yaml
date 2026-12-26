@@ -1,0 +1,32 @@
+id: cism-d2-2.2-0010
+subdomain: '2.2'
+difficulty: medium
+stem: 'A school district can fund one security project this year. Three risks sit above appetite: ransomware on administrative
+  servers, takeover of staff email accounts, and payroll fraud through changed bank details. In the district''s past incidents
+  of each kind, the attacker began by getting staff to enter passwords on fake sign-in pages. Which project should the information
+  security manager recommend?'
+options:
+  A: Immutable offline backups for administrative servers
+  B: Advanced filtering of links in inbound email
+  C: Call-back checks on payroll bank detail changes
+  D: Hardware security keys for staff sign-in
+answer: D
+explanation:
+  why_correct: With funding for one project, the best treatment is the one that reduces all three risks. Each began with staff
+    passwords captured on fake sign-in pages, and hardware security keys make a captured password insufficient to sign in,
+    and the keys will not authenticate to a fake page. That cuts the common starting point of all three risks.
+  why_not:
+    A: Immutable backups limit the impact of ransomware on the administrative servers, but they do nothing for email takeover
+      or payroll fraud, so two risks would stay above appetite.
+    B: Link filtering reduces how many fake sign-in pages reach staff, but filters miss some lures, and every password entered
+      on one that gets through still works for the attacker.
+    C: Call-back checks would stop the payroll fraud at its last step, but they leave ransomware and email takeover untreated.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

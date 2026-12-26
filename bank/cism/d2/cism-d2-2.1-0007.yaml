@@ -1,0 +1,33 @@
+id: cism-d2-2.1-0007
+subdomain: '2.1'
+difficulty: hard
+stem: Two business units run near-identical warehouse systems and have similar incident histories. In their annual risk self-assessments,
+  one rated ransomware likelihood as rare and the other as likely. Each year a different manager in each unit does the assessment.
+  What should the information security manager do to make future ratings consistent?
+options:
+  A: Define each likelihood level by an expected frequency range
+  B: Hold a calibration workshop with the units' current assessors
+  C: Give both units the same external threat data to rate from
+  D: Have the security team moderate unit ratings before sign-off
+answer: A
+explanation:
+  why_correct: With near-identical systems and similar histories, the units had the same facts but reached opposite ratings,
+    so they are reading the scale differently. Defining each likelihood level by a frequency range writes one meaning into
+    the scale itself, so it carries over to whichever manager does the assessment next year, and units keep ownership of
+    their ratings.
+  why_not:
+    B: A calibration workshop is a good way to align how assessors read a scale, but the assessment passes to a different
+      manager each year, so the shared reading leaves with this year's assessors.
+    C: Shared threat data improves the evidence behind a rating, but the two units already had much the same facts in their
+      systems and histories and still disagreed, so the difference lies in how they read the scale.
+    D: Moderation catches inconsistent ratings before they are recorded, but it corrects results after the fact each year
+      and leaves the scale open to the same differing readings.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

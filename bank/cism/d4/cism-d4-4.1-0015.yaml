@@ -1,0 +1,31 @@
+id: cism-d4-4.1-0015
+subdomain: '4.1'
+difficulty: hard
+stem: In a cloud incident exercise at a media company, the security team waited a day to snapshot affected virtual machines.
+  The platform team of two engineers holds the only administrative roles, and both were on leave. Which change would BEST improve readiness?
+options:
+  A: Time-limited administrator access approved by the platform team
+  B: Snapshot steps documented in the incident playbook
+  C: Time-limited forensic role granted when an incident is declared
+  D: Standing snapshot permission for the security analysts
+answer: C
+explanation:
+  why_correct: The security team needs to preserve evidence without depending on two named people. A role limited to forensic
+    actions, granted for a set time when an incident is declared, gives that ability when it is needed, tied to the person
+    using it, without standing access.
+  why_not:
+    A: Approved, time-limited access avoids standing rights, but the platform team that would approve it is the same two engineers,
+      who were both on leave, and administrator access gives far more than taking snapshots needs.
+    B: Documented steps help whoever takes the snapshots, but only the two engineers hold the roles needed to follow them,
+      so the team would still have waited.
+    D: A standing permission removes the wait, but it lets analysts copy any machine's disks at any time, when the need arises
+      only during incidents.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0010
+subdomain: '2.1'
+difficulty: medium
+stem: A pension administrator sends member records to partners over links encrypted with current public-key algorithms. Each
+  record must stay confidential for as long as the member lives. Specialists expect advances in computing to break these algorithms
+  within 10 to 15 years. How should the information security manager assess the likelihood of disclosure?
+options:
+  A: On what attackers can decrypt with current computing
+  B: Over the period the records must stay confidential
+  C: Once replacement algorithms have been standardised
+  D: From sector data on attacks against partner links
+answer: B
+explanation:
+  why_correct: Likelihood has to cover the whole time during which disclosure would cause harm. The records stay sensitive
+    for decades, longer than the 10 to 15 years in which the algorithms are expected to fall, so encrypted traffic copied
+    today could become readable while it still matters. Assessing over the records' confidentiality period captures that exposure.
+  why_not:
+    A: Judging by today's capability is right for data that loses its sensitivity quickly, but these records stay sensitive
+      beyond the expected break, so it would rate the risk too low.
+    C: Waiting for new standards leaves the risk unrated while records keep being sent under the algorithms expected to fall;
+      the assessment is needed to decide how urgently to act.
+    D: Sector attack data shows how often links are attacked now, but it cannot show when today's encryption stops protecting
+      records that must stay confidential for decades.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

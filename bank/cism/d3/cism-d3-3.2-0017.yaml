@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0017
+subdomain: '3.2'
+difficulty: hard
+stem: Projects at a telecom operator wait about six weeks for a security architecture review, and some teams now go live without
+  one. Most reviews last year found nothing; the few serious findings were minor changes to systems rated low criticality that exposed customer data online.
+  Which change would BEST address this?
+options:
+  A: Full review by data handled and internet exposure, light check otherwise
+  B: Full review by system criticality rating, light check otherwise
+  C: Full review for new systems, light check for changes
+  D: Mandatory review sign-off as a gate before go-live
+answer: A
+explanation:
+  why_correct: Most reviews find nothing, so reviewer time is spent where risk is low while projects queue. Sending full reviews
+    to work that handles customer data or faces the internet catches the kind of change that produced last year's serious
+    findings and shortens the queue for everything else.
+  why_not:
+    B: Tiering by system criticality is a common way to cut review load, but the serious findings were changes to systems
+      rated low criticality, which this rule would send to the light check.
+    C: Reviewing new systems in full is a common tiering rule, but the serious findings came from changes, which this rule
+      would send to the light check.
+    D: A mandatory gate stops teams skipping the review, but it adds those projects to a six-week queue and makes the delay
+      worse.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: not_obvious

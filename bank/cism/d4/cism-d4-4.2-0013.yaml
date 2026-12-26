@@ -1,0 +1,31 @@
+id: cism-d4-4.2-0013
+subdomain: '4.2'
+difficulty: hard
+stem: During an intrusion at an engineering firm, responders find the attacker holds a mail administrator account and may
+  be reading company email and chat. The team is about to plan how to remove the attacker's access. What should the incident
+  manager do FIRST?
+options:
+  A: Reset the passwords of the mail administrator accounts
+  B: Rebuild the mail server from a known-clean image
+  C: Move response coordination to a separate, trusted channel
+  D: Tell staff not to discuss the incident by email
+answer: C
+explanation:
+  why_correct: The attacker may be reading the email and chat the team would use to plan the removal. Moving coordination
+    to a channel the attacker cannot see keeps the plan hidden, so the removal can be carried out without warning the attacker.
+  why_not:
+    A: Resetting the accounts is part of removing access, but done before the plan is made and over channels the attacker
+      may read, it warns the attacker and may only close one way in.
+    B: A rebuild may be part of eradication, but the team has not yet planned the removal, and starting it now would be coordinated
+      over channels the attacker may be watching.
+    D: Keeping staff off email reduces what the attacker sees, but chat may be read as well, and the responders still need
+      a safe place to plan the removal.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

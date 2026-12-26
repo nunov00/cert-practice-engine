@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0014
+subdomain: '4.2'
+difficulty: hard
+stem: Threat hunting at an insurer has found an attacker's backdoors on two servers and a stolen service account the attacker
+  logs in with. The attacker checks in a few times a day, and no data has been seen leaving. Hunters are still turning up
+  new traces each day. What should the incident manager do NEXT?
+options:
+  A: Remove the known footholds together in one coordinated action
+  B: Isolate the two affected servers from the network
+  C: Complete the scoping, then remove the footholds in one action
+  D: Rebuild the two affected servers from known-clean images
+answer: C
+explanation:
+  why_correct: New traces are still appearing, so the known footholds are probably not all of them, and no harm has been seen
+    so far. Completing the scope and then removing every foothold together avoids warning the attacker while other ways back
+    in remain.
+  why_not:
+    A: Coordinated removal is the right method, but with new traces still turning up, the known footholds are likely not
+      the only ones, and the warned attacker can dig in further through those not yet found.
+    B: Isolation is the usual first containment step, but it warns the attacker while footholds not yet found stay open, and
+      no data is yet seen leaving to justify that trade.
+    D: Rebuilding from clean images is sound eradication for those servers, but it leaves the stolen account and any footholds
+      not yet found in the attacker's hands.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

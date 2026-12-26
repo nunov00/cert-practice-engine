@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0012
+subdomain: '3.1'
+difficulty: hard
+stem: A logistics group has moved its five subsidiaries onto one shared IT platform run by a single group IT department. Each
+  subsidiary remains a separate legal entity with its own board. Which security operating model BEST fits the group's new
+  security programme?
+options:
+  A: Group standards applied by each subsidiary's own staff
+  B: A security lead in each subsidiary, reporting to its board
+  C: A group security function working alongside group IT
+  D: A joint security committee of the subsidiary boards
+answer: C
+explanation:
+  why_correct: The controls now sit on one platform run by one IT department, so a single group security function working
+    with that department can design and run them once for all five subsidiaries. Each subsidiary board can still receive reporting
+    from that function on the risks to its own entity.
+  why_not:
+    A: Group standards suit subsidiaries that run their own IT, but these subsidiaries no longer do; the platform the standards
+      would apply to is run by group IT.
+    B: Separate legal entities make a local lead tempting, but five leads would each oversee the same shared platform, duplicating
+      work on controls none of them runs.
+    D: A joint committee can oversee security across the subsidiaries, but it does not provide the function that designs and
+      runs the controls on the shared platform.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: not_obvious

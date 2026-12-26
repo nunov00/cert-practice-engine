@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0015
+subdomain: '3.1'
+difficulty: medium
+stem: An insurer has 60 agile delivery teams and a central security team of four. Design flaws found late keep delaying releases.
+  The CISO wants security weighed as designs change within each sprint, not only at milestones. Which programme element would
+  BEST achieve this?
+options:
+  A: A trained security champion within each delivery team
+  B: Security architect review of each design before build
+  C: Annual secure design training for the developers
+  D: Self-assessment checklists completed at design milestones
+answer: A
+explanation:
+  why_correct: Designs change sprint by sprint across 60 teams, which four central staff cannot follow. A trained champion
+    in each team brings security judgment into those decisions as they are made and knows when to call in the central team.
+  why_not:
+    B: Reviews before build would catch flaws earlier than now, but four reviewers cannot keep pace with 60 teams, and a review
+      is a milestone, not a presence within each sprint.
+    C: Annual training raises general skills, but it does not put security judgment into the design decisions made within
+      each sprint.
+    D: Checklists scale across teams, but completing them at milestones is exactly the point-in-time check the CISO wants
+      to go beyond.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious
