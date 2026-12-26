@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0011
+subdomain: '4.2'
+difficulty: hard
+stem: A CRM provider announces a breach of its platform and states that no customer data was accessed. The company's integration
+  with the provider uses a long-lived API key that the provider stores and that can read the company's full customer list.
+  What should the information security manager do FIRST?
+options:
+  A: Revoke and reissue the integration's API key
+  B: Ask the provider for evidence behind its statement
+  C: Invoke the contract's right to audit the provider
+  D: Review the company's CRM logs for unusual exports
+answer: A
+explanation:
+  why_correct: The provider stores a long-lived key that can read the whole customer list, and its platform was breached.
+    Whatever the provider concludes, reissuing the key quickly closes that route, so it is the first step while the facts
+    are checked.
+  why_not:
+    B: Evidence behind the provider's statement is worth asking for, but while it is awaited the stored key remains usable
+      by anyone who took it in the breach.
+    C: An audit gives deeper assurance, but it takes weeks to arrange and does nothing about a key that may already be in
+      an attacker's hands.
+    D: Reviewing logs shows whether the key has been misused so far, but it leaves the key valid, so it is the next step after
+      reissuing it.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

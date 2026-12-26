@@ -1,0 +1,29 @@
+id: cism-d2-2.2-0008
+subdomain: '2.2'
+difficulty: hard
+stem: At a trading firm, a developer with release rights could alter order-routing code to divert client funds. The business
+  rejects any control that adds latency to the order path, which is measured in microseconds. Which response BEST reduces
+  this risk?
+options:
+  A: Require a second engineer to approve each code release
+  B: Monitor order flows outside the trading path for anomalies
+  C: Verify each order's integrity as it passes through routing
+  D: Review developers' access rights to the routing code quarterly
+answer: A
+explanation:
+  why_correct: Independent approval of each release stops one developer from putting altered code into production on their
+    own, so it prevents the diversion. It acts in the release process, not the order path, so it adds no latency.
+  why_not:
+    B: Out-of-band monitoring adds no latency, but it detects a diversion only after the altered code is running and client
+      funds may already have moved, while a release control prevents it.
+    C: Checking each order in transit could catch tampering, but it sits in the order path and adds the latency the business
+      has rejected.
+    D: An access review checks who holds release rights, but the developer in the scenario holds them legitimately, so the
+      review would confirm that access rather than reduce the risk.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

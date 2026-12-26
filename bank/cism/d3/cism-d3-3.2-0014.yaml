@@ -1,0 +1,29 @@
+id: cism-d3-3.2-0014
+subdomain: '3.2'
+difficulty: hard
+stem: Internal audit has re-raised nine findings that owners had marked as closed in the security programme's tracker. For
+  each one, no change had been made to the systems concerned, and fixes are now under way. What should the information security
+  manager change FIRST?
+options:
+  A: Require evidence of the fix before closure
+  B: Report reopened findings to the steering committee
+  C: Retrain owners on the finding closure procedure
+  D: Tie owners' objectives to on-time finding closure
+answer: A
+explanation:
+  why_correct: The findings were closed although nothing had changed, so the tracker accepted a closure without proof. Requiring
+    evidence of the fix before closure stops the tracker from showing risks as treated when they are not.
+  why_not:
+    B: Reporting to the steering committee adds oversight, but the committee would still be reading closures that nobody had
+      checked.
+    C: Retraining assumes owners misunderstood the procedure, but the procedure still lets a finding close without any proof
+      of a fix.
+    D: Tying objectives to closure dates strengthens the incentive to mark findings closed, which, without evidence, makes
+      false closures more likely.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

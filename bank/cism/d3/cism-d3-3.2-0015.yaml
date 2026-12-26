@@ -1,0 +1,29 @@
+id: cism-d3-3.2-0015
+subdomain: '3.2'
+difficulty: hard
+stem: Monitoring shows sales staff at an engineering firm uploading tender documents to personal cloud storage. They say the
+  approved file-sharing tool cannot share with external customers, and tenders often exceed the email size limit. What should
+  the information security manager do?
+options:
+  A: Block personal cloud storage sites at the web proxy
+  B: Allow personal cloud use with data loss monitoring
+  C: Enable controlled external sharing in the approved tool
+  D: Raise the email size limit for the sales team
+answer: C
+explanation:
+  why_correct: Staff are working around a gap in the approved tool. Adding controlled external sharing to it meets the sales
+    need while keeping tender documents on a platform the firm manages, with access it can limit and withdraw.
+  why_not:
+    A: Blocking stops this route, but the need to send large tenders to customers remains, so staff are likely to find another
+      workaround.
+    B: Monitoring would show what leaves, but the documents would still sit in personal accounts the firm does not manage
+      and cannot withdraw access from.
+    D: A larger limit solves the size problem, but each tender then leaves as an email copy the firm cannot limit or withdraw
+      once sent.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

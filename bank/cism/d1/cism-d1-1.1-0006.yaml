@@ -1,0 +1,30 @@
+id: cism-d1-1.1-0006
+subdomain: '1.1'
+difficulty: hard
+stem: A hospital group runs one patient-records system for its four hospitals, and each patient's single record follows them
+  between sites. No data owner was ever named, so IT approves access requests. An audit found access granted that clinical
+  leaders say is not needed for care. Who should be named data owner?
+options:
+  A: Each hospital's medical director
+  B: The group chief medical officer
+  C: The records system's IT service owner
+  D: The group data protection officer
+answer: B
+explanation:
+  why_correct: The data owner decides who may use the data, so it must be a business leader who understands the clinical need
+    for access. Because one record follows each patient across all four hospitals, that leader must have authority over the
+    record as a whole, which places ownership at group level with the chief medical officer.
+  why_not:
+    A: Medical directors understand clinical need, but each patient's single record is used at every site, so four owners
+      would each decide access to the same record and could reach different answers.
+    C: IT runs the system and approves access today, but the audit shows that approvals made without clinical judgement grant
+      access that care does not need. IT is the custodian, not the owner.
+    D: The data protection officer advises on and monitors compliance with data protection law. Owning access decisions would
+      mean monitoring its own choices, and the role does not carry the clinical knowledge the decisions need.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

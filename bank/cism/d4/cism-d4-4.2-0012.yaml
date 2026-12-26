@@ -1,0 +1,29 @@
+id: cism-d4-4.2-0012
+subdomain: '4.2'
+difficulty: hard
+stem: Customer records in a cloud storage bucket were publicly readable for three months before the error was found and fixed.
+  Access logging was never enabled on the bucket. The incident manager must now assess the impact of the exposure. What should
+  the manager do?
+options:
+  A: Search known leak sites for copies of the records
+  B: Treat the records as read when assessing impact
+  C: Estimate the chance of access from how findable it was
+  D: Enable access logging and watch for further access
+answer: B
+explanation:
+  why_correct: With no access logs for the three months, nothing can show whether the records were read. The impact assessment,
+    and decisions that follow from it, must therefore assume they were, rather than rest on an absence of evidence.
+  why_not:
+    A: Finding copies would confirm the records were taken, but not finding them proves nothing, so the search cannot support
+      a conclusion that they were not read.
+    C: An estimate of how findable the bucket was is guesswork, and without logs nothing can confirm it, so it is no basis
+      for limiting the assessed impact.
+    D: Logging is a sound fix for the future, but the exposure is already closed, and new logs say nothing about the three
+      months that matter.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

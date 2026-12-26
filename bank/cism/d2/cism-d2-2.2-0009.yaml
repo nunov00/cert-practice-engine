@@ -1,0 +1,29 @@
+id: cism-d2-2.2-0009
+subdomain: '2.2'
+difficulty: hard
+stem: A risk owner accepted the risk of data loss from sales staff's lost laptops, rated within appetite because every laptop's
+  disk is encrypted. The owner asks for one key risk indicator that would warn early if the rating no longer holds. Which
+  indicator is BEST?
+options:
+  A: Number of laptops reported lost each quarter
+  B: Number of data loss prevention alerts from laptops
+  C: Share of laptops reporting disk encryption as active
+  D: Count of data breaches traced to lost laptops
+answer: C
+explanation:
+  why_correct: The rating is within appetite only because the disks are encrypted. Tracking the share of laptops where encryption
+    is active shows directly whether that condition still holds, and a fall warns of rising exposure before any loss occurs.
+  why_not:
+    A: Loss counts show how often laptops go missing, but the rating rests on encryption, so a lost encrypted laptop does
+      not add much exposure. The count would not show the rating failing.
+    B: DLP alerts concern data being sent from laptops, a different path from loss of the device, so they say little about
+      this risk.
+    D: Breaches traced to lost laptops are a lagging measure. By the time they rise, the loss the indicator was meant to warn
+      of has already happened.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

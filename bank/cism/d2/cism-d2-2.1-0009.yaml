@@ -1,0 +1,30 @@
+id: cism-d2-2.1-0009
+subdomain: '2.1'
+difficulty: hard
+stem: The enterprise risk register holds one high-rated entry called cloud services risk. It covers a payroll SaaS application,
+  a customer-facing web platform and developers' test accounts. The CIO, its named owner, says no single treatment fits all
+  three. What should the information security manager do?
+options:
+  A: Reassign the entry to the chief risk officer
+  B: Rate the entry again using quantified loss estimates
+  C: Map the entry to controls in a cloud security framework
+  D: Split the entry into scenarios for each service and owner
+answer: D
+explanation:
+  why_correct: A risk entry is useful only if it can be rated and treated. This one combines three services with different
+    data, users and exposure, and its owner says no single treatment fits them. Splitting it into separate scenarios, each
+    with its own owner, lets each be assessed and treated on its own terms.
+  why_not:
+    A: A different owner would face the same entry covering three unlike services, so reassigning it does not make it any
+      easier to treat.
+    B: Quantified estimates improve a rating, but one figure for three unlike exposures still describes no single risk that
+      a treatment could be chosen for.
+    C: Mapping to a framework lists relevant controls, but it leaves one entry for three services, which the owner says cannot
+      share a treatment.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

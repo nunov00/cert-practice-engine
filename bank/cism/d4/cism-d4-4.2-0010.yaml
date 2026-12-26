@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0010
+subdomain: '4.2'
+difficulty: hard
+stem: Ransomware has encrypted a food distributor's warehouse management system. Responders estimate four days to rebuild
+  it safely, while the business impact analysis says operations can run without it for only 24 hours. What should the incident
+  manager do NEXT?
+options:
+  A: Restore the system from last night's backup now
+  B: Bring in external responders to speed the rebuild
+  C: Ask the risk owner to accept the longer outage
+  D: Escalate for activation of the continuity plan
+answer: D
+explanation:
+  why_correct: The safe rebuild will take far longer than the 24 hours the business can run without the system. That gap is
+    what continuity arrangements are for, so the incident manager should escalate for the plan to be activated and keep operations
+    going while the response continues.
+  why_not:
+    A: A quick restore would cut the outage, but the responders' four-day estimate is for a safe rebuild, and restoring now
+      would skip that work and risk bringing the problem back.
+    B: Extra responders may shorten the rebuild, but nothing in the scenario shows it could fall from four days to within
+      24 hours, so operations would still stop in the meantime.
+    C: The business impact analysis already records what the business can tolerate. Asking the owner to accept four days sets
+      that agreed limit aside, when an outage beyond it is the point at which continuity planning should take over.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

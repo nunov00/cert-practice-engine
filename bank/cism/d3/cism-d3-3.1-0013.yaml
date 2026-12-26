@@ -1,0 +1,30 @@
+id: cism-d3-3.1-0013
+subdomain: '3.1'
+difficulty: hard
+stem: A manufacturer paid three invoices into a fraudster's account after a supplier's bank details were changed in its payment
+  system. The change request came from the supplier's genuine email account, which attackers had taken over. Which control
+  would BEST prevent a repeat?
+options:
+  A: An email confirmation to the supplier's address on file
+  B: A phone check using contact details already on file
+  C: Sender authentication checks on inbound supplier email
+  D: A second approver for each bank detail change
+answer: B
+explanation:
+  why_correct: The request was convincing because it came from the supplier's real mailbox, so any check that goes through
+    that mailbox is deceived. Calling the supplier on a number already held confirms the change through a channel the attackers
+    do not control.
+  why_not:
+    A: Confirming with the supplier is the right idea, but the address on file is the genuine account the attackers had taken
+      over, so they would receive and answer the confirmation.
+    C: Sender authentication detects spoofed addresses, but this request came from the supplier's genuine account, so it would
+      pass.
+    D: A second approver adds segregation of duties, but both approvers see the same request from the genuine account, with
+      no independent way to verify it.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

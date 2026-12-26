@@ -1,0 +1,29 @@
+id: cism-d4-4.1-0012
+subdomain: '4.1'
+difficulty: hard
+stem: Over the past year, a logistics firm found intrusions a median of 40 days after they began. In each investigation, responders
+  could not establish how attackers got in because the relevant logs had been overwritten. What should the information security
+  manager do FIRST?
+options:
+  A: Keep key security logs longer than typical detection times
+  B: Invest in detection tooling to shorten time to discovery
+  C: Collect endpoint telemetry from servers and laptops
+  D: Send logs to a central store with integrity protection
+answer: A
+explanation:
+  why_correct: Investigations failed because the evidence was gone before the intrusions were found. Keeping key logs for
+    longer than the time intrusions usually go unnoticed makes the next investigation possible, and it can be done quickly.
+  why_not:
+    B: Faster detection is worth pursuing, but it takes time to achieve, and intrusions found late would still have no logs
+      to investigate.
+    C: More telemetry adds evidence, but if it is kept for the same short period it is overwritten before the intrusion is
+      found.
+    D: A protected central store guards logs against tampering and host loss, but the logs here were lost to age, which central
+      storage alone does not change.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

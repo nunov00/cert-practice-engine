@@ -1,0 +1,28 @@
+id: cism-d4-4.1-0015
+subdomain: '4.1'
+difficulty: hard
+stem: In a cloud incident exercise at a media company, responders waited a day to snapshot affected virtual machines, because
+  only the two platform engineers hold administrative roles and both were away. Which change would BEST improve readiness?
+options:
+  A: An on-call rota covering the two platform engineers
+  B: Standing administrator roles for security analysts
+  C: A forensic role responders can activate in incidents
+  D: A support agreement for the provider to take snapshots
+answer: C
+explanation:
+  why_correct: Responders need to preserve evidence without depending on two named people. A role limited to forensic actions,
+    which responders activate when an incident is declared, gives them that ability when needed without standing access.
+  why_not:
+    A: A rota improves cover, but the response still depends on two people, and when both are away, as in the exercise, it
+      fails.
+    B: Standing administrator roles would remove the wait, but they give analysts far more access than snapshots need, all
+      the time.
+    D: Provider help adds an outside queue and process at the moment speed matters, and the company still cannot act on its
+      own evidence.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

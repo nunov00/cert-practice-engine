@@ -1,0 +1,30 @@
+id: cism-d2-2.1-0008
+subdomain: '2.1'
+difficulty: hard
+stem: A water utility's risk register rates intrusion into its treatment-plant control network as unlikely, because that network
+  has no internet connection. A new sector threat report describes intrusions at similar utilities through equipment suppliers'
+  remote support links. What should the information security manager do FIRST?
+options:
+  A: Raise the likelihood rating for control network intrusion
+  B: Commission a penetration test of the control network
+  C: Check whether supplier support links reach the network
+  D: Ask the suppliers to confirm their remote access controls
+answer: C
+explanation:
+  why_correct: The low rating rests on the network being cut off from outside, and the report describes a route that bypasses
+    that assumption. Checking whether supplier support links reach the control network shows directly whether the assumption
+    holds, which decides whether and how the rating must change.
+  why_not:
+    A: Raising the rating may turn out right, but the report matters to this utility only if such links reach its network.
+      Changing the rating before checking replaces one untested assumption with another.
+    B: A penetration test gives broad evidence, but it takes longer to arrange and is not aimed at the specific route the
+      report describes, which a direct check can confirm or rule out first.
+    D: Supplier controls matter only if their links reach the network, which is not yet known, and the suppliers' confirmation
+      would be their own account of themselves.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

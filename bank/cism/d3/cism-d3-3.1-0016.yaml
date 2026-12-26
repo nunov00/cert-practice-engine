@@ -1,0 +1,29 @@
+id: cism-d3-3.1-0016
+subdomain: '3.1'
+difficulty: hard
+stem: A travel agency keeps ten years of customer passport scans in its live booking database. The law requires booking records
+  to be kept for seven years, but the scans are used only to check identity before travel. Which control BEST reduces the
+  agency's exposure?
+options:
+  A: Encrypt passport scans stored in the booking database
+  B: Delete each scan once the customer has travelled
+  C: Delete bookings and their scans after seven years
+  D: Restrict scan access to staff who check identity
+answer: B
+explanation:
+  why_correct: The scans serve their only purpose before travel, and the seven-year duty applies to booking records, not to
+    them. Deleting each scan after travel removes years of sensitive data that the agency holds with no use, so there is nothing
+    left to expose.
+  why_not:
+    A: Encryption protects the stored scans, but the booking system can still read them, so they stay exposed to anyone who
+      compromises it, years after they were last needed.
+    C: Seven-year deletion follows the rule for booking records, but it keeps scans for about seven years after their only
+      use has passed.
+    D: Restricting access narrows who can see the scans, but the agency still holds years of passport data it does not need.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending

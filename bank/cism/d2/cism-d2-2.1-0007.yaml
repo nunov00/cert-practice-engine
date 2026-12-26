@@ -1,0 +1,30 @@
+id: cism-d2-2.1-0007
+subdomain: '2.1'
+difficulty: hard
+stem: Two business units run near-identical warehouse systems and have similar incident histories. In their annual risk self-assessments,
+  one rated ransomware likelihood as rare and the other as likely. What should the information security manager do to make
+  future ratings reliable?
+options:
+  A: Define each likelihood level by an expected frequency range
+  B: Have the security team rate likelihood for the units
+  C: Have internal audit test a sample of unit ratings
+  D: Require units to attach evidence for each rating
+answer: A
+explanation:
+  why_correct: With near-identical systems and similar histories, the units had the same facts but reached opposite ratings,
+    so they are reading the scale differently. Defining each likelihood level by a frequency range gives everyone the same
+    meaning for each level, so ratings become comparable while units keep ownership of their assessments.
+  why_not:
+    B: Central rating would make results consistent, but it takes the assessment away from the units that know their operations,
+      and the scale would still mean whatever one team takes it to mean.
+    C: Audit testing would reveal inconsistent ratings after they are made, but it leaves the scale open to the same differing
+      readings next time.
+    D: The two units had similar evidence in their incident histories and still disagreed, so attaching evidence does not
+      remove the difference in how the levels are read.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  check_verdict: pending
