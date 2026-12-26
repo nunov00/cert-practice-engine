@@ -1,8 +1,8 @@
 id: cism-d2-2.2-0007
 subdomain: '2.2'
 difficulty: medium
-stem: A retailer's marketing team proposes fingerprint sign-in for its loyalty app. A privacy assessment shows that holding
-  fingerprint data would bring strict legal duties and costly controls. Customer research finds shoppers want the feature
+stem: A retailer's marketing team proposes fingerprint sign-in for its loyalty app, with customers' fingerprint templates stored
+  on the retailer's servers. A privacy assessment shows that holding them would bring strict legal duties and costly controls. Customer research finds shoppers want the feature
   only for faster checkout, which the app's existing one-tap payment already provides. What should the information security
   manager recommend?
 options:
@@ -15,13 +15,13 @@ explanation:
   why_correct: The feature brings strict legal duties and costly controls, while the only benefit customers want is already
     delivered by one-tap payment. Removing it avoids the risk entirely and gives up nothing customers value.
   why_not:
-    A: Encryption is a sound control if fingerprints must be held, but here it adds the costly controls the assessment describes
+    A: Encryption is a sound control if fingerprints must be held on the servers, but here it adds the costly controls the assessment describes
       in return for a benefit the app already provides.
     C: Insurance moves part of the cost of a breach, but the legal duties of holding fingerprint data remain, and the feature
       still adds nothing customers want.
     D: Accepting is reasonable when a risk buys real value, but the research shows the feature duplicates one-tap payment,
       so the duties would be taken on for no gain.
-status: published
+status: draft
 outline_version: '2026-11-03'
 sample: false
 provenance:
