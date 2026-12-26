@@ -1,0 +1,31 @@
+id: cism-d4-4.1-0016
+subdomain: '4.1'
+difficulty: medium
+stem: A hospital group has bought three clinics. Each clinic keeps its own IT provider, network and incident response plan
+  for the next 18 months. What should the information security manager do FIRST to prepare for incidents at the clinics?
+options:
+  A: Replace the clinics' plans with the group's plan
+  B: Define how clinic incidents are escalated to the group
+  C: Run a joint incident exercise with the three clinics
+  D: Require the clinics' IT providers to follow group playbooks
+answer: B
+explanation:
+  why_correct: For the next 18 months the clinics' own providers will run their systems and respond under their own plans.
+    What the group lacks is a way to learn about and take part in clinic incidents, so defining escalation into the group
+    process links the existing plans to the group first.
+  why_not:
+    A: A single plan is the goal once systems are integrated, but the group plan is built for group systems and providers,
+      while each clinic's provider and network stay separate for 18 months.
+    C: A joint exercise is valuable, but it needs a defined escalation path to test; run first, it would only show that the
+      link is missing.
+    D: Group playbooks describe group systems and tools, which the clinics' providers do not run for the next 18 months, so
+      this would not prepare them for incidents on the clinics' own systems.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

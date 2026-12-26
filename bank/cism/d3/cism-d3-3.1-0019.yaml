@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0019
+subdomain: '3.1'
+difficulty: medium
+stem: 'At a fintech start-up, build pipelines use cloud access keys to deploy code. This year the keys leaked three times:
+  once in a code commit, once in a build log and once in a developer''s laptop backup. Which control would BEST reduce this
+  risk?'
+options:
+  A: Short-lived credentials issued to each pipeline run
+  B: Automated scanning that blocks commits containing keys
+  C: Rotation of each cloud access key on a 30-day cycle
+  D: A central secrets vault that stores the keys
+answer: A
+explanation:
+  why_correct: The leaks came through three different routes, and more routes are possible wherever a key is used. Credentials
+    issued per pipeline run expire soon after use, so a copy that ends up in a commit, a log or a backup stops working
+    shortly after the run, whatever the route.
+  why_not:
+    B: Commit scanning is a sound control, but it covers only one of the three routes; keys in build logs and laptop backups
+      would still leak.
+    C: Rotation limits how long a leaked key works, but each key would stay valid for up to 30 days after it leaks, long enough
+      to be used.
+    D: A vault protects keys while they are stored, but the leaks happened after keys were retrieved and used, in logs and
+      copies, which a vault does not prevent.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-26-daily-cism
+  checked_by: 2026-12-26-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious
