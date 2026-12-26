@@ -1,25 +1,26 @@
 id: cism-d3-3.2-0015
 subdomain: '3.2'
 difficulty: hard
-stem: Monitoring shows sales staff at an engineering firm uploading tender documents to personal cloud storage. They say the
-  approved file-sharing tool cannot share with external customers, and tenders often exceed the email size limit. What should
-  the information security manager do?
+stem: Monitoring shows sales engineers at an engineering firm putting tender documents in personal cloud storage. They draft
+  each tender in the firm's file-sharing tool, which is set up for internal use only, then work through revisions with the
+  customer's engineers over several weeks. What should the information security manager do?
 options:
-  A: Block personal cloud storage sites at the web proxy
-  B: Allow personal cloud use with data loss monitoring
-  C: Enable controlled external sharing in the approved tool
-  D: Raise the email size limit for the sales team
+  A: Provide a managed transfer service for sending tender files
+  B: Adopt a business cloud service for sharing with customers
+  C: Turn on external sharing in the existing file-sharing tool
+  D: Permit personal cloud storage under data loss monitoring
 answer: C
 explanation:
-  why_correct: Staff are working around a gap in the approved tool. Adding controlled external sharing to it meets the sales
-    need while keeping tender documents on a platform the firm manages, with access it can limit and withdraw.
+  why_correct: The tenders are drafted in the firm's own tool and revised with customers over weeks. Enabling controlled external
+    sharing there lets both sides work on one copy, on a platform the firm already manages, with access it can limit and withdraw
+    when the tender closes.
   why_not:
-    A: Blocking stops this route, but the need to send large tenders to customers remains, so staff are likely to find another
-      workaround.
-    B: Monitoring would show what leaves, but the documents would still sit in personal accounts the firm does not manage
-      and cannot withdraw access from.
-    D: A larger limit solves the size problem, but each tender then leaves as an email copy the firm cannot limit or withdraw
-      once sent.
+    A: Managed transfer suits sending large files securely, but each revision round would send another copy, leaving versions
+      of the tender in inboxes and downloads instead of one shared working copy.
+    B: A separate business service would give a managed shared space, but tenders drafted in the existing tool would have
+      to be copied out to it, so the firm would govern two platforms and two copies of each tender.
+    D: Monitoring shows what leaves, but the documents would still sit in personal accounts the firm does not manage and cannot
+      withdraw access from.
 status: draft
 outline_version: '2026-11-03'
 sample: false

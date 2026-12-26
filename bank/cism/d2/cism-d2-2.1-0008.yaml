@@ -5,20 +5,20 @@ stem: A water utility's risk register rates intrusion into its treatment-plant c
   has no internet connection. A new sector threat report describes intrusions at similar utilities through equipment suppliers'
   remote support links. What should the information security manager do FIRST?
 options:
-  A: Raise the likelihood rating for control network intrusion
+  A: Review the control network's firewall for internet-facing paths
   B: Commission a penetration test of the control network
-  C: Check whether supplier support links reach the network
+  C: Inventory the remote access paths into the control network
   D: Ask the suppliers to confirm their remote access controls
 answer: C
 explanation:
-  why_correct: The low rating rests on the network being cut off from outside, and the report describes a route that bypasses
-    that assumption. Checking whether supplier support links reach the control network shows directly whether the assumption
-    holds, which decides whether and how the rating must change.
+  why_correct: The low rating rests on the network being cut off from outside, and the report describes a route in that does
+    not depend on an internet connection. Listing the remote access paths into the control network, supplier links included,
+    shows directly whether such a route exists here, which decides whether and how the rating must change.
   why_not:
-    A: Raising the rating may turn out right, but the report matters to this utility only if such links reach its network.
-      Changing the rating before checking replaces one untested assumption with another.
+    A: Checking the firewall tests the assumption the rating rests on, but the route in the report is a supplier support link,
+      not an internet connection, so confirming there are no internet paths would not show whether that route exists.
     B: A penetration test gives broad evidence, but it takes longer to arrange and is not aimed at the specific route the
-      report describes, which a direct check can confirm or rule out first.
+      report describes, which a direct check of access paths can confirm or rule out first.
     D: Supplier controls matter only if their links reach the network, which is not yet known, and the suppliers' confirmation
       would be their own account of themselves.
 status: draft

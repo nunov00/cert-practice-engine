@@ -2,25 +2,26 @@ id: cism-d2-2.1-0007
 subdomain: '2.1'
 difficulty: hard
 stem: Two business units run near-identical warehouse systems and have similar incident histories. In their annual risk self-assessments,
-  one rated ransomware likelihood as rare and the other as likely. What should the information security manager do to make
-  future ratings reliable?
+  one rated ransomware likelihood as rare and the other as likely. Each year a different manager in each unit does the assessment.
+  What should the information security manager do to make future ratings consistent?
 options:
   A: Define each likelihood level by an expected frequency range
-  B: Have the security team rate likelihood for the units
-  C: Have internal audit test a sample of unit ratings
-  D: Require units to attach evidence for each rating
+  B: Hold a calibration workshop with the units' current assessors
+  C: Give both units the same external threat data to rate from
+  D: Have the security team moderate unit ratings before sign-off
 answer: A
 explanation:
   why_correct: With near-identical systems and similar histories, the units had the same facts but reached opposite ratings,
-    so they are reading the scale differently. Defining each likelihood level by a frequency range gives everyone the same
-    meaning for each level, so ratings become comparable while units keep ownership of their assessments.
+    so they are reading the scale differently. Defining each likelihood level by a frequency range writes one meaning into
+    the scale itself, so it carries over to whichever manager does the assessment next year, and units keep ownership of
+    their ratings.
   why_not:
-    B: Central rating would make results consistent, but it takes the assessment away from the units that know their operations,
-      and the scale would still mean whatever one team takes it to mean.
-    C: Audit testing would reveal inconsistent ratings after they are made, but it leaves the scale open to the same differing
-      readings next time.
-    D: The two units had similar evidence in their incident histories and still disagreed, so attaching evidence does not
-      remove the difference in how the levels are read.
+    B: A calibration workshop is a good way to align how assessors read a scale, but the assessment passes to a different
+      manager each year, so the shared reading leaves with this year's assessors.
+    C: Shared threat data improves the evidence behind a rating, but the two units already had much the same facts in their
+      systems and histories and still disagreed, so the difference lies in how they read the scale.
+    D: Moderation catches inconsistent ratings before they are recorded, but it corrects results after the fact each year
+      and leaves the scale open to the same differing readings.
 status: draft
 outline_version: '2026-11-03'
 sample: false

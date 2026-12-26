@@ -1,24 +1,25 @@
 id: cism-d4-4.1-0015
 subdomain: '4.1'
 difficulty: hard
-stem: In a cloud incident exercise at a media company, responders waited a day to snapshot affected virtual machines, because
-  only the two platform engineers hold administrative roles and both were away. Which change would BEST improve readiness?
+stem: In a cloud incident exercise at a media company, the security team waited a day to snapshot affected virtual machines.
+  The platform team of two engineers holds the only administrative roles, and both were on leave. Which change would BEST improve readiness?
 options:
-  A: An on-call rota covering the two platform engineers
-  B: Standing administrator roles for security analysts
-  C: A forensic role responders can activate in incidents
-  D: A support agreement for the provider to take snapshots
+  A: Time-limited administrator access approved by the platform team
+  B: Snapshot steps documented in the incident playbook
+  C: Time-limited forensic role granted when an incident is declared
+  D: Standing snapshot permission for the security analysts
 answer: C
 explanation:
-  why_correct: Responders need to preserve evidence without depending on two named people. A role limited to forensic actions,
-    which responders activate when an incident is declared, gives them that ability when needed without standing access.
+  why_correct: The security team needs to preserve evidence without depending on two named people. A role limited to forensic
+    actions, granted for a set time when an incident is declared, gives that ability when it is needed, tied to the person
+    using it, without standing access.
   why_not:
-    A: A rota improves cover, but the response still depends on two people, and when both are away, as in the exercise, it
-      fails.
-    B: Standing administrator roles would remove the wait, but they give analysts far more access than snapshots need, all
-      the time.
-    D: Provider help adds an outside queue and process at the moment speed matters, and the company still cannot act on its
-      own evidence.
+    A: Approved, time-limited access avoids standing rights, but the platform team that would approve it is the same two engineers,
+      who were both on leave, and administrator access gives far more than taking snapshots needs.
+    B: Documented steps help whoever takes the snapshots, but only the two engineers hold the roles needed to follow them,
+      so the team would still have waited.
+    D: A standing permission removes the wait, but it lets analysts copy any machine's disks at any time, when the need arises
+      only during incidents.
 status: draft
 outline_version: '2026-11-03'
 sample: false

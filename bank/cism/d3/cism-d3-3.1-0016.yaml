@@ -1,25 +1,27 @@
 id: cism-d3-3.1-0016
 subdomain: '3.1'
 difficulty: hard
-stem: A travel agency keeps ten years of customer passport scans in its live booking database. The law requires booking records
-  to be kept for seven years, but the scans are used only to check identity before travel. Which control BEST reduces the
-  agency's exposure?
+stem: A travel agency holds ten years of customer passport scans in its live booking database. Staff use a scan only to check
+  identity before travel, and customers upload a new scan with each booking. The law requires booking records, including
+  a note that identity was checked, to be kept for seven years, but not the scans. Which control BEST reduces the agency's
+  exposure?
 options:
-  A: Encrypt passport scans stored in the booking database
+  A: Move each scan to an encrypted offline archive after travel
   B: Delete each scan once the customer has travelled
-  C: Delete bookings and their scans after seven years
-  D: Restrict scan access to staff who check identity
+  C: Delete each scan with its booking after seven years
+  D: Delete scans of customers inactive for two years
 answer: B
 explanation:
-  why_correct: The scans serve their only purpose before travel, and the seven-year duty applies to booking records, not to
-    them. Deleting each scan after travel removes years of sensitive data that the agency holds with no use, so there is nothing
-    left to expose.
+  why_correct: A scan has served its only purpose once the customer has travelled, the law requires only the note that identity
+    was checked, and the next booking brings a new scan. Deleting each scan after travel leaves no stored passport data to
+    expose, at no cost to the business.
   why_not:
-    A: Encryption protects the stored scans, but the booking system can still read them, so they stay exposed to anyone who
-      compromises it, years after they were last needed.
-    C: Seven-year deletion follows the rule for booking records, but it keeps scans for about seven years after their only
-      use has passed.
-    D: Restricting access narrows who can see the scans, but the agency still holds years of passport data it does not need.
+    A: An encrypted offline archive suits data that must be kept but is rarely used. These scans need not be kept at all, so
+      archiving still holds years of passport data the agency has no use for.
+    C: Deleting with the booking follows the seven-year rule, but that rule covers the booking record and the note of the identity
+      check, not the scans, so each scan is kept about seven years past its use.
+    D: Inactivity-based deletion is common for customer data that might be reused, but customers upload a new scan with each
+      booking, so even active customers' old scans have no further use.
 status: draft
 outline_version: '2026-11-03'
 sample: false

@@ -1,24 +1,26 @@
 id: cism-d1-1.2-0008
 subdomain: '1.2'
 difficulty: hard
-stem: At a logistics company, new business initiatives often need costly security work added late, because their budgets were
-  set in the annual planning round without any security costs. What should the information security manager do to address
-  this?
+stem: At a logistics company, an investment committee funds new business initiatives from short proposals, and security requirements
+  are first defined at the design review that follows. Many initiatives then need costly security work late in delivery.
+  What should the information security manager do to address this?
 options:
-  A: Require security sign-off before supplier contracts are signed
-  B: Assign a security partner to each business unit
-  C: Publish secure design standards for project teams
-  D: Add security costs to the annual planning round
+  A: Move the security design review to project kickoff
+  B: Fund late security work from a central security budget
+  C: Require security sign-off before supplier contracts are signed
+  D: Add security cost estimates to investment proposals
 answer: D
 explanation:
-  why_correct: The work is costly because the money for it was never in the budget, and budgets are fixed in the annual planning
-    round. Bringing security costs into that round means initiatives are approved with the security they need already funded.
+  why_correct: The committee decides and funds each initiative before anyone has defined its security needs, so it approves
+    budgets that leave them out. Putting security cost estimates into the proposals means the committee sees the full cost
+    when it decides, and initiatives start with the security they need funded.
   why_not:
-    A: A sign-off before contracts catches requirements earlier than build, but by then the budget has already been set in
-      the planning round without security costs.
-    B: Business partners help units day to day, but unless security costs enter the annual planning round, initiatives still
-      start with budgets that leave them out.
-    C: Standards tell project teams what to build, but they do not put money into budgets that were set without security costs.
+    A: An earlier review finds requirements sooner in delivery, but kickoff still comes after the committee has approved the
+      proposal and its budget, so the money is still missing.
+    B: A central budget pays for the work, but the committee still approves initiatives without seeing their full cost, and
+      security ends up funding decisions made by the business.
+    C: A sign-off before contracts catches requirements before suppliers are bound, but by then the committee has already
+      approved a budget without them.
 status: draft
 outline_version: '2026-11-03'
 sample: false

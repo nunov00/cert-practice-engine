@@ -5,7 +5,7 @@ stem: A newly deployed web application firewall in blocking mode stopped legitim
   The e-commerce owner wants it removed before the peak sales season. What should the information security manager do?
 options:
   A: Remove the firewall until the peak season is over
-  B: Roll back its newest rule set and keep blocking mode
+  B: Roll back to the vendor's default rule set in blocking mode
   C: Run it in detection mode while tuning rules on live traffic
   D: Keep blocking mode and fix each faulty rule as reported
 answer: C
@@ -15,7 +15,8 @@ explanation:
     one over the other.
   why_not:
     A: Removing the firewall gives up its protection and visibility through the busiest sales period.
-    B: Nothing shows that the newest rules caused the false positives, so blocking mode could keep stopping legitimate checkouts.
+    B: Nothing shows that changes to the default rules caused the false positives, and default rules can also block legitimate
+      traffic, so blocking mode could keep stopping checkouts.
     D: Fixing rules after customers are blocked keeps losing sales during peak season and erodes the owner's support for the
       control.
 status: draft
@@ -24,6 +25,4 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-25-daily-cism
-  checked_by: 2026-12-25-daily-cism-check
-  check_verdict: pass
-  options_only: not_obvious
+  check_verdict: pending

@@ -1,29 +1,29 @@
 id: cism-d3-3.1-0008
 subdomain: '3.1'
 difficulty: medium
-stem: A bank's security programme objective, agreed with the business, is to protect online banking against attacks that use
-  publicly known weaknesses. The information security manager is defining a metric to show whether vulnerability management
-  supports this objective. Which metric is BEST?
+stem: A bank's security programme objective, agreed with the business, is that online banking is not left open to weaknesses
+  that attackers are known to be using. The information security manager is defining a metric to show whether vulnerability
+  management supports this objective. Which metric is BEST?
 options:
   A: Time actively exploited flaws stay open on online banking systems
-  B: Number of flaws closed each month on online banking systems
+  B: Time actively exploited flaws stay open across the bank's systems
   C: Mean time to patch critical-rated flaws on online banking systems
-  D: Share of online banking systems scanned each month
+  D: Number of actively exploited flaws found on online banking systems
 answer: A
 explanation:
-  why_correct: The objective concerns attacks on online banking that use publicly known weaknesses. How long flaws that attackers
-    are actually exploiting stay open on those systems measures that exposure directly.
+  why_correct: The objective concerns weaknesses attackers are using, on online banking. How long actively exploited flaws
+    stay open on those systems measures that exposure directly, for the right systems and the right flaws.
   why_not:
-    B: A count of closures measures activity, not whether the flaws attackers use are being closed quickly.
-    C: Severity ratings describe potential damage, not whether a flaw is being exploited, so this mixes flaws attackers use
-      with many they do not, and averages can hide the ones that matter.
-    D: Scan coverage is a precondition for finding flaws, but it does not show whether exploited ones are fixed in time.
+    B: This counts the right flaws, but a bank-wide figure mixes online banking with every other system, so a good result
+      elsewhere can hide slow fixes where the objective applies.
+    C: This covers the right systems, but severity ratings describe potential damage, not whether a flaw is being exploited,
+      so it mixes flaws attackers use with many they do not.
+    D: This covers the right flaws and systems, but a count of flaws found shows how many exist, not how long online banking
+      stays open to them; a few flaws left open for months matter more than many closed within days.
 status: draft
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-25-daily-cism
-  checked_by: 2026-12-25-daily-cism-check
-  check_verdict: pass
-  options_only: not_obvious
+  check_verdict: pending

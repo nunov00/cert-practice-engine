@@ -1,25 +1,25 @@
 id: cism-d2-2.2-0009
 subdomain: '2.2'
 difficulty: hard
-stem: A risk owner accepted the risk of data loss from sales staff's lost laptops, rated within appetite because every laptop's
-  disk is encrypted. The owner asks for one key risk indicator that would warn early if the rating no longer holds. Which
-  indicator is BEST?
+stem: A risk owner accepted the risk of data loss from sales staff's lost laptops, rated within appetite on the basis that
+  laptop disks are encrypted. The owner asks for one key risk indicator that would warn early if the rating no longer holds.
+  Which indicator is BEST?
 options:
   A: Number of laptops reported lost each quarter
-  B: Number of data loss prevention alerts from laptops
+  B: Share of laptops holding an approved encryption exemption
   C: Share of laptops reporting disk encryption as active
-  D: Count of data breaches traced to lost laptops
+  D: Share of laptops missing critical security patches
 answer: C
 explanation:
   why_correct: The rating is within appetite only because the disks are encrypted. Tracking the share of laptops where encryption
-    is active shows directly whether that condition still holds, and a fall warns of rising exposure before any loss occurs.
+    is actually active shows whether that condition still holds, and a fall warns of rising exposure before any loss occurs.
   why_not:
-    A: Loss counts show how often laptops go missing, but the rating rests on encryption, so a lost encrypted laptop does
-      not add much exposure. The count would not show the rating failing.
-    B: DLP alerts concern data being sent from laptops, a different path from loss of the device, so they say little about
-      this risk.
-    D: Breaches traced to lost laptops are a lagging measure. By the time they rise, the loss the indicator was meant to warn
-      of has already happened.
+    A: Loss counts show how often laptops go missing, but the rating rests on encryption, so a lost encrypted laptop adds
+      little exposure. The count would not show the rating failing.
+    B: Approved exemptions are a leading signal, but they count only laptops formally excused. Encryption that has failed
+      or been switched off without approval would not appear, so the measure can stay low while the condition fails.
+    D: Overdue patches are a leading signal for attacks on laptops in use, but this risk is data loss from a lost device,
+      which the rating treats as covered by encryption, not by patching.
 status: draft
 outline_version: '2026-11-03'
 sample: false
