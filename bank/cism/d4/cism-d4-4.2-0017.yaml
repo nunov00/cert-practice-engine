@@ -1,6 +1,6 @@
 id: cism-d4-4.2-0017
 subdomain: '4.2'
-difficulty: hard
+difficulty: medium
 stem: Ransomware is encrypting a law firm's file shares from several workstations, and more workstations are being affected
   by the minute. Counsel expects forensic evidence to be needed for an insurance claim. An analyst proposes capturing memory
   from each affected workstation before any containment step. What should the incident manager do?
@@ -21,10 +21,12 @@ explanation:
       for a time, and the machines stay on the network, where the ransomware is spreading.
     D: Read-only shares protect the files on the shares, but staff can no longer save work, and the infected workstations
       stay on the network, where the ransomware keeps reaching other machines.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-27-daily-cism
-  check_verdict: pending
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

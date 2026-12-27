@@ -1,6 +1,6 @@
 id: cism-d3-3.1-0022
 subdomain: '3.1'
-difficulty: hard
+difficulty: medium
 stem: A streaming company's engineers change production cloud settings by hand in the provider's console, dozens of times
   a day. Several storage buckets were left publicly readable, and logs show data was copied within minutes of each change.
   Which control design BEST reduces this risk?
@@ -20,11 +20,12 @@ explanation:
       approvers reading descriptions of hand changes can still miss a setting.
     C: Fewer people with write access lowers the chance of error, but the platform team still makes hand changes with nothing
       to stop a risky setting, and it becomes a bottleneck.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-27-daily-cism
-  check_verdict: pending
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
   options_only: not_obvious

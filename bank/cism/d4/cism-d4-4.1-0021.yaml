@@ -1,6 +1,6 @@
 id: cism-d4-4.1-0021
 subdomain: '4.1'
-difficulty: hard
+difficulty: medium
 stem: A university is setting up a monitoring service to detect incidents early, but its budget covers only some of its log
   sources. Its serious incidents of the past three years began with attackers signing in to staff accounts with stolen passwords,
   obtained through phishing, reuse of passwords leaked from other sites, and malware on home computers. Which logs should
@@ -28,4 +28,6 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-27-daily-cism
-  check_verdict: pending
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious
