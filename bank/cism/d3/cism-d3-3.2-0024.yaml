@@ -5,22 +5,22 @@ stem: At a water utility, the security team reviews privileged access to 300 app
   access each person still needs, so it approves nearly everything. Most privileged users are engineers employed by an outsourced
   IT provider. Who should perform these reviews?
 options:
-  A: The owner of each application, with security tracking completion
+  A: The provider's service manager, against the contract staffing list
   B: Each privileged user's line manager, with security tracking completion
   C: The security team, adding account usage logs to its review
-  D: The provider's service manager, against the contract staffing list
-answer: A
+  D: The owner of each application, with security tracking completion
+answer: D
 explanation:
   why_correct: The reviews fail because the reviewer cannot judge need. Each application owner knows which privileged functions
     the application requires and who should hold them, and the decision stays with the utility even though the users work
     for the provider. Security keeps oversight by tracking that reviews are done.
   why_not:
+    A: The staffing list shows who works on the contract, not which access each application requires, and it would leave the
+      provider reviewing its own staff's access to the utility's systems.
     B: Line managers commonly review their staff's access, but most of these users' managers work for the provider, outside
       the utility, and are not placed to judge what each application requires.
     C: Usage logs show which access was used, not whether it is still needed, so the security team would still be judging
       need without the knowledge it lacks.
-    D: The staffing list shows who works on the contract, not which access each application requires, and it would leave the
-      provider reviewing its own staff's access to the utility's systems.
 status: published
 outline_version: '2026-11-03'
 sample: false

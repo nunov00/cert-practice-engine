@@ -251,10 +251,13 @@ held:
   # leave the list as failed drafts. cism-d3-3.1-0002 passed but was rated
   # obvious from the options ("approved protocols and key lengths" against an
   # advisory C): rework a distractor before release. The rest passed and stay.
-  # Four hard labels survived the strict check, carrying nine non-hard, all
-  # filled by tonight's lowered hard-pass questions; twenty more passing drafts
-  # join the list. Note for 4.2-0016: B's reasoning (no new secret to a breached
+  # Three hard labels survived the strict check and the final review, carrying
+  # seven non-hard, all filled by tonight's lowered hard-pass questions;
+  # twenty-two more passing drafts join the list. Note for 4.2-0016: B's reasoning (no new secret to a breached
   # provider) should be squared with 4.2-0011 before release.
+  # The final review rated 3.1-0026 obvious from the options ("wipeable
+  # container"): rework the key's wording before release.
+  # It also rated 4.2-0017 obvious ("powered on" is a tell); rework the options.
   - { id: cism-d1-1.2-0009, pr: 124 }
   - { id: cism-d1-1.2-0010, pr: 124 }
   - { id: cism-d2-2.1-0011, pr: 124 }
@@ -263,7 +266,6 @@ held:
   - { id: cism-d2-2.1-0014, pr: 124 }
   - { id: cism-d2-2.2-0011, pr: 124 }
   - { id: cism-d2-2.2-0012, pr: 124 }
-  - { id: cism-d2-2.2-0013, pr: 124 }
   - { id: cism-d2-2.2-0014, pr: 124 }
   - { id: cism-d3-3.1-0023, pr: 124 }
   - { id: cism-d3-3.1-0024, pr: 124 }
@@ -275,3 +277,6 @@ held:
   - { id: cism-d4-4.1-0018, pr: 124 }
   - { id: cism-d4-4.1-0021, pr: 124 }
   - { id: cism-d4-4.2-0016, pr: 124 }
+  - { id: cism-d4-4.2-0017, pr: 124 }
+  - { id: cism-d4-4.2-0019, pr: 124 }
+  - { id: cism-d4-4.2-0020, pr: 124 }
