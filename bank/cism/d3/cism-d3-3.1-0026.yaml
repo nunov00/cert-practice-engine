@@ -1,0 +1,29 @@
+id: cism-d3-3.1-0026
+subdomain: '3.1'
+difficulty: hard
+stem: A medical devices firm lets sales reps use their own phones for company email and price files. Reps who leave the firm
+  keep those files on their phones. The works council will not accept any control that lets the firm see or wipe reps' personal
+  content. Which control design BEST addresses this?
+options:
+  A: Full device enrolment with remote wipe on departure
+  B: Company apps that hold work data in a wipeable container
+  C: PIN and encryption checks before the phone can sync mail
+  D: Mail and file access revoked automatically on the last day
+answer: B
+explanation:
+  why_correct: The problem is company files left on phones after reps leave, and the firm may not touch personal content.
+    Apps that keep work data in a separate container let the firm wipe that data alone when a rep leaves, while personal content
+    stays outside its reach.
+  why_not:
+    A: Full enrolment with remote wipe would remove the files, but it gives the firm control of the whole phone, personal
+      content included, which the works council will not accept.
+    C: PIN and encryption checks protect the files if a phone is lost, but they do nothing about files that departing reps
+      keep on purpose.
+    D: Revoking access on the last day stops new mail and downloads, but files already saved on the phone stay there.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

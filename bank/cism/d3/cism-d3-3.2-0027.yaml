@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0027
+subdomain: '3.2'
+difficulty: hard
+stem: A distributor's endpoint detection agent runs on almost all laptops but on only 60% of servers. Two years ago server
+  owners removed it after it slowed order processing, and they now decline to reinstall it. The vendor fixed that fault in
+  a later release. What should the information security manager do FIRST?
+options:
+  A: Pilot the current agent with owners on typical servers
+  B: Ask the CIO to make the agent mandatory on servers
+  C: Record exceptions for the servers, with network monitoring
+  D: Report the server coverage gap to the risk committee
+answer: A
+explanation:
+  why_correct: Owners removed the agent for a real reason, which the vendor has since fixed. Piloting the current agent on
+    typical servers with their owners tests that fix in their own conditions, and good results give them grounds to reinstall
+    it, which deals with the cause of the gap instead of overriding it.
+  why_not:
+    B: A mandate may get the agent installed, but it overrides a performance concern that a pilot could settle, and owners
+      who still expect slowdowns may press for exceptions or remove it again.
+    C: Exceptions with network monitoring treat the gap as permanent, when the fault behind it has been fixed and the agent
+      may now run without harm.
+    D: Reporting the gap informs the committee, but it asks for a risk decision before the manager has checked whether the
+      owners' objection still holds.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

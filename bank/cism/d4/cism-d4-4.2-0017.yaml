@@ -6,20 +6,21 @@ stem: Ransomware is encrypting a law firm's file shares from several workstation
   from each affected workstation before any containment step. What should the incident manager do?
 options:
   A: Capture memory from each workstation, then isolate it
-  B: Power off the affected workstations to halt encryption
+  B: Disable the user accounts on the affected workstations
   C: Isolate the workstations from the network, powered on
-  D: Shut down the file servers that hold the shares
+  D: Switch the file shares to read-only access
 answer: C
 explanation:
   why_correct: The attack is spreading by the minute, so containment cannot wait, but counsel needs evidence. Cutting the
-    workstations off the network stops them reaching the shares and other machines, and leaving them powered on keeps the
-    memory that powering off would lose, so it can be captured afterwards.
+    workstations off the network stops them reaching the shares and other machines, and leaving them powered on keeps their
+    memory for capture afterwards.
   why_not:
     A: Memory capture first preserves evidence, but capturing each workstation in turn leaves the ransomware spreading and
       encrypting while the work goes on.
-    B: Powering off stops encryption on those machines, but it loses the memory contents the evidence may depend on.
-    D: Shutting the file servers protects the shares, but the firm loses access to them, and the infected workstations stay
-      on the network, where the ransomware keeps spreading.
+    B: Disabling the accounts blocks new sign-ins, but processes already running on the workstations can keep their access
+      for a time, and the machines stay on the network, where the ransomware is spreading.
+    D: Read-only shares protect the files on the shares, but staff can no longer save work, and the infected workstations
+      stay on the network, where the ransomware keeps reaching other machines.
 status: draft
 outline_version: '2026-11-03'
 sample: false

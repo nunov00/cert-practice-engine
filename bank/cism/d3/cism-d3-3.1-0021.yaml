@@ -1,26 +1,26 @@
 id: cism-d3-3.1-0021
 subdomain: '3.1'
 difficulty: hard
-stem: An engineering consultancy has moved all its business applications to SaaS. Staff work from client sites and home, and
-  the VPN that routes their traffic through head office is so slow that many disconnect it. Which control design BEST protects
-  access to the applications?
+stem: An engineering consultancy has moved all its business applications to SaaS. Staff work from client sites and home, often
+  on their own computers. Last quarter, an attacker used a session copied by malware from a staff member's home computer to
+  read project files. Which control design BEST protects access to the applications?
 options:
-  A: A VPN set to connect automatically and stay on
-  B: App sign-in allowed only from head-office IP addresses
-  C: Sign-in checks of user identity and device health per app
-  D: A cloud web gateway filtering staff internet traffic
+  A: Single sign-on with MFA for each application
+  B: Sign-in allowed only from trusted network locations
+  C: Sign-in checks of user identity and device health
+  D: A persistent VPN that requires MFA to connect
 answer: C
 explanation:
-  why_correct: The applications no longer sit behind the office network, so routing traffic through it adds delay without
-    protecting them. Checking the user's identity and the device's health at each application's sign-in protects access wherever
-    staff work, without depending on the VPN they avoid.
+  why_correct: 'The attacker needed neither the password nor the second factor: malware on a home computer copied a session
+    after the user had signed in. Checking the device''s health as well as the user''s identity at sign-in lets only managed,
+    healthy devices reach the applications wherever staff work, which closes the route the attacker used.'
   why_not:
-    A: A VPN that connects automatically and stays on stops staff disconnecting, but it keeps sending all application traffic through the slow head-office
-      link, the delay that made them disconnect.
-    B: Allowing sign-in only from head-office addresses blocks outsiders, but staff away from the office could then connect
-      only through the slow VPN, which ties access to the problem.
-    D: A web gateway inspects and filters traffic to the internet, but it does not decide who may sign in to the applications
-      or from what device.
+    A: Single sign-on with MFA strengthens the check on who signs in, but the session in the incident was copied after a valid
+      sign-in on a computer nobody checked, so it would not have stopped this attack.
+    B: Location rules block sign-ins from unknown networks, but staff legitimately work from client sites and home, so either
+      they are blocked or those networks are trusted, and the infected home computer could still sign in.
+    D: A persistent VPN with MFA controls who joins the network, but it does not check the device, so an infected home computer
+      could still connect and reach the applications.
 status: draft
 outline_version: '2026-11-03'
 sample: false

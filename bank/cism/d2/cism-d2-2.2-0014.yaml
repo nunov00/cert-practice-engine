@@ -1,0 +1,32 @@
+id: cism-d2-2.2-0014
+subdomain: '2.2'
+difficulty: hard
+stem: A fashion retailer pays a team to watch its marketing website around the clock. The site holds no customer data, orders
+  go through a separate platform, and the site can be rebuilt from source in under an hour. A defacement seen by shoppers
+  in any of its time zones would harm the brand. The CFO asks whether the spending is justified. What should the information
+  security manager recommend?
+options:
+  A: Stop the watch and accept the risk of defacement
+  B: Move the watch to a cheaper managed security provider
+  C: Use automated alerting and a scripted rebuild instead
+  D: Keep the watch only during head-office business hours
+answer: C
+explanation:
+  why_correct: A treatment should be in proportion to the risk. The site holds no customer data, so the harm from a defacement
+    depends on how long shoppers see it. A change to the site's content can be detected automatically by comparing the live
+    site with its source, and a scripted rebuild restores it within the hour at any time of day, so the harm stays short without
+    paying people to watch around the clock.
+  why_not:
+    A: Accepting removes the cost, but a defacement could then stay up until someone happened to notice it, and one seen by
+      shoppers in any time zone would harm the brand.
+    B: A cheaper provider cuts the price, but the firm would still pay for people to watch around the clock a site whose risk
+      automated detection and a quick rebuild can keep low.
+    D: Watching only in business hours cuts most of the cost, but shoppers in other time zones could see a defacement overnight,
+      before anyone noticed it.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending
