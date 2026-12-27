@@ -1,0 +1,29 @@
+id: cism-d2-2.1-0013
+subdomain: '2.1'
+difficulty: hard
+stem: A software group will set the price for a smaller analytics firm in three weeks and asks the information security manager
+  to assess the target's security risk. The target allows document review and interviews with its staff before the deal closes,
+  but no testing of its systems. What should the manager provide?
+options:
+  A: A rating from documents and interviews, with gaps stated
+  B: A rating from a technical review after the deal closes
+  C: A rating from the target's answers to a standard questionnaire
+  D: A rating from public breach and leaked-credential records
+answer: A
+explanation:
+  why_correct: The rating is needed for the price within three weeks, and only documents and interviews are allowed. Those
+    give the broadest evidence available, and stating what could not be verified shows the deal team where the risk is uncertain,
+    so they can take it into account when setting the price.
+  why_not:
+    B: A technical review gives stronger evidence, but after closing it comes too late to inform the price set in three weeks.
+    C: A questionnaire is quick, but it records the target's own answers, while document review and interviews let the manager
+      test those answers against evidence and staff accounts.
+    D: Public records show incidents that became visible outside, but they say little about the target's current controls,
+      and finding no records is weak evidence that the risk is low.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

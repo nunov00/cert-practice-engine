@@ -1,0 +1,30 @@
+id: cism-d2-2.2-0013
+subdomain: '2.2'
+difficulty: hard
+stem: A charity plans to let 2,000 volunteers use an app on their personal phones to call donors and thank them for recent
+  gifts. As designed, the app shows each donor's full record, including home address, giving history and notes. Which response
+  BEST treats the data exposure risk?
+options:
+  A: Enrol volunteers' phones in mobile device management
+  B: Limit the app to the details a thank-you call needs
+  C: Require volunteers to sign a confidentiality agreement
+  D: Encrypt donor data the app stores on each phone
+answer: B
+explanation:
+  why_correct: The exposure comes from the app putting full donor records on 2,000 personal phones, when a thank-you call
+    needs far less. Cutting the app down to what the calls need removes most of the data at risk at its source, whatever happens
+    to the phones, and leaves volunteers able to do the work.
+  why_not:
+    A: Device management protects data on enrolled phones, but it means managing 2,000 personal phones to protect donor details
+      the calls do not need.
+    C: An agreement sets expectations, but it does not reduce the data on volunteers' phones or protect it if a phone is lost
+      or misused.
+    D: Encryption protects stored data on a lost phone, but volunteers still see full records in the app, so misuse or screenshots
+      still expose details the calls do not need.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

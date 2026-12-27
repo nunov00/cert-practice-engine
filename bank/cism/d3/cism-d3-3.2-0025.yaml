@@ -1,0 +1,28 @@
+id: cism-d3-3.2-0025
+subdomain: '3.2'
+difficulty: hard
+stem: A retailer's yearly supplier reviews rely on questionnaire answers. Its payroll software supplier answered that administrator
+  access to its hosted service requires MFA. A penetration test commissioned by another customer, and shared with the retailer,
+  showed that it did not; the supplier says it has since enabled MFA. What should the information security manager do NEXT?
+options:
+  A: Request evidence for the supplier's other key answers
+  B: Request evidence that administrator MFA is now enforced
+  C: Ask the supplier to explain how the wrong answer arose
+  D: Raise the supplier's risk tier and review it more often
+answer: A
+explanation:
+  why_correct: One key answer has proved untrue, so the retailer can no longer rely on the rest of this supplier's questionnaire.
+    Evidence behind the other key answers shows whether further gaps exist in a service the retailer depends on.
+  why_not:
+    B: Confirming the fix is reasonable, but it checks only the one answer already shown to be wrong, while doubt now extends
+      to the answers nobody has tested.
+    C: An explanation may show whether the error was careless or deliberate, but whatever it says, the other answers remain
+      unverified.
+    D: More frequent reviews would still rest on the supplier's own answers, which have just proved unreliable.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

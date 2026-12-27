@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0021
+subdomain: '3.2'
+difficulty: hard
+stem: A university is replacing SMS codes with hardware security keys, one staff group at a time. A three-month pilot in the
+  IT department, which holds the university's administrator accounts, went smoothly. Last term, attackers used phished SMS
+  codes to take over two finance staff accounts and redirect supplier payments. Which group should receive keys NEXT?
+options:
+  A: Staff with system administrator rights
+  B: Finance and procurement staff
+  C: Senior leaders and their assistants
+  D: Staff with access to student records
+answer: B
+explanation:
+  why_correct: Finance is where attackers are already succeeding, using phished SMS codes to take over accounts and move money.
+    Hardware keys resist that kind of phishing, so moving finance and procurement next protects the group under active attack
+    and the payment process it was used against.
+  why_not:
+    A: Privileged accounts usually go first, but the administrator accounts sit in the IT department, which the pilot has
+      already covered.
+    C: Senior leaders are frequent targets, but the attacks the university has seen succeeded against finance staff and payments,
+      which this choice would leave on SMS codes.
+    D: Student records are sensitive, but the group whose accounts attackers have already taken over and used to move money
+      is finance, which this choice would leave on SMS codes.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

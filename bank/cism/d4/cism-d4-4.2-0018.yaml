@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0018
+subdomain: '4.2'
+difficulty: hard
+stem: Extortionists email a clinic group claiming to have stolen patient records, and attach a sample of 50. The security
+  team has found no sign of an intrusion, but its logs cover only the network, not the cloud practice-management system the
+  clinics use. What should the incident manager do FIRST?
+options:
+  A: Check whether the sample matches the group's patient records
+  B: Search the network logs for large outbound transfers
+  C: Notify the health regulator of a suspected breach
+  D: Ask the cloud provider for the system's access logs
+answer: A
+explanation:
+  why_correct: Whether the claim is real decides the whole response. Comparing the sample with the group's records is quick
+    and needs nothing from outside; a match confirms that the group's data is in the extortionists' hands, and the records
+    involved point to where to look next.
+  why_not:
+    B: Searching the network logs is a normal step, but the records may sit in the cloud system those logs do not cover, so
+      finding nothing would not show the claim is false.
+    C: The regulator may need to be told, but the group does not yet know whether its data was taken, and checking the sample
+      is the quickest way to find out.
+    D: The provider's logs may show how data was taken, but obtaining them takes time and depends on the provider, while the
+      sample can be checked within the group now.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

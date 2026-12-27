@@ -1,0 +1,30 @@
+id: cism-d3-3.1-0021
+subdomain: '3.1'
+difficulty: hard
+stem: An engineering consultancy has moved all its business applications to SaaS. Staff work from client sites and home, and
+  the VPN that routes their traffic through head office is so slow that many disconnect it. Which control design BEST protects
+  access to the applications?
+options:
+  A: A VPN set to connect automatically and stay on
+  B: App sign-in allowed only from head-office IP addresses
+  C: Sign-in checks of user identity and device health per app
+  D: A cloud web gateway filtering staff internet traffic
+answer: C
+explanation:
+  why_correct: The applications no longer sit behind the office network, so routing traffic through it adds delay without
+    protecting them. Checking the user's identity and the device's health at each application's sign-in protects access wherever
+    staff work, without depending on the VPN they avoid.
+  why_not:
+    A: A VPN that connects automatically and stays on stops staff disconnecting, but it keeps sending all application traffic through the slow head-office
+      link, the delay that made them disconnect.
+    B: Allowing sign-in only from head-office addresses blocks outsiders, but staff away from the office could then connect
+      only through the slow VPN, which ties access to the problem.
+    D: A web gateway inspects and filters traffic to the internet, but it does not decide who may sign in to the applications
+      or from what device.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

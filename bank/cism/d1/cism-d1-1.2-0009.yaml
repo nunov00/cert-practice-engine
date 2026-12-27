@@ -1,0 +1,30 @@
+id: cism-d1-1.2-0009
+subdomain: '1.2'
+difficulty: hard
+stem: A conglomerate's approved security strategy depends on identity management and security monitoring shared by all six
+  business units. Each unit funds security from its own budget and approves only spending whose benefit shows in its own results,
+  so these shared capabilities have gone unfunded for two years. What should the information security manager propose?
+options:
+  A: A business case to each unit for its share of the costs
+  B: A central budget for shared capabilities, recharged by use
+  C: Sponsorship of the shared capabilities by the largest unit
+  D: Identity and monitoring tools that each unit funds for itself
+answer: B
+explanation:
+  why_correct: 'The obstacle is the funding model, not the case for the capabilities: each unit approves only spending whose
+    benefit shows in its own results, and shared capabilities benefit all units at once. Funding them centrally and recharging
+    units by use matches the cost to the shared benefit, so the strategy no longer depends on six separate approvals.'
+  why_not:
+    A: A tailored case shows each unit its share of the benefit, but the shared capabilities work only if all six units fund
+      their share, and any unit that declines leaves them unfunded again.
+    C: One sponsor can get the work started, but it would bear costs that serve five other units, which its own budget rule
+      is designed to refuse, while the others pay nothing for what they use.
+    D: Unit-level tools fit the funding model, but six separate identity and monitoring set-ups duplicate cost and give no
+      shared view across the units, which is what the strategy's shared capabilities are for.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

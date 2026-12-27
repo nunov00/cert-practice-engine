@@ -1,0 +1,29 @@
+id: cism-d4-4.1-0020
+subdomain: '4.1'
+difficulty: hard
+stem: In a ransomware exercise at a construction firm, the response stalled for two days. Extra responders, replacement laptops
+  and a customer notification mailing service were each needed, and suppliers could start the same day, but each purchase
+  waited for approval through the normal procurement process. What should be added to the incident response plan?
+options:
+  A: Pre-approved emergency spending authority for the incident lead
+  B: A larger hours allowance on an incident response retainer
+  C: Framework contracts with suppliers for each item needed
+  D: Cyber insurance covering response and recovery costs
+answer: A
+explanation:
+  why_correct: The delay came from approving the spending, not from finding suppliers. Giving the incident lead pre-approved
+    authority to spend up to a set limit during a declared incident removes that wait for whatever the response needs, while
+    keeping the spending bounded and recorded.
+  why_not:
+    B: A larger retainer speeds up extra responders, but laptops and the mailing service would still wait for procurement
+      approval.
+    C: Framework contracts settle terms with suppliers, but suppliers were already able to start the same day; the wait was
+      for approval of each purchase.
+    D: Insurance can repay the costs afterwards, but it does not give anyone the authority to spend during the response.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

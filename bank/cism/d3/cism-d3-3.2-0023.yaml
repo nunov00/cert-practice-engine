@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0023
+subdomain: '3.2'
+difficulty: hard
+stem: A two-year exception let a logistics firm's warehouse system run an unsupported database while an upgrade was planned.
+  The exception has now expired, the upgrade has slipped by six months, and the system has since started storing customer
+  payment details. The business owner asks for a six-month extension. What should the information security manager do FIRST?
+options:
+  A: Grant the six-month extension with added monitoring
+  B: Reassess the risk with the payment data included
+  C: Refer the extension request to the risk committee
+  D: Review why the upgrade has slipped by six months
+answer: B
+explanation:
+  why_correct: The exception accepted the risk of an unsupported database holding warehouse data. The system now also holds
+    payment details, so that acceptance no longer describes the risk being carried. A fresh assessment that includes the payment
+    data is needed before anyone can decide whether to extend, add controls or escalate.
+  why_not:
+    A: An extension with monitoring keeps the business running, but it would renew an acceptance made for a risk that has
+      since changed.
+    C: The committee may well need to decide, but without a current assessment it would be judging the request on the old
+      risk picture.
+    D: Knowing why the upgrade slipped helps judge how far to trust the new date, but it does not show how much larger the
+      risk carried in the meantime has become.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

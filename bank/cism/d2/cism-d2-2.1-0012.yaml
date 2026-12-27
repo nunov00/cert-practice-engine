@@ -1,0 +1,30 @@
+id: cism-d2-2.1-0012
+subdomain: '2.1'
+difficulty: hard
+stem: A supermarket chain sends the same 200-question security questionnaire to each of its 600 suppliers, and the backlog
+  of assessments now exceeds a year. Its last breach came through a small refrigeration contractor's remote access to store
+  systems. Which approach should the information security manager take to the backlog?
+options:
+  A: Tier suppliers by their access to systems and data
+  B: Tier suppliers by the regulated data they process
+  C: Tier suppliers by annual contract value
+  D: Send suppliers one shorter, common questionnaire
+answer: A
+explanation:
+  why_correct: Supplier risk comes from what a compromised supplier could reach, and the last breach came through a small
+    contractor's remote access to store systems. Tiering by access to systems and data puts suppliers like that in the top
+    tier, so the deepest assessments go where a supplier's compromise would reach the chain.
+  why_not:
+    B: Regulated data is a sound tiering factor, but on its own it ranks suppliers only by the data they process and misses
+      those whose risk lies in access to store systems, the route of the last breach.
+    C: Contract value reflects spend, not exposure; a ranking by value would place a small contractor like the one behind
+      the last breach near the bottom.
+    D: A shorter questionnaire clears the backlog faster, but every supplier still gets the same attention, so a contractor
+      with remote access to store systems is assessed no more deeply than one with none.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

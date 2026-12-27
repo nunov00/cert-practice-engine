@@ -1,0 +1,31 @@
+id: cism-d2-2.2-0012
+subdomain: '2.2'
+difficulty: hard
+stem: A payment processor's controls are mature, and its risk assessment rates a major card-data breach as unlikely. If one
+  happened, the loss would be mainly compensation owed to merchants and would exceed the board's loss tolerance. The further
+  controls identified would each cost far more than the risk they remove. Which response should the information security manager
+  recommend?
+options:
+  A: Fund the further controls the assessment identified
+  B: Accept the remaining risk given its low likelihood
+  C: Insure against merchant compensation from a major breach
+  D: Cap liability to merchants in contracts as they renew
+answer: C
+explanation:
+  why_correct: The remaining risk is unlikely, but its impact exceeds the board's tolerance, and more controls are poor value.
+    Because the loss would be mainly money owed to merchants, insurance can move the part above tolerance to an insurer at
+    a known cost, which is what transfer suits best.
+  why_not:
+    A: More controls would lower the likelihood a little, but each costs far more than the risk it removes, which is poor
+      value when the financial impact can be transferred.
+    B: Low likelihood does not make a risk acceptable when its impact exceeds the board's loss tolerance; accepting it would
+      leave the board exposed beyond what it agreed to bear.
+    D: Contract caps limit what merchants can claim, but they apply only as each contract renews and merchants may refuse
+      them, so the exposure stays above tolerance in the meantime.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending

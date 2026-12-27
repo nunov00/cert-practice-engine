@@ -1,0 +1,29 @@
+id: cism-d4-4.2-0017
+subdomain: '4.2'
+difficulty: hard
+stem: Ransomware is encrypting a law firm's file shares from several workstations, and more workstations are being affected
+  by the minute. Counsel expects forensic evidence to be needed for an insurance claim. An analyst proposes capturing memory
+  from each affected workstation before any containment step. What should the incident manager do?
+options:
+  A: Capture memory from each workstation, then isolate it
+  B: Power off the affected workstations to halt encryption
+  C: Isolate the workstations from the network, powered on
+  D: Shut down the file servers that hold the shares
+answer: C
+explanation:
+  why_correct: The attack is spreading by the minute, so containment cannot wait, but counsel needs evidence. Cutting the
+    workstations off the network stops them reaching the shares and other machines, and leaving them powered on keeps the
+    memory that powering off would lose, so it can be captured afterwards.
+  why_not:
+    A: Memory capture first preserves evidence, but capturing each workstation in turn leaves the ransomware spreading and
+      encrypting while the work goes on.
+    B: Powering off stops encryption on those machines, but it loses the memory contents the evidence may depend on.
+    D: Shutting the file servers protects the shares, but the firm loses access to them, and the infected workstations stay
+      on the network, where the ransomware keeps spreading.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  check_verdict: pending
