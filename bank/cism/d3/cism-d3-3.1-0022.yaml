@@ -8,7 +8,7 @@ options:
   A: Daily configuration scans that alert on risky settings
   B: Change board approval before each console change
   C: Console write access limited to a small platform team
-  D: Template-based changes with automated policy checks
+  D: Templated changes with automated policy checks
 answer: D
 explanation:
   why_correct: The exposures were exploited within minutes, so the control has to stop a risky setting before it reaches production,
@@ -27,3 +27,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-27-daily-cism
   check_verdict: pending
+  options_only: not_obvious

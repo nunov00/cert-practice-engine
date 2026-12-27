@@ -16,9 +16,9 @@ explanation:
     the attacker used while still letting legitimate support happen.
   why_not:
     A: Disabling access is the usual containment step, but the lines need the vendor's support on most days and the vendor's
-      investigation has no end date, so production would suffer for an open-ended period.
-    B: A new password closes the old one, but it would be held on the vendor's breached network, where the attacker may obtain
-      it again.
+      investigation has no known end date, so production would suffer for an open-ended period.
+    B: A new password closes the old one, but it would go to a vendor whose network is still compromised, where the attacker
+      may obtain it again.
     D: Monitoring may spot the attacker, but only once they are already active on the production network, with the route left
       open.
 status: draft
@@ -28,3 +28,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-27-daily-cism
   check_verdict: pending
+  options_only: not_obvious
