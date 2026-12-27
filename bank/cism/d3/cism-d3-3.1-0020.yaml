@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0020
+subdomain: '3.1'
+difficulty: medium
+stem: At a regional hospital, one database administrator covers each night alone and may need to fix the patient-records database
+  urgently. The privacy officer's concern is an administrator browsing patient records without need during otherwise legitimate
+  work. Which control BEST addresses this concern?
+options:
+  A: A second administrator approving each privileged session
+  B: Recording of privileged sessions with independent review
+  C: A password vault issuing admin accounts per session
+  D: Quarterly recertification of administrators' privileges
+answer: B
+explanation:
+  why_correct: The concern is misuse by people who rightly hold the access, and at night no second administrator is
+    on duty to approve urgent work. Recording privileged sessions, reviewed by someone independent of the administrators, covers what they actually
+    do with the access without slowing urgent fixes, and it deters browsing because administrators know it can be seen.
+  why_not:
+    A: Two-person approval stops misuse before a session starts, but at night only one administrator is on duty, so urgent
+      fixes would wait for an approver.
+    C: A vault controls and logs who checks out an admin account, but once checked out the account gives full access to the
+      records, so browsing during the session goes unseen.
+    D: Recertification confirms that administrators still need their privileges, which they do, so it does not reach misuse
+      by people who rightly hold them.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

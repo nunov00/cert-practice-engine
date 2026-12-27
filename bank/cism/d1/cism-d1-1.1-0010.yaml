@@ -1,0 +1,33 @@
+id: cism-d1-1.1-0010
+subdomain: '1.1'
+difficulty: medium
+stem: A software firm's largest customer complains that it was not told of a security incident within 24 hours, as its contract
+  requires. The firm confirms that its incident procedure, which notifies customers only of confirmed breaches of their data,
+  falls short of that term. Legal says sales teams have negotiated security terms customer by customer for years. What should
+  the information security manager do FIRST?
+options:
+  A: Compile the security obligations in all signed customer contracts
+  B: Change the incident procedure to notify within 24 hours
+  C: Add security review to the contract approval process
+  D: Compare the incident procedure with this customer's contract terms
+answer: A
+explanation:
+  why_correct: The firm has already confirmed that its procedure breaks this customer's terms, and legal's comment means other
+    customers may hold different terms that the firm could be breaking without knowing. Compiling the obligations in signed
+    contracts shows what the firm has actually committed to, which the procedure and any process change then have to meet.
+  why_not:
+    B: A 24-hour rule meets this customer's term, but the other contracts were negotiated separately and may set different
+      triggers or deadlines, so the change could still leave the firm in breach elsewhere.
+    C: Reviewing contracts before signing stops new unmanaged terms, but it does nothing about the terms already signed over
+      years, which the firm may be breaking now.
+    D: The firm has already confirmed the gap for this customer, so the comparison adds nothing new, and legal's comment points
+      to many separately negotiated contracts that it would leave unexamined.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

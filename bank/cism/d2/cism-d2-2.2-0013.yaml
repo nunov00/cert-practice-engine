@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0013
+subdomain: '2.2'
+difficulty: medium
+stem: A hospital research unit's ransomware risk is above appetite, although its assessment rates a successful attack as unlikely.
+  Its lab systems record measurements from patient study visits that cannot be repeated, and they are backed up daily. Which
+  treatment would MOST reduce the risk?
+options:
+  A: Add endpoint detection and response to lab systems
+  B: Make the daily lab backups immutable and keep them offline
+  C: Copy each measurement to protected storage when recorded
+  D: Rehearse restoring lab systems to shorten recovery time
+answer: C
+explanation:
+  why_correct: A successful attack is already rated unlikely, so the risk stays above appetite because of its impact, and
+    the lasting harm is losing measurements that cannot be repeated. With daily backups, an attack could destroy up to a day
+    of them. Copying each measurement to protected storage as it is recorded cuts that loss to almost nothing, which reduces
+    the part of the risk that keeps it above appetite.
+  why_not:
+    A: Endpoint detection makes a successful attack less likely still, but likelihood is already rated low; the risk stays
+      above appetite because of what an attack would destroy, which this does not change.
+    B: Immutable, offline backups stop an attacker destroying the backups themselves, but they are still taken daily, so the
+      measurements recorded since the last backup would be lost.
+    D: Faster restores shorten the outage, but a restore brings back only what the last backup holds; the measurements recorded
+      since then stay lost, and they cannot be repeated.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: fail
+  options_only: not_obvious

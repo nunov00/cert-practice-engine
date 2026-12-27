@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0019
+subdomain: '4.2'
+difficulty: medium
+stem: A software firm finds that attackers altered its build pipeline, and last night's signed release of its desktop agent
+  contains a backdoor. Customer installations fetch new releases from the firm's update server automatically every hour. What
+  should the incident manager do FIRST?
+options:
+  A: Withdraw the release from the update server
+  B: Revoke the certificate that signed the release
+  C: Tell customers to turn off automatic updates
+  D: Find how the attackers altered the pipeline
+answer: A
+explanation:
+  why_correct: Each hour the backdoored release stays on the update server, more customer installations take it. Withdrawing
+    it stops that spread straight away and under the firm's own control, before work on affected customers and on the pipeline.
+  why_not:
+    B: Revocation is a sound later step, but it can also affect good releases signed with that certificate and works only where
+      installations check revocation, so it is slower and less certain than withdrawing the release.
+    C: Customers need to be told, but switching off updates depends on each customer acting, while the firm can stop the release
+      reaching them itself.
+    D: The pipeline must be investigated, but while that is under way the release keeps reaching customers every hour.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

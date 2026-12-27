@@ -1,0 +1,34 @@
+id: cism-d2-2.1-0014
+subdomain: '2.1'
+difficulty: medium
+stem: 'A consumer lender is launching instant loans: requests are approved automatically and paid out within minutes. The
+  product reuses its website, credit-scoring engine and payment systems, each already in the risk register and tested regularly.
+  No other lender in its market offers instant payouts yet. What should the information security manager do FIRST to identify
+  the product''s risks?'
+options:
+  A: Map misuse scenarios for the loan flow with the business
+  B: Commission a penetration test of the new loan flow
+  C: Reassess each reused system for its role in the product
+  D: Gather threat intelligence on loan fraud at other lenders
+answer: A
+explanation:
+  why_correct: The systems are known and already assessed; what is new is how they work together, with automatic approval
+    and payout in minutes. Working through how that flow could be abused, with the business and technical staff who know it,
+    finds risks that sit in the combination, such as fraudulent applications paid out before anyone can check them. Those
+    scenarios then guide testing and further assessment.
+  why_not:
+    B: A penetration test finds technical weaknesses, but it tests what it is scoped to test; until the product's risks are
+      identified, it cannot be aimed at the ways the flow could be abused.
+    C: Reassessing each system looks at the parts one at a time, but they are already assessed, and the new risk sits in how
+      the flow combines them.
+    D: Intelligence on fraud elsewhere is a useful input, but no lender in this market offers instant payouts yet, so it cannot
+      show how this lender's own flow could be abused.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

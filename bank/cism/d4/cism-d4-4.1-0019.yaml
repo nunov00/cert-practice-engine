@@ -1,0 +1,34 @@
+id: cism-d4-4.1-0019
+subdomain: '4.1'
+difficulty: hard
+stem: A health insurer's business impact analysis rates 110 of its 120 processes as critical, so the recovery plan cannot
+  set restoration priorities. Each unit head rated their own processes, and several say a process is critical if their unit
+  cannot work without it. What should the information security manager do FIRST?
+options:
+  A: Agree common impact criteria with senior management
+  B: Ask unit heads to rank their processes again
+  C: Have senior management decide the order of restoration
+  D: Rank the processes by their share of revenue
+answer: A
+explanation:
+  why_correct: Unit heads judged criticality from their own unit's point of view, so the ratings cannot be compared and nearly
+    everything is critical. Impact criteria agreed with senior management, such as financial, regulatory and member harm over
+    time, give every unit the same scale, so the analysis can be redone consistently and restoration priorities follow from
+    it.
+  why_not:
+    B: Re-ranking within each unit still uses each head's own view, and a top rank in one unit says nothing about its place
+      against processes in other units.
+    C: Senior management can set an order, but without agreed criteria it rests on their judgment of 120 processes they know
+      less well than the units do; the analysis behind it stays inconsistent, and the order cannot be reproduced when the
+      analysis is updated.
+    D: Revenue gives one common measure, but it leaves out regulatory and member harm, which matter to a health insurer, so
+      processes with little revenue but serious other impacts would rank too low.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: fail
+  options_only: obvious

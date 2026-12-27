@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0021
+subdomain: '4.1'
+difficulty: medium
+stem: A university is setting up a monitoring service to detect incidents early, but its budget covers only some of its log
+  sources. Its serious incidents of the past three years began with attackers signing in to staff accounts with stolen passwords,
+  obtained through phishing, reuse of passwords leaked from other sites, and malware on home computers. Which logs should
+  it send FIRST?
+options:
+  A: Sign-in logs from the identity provider
+  B: Firewall logs from the campus network edge
+  C: Endpoint telemetry from university-owned laptops
+  D: Email gateway logs of inbound messages
+answer: A
+explanation:
+  why_correct: Each serious incident began with a sign-in using a stolen password, however the password was obtained. Sign-in
+    logs from the identity provider show those sign-ins whatever route the password took, so sending them first gives the
+    monitoring service the best chance of detecting the pattern the university actually suffers.
+  why_not:
+    B: Edge firewall logs record traffic through the campus network, but a sign-in with a valid password looks like normal
+      traffic there, if it crosses the campus edge at all.
+    C: Endpoint telemetry helps detect malware, but it covers only university-owned laptops, while passwords were also stolen
+      through phishing, leaked passwords and home computers it cannot see.
+    D: Gateway logs help detect phishing, but phishing was only one route; passwords leaked from other sites or stolen from
+      home computers never pass through the gateway.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

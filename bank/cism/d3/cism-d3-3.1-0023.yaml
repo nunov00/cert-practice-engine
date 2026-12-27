@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0023
+subdomain: '3.1'
+difficulty: medium
+stem: A telecom operator's development teams copy live customer records into test environments, which many contractors can
+  reach. Last year's worst production defects came from unusual real-world records that the teams' test-data generators never
+  produced. Which control BEST protects customer data while keeping testing effective?
+options:
+  A: Masked copies that keep production formats and patterns
+  B: Synthetic records generated from the data model
+  C: Production-level security controls on test environments
+  D: Role-based access and logging on test copies
+answer: A
+explanation:
+  why_correct: Testing needs the oddities of real records, which generated data has failed to reproduce. Masking replaces
+    identities and sensitive values while keeping formats and patterns, so the people who test no longer see real customers'
+    details and tests still meet the unusual records that caused defects.
+  why_not:
+    B: Synthetic data removes real customers entirely, but the defects came from unusual records that generated data never
+      produced, so testing would lose what it most needs.
+    C: Production-level controls protect the data to the same standard, but everyone who works in the test environments, contractors
+      included, would still see real customer records.
+    D: Role-based access narrows who sees the records and logging records their use, but everyone with a testing role still
+      sees real customer details, and many people test.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

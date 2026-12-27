@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0024
+subdomain: '3.1'
+difficulty: medium
+stem: At an insurer, staff who move between departments keep their previous access; audit found underwriters who were once
+  claims handlers still able to approve claims. Managers review access lists quarterly but approve them without query. HR
+  records each move in its system on the day. Which control design BEST prevents this?
+options:
+  A: Quarterly reviews by managers trained to query access lists
+  B: Access changes triggered by moves recorded in the HR system
+  C: A transfer checklist completed by the receiving manager
+  D: Role-based access groups defined for each job family
+answer: B
+explanation:
+  why_correct: The old access outlasts the move because nothing removes it when the move happens. HR already records each
+    move on the day, so using that record to change access removes the old department's rights as the person leaves it, without
+    relying on managers to notice.
+  why_not:
+    A: Better reviews would catch more leftover access, but only up to three months after a move, as a detective check on
+      a gap that a trigger at the move itself would close.
+    C: A checklist acts at the move, but the receiving manager is focused on the new role and depends on remembering to remove
+      rights in a department they do not run.
+    D: Role groups make clear what each job should hold, but without a trigger at the move, a transferred person keeps membership
+      of the old role's group as well as the new one.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0022
+subdomain: '3.2'
+difficulty: medium
+stem: A media company's monthly scans show 98% of servers patched on time. An intrusion then came through an unpatched server
+  that a project team had built in the company's cloud account and not added to the asset inventory, which sets the scan scope.
+  The CIO wants project teams to keep creating cloud servers without waiting for central approval. Which change would BEST
+  prevent a repeat?
+options:
+  A: Scan scope taken from automated discovery of cloud servers
+  B: A registration step for project teams creating servers
+  C: Central approval before a project server is created
+  D: Authenticated scanning of the servers in the inventory
+answer: A
+explanation:
+  why_correct: The patch figures looked good because they covered only servers someone had recorded. Taking the scan scope
+    from automated discovery of what exists in the cloud account brings each server into scanning however it was created,
+    without slowing project teams.
+  why_not:
+    B: Registration improves the inventory when teams follow it, but the server in this intrusion was built by a team that
+      did not record it, and the scan scope would still depend on teams remembering.
+    C: Central approval would keep unrecorded servers out, but the CIO wants project teams to keep creating servers without
+      waiting for it.
+    D: Authenticated scans find more flaws on the servers they reach, but the intrusion came through a server the scans never
+      reached.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

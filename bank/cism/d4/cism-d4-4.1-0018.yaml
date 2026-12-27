@@ -1,0 +1,31 @@
+id: cism-d4-4.1-0018
+subdomain: '4.1'
+difficulty: medium
+stem: A freight company's disaster recovery tests pass each year. They are scheduled months ahead and run by the three engineers
+  who wrote the recovery runbooks. In a real outage last month, recovery took three times longer than in testing because the
+  on-call engineer had never used the runbooks. Which change to the test programme would BEST address this?
+options:
+  A: On-call engineers run the tests using only the runbooks
+  B: Tests are run at short notice instead of on a schedule
+  C: Tests are run each quarter instead of each year
+  D: Internal audit observes and reports on each test
+answer: A
+explanation:
+  why_correct: The tests passed because their authors ran them, so they showed what the authors could do, not what the people
+    who handle real outages can do from the written runbooks. Having on-call engineers run tests from the runbooks alone tests
+    the plan as it will be used and exposes gaps in the documents.
+  why_not:
+    B: Short notice tests readiness under surprise, but if the same three authors run the tests, the on-call engineers still
+      never use the runbooks.
+    C: More frequent tests give the authors more practice, but the engineers who handle real outages would still not be tested.
+    D: Audit observation makes the results more credible, but it would confirm tests that still say nothing about the on-call
+      engineers.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

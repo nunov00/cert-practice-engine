@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0016
+subdomain: '4.2'
+difficulty: medium
+stem: An attacker used a machinery vendor's shared remote-support account to log in to a food manufacturer's production network.
+  The vendor says its own network was breached and it is still investigating. The plant's lines need the vendor's remote support
+  on most days. What should the incident manager do to contain this?
+options:
+  A: Disable the vendor's remote access until its investigation ends
+  B: Reset the shared account's password and keep access open
+  C: Enable vendor sessions only on request, supervised by plant staff
+  D: Keep access open and monitor vendor sessions for attacker activity
+answer: C
+explanation:
+  why_correct: The vendor's breached network means anything it holds, including a new password, may be in the attacker's hands,
+    yet the lines need its support. Opening sessions only when requested and watched by plant staff closes the standing route
+    the attacker used while still letting legitimate support happen.
+  why_not:
+    A: Disabling access is the usual containment step, but the lines need the vendor's support on most days and the vendor's
+      investigation has no known end date, so production would suffer for an open-ended period.
+    B: A new password closes the old one, but it would go to a vendor whose network is still compromised, where the attacker
+      may obtain it again.
+    D: Monitoring may spot the attacker, but only once they are already active on the production network, with the route left
+      open.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-27-daily-cism
+  checked_by: 2026-12-27-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious
