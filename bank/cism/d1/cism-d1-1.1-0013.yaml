@@ -1,0 +1,31 @@
+id: cism-d1-1.1-0013
+subdomain: '1.1'
+difficulty: hard
+stem: A university's 40 academic departments each run their own research servers. Under its charter, departments answer
+  for how they run their own resources to the academic senate, which meets once a term, not to the executive led by the
+  vice-chancellor. Intrusions into departmental servers have twice spread to central systems. How should the information
+  security manager establish minimum security requirements for these servers?
+options:
+  A: Seek senate approval of minimum standards for departments
+  B: Ask the vice-chancellor to issue a mandatory standard
+  C: Agree a security standard with each department head in turn
+  D: Offer departments central hosting under the central standard
+answer: A
+explanation:
+  why_correct: Requirements bind only if they come from the body with authority over the people who must follow them. Departments
+    answer to the senate for how they run their own resources, so minimum standards approved there apply to all 40, which
+    is what intrusions spreading to central systems call for, even though it means waiting for a senate meeting.
+  why_not:
+    B: A standard from the executive is the usual route and would be quicker than waiting for the senate, but departments
+      do not answer to the executive for how they run their resources, so they could decline to follow it.
+    C: Agreeing standards department by department respects their independence, but 40 separate agreements give no common
+      minimum, and any department that declines leaves a server from which an intrusion can spread again.
+    D: Central hosting would bring the servers that move under central controls, but it is an offer, so the departments that
+      keep their own servers stay without any minimum requirements.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

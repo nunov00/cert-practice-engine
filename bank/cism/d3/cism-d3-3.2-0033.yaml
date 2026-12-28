@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0033
+subdomain: '3.2'
+difficulty: hard
+stem: A payments firm's four-person security team spends most of its week answering evidence requests from two regulators
+  and about 30 business customers, each in its own format. Most of the requests ask about the same few dozen controls. Planned
+  risk work keeps slipping. What should the information security manager do?
+options:
+  A: Add a contract analyst to handle the evidence requests
+  B: Obtain an independent certification for customers to rely on
+  C: Map requests to one control set with stored evidence
+  D: Answer regulators first and customers in order of revenue
+answer: C
+explanation:
+  why_correct: The work is heavy because the same controls are evidenced again for each requester in a different format.
+    Keeping one control set, with the evidence for each control stored once and each request mapped to it, turns most answers
+    into reuse for regulators and customers alike, which frees the team for the planned risk work.
+  why_not:
+    A: An extra analyst adds capacity, but each request would still be answered from scratch, so the cost of the duplicated
+      work stays and simply moves to a new hire.
+    B: A certification lets many customers rely on one independent report, but regulators and customers each set their own
+      formats, so requests would keep arriving, and a first certification takes many months to obtain.
+    D: Ranking requests decides whose wait is longest, but every request is still answered separately, so the total work
+      and the slipping risk work stay the same.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

@@ -2,27 +2,27 @@ id: cism-d1-1.1-0011
 subdomain: '1.1'
 difficulty: hard
 stem: After a costly breach, a manufacturer's CEO proposes making the information security manager accountable for all cyber
-  risk, with authority to approve or reject the risk decisions of its 12 business units, which make dozens of such decisions
-  each month. The breach followed a unit head accepting a known weakness without telling anyone. What should the information
-  security manager recommend?
+  risk. Its 12 business units take dozens of cyber risk decisions each month. The breach followed one unit head accepting
+  a known weakness on the shared network, which put other units' operations at risk. What should the information security
+  manager recommend?
 options:
-  A: Accept the role, with added budget and executive standing
-  B: Accept the role for high risks, leaving low risks with units
-  C: Have a CEO-chaired committee decide on units' cyber risks
-  D: Keep risk ownership with unit heads, with escalation rules
+  A: Unit heads own their risks, with security sign-off on each acceptance
+  B: Unit heads own their risks, with acceptances logged in a group register
+  C: A CEO-chaired committee owns cyber risk on behalf of the units
+  D: Unit heads own their risks, escalating those above set impact limits
 answer: D
 explanation:
-  why_correct: Those who run the business own its risks; a security manager who approves or rejects them would hold decisions
-    about operations they do not run. The breach came from a risk accepted without anyone being told, so keeping ownership
-    with unit heads while setting rules for which decisions must be escalated fixes that cause and leaves decisions with those
-    who know the business.
+  why_correct: Those who run the business should own its risks, so the CEO's proposal would put decisions about operations
+    with someone who does not run them. The breach came from a unit head accepting a risk whose impact fell on other units,
+    which was beyond what one unit should decide alone. Impact limits leave routine decisions with unit heads and send those
+    with wider or larger impact up to someone with authority over all the affected units.
   why_not:
-    A: Budget and standing strengthen the security function, but the manager would own risks that the units create and manage,
-      and units would stop treating those risks as theirs.
-    B: Splitting by level moves the most serious risks to someone who does not run the operations that carry them, which is
-      where business ownership matters most.
-    C: A CEO-chaired committee keeps decisions with business leadership, but dozens of decisions a month from 12 units would
-      queue for it, slowing the business and moving decisions away from the people who understand them.
+    A: Security sign-off adds an expert check, but dozens of decisions a month from 12 units would queue for one function,
+      and the manager would in effect be deciding the units' risks, which the CEO's proposal shows is the wrong place for them.
+    B: A group register makes acceptances visible, which helps oversight, but the unit head still decides alone. A register
+      would have recorded the shared-network decision without anyone with authority over the other units weighing it first.
+    C: A CEO-chaired committee keeps decisions with business leadership, but dozens of decisions a month would queue for it,
+      and taking ownership away from unit heads removes it from the people who run the operations and know their risks.
 status: draft
 outline_version: '2026-11-03'
 sample: false
@@ -30,3 +30,4 @@ provenance:
   generated_by: claude
   run_id: 2026-12-28-daily-cism
   check_verdict: pending
+  options_only: obvious

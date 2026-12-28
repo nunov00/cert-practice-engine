@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0032
+subdomain: '3.1'
+difficulty: hard
+stem: A construction group brings in contractors through agencies for projects that last several years. Project managers
+  agree changes directly with the contractors, and assignments are often cut short or extended. Audit found many former
+  contractors' accounts still active, some of them used after the assignment had ended. Which control design BEST prevents
+  this?
+options:
+  A: Accounts that lapse each month unless the sponsor renews them
+  B: Accounts disabled automatically when their project closes
+  C: Quarterly review of contractor accounts by project managers
+  D: Accounts disabled automatically after 30 days without sign-in
+answer: A
+explanation:
+  why_correct: Assignments end and change by agreement between project managers and contractors, so no central record shows
+    when access should stop. Accounts that lapse unless the sponsor renews them end access by default, so an assignment that
+    is cut short loses access within a month even if nobody remembers to report it, while an extension needs only a renewal.
+  why_not:
+    B: Tying accounts to the project is automatic, but projects here run for several years while assignments within them
+      are cut short, so a former contractor could keep access for years.
+    C: A review by project managers uses the people who know when assignments change, but it leaves access open for up
+      to three months and depends on them remembering each change at review time.
+    D: Disabling unused accounts removes forgotten access, but some former contractors kept using theirs, and an account
+      in use never reaches the 30 days without sign-in.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

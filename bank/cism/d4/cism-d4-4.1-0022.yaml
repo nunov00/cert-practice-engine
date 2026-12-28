@@ -16,7 +16,7 @@ explanation:
     confirmed the target is free of the attackers' presence links the continuity plan to the incident plan, so recovery does
     not restore the attackers along with the services.
   why_not:
-    A: Restoring from backup avoids the live replica, but last night's backup was taken while the attackers were already inside,
+    A: Restoring from backup avoids the live replica, but the latest backup was taken while the attackers were already inside,
       so it can bring back the same foothold without anyone checking.
     B: A delayed replica is a sound defence when encryption is noticed within a day, but here the attackers had been inside
       for three weeks, so a copy one day old still carries their access.
@@ -25,4 +25,8 @@ explanation:
 status: draft
 outline_version: '2026-11-03'
 sample: false
-provenance: { generated_by: claude, run_id: 2026-12-28-daily-cism, check_verdict: pending }
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending
+  options_only: not_obvious

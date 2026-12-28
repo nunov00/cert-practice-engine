@@ -1,0 +1,31 @@
+id: cism-d4-4.2-0025
+subdomain: '4.2'
+difficulty: hard
+stem: Responders at an online grocer have found malware on 30 application servers. The attacker held domain administrator
+  rights for about six weeks before detection, and backups are kept for 30 days. The security vendor's removal tool could
+  clear the servers today; rebuilding them would take four days. What should the incident manager recommend?
+options:
+  A: Clean the servers with the security vendor's removal tool
+  B: Restore the servers from the oldest backups still held
+  C: Return the servers once a forensic review finds no persistence
+  D: Rebuild the servers from known-good images
+answer: D
+explanation:
+  why_correct: With administrator rights for six weeks, the attacker could have changed anything on these servers, including
+    in ways no tool or review knows to look for. Rebuilding from known-good images, together with the credential resets any
+    option needs, is the only way to be confident the servers are clean, and four days is a cost worth paying to avoid a repeat
+    intrusion.
+  why_not:
+    A: A removal tool is a quick fix for known malware on a host the attacker never controlled, but after six weeks of administrator
+      access it removes only what it recognises and can leave other changes behind.
+    B: Restoring from backup is the usual recovery, but even the oldest backup, at 30 days, was taken while the attacker had
+      been inside for weeks, so it may hold the same compromise.
+    C: A forensic review shows what was found, but after six weeks of administrator access, finding no persistence is not
+      proof there is none, and the review could take as long as rebuilding.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

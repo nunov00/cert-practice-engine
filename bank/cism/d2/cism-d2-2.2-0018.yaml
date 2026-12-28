@@ -1,0 +1,32 @@
+id: cism-d2-2.2-0018
+subdomain: '2.2'
+difficulty: hard
+stem: A payroll software provider requires its own multi-factor sign-in for every user. Several large customers ask to drop
+  it, because their staff already sign in through the customers' own identity providers, which enforce MFA, and the second
+  prompt slows payroll runs. The provider's contracts make it responsible for securing access to customer data. Which response
+  should the information security manager recommend?
+options:
+  A: Keep the provider's own MFA required at each sign-in
+  B: Accept sign-ins from those customers' identity providers
+  C: Let those customers drop MFA if they accept the risk in writing
+  D: Let those customers drop MFA, with anomaly monitoring on sign-ins
+answer: B
+explanation:
+  why_correct: The risk the provider's MFA treats is account takeover, and these customers' identity providers already require
+    MFA before their staff reach the service. Accepting sign-ins from those providers keeps that protection in place while
+    removing the duplicate prompt, so the provider meets its duty to secure access and the customers' need for faster payroll
+    runs.
+  why_not:
+    A: Keeping its own MFA is the safe default for customers without strong sign-in, but these customers already enforce
+      MFA, so a second prompt adds delay to payroll runs without reducing the risk of takeover.
+    C: Written acceptance records the customers' choice, but the provider's contracts make it responsible for securing access,
+      so a customer's signature does not remove that duty, and accounts would be left with passwords alone.
+    D: Monitoring can reveal unusual sign-ins, but it detects a takeover only after it has happened, while accepting the customers'
+      identity providers keeps MFA in place to prevent one.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

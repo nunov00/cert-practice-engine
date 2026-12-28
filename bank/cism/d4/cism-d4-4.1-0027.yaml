@@ -1,0 +1,30 @@
+id: cism-d4-4.1-0027
+subdomain: '4.1'
+difficulty: hard
+stem: A building-supplies wholesaler's quarterly restore tests each recover one sample server well within target. Its recovery
+  plan assumes that ransomware could encrypt its 300 servers at the same time, and it promises core operations back within
+  48 hours. Which change to the test programme would BEST show whether that promise can be met?
+options:
+  A: Restore a different sample server in each quarterly test
+  B: Restore the core-operations servers together in one test
+  C: Restore the core-operations servers one by one across the year
+  D: Walk through the full recovery as a tabletop with the core team
+answer: B
+explanation:
+  why_correct: The promise depends on restoring many servers at the same time, when they compete for the same backup system,
+    network and staff. Restoring the core-operations servers together, for example into an isolated environment, is the only
+    way to measure that combined restore time against the 48 hours before a real attack does.
+  why_not:
+    A: Rotating the sample checks more backups over time, but each test still restores one server alone, so it says nothing
+      about how long many servers take when restored together.
+    C: Restoring each core server proves that every one can be recovered, but one at a time they never compete for the backup
+      system and staff, which is what decides whether 48 hours is enough.
+    D: A tabletop checks roles, order and decisions across the whole recovery, but restore times on paper are estimates,
+      and the plan's promise rests on how fast the servers actually come back together.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending
