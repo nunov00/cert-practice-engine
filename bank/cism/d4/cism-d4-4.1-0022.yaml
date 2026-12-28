@@ -13,8 +13,8 @@ answer: D
 explanation:
   why_correct: A continuous replica copies whatever is on production, including the attackers' foothold, and a three-week
     intrusion means any recent copy may carry it too. Making failover in a cyber incident wait until the response team has
-    confirmed the target is free of the attackers' presence links the continuity plan to the incident plan, so recovery does
-    not restore the attackers along with the services.
+    checked the target for the attackers' persistence and for access paths they could still use links the continuity plan
+    to the incident plan, so recovery does not restore the attackers along with the services.
   why_not:
     A: Restoring from backup avoids the live replica, but the latest backup was taken while the attackers were already inside,
       so it can bring back the same foothold without anyone checking.

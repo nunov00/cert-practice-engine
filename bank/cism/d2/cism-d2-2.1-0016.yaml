@@ -17,10 +17,10 @@ explanation:
   why_not:
     A: Quarterly updates lag less than yearly ones, but the app changes dozens of times a day, so a risky feature can still
       be live for months before the next update.
-    B: Dynamic testing finds known kinds of flaw in running code, but the API worked as designed, and a test cannot tell that
-      partners were never meant to reach every customer's records.
-    D: A penetration test can find design weaknesses, but with changes shipped dozens of times a day there is no major release
-      to run it before, and the feature would already be live.
+    B: Dynamic tests can check access limits once someone has specified them, but here the broad access was the design
+      itself, so tests built from that design would pass it, as the pipeline's scans did.
+    D: A penetration test can find design weaknesses, but a risky design change like this one ships in the daily flow of
+      deployments without waiting for a major release, so it can be live long before the next test.
 status: published
 outline_version: '2026-11-03'
 sample: false

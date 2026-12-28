@@ -13,8 +13,8 @@ options:
 answer: D
 explanation:
   why_correct: With funding for one project, the best treatment is the one that reduces all three risks. Each began with staff
-    passwords captured on fake sign-in pages, and hardware security keys make a captured password insufficient to sign in,
-    and the keys will not authenticate to a fake page. That cuts the common starting point of all three risks.
+    passwords captured on fake sign-in pages, and hardware security keys (FIDO2) make a captured password insufficient to sign in;
+    because each key binds the sign-in to the genuine site's address, it will not authenticate to a fake page. That cuts the common starting point of all three risks.
   why_not:
     A: Immutable backups limit the impact of ransomware on the administrative servers, but they do nothing for email takeover
       or payroll fraud, so two risks would stay above appetite.

@@ -11,10 +11,10 @@ options:
   D: Passive traffic analysis checked against vendor advisories
 answer: D
 explanation:
-  why_correct: Passive analysis listens to the network's own traffic, so it finds the devices and versions actually running
-    today, including those added or replaced since commissioning, without sending anything to the controllers. Checking what
-    it finds against vendor advisories gives a current list of vulnerabilities for the assessment without risking another
-    frozen batch.
+  why_correct: Passive analysis listens to the network's own traffic, so it shows the devices that communicate today,
+    including those added or replaced since commissioning, without sending anything to the controllers. Matching what it
+    sees against vendor advisories gives a current list of likely vulnerabilities; devices that stay quiet, or versions the
+    traffic does not reveal, are then confirmed from engineering records rather than by another risky scan.
   why_not:
     A: A lab copy lets the team scan freely without touching production, but a copy built to the commissioning design leaves
       out the devices engineers have added or replaced since, so its results would not describe the network as it is.
