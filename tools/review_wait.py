@@ -3,6 +3,7 @@ from datetime import datetime
 from hashlib import sha256
 from zoneinfo import ZoneInfo
 import json
+import os
 import re
 import subprocess
 import sys
@@ -15,6 +16,7 @@ OWNER = "nunov00"
 def read(path):
     data = subprocess.check_output(
         ["gh", "api", "--method", "GET", f"repos/{REPO}/{path}"],
+        env={k: v for k, v in os.environ.items() if k != "DISCUSSION_LIMITS"},
         timeout=15, stderr=subprocess.DEVNULL,
     )
     return json.loads(data)
@@ -23,6 +25,15 @@ def read(path):
 def require(ok):
     if not ok:
         raise ValueError("unverified")
+
+
+def limits():
+    """Read the batch's verified thresholds from the trusted caller."""
+    raw = os.environ["DISCUSSION_LIMITS"]
+    require(re.fullmatch(r"[1-9][0-9]*(?: [1-9][0-9]*){2}", raw))
+    normal, useful, maximum = map(int, raw.split())
+    require(normal < useful < maximum and not (normal % 2 or useful % 2 or maximum % 2))
+    return useful // 2, maximum // 2
 
 
 def check_comment(c, app, first):
@@ -34,6 +45,8 @@ def check_comment(c, app, first):
 
 def check_history(pr, sha, base, n, comments, reviews):
     """Match the entire sequence, including prior heads and the lead's follow-up scope."""
+    useful, maximum = limits()
+    require(0 < len(comments) <= 2 * maximum)
     require(len(reviews) == n and len(comments) in (2*n, 2*n+1))
     require(len({c["id"] for c in comments}) == len(comments))
     require(len({r["id"] for r in reviews}) == n)
@@ -47,6 +60,8 @@ def check_history(pr, sha, base, n, comments, reviews):
             lines = request["body"].splitlines()
             for line, prefix in ((lines[1], "Issue: "), (lines[2], "Verify: ")):
                 require(line.startswith(prefix) and line[len(prefix):].strip())
+            if i > useful:
+                require(lines[3] == "Authorised by initiating lead")
         if i > n:
             break
         review, receipt = reviews[i-1], comments[2*i-1]
@@ -77,7 +92,9 @@ def wait(pr, sha, base, get=read, now=time.monotonic, sleep=time.sleep, seconds=
         require(p["base"]["ref"] == "main" and p["base"]["sha"] == base and p["head"]["sha"] == sha)
 
     try:
-        require(1 <= round_no <= 5 and pr > 0 and 0 < seconds <= 720 and sha != base)
+        _, maximum = limits()
+        require(type(round_no) is int and 1 <= round_no <= maximum)
+        require(pr > 0 and 0 < seconds <= 720 and sha != base)
         require(all(re.fullmatch("[0-9a-f]{40}", x) for x in (sha, base)))
         deadline = now() + seconds
         check_pr()
@@ -112,6 +129,9 @@ def wait(pr, sha, base, get=read, now=time.monotonic, sleep=time.sleep, seconds=
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 5 or not sys.argv[1].isdigit() or sys.argv[4] not in ("1", "2", "3", "4", "5"):
+    if len(sys.argv) != 5 or not all(re.fullmatch("[1-9][0-9]*", s) for s in (sys.argv[1], sys.argv[4])):
         sys.exit(2)
-    sys.exit(wait(int(sys.argv[1]), sys.argv[2], sys.argv[3], round_no=int(sys.argv[4])))
+    try:
+        sys.exit(wait(int(sys.argv[1]), sys.argv[2], sys.argv[3], round_no=int(sys.argv[4])))
+    except ValueError:
+        sys.exit(2)

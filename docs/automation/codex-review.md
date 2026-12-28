@@ -11,8 +11,10 @@ main, labelled `daily-batch`, titled `Content: daily batch <YYYY-MM-DD>`
 for today's Swiss date. A GitHub event is only a wake-up. Verify the
 complete conversation and all reviews against the runbook and
 [delivery checks](../../tools/review_wait.py) on trusted main. Require
-a single outstanding unedited Claude request, sequential round 1–5,
-current head, original base, and an intact history of verified pairs.
+a single outstanding unedited Claude request, the next consecutive round
+within the pinned limits, current head, original base and an intact history
+of verified pairs. Check every follow-up's issue and test, including explicit
+lead authorisation on each pair where required, before assigning a reviewer.
 Require the owner account **and** native Claude app attribution on the
 request. Validate each prior receipt using native Codex app attribution.
 No action on stale, duplicate, cancelled, edited, late or uncertain work.
