@@ -11,17 +11,17 @@ options:
   D: Fail over after responders confirm the site is clean
 answer: D
 explanation:
-  why_correct: A continuous replica copies whatever is on production, including the attackers' foothold, and a three-week
-    intrusion means any recent copy may carry it too. Making failover in a cyber incident wait until the response team has
+  why_correct: A continuous replica copies whatever is on production, so it may carry the attackers' persistence, and after
+    a three-week intrusion they may also still have a way in; any recent copy may carry the same. Making failover in a cyber incident wait until the response team has
     checked the target for the attackers' persistence and for access paths they could still use links the continuity plan
     to the incident plan, so recovery does not restore the attackers along with the services.
   why_not:
-    A: Restoring from backup avoids the live replica, but the latest backup was taken while the attackers were already inside,
-      so it can bring back the same foothold without anyone checking.
+    A: Restoring from backup avoids the live replica, but unless it predates the three-week intrusion it may hold the same
+      persistence, and restoring does not check whether the attackers can still get in.
     B: A delayed replica is a sound defence when encryption is noticed within a day, but here the attackers had been inside
-      for three weeks, so a copy one day old still carries their access.
-    C: Separate accounts protect the site from stolen production credentials, but replication copies the compromised systems
-      themselves, so the attackers' foothold arrives with the data.
+      for three weeks, so a copy one day old may still carry their persistence, and their access paths are not checked.
+    C: Separate accounts protect the site from stolen production credentials, but replication can copy persistence planted
+      in the systems themselves, and other ways in are not checked, so failover can still restore the attackers.
 status: published
 outline_version: '2026-11-03'
 sample: false
