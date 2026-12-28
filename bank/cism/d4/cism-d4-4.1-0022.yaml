@@ -1,0 +1,28 @@
+id: cism-d4-4.1-0022
+subdomain: '4.1'
+difficulty: hard
+stem: In a ransomware exercise at a logistics firm, the continuity team failed over to the recovery site within its two-hour
+  target, and the restored services were encrypted again within hours. The recovery site is a continuous replica of production,
+  and the scenario's attackers had been inside the network for three weeks. Which change to the plans would BEST address this?
+options:
+  A: Restore from the latest backup instead of failing over
+  B: Replicate to the recovery site with a 24-hour delay
+  C: Give the recovery site admin accounts separate from production
+  D: Fail over after responders confirm the site is clean
+answer: D
+explanation:
+  why_correct: A continuous replica copies whatever is on production, including the attackers' foothold, and a three-week
+    intrusion means any recent copy may carry it too. Making failover in a cyber incident wait until the response team has
+    confirmed the target is free of the attackers' presence links the continuity plan to the incident plan, so recovery does
+    not restore the attackers along with the services.
+  why_not:
+    A: Restoring from backup avoids the live replica, but last night's backup was taken while the attackers were already inside,
+      so it can bring back the same foothold without anyone checking.
+    B: A delayed replica is a sound defence when encryption is noticed within a day, but here the attackers had been inside
+      for three weeks, so a copy one day old still carries their access.
+    C: Separate accounts protect the site from stolen production credentials, but replication copies the compromised systems
+      themselves, so the attackers' foothold arrives with the data.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance: { generated_by: claude, run_id: 2026-12-28-daily-cism, check_verdict: pending }

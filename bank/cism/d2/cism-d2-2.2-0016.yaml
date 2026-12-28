@@ -1,0 +1,30 @@
+id: cism-d2-2.2-0016
+subdomain: '2.2'
+difficulty: hard
+stem: Staff at a consulting firm paste client documents into a free public AI chatbot to draft reports. The chatbot's terms
+  let its provider keep and learn from what users enter. Partners credit the tool with large time savings, and staff already
+  know the firm's rules on client data. Which response should the information security manager recommend?
+options:
+  A: Provide an approved AI tool that does not keep users' inputs
+  B: Block access to public AI chatbots from firm devices
+  C: Train staff on handling client data in AI tools
+  D: Allow the chatbot for documents with client names removed
+answer: A
+explanation:
+  why_correct: The risk comes from client content being kept by an outside provider, while the business values the time the
+    tool saves. An approved tool that does not keep inputs keeps the benefit and removes the retention that creates the risk,
+    so staff have no reason to keep using the public one.
+  why_not:
+    B: Blocking stops use of the public tools on firm devices, but partners value the time savings, so staff are likely to
+      move to personal devices, where the firm sees and controls even less.
+    C: Training helps where staff do not know the rules, but they already know them and use the tool anyway, so more training
+      does not change the choice they are making.
+    D: Removing names keeps the tool's benefit, but client documents hold confidential content beyond names, and the provider
+      would still keep that content under its terms.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

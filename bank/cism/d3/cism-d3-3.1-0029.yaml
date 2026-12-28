@@ -1,0 +1,30 @@
+id: cism-d3-3.1-0029
+subdomain: '3.1'
+difficulty: hard
+stem: A retail bank's mobile app team ships a release every week, and its developers take secure coding training each year.
+  Each yearly penetration test still finds new injection and input-handling flaws in code written since the previous test,
+  and fixing them takes weeks of rework. Which control would BEST address this?
+options:
+  A: Penetration tests each quarter instead of each year
+  B: Code scanning for these flaws in the build pipeline
+  C: A public bug bounty programme for the mobile app
+  D: Hands-on injection workshops for the app developers
+answer: B
+explanation:
+  why_correct: The flaws are found months after they are written, when many weekly releases have been built on them. Scanning
+    code for these flaw types in the build pipeline catches them in the release that introduces them, when fixing is cheapest,
+    and it keeps pace with weekly releases.
+  why_not:
+    A: Quarterly tests find flaws sooner, but still many weekly releases after the code was written, so the rework remains
+      large.
+    C: A bug bounty adds continuous outside testing, but researchers find flaws in released apps, after customers are exposed
+      and further code has been built on them.
+    D: Better training may reduce mistakes, but the developers are already trained each year and the flaws keep appearing;
+      training does not catch the flaws that still get written.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

@@ -1,0 +1,27 @@
+id: cism-d3-3.2-0032
+subdomain: '3.2'
+difficulty: hard
+stem: A bank's supplier reviews rate each of its three card-processing suppliers as low risk, and each supplier's recovery
+  plan meets the bank's targets. A new mapping of the suppliers' own providers shows that the three run in the same region
+  of one cloud provider. What should the information security manager do FIRST?
+options:
+  A: Require each supplier to add a second cloud region
+  B: Obtain the cloud provider's independent assurance reports
+  C: Raise each supplier's risk rating to reflect the shared host
+  D: Assess the impact of losing the three suppliers at once
+answer: D
+explanation:
+  why_correct: Each supplier was judged on its own, and each recovery plan assumes the others keep running. A shared region
+    means one outage could stop card processing across the three together, so the bank first needs to know what that combined
+    loss would do to its services before choosing a response.
+  why_not:
+    A: A second region may be the eventual answer, but demanding it of three suppliers is costly and slow, and it comes before
+      the bank knows whether the combined impact exceeds its tolerance.
+    B: The provider's reports describe its controls, but the concern is that one regional failure hits the three suppliers together,
+      which reports on control operation do not measure.
+    C: Re-rating each supplier still assesses them one at a time, so the bank would not learn what it faces if the three fail
+      together.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance: { generated_by: claude, run_id: 2026-12-28-daily-cism, check_verdict: pending }

@@ -1,0 +1,30 @@
+id: cism-d3-3.1-0031
+subdomain: '3.1'
+difficulty: hard
+stem: Attackers took over the mailboxes of three finance staff at a logistics firm. Each entered a password on a convincing
+  copy of the sign-in page, then approved the push prompt that the fake page triggered in real time. The attackers signed
+  in through a local internet provider. Which control would BEST prevent a repeat?
+options:
+  A: Push prompts that require typing a number shown at sign-in
+  B: Sign-in permitted only from the firm's home country
+  C: Hardware security keys bound to the real sign-in site
+  D: Targeted phishing simulations and training for finance staff
+answer: C
+explanation:
+  why_correct: The fake page relayed each sign-in to the real site as it happened, so anything the user could read, type or
+    approve could be passed on. A security key bound to the real site will not complete a sign-in for a page at another address,
+    so the relay fails even when the user is fooled.
+  why_not:
+    A: Number matching stops users approving prompts they did not start, but these users did start a sign-in, and the fake
+      page can show them the number the real site displays, so they would type it in.
+    B: A country limit blocks sign-ins from abroad, but these attackers came through a local provider, so the rule would have
+      let them in.
+    D: Training reduces how often staff are fooled, but the copy was convincing, and the protection would still depend on
+      each person spotting the fake every time.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

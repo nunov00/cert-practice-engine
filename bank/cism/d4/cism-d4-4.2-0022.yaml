@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0022
+subdomain: '4.2'
+difficulty: hard
+stem: After a ransomware incident at a building society, the operations team says little in the lessons-learned review. After
+  the previous review, a team lead was disciplined over its findings. The open question is why responders took four hours
+  to isolate the first infected server. What should the information security manager do?
+options:
+  A: Have internal audit lead the review to make it independent
+  B: Hold confidential one-to-one interviews with the responders
+  C: Agree that the review's findings will not be used for discipline
+  D: Rebuild the timeline from system logs and tickets instead
+answer: C
+explanation:
+  why_correct: Staff are silent because the last review's findings led to discipline, so they fear what the findings will
+    be used for. Agreeing that this review's findings will not feed disciplinary action removes that fear at its source, so
+    responders can explain the decisions that slowed isolation and the process can be fixed.
+  why_not:
+    A: Independence helps when a review might be biased, but the problem here is fear of consequences, and a review led by
+      internal audit is likely to feel more like an inquiry, not less.
+    B: Confidential interviews make it easier to speak, but what is said still feeds findings that staff have seen lead to
+      discipline, so the reason for their silence remains.
+    D: Logs and tickets show when isolation happened, but the open question is why responders acted as they did, which only
+      the people involved can explain.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

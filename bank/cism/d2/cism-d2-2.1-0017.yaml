@@ -1,0 +1,27 @@
+id: cism-d2-2.1-0017
+subdomain: '2.1'
+difficulty: hard
+stem: A charity with a two-person IT team is carrying out its first information security risk assessment, and the board wants
+  the results within six weeks. Its asset inventory lists about 400 items, and the team believes it misses several cloud services.
+  Which approach should the information security manager take to identify risks?
+options:
+  A: Build scenarios around the processes the charity depends on most
+  B: Work through a published threat catalogue item by item
+  C: Start from the findings of an external vulnerability scan
+  D: Rate each inventoried asset by its value to the charity
+answer: A
+explanation:
+  why_correct: With two people, six weeks and an inventory with known gaps, the assessment has to start where the largest
+    risks are likely to be. Scenarios built around the processes the charity relies on most, such as fundraising and donor
+    payments, cover the systems those processes use, listed or not, and give the board results it can act on in time.
+  why_not:
+    B: A full catalogue is thorough and suits a mature team, but working through every item with two people would not finish
+      in six weeks, and most items would not matter much to the charity.
+    C: A scan is quick, but it finds technical weaknesses in internet-facing systems only and says nothing about which matter
+      to the charity's work.
+    D: Asset-based rating is a standard method, but rating 400 items is too much for two people in six weeks, and the cloud
+      services missing from the inventory would not be assessed at all.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance: { generated_by: claude, run_id: 2026-12-28-daily-cism, check_verdict: pending }

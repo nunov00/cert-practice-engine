@@ -1,0 +1,27 @@
+id: cism-d4-4.1-0023
+subdomain: '4.1'
+difficulty: hard
+stem: A media group reviews its incident response plan every January. In May it moved email and file storage to a cloud suite.
+  During a phishing incident in June, responders found that the plan's containment steps still referred to the retired on-premises
+  mail servers. What should the information security manager change to prevent this?
+options:
+  A: Review the plan each quarter instead of each year
+  B: Trigger plan updates from changes approved in change management
+  C: Exercise the plan with responders after each annual review
+  D: Assign each playbook to a named owner in IT operations
+answer: B
+explanation:
+  why_correct: The plan fell out of date because a major change to the systems it covers happened between scheduled reviews.
+    Linking plan updates to the change management process means a change that affects response, such as a mail migration,
+    leads to the plan being updated when it happens, not at the next calendar date.
+  why_not:
+    A: Quarterly reviews shorten the gap, but a change made in May would still wait for the July review, and the June incident
+      would have found the same outdated steps.
+    C: An exercise after the January review tests the plan as it stood in January, months before the migration that made it
+      wrong.
+    D: A named owner gives the playbooks someone accountable for them, but without a link to changes that owner still learns
+      of a migration by chance or at the next review.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance: { generated_by: claude, run_id: 2026-12-28-daily-cism, check_verdict: pending }

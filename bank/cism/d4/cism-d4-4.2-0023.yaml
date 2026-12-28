@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0023
+subdomain: '4.2'
+difficulty: hard
+stem: Malware is spreading across a water company's office network, and analysts see infected machines probing the link to
+  the treatment-plant control network. The link carries only daily production reports, which staff can send another way for
+  at least a week. What should the incident manager do FIRST?
+options:
+  A: Disconnect the link between the office and control networks
+  B: Isolate infected office machines as analysts identify them
+  C: Limit traffic on the link to the daily report transfers
+  D: Monitor the control network closely for signs of infection
+answer: A
+explanation:
+  why_correct: Infected machines are already probing the path into the systems that run water treatment, where an infection
+    could harm public safety. The link is not needed, because the reports can go another way for a week, so cutting it closes
+    the path completely at almost no cost to the business while the office infection is dealt with.
+  why_not:
+    B: Isolating infected machines is sound containment for the office network, but the malware is spreading faster than machines
+      can be found, and the ones not yet found can keep probing the control network.
+    C: Narrowing traffic to what the business needs is the right containment when a link must stay up, but this link is not
+      needed for a week, so keeping even the report transfers open leaves a path for no gain.
+    D: Closer monitoring would show an infection reaching the control network, but only after it has crossed, when the path
+      could be closed beforehand at little cost.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

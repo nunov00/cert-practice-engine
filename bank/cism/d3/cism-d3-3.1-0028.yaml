@@ -1,0 +1,30 @@
+id: cism-d3-3.1-0028
+subdomain: '3.1'
+difficulty: hard
+stem: A 150-person engineering firm has won a defence contract that requires round-the-clock intrusion monitoring, and only
+  staff based in the country may access its security logs. The firm's three IT staff work office hours. Which monitoring approach
+  should the information security manager recommend?
+options:
+  A: In-house monitoring tools with an IT staff on-call rota
+  B: A new in-house analyst team working in shifts
+  C: A managed detection service staffed from global centres
+  D: A managed detection service staffed within the country
+answer: D
+explanation:
+  why_correct: Round-the-clock monitoring needs people watching at all hours, which three office-hours staff cannot provide
+    and which a 150-person firm cannot staff economically on its own. A managed service spreads that cost across many clients,
+    and staffing it within the country meets the contract's rule on who may access the logs.
+  why_not:
+    A: An on-call rota answers alerts out of hours, but nobody watches between alerts, and three people covering every night
+      and weekend is neither sustainable nor the continuous monitoring the contract requires.
+    B: Shifts around the clock need several analysts, a cost out of proportion for a 150-person firm when a shared service
+      can give the same coverage.
+    C: A follow-the-sun service gives continuous coverage at shared cost, but its analysts outside the country would access
+      the logs, which the contract does not allow.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pending

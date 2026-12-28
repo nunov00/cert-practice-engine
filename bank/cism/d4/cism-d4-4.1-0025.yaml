@@ -1,0 +1,26 @@
+id: cism-d4-4.1-0025
+subdomain: '4.1'
+difficulty: hard
+stem: A bank's incident response plan has desktop support reimage a compromised laptop within an hour to limit spread. The
+  bank has now started an insider-fraud programme, and HR and legal expect to act against staff on what incident investigations
+  find. Which change to the plan is MOST needed?
+options:
+  A: Image the disk before reimaging when an insider is suspected
+  B: Keep laptop logs in a central store for a full year
+  C: Retain a forensic firm to collect evidence on request
+  D: Have legal approve each laptop reimage beforehand
+answer: A
+explanation:
+  why_correct: Disciplinary or legal action needs evidence that survives and can be shown to be intact, and the one-hour reimage
+    destroys what is on the disk. Taking a forensic image, with a record of who handled it, before reimaging in suspected insider
+    cases keeps that evidence while other incidents are still contained quickly.
+  why_not:
+    B: Central logs help reconstruct activity, but files, browser history and other artefacts on the disk are not in them,
+      and the reimage still wipes those within the hour.
+    C: A forensic firm collects evidence well, but it arrives after the plan has already reimaged the laptop within an hour.
+    D: Legal approval would protect evidence, but it slows containment of every compromised laptop, most of which involve no
+      insider.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance: { generated_by: claude, run_id: 2026-12-28-daily-cism, check_verdict: pending }
