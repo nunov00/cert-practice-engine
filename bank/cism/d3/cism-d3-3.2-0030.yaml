@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0030
+subdomain: '3.2'
+difficulty: hard
+stem: A hospital group's scheduling service is run by a supplier whose latest independent assurance report has a clean opinion.
+  Internal audit found former staff still able to log in months after leaving. The supplier points out that its report lists
+  removing leavers among several controls that customers must operate themselves. What should the information security manager
+  do?
+options:
+  A: Add the scheduling service to the group's leaver process
+  B: Make removing leavers' access a supplier duty in the contract
+  C: Review the supplier's report against group requirements yearly
+  D: Assign owners at the group for each customer control listed
+answer: D
+explanation:
+  why_correct: The supplier's clean opinion depends on customers running their share of the controls, and removing leavers
+    is only one of several the report assigns to the group. Giving each listed customer control an owner at the group closes
+    the leaver gap and the others of the same kind before they fail too.
+  why_not:
+    A: Adding the service to the leaver process fixes the failure audit found, but the report lists several other customer
+      controls, and nothing in this change makes anyone at the group run them.
+    B: The supplier does not know who has left the group, so it would still depend on the group telling it, and the other
+      customer controls in the report would stay with the group regardless.
+    C: A yearly review against requirements checks the supplier's side of the report, but the failure here sits in the controls
+      the report leaves to the group.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

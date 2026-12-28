@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0021
+subdomain: '4.2'
+difficulty: hard
+stem: A logistics firm has rebuilt its dispatch servers from clean images after an intrusion. Investigators have worked through
+  every log that exists without finding how the attacker first got in, but they know the attacker's tools and command servers.
+  Drivers have been idle for two days. What should the incident manager recommend?
+options:
+  A: Keep dispatch offline until investigators find the entry point
+  B: Restore dispatch and hunt for the attacker's known tools and servers
+  C: Restore dispatch once the rebuilt servers pass a penetration test
+  D: Restore dispatch one region at a time over the coming week
+answer: B
+explanation:
+  why_correct: The logs that could show the entry point have been exhausted, so waiting will not reveal it, while idle drivers
+    cost the business every day. What the team does know is how the attacker operates once inside. Restoring service while
+    watching closely for those tools and command servers lets the business run and gives early warning if the attacker returns
+    by the route nobody found.
+  why_not:
+    A: Finding the entry point first is the safer course when it can still be found, but every log that could show it has
+      already been examined, so the wait has no end and the drivers stay idle.
+    C: A penetration test checks the rebuilt servers for weaknesses, but nothing shows the attacker came in through those
+      servers, so a clean result says little about the route that was used, and it delays the restore.
+    D: A staged restore limits how much is exposed at once, but most drivers stay idle for days, and it gives no better view
+      of the attacker returning than a full restore would.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

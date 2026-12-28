@@ -1,0 +1,33 @@
+id: cism-d2-2.1-0018
+subdomain: '2.1'
+difficulty: medium
+stem: To inform its risk assessment, a dairy wants to identify the vulnerabilities in its production control network. Active
+  scans there have frozen controllers in the middle of a batch, and engineers have added and replaced devices since the
+  network was commissioned. Which approach should the information security manager use?
+options:
+  A: Active scans of a lab copy built to the commissioning design
+  B: Vendor advisories checked against the commissioning asset list
+  C: A penetration test of the control network by OT specialists
+  D: Passive traffic analysis checked against vendor advisories
+answer: D
+explanation:
+  why_correct: Passive analysis listens to the network's own traffic, so it shows the devices that communicate today,
+    including those added or replaced since commissioning, without sending anything to the controllers. Matching what it
+    sees against vendor advisories gives a current list of likely vulnerabilities; devices that stay quiet, or versions the
+    traffic does not reveal, are then confirmed from engineering records rather than by another risky scan.
+  why_not:
+    A: A lab copy lets the team scan freely without touching production, but a copy built to the commissioning design leaves
+      out the devices engineers have added or replaced since, so its results would not describe the network as it is.
+    B: Matching advisories to an asset list is a safe, low-effort method, but the commissioning list no longer matches the
+      network after the devices added and replaced since, so the vulnerabilities of those devices would be missed.
+    C: OT specialists test with care, but a penetration test still sends active traffic to live controllers, the kind of
+      probing that has already frozen them in the middle of a batch.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

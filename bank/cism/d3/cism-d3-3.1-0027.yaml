@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0027
+subdomain: '3.1'
+difficulty: hard
+stem: A pharmaceutical firm's researchers email trial data to about 30 partner labs, often on the day results arrive. Last
+  month a researcher sent unblinded results to the wrong lab after clicking through the warning the firm shows for external
+  recipients. Which control would BEST prevent a repeat?
+options:
+  A: Manager approval of outbound email carrying trial data
+  B: Automatic encryption of trial data sent to outside labs
+  C: A sharing portal showing each lab only its own studies
+  D: A send delay that asks senders to reconfirm recipients
+answer: C
+explanation:
+  why_correct: The error was choosing the wrong recipient, and the warning shown at the moment of sending did not stop it.
+    A portal that links each lab to its own studies takes the choice of recipient out of each send, so data can reach only
+    the lab entitled to it, and researchers can still share on the day results arrive.
+  why_not:
+    A: Approval adds a second person, but it slows same-day sharing with 30 labs, and a manager checking an address is no
+      better placed than the sender to notice that it belongs to the wrong lab.
+    B: Encryption protects the data in transit, but it is encrypted for whoever was addressed, so the wrong lab can still
+      open it.
+    D: Reconfirming recipients is another prompt at the moment of sending, and the researcher had already clicked through
+      such a warning. Prompts that appear on every send soon become routine.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

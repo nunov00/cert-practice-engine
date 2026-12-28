@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0016
+subdomain: '2.1'
+difficulty: hard
+stem: A fintech deploys changes to its payments app dozens of times a day, and the app's risk assessment is updated each
+  year. Last quarter, a new feature let partners pull any customer's records through an API, as designed, and the pipeline's
+  automated security scans raised nothing. How should the information security manager keep risk identification current?
+options:
+  A: Update the app's risk assessment each quarter
+  B: Add dynamic testing of the API to the pipeline
+  C: Threat-model each change that alters data access or flows
+  D: Penetration-test the app before each major release
+answer: C
+explanation:
+  why_correct: The exposure came from what the feature was designed to do, so it was a design decision, not a coding flaw.
+    Threat-modelling the changes that alter who can reach which data, as they are designed, finds risks of that kind at the
+    pace the app changes, without assessing every one of the many small deployments.
+  why_not:
+    A: Quarterly updates lag less than yearly ones, but the app changes dozens of times a day, so a risky feature can still
+      be live for months before the next update.
+    B: Dynamic tests can check access limits once someone has specified them, but here the broad access was the design
+      itself, so tests built from that design would pass it, as the pipeline's scans did.
+    D: A penetration test can find design weaknesses, but a risky design change like this one ships in the daily flow of
+      deployments without waiting for a major release, so it can be live long before the next test.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

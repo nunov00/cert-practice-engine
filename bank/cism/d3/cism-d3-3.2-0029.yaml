@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0029
+subdomain: '3.2'
+difficulty: hard
+stem: An energy retailer's monthly report to the executive committee shows the mean time to patch critical flaws falling to
+  nine days. Yet its last two intrusions came through internet-facing servers whose critical flaws had been open for months.
+  Which measure should the information security manager report instead?
+options:
+  A: Mean days to patch critical flaws on internet-facing servers
+  B: Age of the oldest open critical flaw on any server
+  C: Share of internet-facing servers past the critical patch deadline
+  D: Share of servers in the estate past the critical patch deadline
+answer: C
+explanation:
+  why_correct: The intrusions came through internet-facing servers left unpatched for months while the average looked good.
+    The share of internet-facing servers past the deadline shows how much of the most exposed estate is overdue, and a few
+    long-open servers cannot hide behind many quick fixes.
+  why_not:
+    A: Narrowing the mean to internet-facing servers fixes the scope but not the averaging, so many quick fixes can still hide
+      the few servers left open for months, as happened here.
+    B: The oldest flaw flags the worst single case, but it may sit on an internal server, and one figure does not show how
+      many exposed servers are overdue.
+    D: Counting overdue servers is the right kind of measure, but across the whole estate the internet-facing servers are diluted
+      by many internal ones, so their overdue share can stay hidden.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

@@ -1,0 +1,34 @@
+id: cism-d1-1.1-0011
+subdomain: '1.1'
+difficulty: medium
+stem: After a costly breach, a manufacturer's CEO proposes making the information security manager accountable for all cyber
+  risk. Its 12 business units take dozens of cyber risk decisions each month. The breach followed one unit head accepting
+  a known weakness on the shared network, which put other units' operations at risk. What should the information security
+  manager recommend?
+options:
+  A: Unit heads own their risks, with security sign-off on each acceptance
+  B: Unit heads own their risks, with acceptances logged in a group register
+  C: A CEO-chaired committee owns cyber risk on behalf of the units
+  D: Unit heads own their risks, escalating those above set impact limits
+answer: D
+explanation:
+  why_correct: Those who run the business should own its risks, so the CEO's proposal would put decisions about operations
+    with someone who does not run them. The breach came from a unit head accepting a risk whose impact fell on other units,
+    which was beyond what one unit should decide alone. Impact limits leave routine decisions with unit heads and send those
+    with wider or larger impact up to someone with authority over all the affected units.
+  why_not:
+    A: Security sign-off adds an expert check, but dozens of decisions a month from 12 units would queue for one function,
+      and the manager would in effect be deciding the units' risks, which the CEO's proposal shows is the wrong place for them.
+    B: A group register makes acceptances visible, which helps oversight, but the unit head still decides alone. A register
+      would have recorded the shared-network decision without anyone with authority over the other units weighing it first.
+    C: A CEO-chaired committee keeps decisions with business leadership, but dozens of decisions a month would queue for it,
+      and taking ownership away from unit heads removes it from the people who run the operations and know their risks.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

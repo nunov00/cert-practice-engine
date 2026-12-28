@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0028
+subdomain: '3.2'
+difficulty: hard
+stem: A retailer reviews its firewall rules each quarter. Twice this year, a rule approved for a short supplier project exposed
+  a database to the internet and stayed open for weeks after the project ended, until the next quarterly review removed it.
+  Which change would BEST prevent a repeat?
+options:
+  A: Alerts on rules still active after their approved end date
+  B: Firewall rule reviews held monthly instead of quarterly
+  C: Weekly external scans for databases reachable from the internet
+  D: Security sign-off on each new rule allowing internet access
+answer: A
+explanation:
+  why_correct: The rules were legitimate while the projects ran; the exposure came from them outliving the projects they were
+    approved for. Alerting on rules still active past their approved end date catches each one when its approval lapses, for
+    any kind of rule, without waiting for a review cycle.
+  why_not:
+    B: Monthly reviews shorten the window but still leave a rule open for up to a month after its project ends, and they triple
+      the review effort spent mostly on rules that are fine.
+    C: External scans detect exposed databases, but they flag them during the approved project as well, cannot tell an approved
+      rule from an expired one, and see only the services they are built to look for.
+    D: Sign-off adds scrutiny when a rule is created, but these rules were needed for approved projects and would pass it; the
+      failure came after the projects ended.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

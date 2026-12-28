@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0017
+subdomain: '2.2'
+difficulty: medium
+stem: A housing association's tenant portal will go live with a known weakness, rated within appetite, that a later release
+  will fix. The project manager asks the information security manager to sign the risk acceptance. At go-live the portal passes
+  to the tenancy services department and the project closes. The project's sponsor is the finance director. Who should sign
+  the acceptance?
+options:
+  A: The finance director
+  B: The information security manager
+  C: The head of tenancy services
+  D: The project manager
+answer: C
+explanation:
+  why_correct: The weakness stays after the project closes, in a portal that tenancy services will run and depend on. Acceptance
+    should be signed by the person who will own the risk for as long as it exists, so the head of tenancy services, with the
+    security manager's assessment in front of them.
+  why_not:
+    A: A sponsor normally accepts risks to the project, but this one outlasts it, and the finance director will have no role
+      in running the portal once it passes to tenancy services.
+    B: The security manager assesses the risk and advises, but signing would make the security function own a business risk
+      in a service it does not run.
+    D: The project manager manages risks during delivery, but the project closes at go-live, leaving the acceptance with no
+      one in a position to keep track of it.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

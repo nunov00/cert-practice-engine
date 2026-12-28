@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0015
+subdomain: '2.2'
+difficulty: medium
+stem: A broadband provider can fund one security treatment this year. Its board accepts service outages of up to a day but
+  has almost no appetite for loss of personal data. The register's highest-rated risk is ransomware on the billing portal,
+  which can be restored within a day. A lower-rated risk is theft of customers' bank details from a supplier's file-transfer
+  server. Which treatment should the information security manager recommend?
+options:
+  A: Faster ransomware recovery for the billing portal
+  B: Endpoint detection across the provider's own network
+  C: Insurance against fines for personal data breaches
+  D: A secured channel for sending bank details to the supplier
+answer: D
+explanation:
+  why_correct: Treatment priority follows appetite, not the rating alone. A billing outage that can be restored within a day
+    sits inside what the board accepts, while theft of bank details is a loss of personal data, where the board's appetite
+    is close to none. Moving those transfers to a secured channel treats the risk that is outside appetite.
+  why_not:
+    A: The billing risk has the highest rating, but the portal can be restored within the day the board accepts, so faster
+      recovery spends the only budget on a risk already within appetite.
+    B: Endpoint detection can lower several risks at once, but the bank details sit on a supplier's server, outside the provider's
+      own network, so it does not reach the risk that exceeds appetite.
+    C: Insurance can move part of the cost of fines, but the board has almost no appetite for the data loss itself, and a
+      policy leaves the chance of theft unchanged.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

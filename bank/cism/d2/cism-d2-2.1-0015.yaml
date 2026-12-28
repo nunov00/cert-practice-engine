@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0015
+subdomain: '2.1'
+difficulty: hard
+stem: A city council is building a data lake that links its parking permit, library loan and waste collection records by
+  resident. Each source system was assessed separately and rated low risk, and the lake will run on the council's standard
+  cloud platform. How should the information security manager assess the data lake?
+options:
+  A: Rate it at the highest rating of its source systems
+  B: Assess the impact of disclosing the linked resident profiles
+  C: Reassess each source system before its data is linked
+  D: Assess the lake's platform against the security baseline
+answer: B
+explanation:
+  why_correct: Linking records by resident creates something no source holds alone, such as where a person lives, what they
+    read and where they park, so its impact if disclosed can be far higher than any source's. The lake has to be assessed as
+    a new asset on what the linked profiles would reveal, not on its inputs.
+  why_not:
+    A: Taking the highest source rating is a common shortcut, but every source here is rated low, so it would rate the lake
+      low and miss what linking the records adds.
+    C: The source systems are not changing; reassessing them repeats work already done and still does not look at the combined
+      data.
+    D: Checking the platform against the baseline confirms its controls, but it does not say how sensitive the linked data
+      is, which decides whether those controls are enough.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

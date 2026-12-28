@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0026
+subdomain: '4.1'
+difficulty: hard
+stem: An online retailer's three security analysts work weekday office hours. Its last two intrusions began on Friday nights,
+  and the warning signs in each were a different mix of low-severity alerts, which meant something only when an analyst
+  read them together on Monday. The budget covers about the cost of one more analyst. What should the information security
+  manager do?
+options:
+  A: Write correlation rules that page an on-call analyst
+  B: Hire one analyst to cover evenings and weekends
+  C: Contain hosts automatically on high-severity alerts
+  D: Contract a managed service for round-the-clock monitoring
+answer: D
+explanation:
+  why_correct: The intrusions were spotted only when a person read mixed low-severity alerts together, and nobody does that
+    outside office hours. A managed detection service spreads the cost of round-the-clock analysts across many clients, so
+    for about the price of one hire it puts people on the alerts every hour of the week.
+  why_not:
+    A: Correlation rules can page someone outside hours, but they catch patterns written in advance, and each intrusion showed
+      a different mix of alerts that only an analyst reading them together recognised.
+    B: One more analyst adds people, but evenings and weekends are far more hours than one person can work, so most of that
+      time would still go unwatched.
+    C: Automatic containment acts out of hours, but the warning signs here were low-severity alerts, which it would not act
+      on.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

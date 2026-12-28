@@ -36,7 +36,7 @@ market; every row is *to verify* until a daily run checks it).
 
 | Rank | Exam (issuer) | Format | Demand | Fit | Calib. | Pay | Synergy | Total | Checked |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | CISM (ISACA) | 150 MCQ, 4 domains (18/20/33/29%, outline in force since 2026-11-03) | 5 | 5 | 5 | 5 | 5 | 30 | 2026-12-07 |
+| 1 | CISM (ISACA) | 150 MCQ, 4 domains (18/20/33/29%, outline in force since 2026-11-03) | 5 | 5 | 5 | 5 | 5 | 30 | 2026-12-28 |
 | 2 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-12-08 |
 | 3 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-09 |
 | 4 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
@@ -88,6 +88,13 @@ older Checked date.
   2002. The free practice quiz page is still live, described as "the same
   level of difficulty" as the official exam, with results shown after a form,
   so calibration stays at 5. Scores, total and rank unchanged.
+  Re-checked 2026-12-28: the outline page still shows 150 questions over the
+  four domains weighted 18/20/33/29%, with no "will be updated" notice or
+  further change announced, and still says "more than 107,000" holders since
+  2002. The free 10-question practice quiz is still live, meant to match the
+  exam's difficulty, with results after a form, so calibration stays at 5.
+  CISM has had a recipe on this platform since 2026-12-23; the row stays until
+  a ranking change replaces it. Scores, total and rank unchanged.
 - **CISA:** ISACA's audit exam; overlaps AAIR on risk and controls. Checked
   2026-10-19: 150 questions over five domains weighted 18/18/12/26/26%, on the
   outline in force since 2024-08-01; more than 207,000 holders since 1978, the
@@ -440,3 +447,4 @@ older Checked date.
 | 2026-12-25 | CySA+ row re-checked: V4 (CS0-004) format (max 85 questions, 165 minutes, 750/900) and weights 34/26/24/16% confirmed on the V4 page; the V3 English retirement date (2026-12-22) has passed; the official V4 practice questions page is still published; the CS0-004 exam objectives confirm multiple-choice and performance-based questions; on 2026-12-25 CyberJobs.cc counted 196 of 6,238 open postings naming CySA+, ahead of SSCP (72) and CGRC (50), so demand stays at 3; scores, total and rank unchanged | CompTIA [CySA+ V4 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/), [V4 practice questions](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/practice-questions/), [CS0-004 exam objectives](https://assets.ctfassets.net/82ripq7fjls2/7Jv57l5txHwf8jLAOsJLJy/fbd613435dca8013df644cc765d8f212/CompTIA_CySA__CS0-004_Exam_Objectives_2.0.pdf), [CyberJobs.cc certification demand](https://cyberjobs.cc/cybersecurity-certifications), [CySA+ V3 page](https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v3/) |
 | 2026-12-26 | SSCP row re-checked: outline effective 2025-10-01 and its seven domains confirmed, no outline change announced; the outline page shows the format and weights in examination tables that load in the browser (not in the page text read here), matching the CAT format (100-125 items, 2 hours) and weights in the row; the SSCP page shows no holder count; DoDM 8140.03 approval still listed; no free practice quiz or knowledge check linked, so calibration stays at 3; demand stays at 2 (72 of 6,238 postings on CyberJobs.cc, recorded in the 2026-12-25 entry); scores and total unchanged, rank 9 to 10 (CGRC now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline), [SSCP page](https://www.isc2.org/certifications/sscp), [CyberJobs.cc certification demand](https://cyberjobs.cc/cybersecurity-certifications) |
 | 2026-12-27 | CGRC row re-checked: outline effective 2024-06-15 and its seven domains confirmed, no outline change announced; weights, item count, duration and pass mark still not readable from the page text, so they rest on the 2026-11-01 check; no new holder figure since 5,000 (2026-01-14), so demand stays at 2 (50 of 6,238 postings on CyberJobs.cc, recorded in the 2026-12-25 entry) and calibration at 3; scores and total unchanged, rank 9 to 10 (SSCP now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline), [5,000 holders post](https://www.isc2.org/insights/2026/01/isc2-cgrc-credential-surpasses-5000-global-members) |
+| 2026-12-28 | CISM row re-checked: 150 questions and weights 18/20/33/29% confirmed on the outline page, no outline change announced, "more than 107,000" holders unchanged; free 10-question practice quiz still live at exam difficulty, results after a form; scores, total and rank unchanged | ISACA [CISM outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline), [CISM practice quiz](https://www.isaca.org/credentialing/cism/cism-practice-quiz) |

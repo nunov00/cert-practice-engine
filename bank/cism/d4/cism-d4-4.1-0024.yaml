@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0024
+subdomain: '4.1'
+difficulty: hard
+stem: A chemical manufacturer is extending its corporate incident response plan to its plant control systems. The plan's standard
+  containment step isolates an infected host from the network straight away. Plant engineers warn that cutting some controllers
+  off mid-batch can leave a reaction in an unsafe state. What should the information security manager do FIRST?
+options:
+  A: Require the plant manager's approval before isolating plant hosts
+  B: Exclude plant control systems from the plan's isolation step
+  C: Agree safe containment steps for each system with plant engineers
+  D: Retain a response firm that specialises in industrial control systems
+answer: C
+explanation:
+  why_correct: Isolation is the right move for office hosts but can create a safety hazard on some controllers. Working out
+    with the engineers, before any incident, which containment options are safe for each kind of plant system gives responders
+    choices that limit the attack without endangering the process, and it is the basis for any approval step or outside help.
+  why_not:
+    A: An approval step adds the plant's judgement, but during an incident the plant manager would still have to decide on
+      the spot without agreed safe options, and the response would wait for that decision.
+    B: Excluding plant systems removes the hazard, but it leaves an infection in the control network with no containment at
+      all.
+    D: A specialist firm brings industrial experience, but it does not know this plant's processes, arrives after the incident
+      starts, and would still need to learn which steps are safe here.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-28-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

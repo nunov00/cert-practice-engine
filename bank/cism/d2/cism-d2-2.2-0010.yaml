@@ -13,20 +13,20 @@ options:
 answer: D
 explanation:
   why_correct: With funding for one project, the best treatment is the one that reduces all three risks. Each began with staff
-    passwords captured on fake sign-in pages, and hardware security keys make a captured password insufficient to sign in,
-    and the keys will not authenticate to a fake page. That cuts the common starting point of all three risks.
+    passwords captured on fake sign-in pages, and hardware security keys (FIDO2) make a captured password insufficient to sign in;
+    because each key binds the sign-in to the genuine site's address, it will not authenticate to a fake page. That cuts the common starting point of all three risks.
   why_not:
     A: Immutable backups limit the impact of ransomware on the administrative servers, but they do nothing for email takeover
       or payroll fraud, so two risks would stay above appetite.
     B: Link filtering reduces how many fake sign-in pages reach staff, but filters miss some lures, and every password entered
       on one that gets through still works for the attacker.
     C: Call-back checks would stop the payroll fraud at its last step, but they leave ransomware and email takeover untreated.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-26-daily-cism
-  checked_by: 2026-12-26-daily-cism-check
+  checked_by: 2026-12-28-daily-cism-check
   check_verdict: pass
   options_only: not_obvious
