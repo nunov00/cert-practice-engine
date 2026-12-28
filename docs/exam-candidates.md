@@ -7,6 +7,10 @@ changes with each daily PR. When every live exam reaches its pool target, the
 top candidate is the one proposed to the owner. Adding an exam always waits for
 the owner's decision.
 
+Only exams not yet live on the platform are candidates (owner, 2026-12-28). An
+exam leaves the queue in the PR that adds its recipe, and the next candidate
+takes its place as a *to verify* row.
+
 ## How candidates are ranked
 
 Score 1 to 5 on each, then rank by the total (demand counts double):
@@ -36,65 +40,22 @@ market; every row is *to verify* until a daily run checks it).
 
 | Rank | Exam (issuer) | Format | Demand | Fit | Calib. | Pay | Synergy | Total | Checked |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | CISM (ISACA) | 150 MCQ, 4 domains (18/20/33/29%, outline in force since 2026-11-03) | 5 | 5 | 5 | 5 | 5 | 30 | 2026-12-28 |
-| 2 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-12-08 |
-| 3 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-09 |
-| 4 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
-| 5 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-12-11 |
-| 6 | CC (ISC2) | Adaptive (CAT), 100-125 items, 2 h, 5 domains (outline from 2026-09-01: 24/17.3/20/21.3/17.3) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-19 |
-| 7 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-24 |
-| 8 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-25 |
-| 9 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-26 |
-| 10 | CGRC (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 7 domains (16/10/14/17/16/14/13%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-27 |
+| 1 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-12-08 |
+| 2 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-09 |
+| 3 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
+| 4 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-12-11 |
+| 5 | CC (ISC2) | Adaptive (CAT), 100-125 items, 2 h, 5 domains (outline from 2026-09-01: 24/17.3/20/21.3/17.3) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-19 |
+| 6 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-24 |
+| 7 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-25 |
+| 8 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-26 |
+| 9 | CGRC (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 7 domains (16/10/14/17/16/14/13%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-27 |
+| 10 | CSSLP (ISC2) | *to verify:* items, duration and weights; 8 domains on the outline effective 2023-09-15 | 2 | 5 | 3 | 4 | 4 | 20 | *to verify* |
 
 Rank follows the total; ties go to the higher demand score, then to the
 older Checked date.
 
 ## Notes per candidate
 
-- **CISM:** ISACA's management-level security exam; closest to AAISM and AAIR,
-  so the writer notes and calibration method carry over. ISACA publishes a free
-  practice quiz for calibration. Checked 2026-10-18: a new outline takes effect
-  on 2026-11-03 with the same four domains reweighted to 18/20/33/29% and new
-  enterprise and security architecture content; over 111,000 holders since 2002.
-  A recipe should be built on the new outline. Re-checked 2026-11-02, the day
-  before the switch: the outline page still shows the current weights
-  (Governance 17%, Risk Management 20%, Program 33%, Incident Management 30%)
-  and says it will be updated on 2026-11-03; the press release confirms the
-  new 18/20/33/29% weights, the same four domain names and 150 questions. The
-  free official 10-question practice quiz is still listed, at exam difficulty
-  per ISACA, so calibration stays at 5. Scores, total and rank unchanged; a
-  recipe should wait until the new outline page is live so it can cite it.
-  Re-checked 2026-11-15, twelve days after the switch: the outline page still
-  lists 150 questions and the old weights (Governance 17%, Risk Management
-  20%, Program 33%, Incident Management 30%) and still says the outline "will
-  be updated effective 3 November 2026", so the new outline has not been
-  published on that page; the new weights rest on ISACA's announcement, so
-  detailed outline verification stays pending and a recipe still has to wait
-  for an outline it can cite. The free official
-  10-question practice quiz is still listed, at exam difficulty per ISACA,
-  with results shown after a contact form, so calibration stays at 5. Scores,
-  total and rank unchanged.
-  Re-checked 2026-11-26: the outline page now shows the new outline, 150
-  questions over Information Security Governance 18%, Information Security
-  Risk Management 20%, Information Security Program 33% and Incident
-  Management 29%, and the "will be updated" notice is gone, so a recipe can
-  now cite it. The page gives "more than 107,000" holders since 2002. The free
-  official 10-question practice quiz is still live, so calibration stays at 5.
-  Scores, total and rank unchanged.
-  Re-checked 2026-12-07: the outline page still shows 150 questions over the
-  four domains weighted 18/20/33/29%, with no further change announced and no
-  "will be updated" notice; it still gives "more than 107,000" holders since
-  2002. The free practice quiz page is still live, described as "the same
-  level of difficulty" as the official exam, with results shown after a form,
-  so calibration stays at 5. Scores, total and rank unchanged.
-  Re-checked 2026-12-28: the outline page still shows 150 questions over the
-  four domains weighted 18/20/33/29%, with no "will be updated" notice or
-  further change announced, and still says "more than 107,000" holders since
-  2002. The free 10-question practice quiz is still live, meant to match the
-  exam's difficulty, with results after a form, so calibration stays at 5.
-  CISM has had a recipe on this platform since 2026-12-23; the row stays until
-  a ranking change replaces it. Scores, total and rank unchanged.
 - **CISA:** ISACA's audit exam; overlaps AAIR on risk and controls. Checked
   2026-10-19: 150 questions over five domains weighted 18/18/12/26/26%, on the
   outline in force since 2024-08-01; more than 207,000 holders since 1978, the
@@ -390,6 +351,13 @@ older Checked date.
   Checked date.
   Since CGRC's re-check on 2026-11-14, SSCP has the older Checked date and
   ranks 9th.
+- **CSSLP:** ISC2's secure software exam; shares ground with CISSP's software
+  development security domain. Added 2026-12-28 to replace CISM, which went
+  live (recipe since 2026-12-23). The outline page shows eight domains on the
+  outline effective 2023-09-15 but not the item count, duration or weights in
+  its text, so those and every score are *to verify*. Scores are a first
+  estimate in line with the other smaller ISC2 exams (SSCP, CGRC); it ranks
+  last until a daily run checks it.
 
 ## Changes
 
@@ -448,3 +416,4 @@ older Checked date.
 | 2026-12-26 | SSCP row re-checked: outline effective 2025-10-01 and its seven domains confirmed, no outline change announced; the outline page shows the format and weights in examination tables that load in the browser (not in the page text read here), matching the CAT format (100-125 items, 2 hours) and weights in the row; the SSCP page shows no holder count; DoDM 8140.03 approval still listed; no free practice quiz or knowledge check linked, so calibration stays at 3; demand stays at 2 (72 of 6,238 postings on CyberJobs.cc, recorded in the 2026-12-25 entry); scores and total unchanged, rank 9 to 10 (CGRC now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/sscp/sscp-certification-exam-outline), [SSCP page](https://www.isc2.org/certifications/sscp), [CyberJobs.cc certification demand](https://cyberjobs.cc/cybersecurity-certifications) |
 | 2026-12-27 | CGRC row re-checked: outline effective 2024-06-15 and its seven domains confirmed, no outline change announced; weights, item count, duration and pass mark still not readable from the page text, so they rest on the 2026-11-01 check; no new holder figure since 5,000 (2026-01-14), so demand stays at 2 (50 of 6,238 postings on CyberJobs.cc, recorded in the 2026-12-25 entry) and calibration at 3; scores and total unchanged, rank 9 to 10 (SSCP now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline), [5,000 holders post](https://www.isc2.org/insights/2026/01/isc2-cgrc-credential-surpasses-5000-global-members) |
 | 2026-12-28 | CISM row re-checked: 150 questions and weights 18/20/33/29% confirmed on the outline page, no outline change announced, "more than 107,000" holders unchanged; free 10-question practice quiz still live at exam difficulty, results after a form; scores, total and rank unchanged | ISACA [CISM outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline), [CISM practice quiz](https://www.isaca.org/credentialing/cism/cism-practice-quiz) |
+| 2026-12-28 | Owner rule: exams already live leave the queue. CISM removed (live since 2026-12-23) and its notes dropped (history stays in this table); ranks 2-10 move up one; CSSLP added at rank 10 as a *to verify* row (eight domains and the 2023-09-15 outline confirmed on the outline page; format, weights and scores still to verify) | ISC2 [CSSLP outline page](https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline) |

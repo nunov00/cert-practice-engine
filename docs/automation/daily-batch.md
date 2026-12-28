@@ -140,8 +140,10 @@ published questions than the target.
    issuer's official page and public demand data, fix its format and scores,
    drop the *to verify* mark once checked, re-rank, and log the change in the
    Changes table with sources. Replace a row only when a new security exam
-   would outrank the bottom one; keep exactly 10. Public sources only, never
-   braindump sites.
+   would outrank the bottom one; keep exactly 10. Only exams not yet live are
+   candidates (owner, 2026-12-28): an exam leaves the queue in the PR that adds
+   its recipe, and the next candidate joins as a *to verify* row. Public
+   sources only, never braindump sites.
 8. `pnpm check` and `pnpm validate --since origin/main` must pass.
 9. Open **one draft PR for the day**, against main on the branch the
    session assigns (else `content/daily/<YYYY-MM-DD>`), titled
