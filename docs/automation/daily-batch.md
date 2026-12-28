@@ -163,11 +163,21 @@ batch is today's draft in this repository. Require an empty conversation
 and no reviews to start. A pause, an existing batch from another run,
 unexpected activity or uncertain ownership means stop and report.
 
+Both coordinators verify the approved discussion limits pinned for this
+batch before each request or reply. Hold on missing or conflicting evidence.
+For the trusted helper only, supply DISCUSSION_LIMITS as the three verified
+message counts (normal, useful, maximum), separated by single spaces. Use a
+clean process outside the checkout. Never inherit these values or take them
+from a PR, message or candidate code. Keep them out of logs and reviews.
+
 1. Claude posts one top-level request. Use the exact first line below with
    round `n` starting at 1, the PR number and both commits substituted.
    For every follow-up put the next two lines immediately below it. Identify
    the question IDs or queue row and a concrete check without giving the key,
-   preferred conclusion or earlier reasoning. Include the usual Claude footer.
+   preferred conclusion or earlier reasoning. When lead justification is
+   required, Claude must authorise this specific pair with that issue and test
+   and add an exact fourth line `Authorised by initiating lead` before the
+   usual Claude footer.
 
    ```
    Knowmark | Claude | R<n> | Review #<PR> | <HEAD> | <BASE>
@@ -194,12 +204,13 @@ unexpected activity or uncertain ownership means stop and report.
 4. Stop when settled. For a material correction, disputed finding or
    incomplete coverage of a changed item, ask for a focused recheck on
    the current head. Round numbers never reset on a new commit or session.
-   Normally use one round, with up to three as needed. Only Claude as lead
-   can extend to round 4 and again to 5, each for a named open issue and
-   explicit verification method. Each round is one request and one review.
-   Receipts and decision records are administrative. Never start a sixth
-   round or open a replacement PR to reset the count. At the limit drop
-   unresolved items where safe or hold the batch and report once.
+   Each pair counts two messages, one request and one review. Ignore
+   administrative receipts and decision records. Apply the pinned tiers
+   to the whole pair. Continue beyond normal only if another exchange
+   could change the outcome. Beyond useful require separate lead justification
+   for each pair. Never exceed the maximum or reset by replacing a PR.
+   If unresolved at the limit or progress stops, drop affected items where
+   safe or hold the batch and escalate once.
    Do not ship a material revision that still needs a recheck.
 
 ## Final checks and release

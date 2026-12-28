@@ -1,7 +1,9 @@
 """Offline tests for the daily batch review deadline and receipt checks."""
 from hashlib import sha256
 import io
+import os
 import unittest
+from unittest.mock import patch
 from contextlib import redirect_stdout
 
 if __package__:
@@ -22,7 +24,7 @@ def comment(number, app, body, timestamp):
                 created_at=timestamp, updated_at=timestamp)
 
 
-def history(rounds):
+def history(rounds, *, justify_after=4):
     comments, reviews = [], []
     for n in range(1, rounds + 1):
         sha = "d" * 40 if n == 1 and rounds > 1 else SHA
@@ -31,6 +33,8 @@ def history(rounds):
         request = f"Knowmark | Claude | R{n} | Review #42 | {sha} | {BASE}"
         if n > 1:
             request += "\nIssue: ambiguous wording\nVerify: one best answer"
+        if n > justify_after:
+            request += "\nAuthorised by initiating lead"
         text = f"Codex review: R{n} | #42 | {sha}\nno findings"
         receipt = f"Knowmark | Codex | R{n} | #42 | {sha} | {rid} | {sha256(text.encode()).hexdigest()}"
         comments.append(comment(2*n - 1, "claude", request, hour + ":01:00Z"))
@@ -45,6 +49,12 @@ def history(rounds):
 
 
 class ReviewWaitTest(unittest.TestCase):
+    def setUp(self):
+        # Synthetic thresholds, varied below to detect any fixed policy.
+        env = patch.dict(os.environ, DISCUSSION_LIMITS="2 8 22")
+        env.start()
+        self.addCleanup(env.stop)
+
     def sleep(self, seconds):
         self.assertGreater(seconds, 0)
         self.elapsed += seconds
@@ -86,10 +96,33 @@ class ReviewWaitTest(unittest.TestCase):
         self.assertEqual(self.check(latency=721), 124)
 
     def test_followups_on_new_then_unchanged_head(self):
-        for n in range(2, 6):
+        for n in range(2, 12):
             with self.subTest(round_no=n):
                 self.assertEqual(self.check(*history(n), round_no=n), 0)
-        self.assertEqual(self.check(*history(6), round_no=6), 2)
+        self.assertEqual(self.check(*history(12), round_no=12), 2)
+
+    def test_limits_change_without_source_edits(self):
+        os.environ["DISCUSSION_LIMITS"] = "2 4 8"
+        self.assertEqual(self.check(*history(2), round_no=2), 0)
+        self.assertEqual(self.check(*history(3), round_no=3), 2)
+        self.assertEqual(self.check(*history(4, justify_after=2), round_no=4), 0)
+        self.assertEqual(self.check(*history(5, justify_after=2), round_no=5), 2)
+
+    def test_each_late_round_needs_its_own_authorisation(self):
+        for n in (5, 6):
+            comments, reviews = history(6)
+            request = comments[2*n-2]
+            request["body"] = request["body"].replace("Authorised by initiating lead", "Approved")
+            self.assertEqual(self.check(comments, reviews, round_no=6), 2)
+
+    def test_missing_or_invalid_limits_hold_before_waiting(self):
+        del os.environ["DISCUSSION_LIMITS"]
+        self.assertEqual(self.check(), 2)
+        for raw in ("", "0 4 8", "2 4", "2 2 8", "6 4 8", "2 5 8", "2 4 9",
+                    "2 4 8 10", "2 4 8\n", "2 4 +8", "2 4 08", "2 4 ８"):
+            with self.subTest(raw=raw):
+                os.environ["DISCUSSION_LIMITS"] = raw
+                self.assertEqual(self.check(), 2)
 
     def test_followup_requires_issue_then_verification(self):
         comments, reviews = history(2)
