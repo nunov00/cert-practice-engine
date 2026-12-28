@@ -22,11 +22,12 @@ explanation:
       servers, so a clean result says little about the route that was used, and it delays the restore.
     D: A staged restore limits how much is exposed at once, but most drivers stay idle for days, and it gives no better view
       of the attacker returning than a full restore would.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-28-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
   options_only: not_obvious

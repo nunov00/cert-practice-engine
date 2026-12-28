@@ -1,6 +1,6 @@
 id: cism-d3-3.2-0033
 subdomain: '3.2'
-difficulty: hard
+difficulty: medium
 stem: A payments firm's four-person security team spends most of its week answering evidence requests from two regulators
   and about 30 business customers, each in its own format. Most of the requests ask about the same few dozen controls. Planned
   risk work keeps slipping. What should the information security manager do?
@@ -18,13 +18,15 @@ explanation:
     A: An extra analyst adds capacity, but each request would still be answered from scratch, so the cost of the duplicated
       work stays and simply moves to a new hire.
     B: A certification lets many customers rely on one independent report, but regulators and customers each set their own
-      formats, so requests would keep arriving, and a first certification takes many months to obtain.
+      formats, so the requests would keep arriving and each would still be answered on its own.
     D: Ranking requests decides whose wait is longest, but every request is still answered separately, so the total work
       and the slipping risk work stay the same.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-28-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

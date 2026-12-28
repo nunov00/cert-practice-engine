@@ -1,6 +1,6 @@
 id: cism-d2-2.2-0018
 subdomain: '2.2'
-difficulty: hard
+difficulty: medium
 stem: A payroll software provider requires its own multi-factor sign-in for every user. Several large customers ask to drop
   it, because their staff already sign in through the customers' own identity providers, which enforce MFA, and the second
   prompt slows payroll runs. The provider's contracts make it responsible for securing access to customer data. Which response
@@ -23,10 +23,12 @@ explanation:
       so a customer's signature does not remove that duty, and accounts would be left with passwords alone.
     D: Monitoring can reveal unusual sign-ins, but it detects a takeover only after it has happened, while accepting the customers'
       identity providers keeps MFA in place to prevent one.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-28-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious

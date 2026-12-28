@@ -1,6 +1,6 @@
 id: cism-d1-1.1-0013
 subdomain: '1.1'
-difficulty: hard
+difficulty: medium
 stem: A university's 40 academic departments each run their own research servers. Under its charter, departments answer
   for how they run their own resources to the academic senate, which meets once a term, not to the executive led by the
   vice-chancellor. Intrusions into departmental servers have twice spread to central systems. How should the information
@@ -22,10 +22,12 @@ explanation:
       minimum, and any department that declines leaves a server from which an intrusion can spread again.
     D: Central hosting would bring the servers that move under central controls, but it is an offer, so the departments that
       keep their own servers stay without any minimum requirements.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-28-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-28-daily-cism-check
+  options_only: not_obvious
