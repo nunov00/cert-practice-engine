@@ -1,6 +1,6 @@
 id: cism-d2-2.2-0019
 subdomain: '2.2'
-difficulty: hard
+difficulty: medium
 stem: Scientists at a materials lab ask to keep local administrator rights on their workstations. Several times a week they
   install new open-source tools to drive instruments attached to those workstations, often choosing a tool only minutes
   before an experiment starts, while getting a new tool approved for the lab takes several days of review. In a recent incident, malware that ran on one workstation used its admin rights to spread to others. What should
@@ -22,7 +22,7 @@ explanation:
     C: Service desk installs remove admin rights from the scientists, but a working day is far slower than the minutes they
       often have before an experiment, so experiments would be held up.
     D: Endpoint detection can spot malware, but the scientists would keep the standing admin rights that let malware spread
-      in the incident, and detection acts only once the malware is already running with them.
+      in the incident, so any malware that escapes detection would again have those rights to spread with.
 status: published
 outline_version: '2026-11-03'
 sample: false
