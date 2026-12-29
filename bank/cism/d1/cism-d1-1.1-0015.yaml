@@ -1,0 +1,32 @@
+id: cism-d1-1.1-0015
+subdomain: '1.1'
+difficulty: hard
+stem: Two banks set up a jointly owned payments company with 40 staff, its own board, and a licence under which the regulator
+  supervises it directly. One parent runs all of its IT under a service contract that makes that parent responsible for
+  operating the security controls. Who should be accountable for the company's information security risk?
+options:
+  A: The providing parent bank's security chief
+  B: The payments company's own board
+  C: A committee of both parents' risk chiefs
+  D: The two parent banks' boards, jointly
+answer: B
+explanation:
+  why_correct: The payments company is a separate, directly supervised entity, so accountability for its risks rests with
+    its own governing body. A service contract can hand over the running of controls, but not accountability for the risk
+    they manage, so the company's board stays answerable for its security risk.
+  why_not:
+    A: The parent's security chief runs the controls under the contract and must answer to the company for that service, but
+      operating controls for a client is a provider's responsibility, not accountability for the client's risk.
+    C: A joint committee can coordinate the parents' oversight of their investment, but it sits outside the company, while
+      the regulator supervises the company itself and looks to its own governance.
+    D: The parent boards answer to their own shareholders for their investment, but the company has its own board and is supervised
+      in its own right, so its risk cannot be owned by its shareholders' boards.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

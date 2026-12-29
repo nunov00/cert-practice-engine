@@ -1,0 +1,34 @@
+id: cism-d2-2.2-0019
+subdomain: '2.2'
+difficulty: medium
+stem: Scientists at a materials lab ask to keep local administrator rights on their workstations. Several times a week they
+  install new open-source tools to drive instruments attached to those workstations, often choosing a tool only minutes
+  before an experiment starts, while getting a new tool approved for the lab takes several days of review. In a recent incident, malware that ran on one workstation used its admin rights to spread to others. What should
+  the information security manager recommend?
+options:
+  A: Time-limited elevation for each install, logged and reviewed
+  B: A self-service catalogue of tools approved in advance
+  C: Installs by the IT service desk within one working day
+  D: Keep admin rights, with endpoint detection on lab workstations
+answer: A
+explanation:
+  why_correct: The scientists need to install tools they could not have named in advance, at short notice, while the incident
+    showed the harm of admin rights that are always on. Elevation granted for each install and then removed lets them work
+    at their own pace, leaves no standing rights for malware to use, and the log shows what was installed so it can be reviewed.
+  why_not:
+    B: A catalogue gives fast installs without admin rights, but it holds only tools approved beforehand, and the scientists
+      often choose a tool minutes before an experiment while approval takes days, so the tool they need would often not be in
+      it yet.
+    C: Service desk installs remove admin rights from the scientists, but a working day is far slower than the minutes they
+      often have before an experiment, so experiments would be held up.
+    D: Endpoint detection can spot malware, but the scientists would keep the standing admin rights that let malware spread
+      in the incident, so any malware that escapes detection would again have those rights to spread with.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

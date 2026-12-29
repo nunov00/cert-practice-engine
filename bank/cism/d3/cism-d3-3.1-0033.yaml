@@ -1,0 +1,33 @@
+id: cism-d3-3.1-0033
+subdomain: '3.1'
+difficulty: medium
+stem: Ransomware at a regional council encrypted its file servers and then its backups. The attacker worked from an IT administrator's
+  compromised workstation, already signed in as a domain administrator, and the backup system trusts the council's domain. The
+  council can lose at most one day of data. Which backup design change would BEST prevent a repeat?
+options:
+  A: Hourly replication of backups to a second data centre
+  B: Immutable backup copies administered outside the domain
+  C: Weekly tape copies moved to an offsite vault
+  D: Phishing-resistant MFA for domain administrator sign-in
+answer: B
+explanation:
+  why_correct: The backups fell because anyone holding domain administrator rights could also delete or encrypt them. Copies that
+    cannot be changed or deleted during their retention period, managed with credentials the domain does not control, survive even
+    when the domain itself is taken over, and disk-based copies can be taken daily to stay within the one-day limit.
+  why_not:
+    A: Replication to a second site protects against losing a building, but the copies stay under the same domain-trusted backup
+      system, so an attacker with domain administrator rights can still delete or overwrite them, and encrypted data can be replicated
+      too.
+    C: Offsite tapes are out of the attacker's reach, but copies taken weekly could lose up to a week of data, beyond the one day
+      the council can lose.
+    D: Stronger MFA makes administrator credentials harder to steal, but this attacker used a session already signed in on a compromised
+      workstation, and the backups would still trust whoever holds domain rights.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

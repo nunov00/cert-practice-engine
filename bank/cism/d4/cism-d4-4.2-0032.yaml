@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0032
+subdomain: '4.2'
+difficulty: hard
+stem: Recovery from a ransomware attack at a seed producer finished last week. Most of the lost time came from waits at handoffs
+  between the IT, plant and finance teams. The forensic firm's report on how the attackers got in is due in three months.
+  What should the information security manager do about the lessons-learned review?
+options:
+  A: Hold the review with the three teams within two weeks
+  B: Hold the review when the forensic report arrives
+  C: Collect each team's written account now for a later review
+  D: Ask the forensic firm to cover the delays in its report
+answer: A
+explanation:
+  why_correct: The main lesson lies in the handoffs between teams, which depend on what people remember of who waited for whom
+    and why, and those memories fade quickly. Bringing the three teams together soon lets each side of every handoff be compared
+    while it is fresh, and the attack-path findings can be added when the forensic report arrives.
+  why_not:
+    B: Waiting for the report gives a complete picture of the attack, but the delays were in the internal response, which
+      the report does not need to explain, and three months on the details of each handoff will be hard to recall.
+    C: Written accounts capture memories while they are fresh, but each team sees only its own side of a handoff, and the
+      reasons for the waits come out when the teams compare their accounts together.
+    D: The forensic firm studies how the attack happened, not the internal handoffs between teams, and its report is still
+      three months away.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

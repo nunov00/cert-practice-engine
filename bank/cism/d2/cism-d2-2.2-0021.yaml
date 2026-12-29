@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0021
+subdomain: '2.2'
+difficulty: medium
+stem: A furniture maker receives invoices, with bank details for payment, from 300 small suppliers over unencrypted FTP.
+  Most suppliers have no IT staff and send files from a shared office PC with a web browser. A review rates interception
+  or alteration of the invoices above appetite. Which response would MOST reduce the risk?
+options:
+  A: Move supplier uploads to an SFTP server
+  B: Connect each supplier through a site-to-site VPN
+  C: Have suppliers encrypt invoice files before sending
+  D: Move supplier uploads to a web portal over HTTPS
+answer: D
+explanation:
+  why_correct: The risk lies in invoices travelling in clear, where they can be read or changed, and the treatment has to
+    work for suppliers with no IT staff. A web portal over HTTPS protects each upload in transit and needs only the browser
+    the suppliers already have, so it is the least effort to deploy and support across all 300 of them.
+  why_not:
+    A: SFTP is the usual secure replacement for FTP, but it needs client software and key or credential setup on each
+      supplier's PC, which is far more to deploy and support across 300 suppliers, most without IT staff, than a portal in the
+      browser they already have.
+    B: A site-to-site VPN protects traffic well between organisations with network equipment and staff to run it, but setting up
+      and supporting one at each of 300 suppliers, most without IT staff, is far more effort than using the browser they already have.
+    C: Encrypting files protects them end to end, but it relies on each supplier handling keys or passwords correctly for
+      every invoice, which suppliers without IT staff are likely to get wrong or skip.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

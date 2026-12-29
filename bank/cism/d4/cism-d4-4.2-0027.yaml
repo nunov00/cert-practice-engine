@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0027
+subdomain: '4.2'
+difficulty: medium
+stem: A managed service provider finds that an attacker used a stolen technician account in its remote management platform to run
+  scripts on servers at three of its 50 clients, and created two new technician accounts. The platform can reach every client's
+  servers. What should the provider do FIRST?
+options:
+  A: Disable the stolen account and the accounts it created
+  B: Tell the three affected clients what has happened
+  C: Find which client servers the scripts have changed
+  D: Suspend the platform's access to every client's servers
+answer: D
+explanation:
+  why_correct: The attacker has administrative control of a platform that reaches every client and has already created accounts
+    to keep it. Suspending the platform's access to client servers stops the attacker reaching any further client, whatever other
+    access they hold in the platform, while it is checked and the affected clients are told.
+  why_not:
+    A: Disabling the known accounts closes the access the provider has found, but an attacker able to create accounts may have
+      other ways into the platform not yet found, and the platform still reaches all 50 clients.
+    B: The affected clients need to be told quickly, but telling them does not stop the attacker using the platform to reach the
+      other 47.
+    C: Finding what the scripts changed is needed for recovery, but while that work is under way the attacker can keep using the
+      platform against more clients.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

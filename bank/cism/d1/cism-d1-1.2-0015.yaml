@@ -1,0 +1,32 @@
+id: cism-d1-1.2-0015
+subdomain: '1.2'
+difficulty: hard
+stem: A facilities-services group grows mainly by buying four or five small regional firms a year. Two recent purchases had
+  malware-infected systems that were found only after the deals closed, and the clean-up delayed for months the services
+  the group had bought them for. Which capability would BEST support this growth strategy?
+options:
+  A: Technical security assessment of targets before signing
+  B: Review of each target's security policies before signing
+  C: Security warranties and indemnities in purchase agreements
+  D: Isolated networks for acquired firms until they are cleaned
+answer: A
+explanation:
+  why_correct: The losses came from infected systems the group did not know about when it agreed each deal. A technical assessment
+    of the target's systems before signing finds that kind of problem while the group can still adjust the price, plan the
+    clean-up into the integration, or walk away, so each purchase delivers what it was bought for.
+  why_not:
+    B: A policy review is a common due-diligence step, but documents show what a firm intends to do, not whether its systems
+      are already infected, so it would not have found these problems.
+    C: Warranties can recover some of the clean-up cost, but they pay out after the problem is found, so the services the group
+      bought would still be delayed while the systems are cleaned.
+    D: Isolation stops infections spreading into the group's network, which is sensible, but the acquired systems still need
+      cleaning before the services can run, so the delay the stem describes remains.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

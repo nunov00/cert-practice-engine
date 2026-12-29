@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0028
+subdomain: '4.2'
+difficulty: medium
+stem: On day four of a ransomware recovery at a regional newspaper group, the five-person response team has worked 16-hour days,
+  and two analysts have made errors that had to be undone. The rebuild is expected to take three more weeks, and the team's knowledge
+  of the group's systems would be hard to replace. What should the incident manager do?
+options:
+  A: Hand the rebuild to the retained response firm until it ends
+  B: Move the team to shifts with written handovers between them
+  C: Bring in staff from other IT teams to share the analysts' tasks
+  D: Pause the rebuild for two days so the team can rest
+answer: B
+explanation:
+  why_correct: The errors come from a pace the team cannot keep up for three more weeks, and the people doing the work would be
+    hard to replace. Shifts limit each person's hours while the work continues, and written handovers carry what each shift learned
+    to the next, so the same team can finish the rebuild safely.
+  why_not:
+    A: A retained firm adds trained responders, but handing it the whole rebuild sets aside the team's knowledge of the group's
+      systems, which would be hard to replace.
+    C: Extra staff share the load and may cut the analysts' hours, but they do not ensure protected rest or continuity at handover,
+      and people new to the incident need guidance from the same tired analysts.
+    D: A pause gives the team rest now, but with three weeks still to go the 16-hour days would resume afterwards, and the rebuild
+      would be two days later.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

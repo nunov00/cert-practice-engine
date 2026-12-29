@@ -1,0 +1,34 @@
+id: cism-d3-3.1-0038
+subdomain: '3.1'
+difficulty: medium
+stem: Customers of a building-supplies wholesaler are receiving fake invoices with new bank details. The messages carry
+  the wholesaler's own domain in the sender address and come from mail servers it does not use. Most customers are small
+  trades firms that pay straight from the invoice email. Which control would BEST protect customers from these messages?
+options:
+  A: A DMARC reject policy for the wholesaler's mail domain
+  B: Registration of domains that resemble the wholesaler's own
+  C: Digital signatures on each invoice the wholesaler sends
+  D: Invoices issued through a customer portal instead of email
+answer: A
+explanation:
+  why_correct: The fakes use the wholesaler's exact domain and are sent from servers it does not use. Under DMARC a message
+    passes only if SPF or DKIM authenticates a domain aligned with the From domain, which these fakes cannot do. Most receiving
+    mail services honour a published reject policy and refuse failing messages, so most fakes are stopped before they reach
+    customers' inboxes, which matters when customers act on whatever arrives there. Each receiver still makes the final decision,
+    so a few fakes may get through.
+  why_not:
+    B: Registering lookalike domains stops attackers using near-copies of the name, but these messages use the wholesaler's
+      exact domain, which the attackers have no need to register.
+    C: Signatures let a recipient confirm that an invoice is genuine, but customers who pay straight from the email are unlikely
+      to check them, and the fakes would still arrive.
+    D: A portal gives customers a trusted place to find real invoices, but fake emails would still arrive under the wholesaler's
+      domain, and customers used to paying from email may act on them.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

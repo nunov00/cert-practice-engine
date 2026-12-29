@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0034
+subdomain: '3.1'
+difficulty: medium
+stem: At a chemical plant, head-office engineers read the process historian directly on the control network, and an equipment vendor
+  connects remotely each week to support the controllers. Last year ransomware from the corporate network reached an engineering
+  workstation in the plant. Which network design BEST fits the plant's needs?
+options:
+  A: A one-way gateway sending historian data out of the plant
+  B: Firewall rules admitting only engineers' and vendor addresses
+  C: Endpoint protection on the plant's engineering workstations
+  D: A buffer zone with a historian copy and a vendor jump host
+answer: D
+explanation:
+  why_correct: 'Two needs cross the boundary: engineers reading process data and the vendor''s weekly support. A buffer zone between
+    the networks lets engineers read a copy of the historian there and makes the vendor connect through a controlled jump host,
+    so nothing on the corporate network talks to the control network directly, which is the route the ransomware took.'
+  why_not:
+    A: A one-way gateway is a strong way to send data out of a plant, and it would serve the engineers, but it also blocks the
+      vendor's weekly remote support, which needs traffic into the plant.
+    B: Restricting addresses narrows who can connect, but the engineers' corporate computers would still reach the control network
+      directly, and ransomware on one of them would travel the same route.
+    C: Endpoint protection may stop some malware on the workstations, but the direct route from the corporate network stays open,
+      and the control relies on catching malware after it has already reached the plant.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

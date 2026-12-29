@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0037
+subdomain: '3.2'
+difficulty: medium
+stem: Audit at a hospital found nurses on several wards working under one colleague's account for whole shifts. Signing in to a
+  shared ward terminal takes about two minutes, and nurses move between terminals dozens of times a shift. Which change would BEST
+  reduce account sharing?
+options:
+  A: Refresher training on the rules against account sharing
+  B: Badge-tap sign-in with fast switching between users
+  C: Monthly sign-in audits with follow-up by ward managers
+  D: Automatic sign-out of terminals after a short idle time
+answer: B
+explanation:
+  why_correct: Sharing persists because a two-minute sign-in, repeated dozens of times a shift, takes nurses' time from patients.
+    Badge-tap sign-in with fast switching makes using one's own account quicker than borrowing a colleague's session, which removes
+    the reason to share.
+  why_not:
+    A: Training makes the rule clear, but the pressure to share comes from the time each sign-in takes, which training does not
+      change.
+    C: Audits with follow-up can find and discourage sharing, but they leave the slow sign-in in place, so nurses face the same
+      choice on every shift.
+    D: Idle sign-out stops a terminal staying open under one account, but it adds more slow sign-ins, which is what pushes nurses
+      to share accounts in the first place.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

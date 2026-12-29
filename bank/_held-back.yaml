@@ -213,20 +213,6 @@ held:
   # carries the duties and costs), 2.2-0008 (a second reviewer prevents
   # unilateral release and reduces diversion risk, but can still miss a
   # malicious change).
-  - { id: cism-d3-3.1-0002, pr: 121 }
-  - { id: cism-d4-4.2-0003, pr: 121 }
-  - { id: cism-d1-1.2-0008, pr: 123 }
-  - { id: cism-d4-4.2-0010, pr: 123 }
-  - { id: cism-d1-1.1-0008, pr: 123 }
-  - { id: cism-d2-2.1-0009, pr: 123 }
-  - { id: cism-d2-2.2-0007, pr: 123 }
-  - { id: cism-d2-2.2-0008, pr: 123 }
-  - { id: cism-d3-3.1-0013, pr: 123 }
-  - { id: cism-d3-3.1-0015, pr: 123 }
-  - { id: cism-d3-3.2-0013, pr: 123 }
-  - { id: cism-d3-3.2-0014, pr: 123 }
-  - { id: cism-d4-4.1-0012, pr: 123 }
-  - { id: cism-d4-4.1-0013, pr: 123 }
   # Daily batch 2026-12-27 (PR #124): rechecked the 20 oldest CISM holds.
   # cism-d3-3.2-0010, cism-d4-4.1-0003 and cism-d4-4.1-0007 were obvious from
   # the options (key the only option of its kind, or straw-man distractors) and
@@ -240,11 +226,6 @@ held:
   # The final review rated 3.1-0026 obvious from the options ("wipeable
   # container"): rework the key's wording before release.
   # It also rated 4.2-0017 obvious ("powered on" is a tell); rework the options.
-  - { id: cism-d1-1.2-0009, pr: 124 }
-  - { id: cism-d1-1.2-0010, pr: 124 }
-  - { id: cism-d2-2.1-0011, pr: 124 }
-  - { id: cism-d2-2.1-0012, pr: 124 }
-  - { id: cism-d2-2.1-0013, pr: 124 }
   - { id: cism-d2-2.1-0014, pr: 124 }
   - { id: cism-d2-2.2-0011, pr: 124 }
   - { id: cism-d2-2.2-0012, pr: 124 }
@@ -266,5 +247,28 @@ held:
   # its kind; rework a distractor before release. cism-d3-3.1-0011 was held by #122.
   # cism-d2-2.1-0017 (Codex R2): also revise B and D explanations; the stem gives
   # no timings, so explain coverage gaps instead.
-  - { id: cism-d3-3.1-0011, pr: 122 }
   - { id: cism-d2-2.1-0017, pr: 125 }
+  # Daily batch 2026-12-29: rechecked the 20 oldest CISM holds (3.1-0002,
+  # 4.2-0003, 3.1-0011, the twelve `pr: 123` entries and 1.2-0009 to 2.1-0013).
+  # Rework notes applied to 3.1-0002, 3.1-0011, 4.2-0003, 2.2-0007 and 2.2-0008.
+  # 19 passed; cism-d2-2.1-0013 was obvious from the options (key the only
+  # hedged option) and leaves the list as a failed draft. After Codex R1 lowered
+  # four hard labels and failed cism-d3-3.1-0011 (A to C explanations overclaim
+  # provider access; D the only custody option outside the provider), 13 hard
+  # carry at most 30 non-hard, so the two easy releases and two medium ones go
+  # back (a third, 2.1-0011, failed in R2). Codex R2 then lowered two more hard labels and failed
+  # cism-d2-2.1-0011 (why_correct says business benefits must be monetary), which
+  # leaves the list; 11 hard carry at most 25 non-hard, so five more medium
+  # releases go back. The final review lowered cism-d3-3.1-0037 and failed
+  # cism-d3-3.1-0036, so 10 hard carry 23 non-hard and two more go back.
+  - { id: cism-d3-3.1-0002, pr: 121 }
+  - { id: cism-d4-4.2-0003, pr: 121 }
+  - { id: cism-d3-3.1-0013, pr: 123 }
+  - { id: cism-d3-3.1-0015, pr: 123 }
+  - { id: cism-d3-3.2-0013, pr: 123 }
+  - { id: cism-d3-3.2-0014, pr: 123 }
+  - { id: cism-d4-4.1-0012, pr: 123 }
+  - { id: cism-d4-4.1-0013, pr: 123 }
+  - { id: cism-d1-1.2-0009, pr: 124 }
+  - { id: cism-d1-1.2-0010, pr: 124 }
+  - { id: cism-d2-2.1-0012, pr: 124 }

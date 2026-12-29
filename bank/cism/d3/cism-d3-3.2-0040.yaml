@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0040
+subdomain: '3.2'
+difficulty: medium
+stem: A seed-breeding company must decide whether to renew an email sandboxing service, which analyses each inbound attachment,
+  including those the company's mail gateway filter also flags. The vendor's report says the sandbox caught 9,000 malicious
+  attachments last year. Which evidence should MOST inform the renewal decision?
+options:
+  A: The vendor's count of malicious attachments it caught
+  B: Malicious attachments it caught that the gateway let through
+  C: Change in phishing incidents after the sandbox went live
+  D: Share of its quarantined attachments released as false alarms
+answer: B
+explanation:
+  why_correct: The decision turns on what the service adds. It analyses attachments the gateway also flags, so the vendor's
+    total includes threats that would have been stopped anyway. The ones it caught after the gateway let them through are
+    the protection the company would lose without it, which can then be weighed against its cost.
+  why_not:
+    A: The vendor's total looks large, but it includes attachments the gateway flagged as well, so it overstates what the
+      sandbox adds.
+    C: Incident trends show outcomes, but attack volumes and other controls also change incident numbers over a year, so the
+      trend does not isolate what the sandbox contributed.
+    D: The false-alarm share shows what the service costs users and analysts, which matters for the decision, but it says
+      nothing about the threats the service actually stops.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

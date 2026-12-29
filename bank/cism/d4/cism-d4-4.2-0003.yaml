@@ -4,24 +4,27 @@ difficulty: easy
 stem: A phishing-led breach has been contained and its scope confirmed. The lessons-learned review finds that the detection
   alert fired two days before anyone acted on it. What should the follow-up focus on PRIMARILY?
 options:
-  A: Which user clicked the phishing link first
+  A: How the phishing email got past the email filters
   B: Why the alert was not acted on in time
-  C: How email filtering could be strengthened
-  D: Whether the attacker reached other systems
+  C: Why the targeted user did not report the email
+  D: Which detection rule could have raised the alert sooner
 answer: B
 explanation:
-  why_correct: Detection worked, but the response did not start for two days. Finding why a valid alert was not acted on addresses
-    the failure in the response process, which is the main lesson this review exposes.
+  why_correct: Detection worked, but the response did not start for two days after the alert. Finding why a valid alert was
+    not acted on addresses the step that failed after detection had done its job, so it is the main lesson this
+    review exposes.
   why_not:
-    A: Identifying the first user may help targeted training, but it does not explain why the alert sat unanswered.
-    C: Better filtering reduces future phishing, but this incident's main failure came after detection.
-    D: Scope has already been confirmed, so this is no longer the open question.
+    A: Filters are worth improving, but filters miss some phishing, and here detection caught the attack anyway;
+      the failure the review found came after that.
+    C: User reporting is a useful early warning, but the security team already had an alert, so a report would have added
+      a second signal to a response that was not acting on the first.
+    D: Earlier detection helps only if alerts are acted on, and this alert fired two days before anyone responded to it.
 status: draft
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-24-daily-cism
-  checked_by: 2026-12-25-daily-cism-check
   check_verdict: pass
-  options_only: obvious
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

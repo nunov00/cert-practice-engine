@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0031
+subdomain: '4.2'
+difficulty: medium
+stem: A regional council's 3,000 staff work remotely through a gateway whose vendor has warned that a flaw in it is being exploited,
+  and that attacks began about three weeks before the warning. This morning the council applied the vendor's interim fix, which
+  blocks the flaw; a patch is due next week. What should the incident manager do NEXT?
+options:
+  A: Reset the passwords of the remote access users
+  B: Take the gateway offline until the patch is applied
+  C: Review the gateway's logs for attacks after the warning
+  D: Check the gateway for compromise from before the warning
+answer: D
+explanation:
+  why_correct: The interim fix stops new use of the flaw, but it does nothing about attackers who got in during the three weeks
+    before anyone knew of it. Checking the gateway for signs of compromise over that whole period shows whether this is only
+    a vulnerability to patch or an incident to contain, and that answer decides what else is needed.
+  why_not:
+    A: Resetting passwords is a sound response if attackers have harvested credentials, but it is not yet known whether they
+      did, and if the gateway itself is compromised, the new passwords can be captured as they are used.
+    B: Taking the gateway offline is cautious, but the fix already blocks the flaw, so it mainly stops 3,000 staff working,
+      and it does not show whether attackers got in earlier and are already further inside.
+    C: Log review is the right kind of step, but attacks began three weeks before the warning, so looking only at the period
+      after it can miss the compromise that matters most.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

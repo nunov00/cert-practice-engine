@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0037
+subdomain: '3.1'
+difficulty: medium
+stem: A games studio lets about 2,000 members of the public play pre-release builds on their own PCs. Footage of unreleased content,
+  recorded from players' screens, keeps appearing on anonymous accounts online. Which control would BEST reduce these leaks?
+options:
+  A: Cloud streaming of builds, so no game files reach testers
+  B: A per-tester watermark that survives in screen footage
+  C: Confidentiality agreements with penalties for leaking
+  D: Software on testers' PCs that blocks screen recording
+answer: B
+explanation:
+  why_correct: The leaks are screen recordings, which work however the game is delivered, and they are posted anonymously, so nobody
+    can be held to account. A watermark unique to each tester that appears in, and survives, screen captures and recordings traces
+    the footage to the copy or session it came from, which gives the studio a lead to investigate the tester and enforce its terms, and testers who are told that footage
+    can be traced have a reason not to leak.
+  why_not:
+    A: Streaming keeps game files off testers' PCs and stops leaks of the files themselves, but the leaks are recordings of the
+      screen, which streaming still shows to the player.
+    C: Penalties set consequences for leaking, but they deter only when a leak can be traced to a tester, and anonymous posting
+      makes that attribution much harder.
+    D: Blocking screen recording can be bypassed on PCs the studio does not control, and a camera pointed at the screen still captures
+      footage, which a watermark in the picture would still trace.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

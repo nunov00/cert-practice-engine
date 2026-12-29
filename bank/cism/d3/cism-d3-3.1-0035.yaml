@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0035
+subdomain: '3.1'
+difficulty: medium
+stem: When a flaw was announced in a widely used open-source library, an insurer took three weeks to find which of its applications
+  contained it. Most of its applications are bought from suppliers and delivered as compiled software; in-house code is a small
+  share. Which control would BEST shorten this search next time?
+options:
+  A: A component list from each supplier with every release
+  B: Dependency scanning of the in-house code repositories
+  C: Contract terms requiring suppliers to patch flaws quickly
+  D: Authenticated vulnerability scans of application servers
+answer: A
+explanation:
+  why_correct: The search was slow because the insurer had no record of the components inside the applications it buys. A component
+    list (a software bill of materials) delivered with each release lets it search its own records when a library flaw is announced,
+    across most of its estate rather than only its own code.
+  why_not:
+    B: Dependency scanning gives this visibility for code the insurer writes, but in-house code is a small share, so the bought
+      applications would still need the same slow search.
+    C: Patch terms make suppliers fix flaws faster, but they do not tell the insurer which applications are affected in the meantime,
+      so it cannot judge its exposure or plan interim measures.
+    D: Authenticated scans can find some vulnerable components on the servers they reach, but libraries packaged inside compiled
+      applications are often not visible to them, so the answer still depends on what the scanner can recognise.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

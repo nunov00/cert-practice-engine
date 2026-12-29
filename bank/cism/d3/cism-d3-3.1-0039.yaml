@@ -1,0 +1,34 @@
+id: cism-d3-3.1-0039
+subdomain: '3.1'
+difficulty: hard
+stem: A media group's administrators reach its cloud tenant only by signing in through the corporate identity provider.
+  Last month a faulty change to the tenant's federation settings locked every administrator out for six hours during an
+  incident. The CISO will not allow admin accounts outside the identity provider's controls for routine work. Which design
+  BEST restores emergency access?
+options:
+  A: A second identity provider federated as a failover
+  B: Vaulted admin accounts outside federation for each admin
+  C: Two sealed emergency accounts outside federation, alerted on use
+  D: A support agreement for the cloud provider to restore access
+answer: C
+explanation:
+  why_correct: The lockout came from the federation settings, so any route that signs in through federation can fail the
+    same way. A small number of emergency accounts that sign in directly to the tenant, with sealed credentials and alerts
+    on each use, give access when federation breaks without creating accounts for routine work outside the identity provider's
+    controls.
+  why_not:
+    A: A failover provider removes the dependence on one identity provider, but it still signs in through the tenant's federation
+      settings, which is what failed.
+    B: Vaulted accounts outside federation would let administrators in, but one per administrator invites routine use outside
+      the identity provider's controls, which the CISO will not allow.
+    D: Provider support can restore access when nothing else works, but it puts recovery in another organisation's queue and
+      identity checks, on a timescale the media group does not control, while an incident is under way.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: fail
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: obvious

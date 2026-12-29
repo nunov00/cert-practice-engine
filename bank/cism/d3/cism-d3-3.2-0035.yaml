@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0035
+subdomain: '3.2'
+difficulty: hard
+stem: A retailer's mobile app is built by an outside development firm that often moves developers between clients. Several releases
+  went live with flaws that exposed customer accounts, and each needed an emergency fix. The contract pays the firm on delivery
+  of each release. Which contract change would BEST address this?
+options:
+  A: Security tests each release must pass before acceptance
+  B: Financial penalties for flaws found after go-live
+  C: A right to audit the firm's development practices
+  D: Required secure coding training for the firm's developers
+answer: A
+explanation:
+  why_correct: Customers are exposed as soon as a flawed release goes live, and the contract pays on delivery whatever the code's
+    security. Making acceptance, and so payment, depend on agreed security tests stops flawed releases before they reach customers
+    and gives the firm a direct reason to meet the bar.
+  why_not:
+    B: Penalties give the firm a financial reason to write safer code, but they apply only after flaws have reached production
+      and exposed customers.
+    C: An audit shows how the firm works at the time of the review, but it does not check the releases themselves, and flawed code
+      can pass through sound-looking practices.
+    D: Training raises skills, but the firm often moves developers between clients, so trained staff move on, and training does
+      not check what each release contains.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

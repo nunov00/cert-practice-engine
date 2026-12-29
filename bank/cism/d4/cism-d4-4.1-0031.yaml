@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0031
+subdomain: '4.1'
+difficulty: medium
+stem: A charity keeps its donor records on a software-as-a-service platform. In an exercise, an attacker with a stolen administrator
+  account deletes 20,000 records and empties the recycle bin, and the deletion is found a week later. The provider can restore
+  only the whole account to an earlier point, losing every change made since. Which change would BEST address this?
+options:
+  A: Require multi-factor sign-in for administrator accounts
+  B: Negotiate a faster whole-account restore in the contract
+  C: Keep an independent backup with record-level restore
+  D: Lengthen how long the recycle bin keeps deleted records
+answer: C
+explanation:
+  why_correct: The weakness the exercise found is in recovery. The only restore the provider offers would bring back the deleted
+    records but wipe out a week of other changes. A backup the charity holds outside the platform, from which single records can
+    be restored, lets it recover the deleted donors without losing the later work, whatever caused the deletion.
+  why_not:
+    A: Multi-factor sign-in makes a stolen administrator account harder to use, but it does not change what the charity can recover
+      when records are deleted, by an attacker or otherwise.
+    B: A faster restore shortens the wait, but it is still a whole-account restore, so the week of changes made after the deletion
+      would still be lost.
+    D: A longer recycle bin period helps with deletions that stay in the bin, but in the exercise the attacker emptied the bin,
+      so longer retention would not have helped.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

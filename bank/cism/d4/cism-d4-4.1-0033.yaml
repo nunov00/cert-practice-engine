@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0033
+subdomain: '4.1'
+difficulty: medium
+stem: An energy trader's security operations centre detects and escalates every scenario in its monthly automated attack simulation,
+  which replays a fixed library of common attacker techniques. The chief risk officer asks whether the analysts on shift would
+  notice an intruder who moves slowly and uses the firm's own administration tools. Which test would BEST answer this question?
+options:
+  A: Run the automated simulation at times the analysts are not told
+  B: Map the detection rules against a catalogue of attacker techniques
+  C: Commission an unannounced exercise by an external red team
+  D: Hold a tabletop on a slow intrusion with the shift analysts
+answer: C
+explanation:
+  why_correct: The question is whether people on shift would spot a patient intruder whose activity looks like normal administration.
+    An unannounced red team can act that way against the live environment, so the result shows whether the analysts notice
+    and escalate it under real working conditions, which neither a fixed replay nor a paper review can show.
+  why_not:
+    A: Removing the advance notice makes the simulation more realistic, but it still replays the same library of common techniques,
+      not a slow intruder using the firm's own administration tools.
+    B: Mapping rules to known techniques shows where detection coverage exists on paper, but not whether analysts on shift notice
+      activity that blends in with normal administration work.
+    D: A tabletop tests how analysts reason about a slow intrusion, but even with surprise scenarios it discusses simulated events,
+      so it does not measure whether they would detect the activity in live telemetry.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cism-d2-2.1-0020
+subdomain: '2.1'
+difficulty: medium
+stem: A concert ticketing company's business impact analysis values an outage of its sales platform at average hourly revenue.
+  About half of each year's sales are made in the first hour after major tours go on sale. Its two outages to date both
+  happened overnight and cost little. How should the information security manager estimate outage impact for the risk assessment?
+options:
+  A: From the impact analysis's average revenue per hour
+  B: From the losses recorded in the company's two outages
+  C: From refunds and penalties owed to promoters under their contracts
+  D: From sales at risk in an outage during a major on-sale hour
+answer: D
+explanation:
+  why_correct: Impact should reflect the harm a credible outage could do, and here that harm depends on when it happens,
+    because about half of the year's sales fall in on-sale hours. An outage in one of those hours puts far more sales at
+    risk than an average spread across the year suggests, so the estimate should be built on that case, with its timing
+    stated.
+  why_not:
+    A: An hourly average is a common measure and suits revenue that arrives evenly, but here about half of it arrives in
+      a few hours, so the average understates an outage at those times.
+    B: Recorded losses are real evidence, but both outages happened overnight, when little is sold, so they show the cost
+      of a quiet hour rather than the outage the company most needs to plan for.
+    C: Refunds and penalties are part of the impact, but they cover only what the company would owe others, not the sales
+      it could not make while the platform is down.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious
