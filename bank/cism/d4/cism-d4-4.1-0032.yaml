@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0032
+subdomain: '4.1'
+difficulty: hard
+stem: A pharmaceutical distributor's recovery plan assumes its main data centre could be lost, with systems rebuilt at a recovery
+  site from backups. The backups are encrypted with keys held in a key management server at the main data centre, copied each
+  night to an offline vault at another site, and restored in quarterly tests at the main data centre. Which is the GREATEST
+  weakness in this arrangement?
+options:
+  A: Restores are tested only at the main data centre
+  B: The backup keys are held only at the main data centre
+  C: Backups are copied to the vault only once a night
+  D: Restore tests are run only once a quarter
+answer: B
+explanation:
+  why_correct: The plan is for the loss of the main data centre, and the keys that decrypt the backups would be lost with it.
+    The vault copies would survive but could not be read, so recovery at the recovery site would fail outright, however good
+    the backups are. Keeping the keys only where the disaster happens turns a sound backup arrangement into one that cannot
+    deliver in the very event it is designed for.
+  why_not:
+    A: Testing only at the main data centre leaves the recovery site unproven, and a test there would likely have exposed the
+      key problem, but an untested site risks a slower or harder recovery, while missing keys make recovery impossible.
+    C: Nightly copies mean up to a day of data could be lost, which matters only if the backups can be read at all, and nothing
+      in the scenario says a day's loss exceeds what the business can tolerate.
+    D: Quarterly tests are a common frequency, and testing more often at the main data centre would still use the keys held
+      there, so it would neither reveal nor fix the dependency on that site.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

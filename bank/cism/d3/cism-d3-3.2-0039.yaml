@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0039
+subdomain: '3.2'
+difficulty: hard
+stem: At an online travel firm, security fixes from code scans go into each product team's backlog and wait behind new
+  features; the oldest critical fix is ten months old. Product owners agree the fixes matter, but their quarterly targets
+  count only features shipped. What should the information security manager propose?
+options:
+  A: A release gate that blocks builds with open critical fixes
+  B: Monthly escalation of overdue fixes to the CTO
+  C: A security engineer in each team to make the fixes
+  D: A share of each team's capacity agreed for security fixes
+answer: D
+explanation:
+  why_correct: The fixes wait because the targets that set each team's priorities reward only features, not because owners
+    doubt the risk. A share of each team's capacity agreed for security fixes, set with product leadership, puts the work
+    into the plan the teams are measured against, so fixes get done steadily without stopping releases.
+  why_not:
+    A: A gate forces attention, but with critical fixes ten months old it would stop many releases at once, and the targets
+      would still push owners to seek exceptions rather than plan the fixes.
+    B: Escalation adds pressure, but the CTO would be ruling on overdue items each month while the targets that cause the
+      delay stay as they are.
+    C: Embedded engineers add capacity to fix, but they cost a role per team and change code the teams own, while the targets
+      still give product owners no reason to plan for security work.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0022
+subdomain: '2.1'
+difficulty: hard
+stem: A law firm's risk register rates ransomware impact as moderate, because tested immutable backups can restore its systems
+  within a day. The firm holds clients' unannounced merger documents. Sector reports say attackers in recent cases against
+  law firms spent about a week inside the network before encrypting anything. How should the information security manager
+  rate the impact?
+options:
+  A: Include the harm if client files were copied and published
+  B: Use the one-day restore time that the backups have achieved
+  C: Use sector figures on law firms' ransomware recovery costs
+  D: Include fees owed to clients for work delayed by an outage
+answer: A
+explanation:
+  why_correct: The current rating counts only lost availability, which the backups keep short. A week inside the network
+    gives attackers time to copy files before they encrypt, and the firm holds unannounced merger documents whose disclosure
+    would harm its clients and the firm far more than a day's outage. The impact rating has to include that disclosure, which
+    backups do nothing to prevent.
+  why_not:
+    B: The tested restore time is good evidence for the outage part of the impact, but it shows only how fast systems come
+      back, not the harm if files copied during the week inside were published.
+    C: Sector cost figures help calibrate an estimate, but they average other firms' recovery costs and do not reflect the
+      value of this firm's confidential client documents.
+    D: Fees for delayed work are a real part of an outage's cost, but with a one-day restore they stay small, and they leave
+      out the larger harm of client documents being disclosed.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending
