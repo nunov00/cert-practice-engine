@@ -49,7 +49,7 @@ market; every row is *to verify* until a daily run checks it).
 | 7 | CySA+ (CompTIA) | up to 85 in 165 min, MCQ and performance-based, 4 domains (34/26/24/16% on V4 from 2026-06-23) | 3 | 3 | 4 | 4 | 3 | 20 | 2026-12-25 |
 | 8 | SSCP (ISC2) | 100-125 CAT items (MCQ and advanced types) in 2 hours, 7 domains (16/15/15/14/9/16/15%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-26 |
 | 9 | CGRC (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 7 domains (16/10/14/17/16/14/13%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-27 |
-| 10 | CSSLP (ISC2) | 125 MCQ in 3 hours, 8 domains (12/11/13/15/14/14/11/10%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-29 |
+| 10 | CSSLP (ISC2) | 125 items (MCQ and advanced types) in 3 hours, 8 domains (12/11/13/15/14/14/11/10%) | 2 | 5 | 3 | 4 | 4 | 20 | 2026-12-29 |
 
 Rank follows the total; ties go to the higher demand score, then to the
 older Checked date.
@@ -361,23 +361,27 @@ older Checked date.
   Checked 2026-12-29: the outline page still shows the outline effective
   2023-09-15 and its eight domains, with no outline change announced (each
   domain now carries a short AI-related note); its format and weight panels
-  did not render in the page text. The official English outline PDF
-  (November 2023, effective 2023-09-15) gives 125 multiple-choice items in 3
-  hours at Pearson VUE, pass mark 700/1000, and eight domains: Secure Software
+  did not render through a page fetch, but the page's HTML carries its
+  examination tables and links the official English outline PDF (November
+  2023, effective 2023-09-15,
+  [CSSLP outline PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/CSSLP-Exam-Outline-November-2023-English.pdf)).
+  Both give 125 items in 3 hours, multiple choice and advanced item types,
+  pass mark 700/1000, and eight domains: Secure Software
   Concepts 12%, Secure Software Lifecycle Management 11%, Secure Software
   Requirements 13%, Secure Software Architecture and Design 15%, Secure
   Software Implementation 14%, Secure Software Testing 14%, Secure Software
   Deployment, Operations, Maintenance 11%, Secure Software Supply Chain 10%.
-  It names no adaptive delivery, so the exam is read as linear; the PDF is
-  served from an ISC2 media host whose path suggests a staging copy, so a
-  recipe should confirm the weights against the PDF linked from the outline
-  page. Plain multiple choice with published weights, so fit stays at 5. The
+  Neither says whether delivery is adaptive or linear. Like SSCP and CGRC it
+  mixes multiple choice with some advanced item types, so fit stays at 5. The
   CSSLP page lists U.S. DoDM 8140.03 approval and links a "Think like a
   CSSLP?" quiz and flash cards (the flash-card link leads to a sign-up form);
   the quiz items were not read, so calibration stays at 3. The standard U.S.
-  price is $599 (as for CCSP and CGRC), so pay stays at 4. ISC2 publishes no CSSLP holder count, so
-  demand stays at 2. Scores and total (20) unchanged; it stays 10th, tying
-  SSCP and CGRC on total and demand with the newest Checked date.
+  price is $599 (as for CCSP and CGRC), so pay stays at 4. ISC2's
+  [2024 Annual Report](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/annual-report/CORP-ISC2-Annual-Report-2024.pdf)
+  (page 10, "2024 Certification Counts") gives 3,687 CSSLP certifications
+  for 2024, fewer than CGRC's 4,720 in the same table, so demand stays at 2.
+  Scores and total (20) unchanged; it stays 10th, tying SSCP and CGRC on
+  total and demand with the newest Checked date.
 
 ## Changes
 
@@ -437,4 +441,4 @@ older Checked date.
 | 2026-12-27 | CGRC row re-checked: outline effective 2024-06-15 and its seven domains confirmed, no outline change announced; weights, item count, duration and pass mark still not readable from the page text, so they rest on the 2026-11-01 check; no new holder figure since 5,000 (2026-01-14), so demand stays at 2 (50 of 6,238 postings on CyberJobs.cc, recorded in the 2026-12-25 entry) and calibration at 3; scores and total unchanged, rank 9 to 10 (SSCP now has the older Checked date) | ISC2 [outline page](https://www.isc2.org/certifications/cgrc/cgrc-certification-exam-outline), [5,000 holders post](https://www.isc2.org/insights/2026/01/isc2-cgrc-credential-surpasses-5000-global-members) |
 | 2026-12-28 | CISM row re-checked: 150 questions and weights 18/20/33/29% confirmed on the outline page, no outline change announced, "more than 107,000" holders unchanged; free 10-question practice quiz still live at exam difficulty, results after a form; scores, total and rank unchanged | ISACA [CISM outline](https://www.isaca.org/credentialing/cism/cism-exam-content-outline), [CISM practice quiz](https://www.isaca.org/credentialing/cism/cism-practice-quiz) |
 | 2026-12-28 | Owner rule: exams already live leave the queue. CISM removed (live since 2026-12-23) and its notes dropped (history stays in this table); ranks 2-10 move up one; CSSLP added at rank 10 as a *to verify* row (eight domains and the 2023-09-15 outline confirmed on the outline page; format, weights and scores still to verify) | ISC2 [CSSLP outline page](https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline) |
-| 2026-12-29 | CSSLP row verified: outline effective 2023-09-15 and its eight domains confirmed on the outline page, no outline change announced; format and weights from the official outline PDF (125 multiple-choice items, 3 hours, 700/1000, weights 12/11/13/15/14/14/11/10%), *to verify* dropped; DoDM 8140.03 approval and a quiz and flash cards (flash cards behind a sign-up form) linked, quiz not read, calibration stays at 3; standard U.S. price $599, pay stays at 4; no holder count, demand stays at 2; scores and total (20) unchanged, rank unchanged (10th, newest Checked date among the 20-point ties) | ISC2 [CSSLP outline page](https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline), [CSSLP outline PDF](https://edge.sitecorecloud.io/internationa525-xmc68ae-qa1683-f395/media/Project/ISC2/Main/Media/documents/exam-outlines/CSSLP-Exam-Outline-November-2023-English.pdf), [CSSLP page](https://www.isc2.org/certifications/csslp), [exam pricing](https://www.isc2.org/register-for-exam/isc2-exam-pricing) |
+| 2026-12-29 | CSSLP row verified: outline effective 2023-09-15 and its eight domains confirmed on the outline page, no outline change announced; format and weights from the outline page's examination tables and its linked official outline PDF (125 items, multiple choice and advanced item types, 3 hours, 700/1000, weights 12/11/13/15/14/14/11/10%; adaptive or linear delivery not stated), *to verify* dropped; fit stays at 5, as for SSCP and CGRC; DoDM 8140.03 approval and a quiz and flash cards (flash cards behind a sign-up form) linked, quiz not read, calibration stays at 3; standard U.S. price $599, pay stays at 4; ISC2 2024 Annual Report gives 3,687 CSSLP certifications for 2024 (page 10), demand stays at 2; scores and total (20) unchanged, rank unchanged (10th, newest Checked date among the 20-point ties) | ISC2 [CSSLP outline page](https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline), [CSSLP outline PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/CSSLP-Exam-Outline-November-2023-English.pdf), [CSSLP page](https://www.isc2.org/certifications/csslp), [exam pricing](https://www.isc2.org/register-for-exam/isc2-exam-pricing), [2024 Annual Report](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/annual-report/CORP-ISC2-Annual-Report-2024.pdf) |

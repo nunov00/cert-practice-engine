@@ -13,14 +13,16 @@ answer: B
 explanation:
   why_correct: The red team proved one path, but its cause is a template used at all six data centres, so the same open
     rule exists wherever the template is applied. Reassessing the risks at each of those sites, for the systems the rule
-    exposes, carries the finding into every rating it affects, not only the one that was tested.
+    exposes, carries the finding into every rating it affects, not only the one that was tested. Local routing or other controls
+    may differ by site, and the reassessment checks exactly that, so it needs no further test to begin.
   why_not:
     A: Recording the path documents what happened, but as one scenario about the customer database it leaves the ratings
       at the other sites as they were, although the same open rule exists there.
     C: The customer database is where the test ended, but the weakness lies in the template, not in that database; reassessing
       it alone leaves the same exposure at the other five sites unrated.
     D: Retesting would show the path working elsewhere, but the engineers have already found the rule in the template the
-      other sites use, so the exposure is known; a new test delays the reassessment for evidence already in hand.
+      other sites use, so the reassessment is already warranted; whether local routing or controls change the exposure at
+      a site is what the reassessment checks, and waiting for a new test delays it.
 status: published
 outline_version: '2026-11-03'
 sample: false

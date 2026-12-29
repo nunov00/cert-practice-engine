@@ -2,9 +2,9 @@ id: cism-d4-4.1-0032
 subdomain: '4.1'
 difficulty: medium
 stem: A pharmaceutical distributor's recovery plan assumes its main data centre could be lost, with systems rebuilt at a recovery
-  site from backups. The backups are encrypted with keys held in a key management server at the main data centre, copied each
-  night to an offline vault at another site, and restored in quarterly tests at the main data centre. Which is the GREATEST
-  weakness in this arrangement?
+  site from backups. The backups are encrypted with keys held in a key server at the main data centre, copied each
+  night to an offline vault at another site. Quarterly restore tests run at the main data centre. The vault holds only
+  the backups, and no copy of the keys is kept elsewhere. Which is the GREATEST weakness in this arrangement?
 options:
   A: Restores are tested only at the main data centre
   B: The backup keys are held only at the main data centre

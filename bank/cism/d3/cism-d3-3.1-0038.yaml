@@ -5,15 +5,17 @@ stem: Customers of a building-supplies wholesaler are receiving fake invoices wi
   the wholesaler's own domain in the sender address and come from mail servers it does not use. Most customers are small
   trades firms that pay straight from the invoice email. Which control would BEST protect customers from these messages?
 options:
-  A: An enforced DMARC policy for the wholesaler's mail domain
+  A: A DMARC reject policy for the wholesaler's mail domain
   B: Registration of domains that resemble the wholesaler's own
   C: Digital signatures on each invoice the wholesaler sends
   D: Invoices issued through a customer portal instead of email
 answer: A
 explanation:
-  why_correct: The fakes use the wholesaler's exact domain and are sent from servers it does not use. An enforced DMARC policy
-    tells receiving mail systems to reject messages for that domain that fail sender authentication, so most fakes are stopped
-    before they reach customers' inboxes, which matters when customers act on whatever arrives there.
+  why_correct: The fakes use the wholesaler's exact domain and are sent from servers it does not use. Under DMARC a message
+    passes only if SPF or DKIM authenticates a domain aligned with the From domain, which these fakes cannot do. Most receiving
+    mail services honour a published reject policy and refuse failing messages, so most fakes are stopped before they reach
+    customers' inboxes, which matters when customers act on whatever arrives there. Each receiver still makes the final decision,
+    so a few fakes may get through.
   why_not:
     B: Registering lookalike domains stops attackers using near-copies of the name, but these messages use the wholesaler's
       exact domain, which the attackers have no need to register.
