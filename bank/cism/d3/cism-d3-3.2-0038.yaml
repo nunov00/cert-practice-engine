@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0038
+subdomain: '3.2'
+difficulty: hard
+stem: A financial services firm found two of its old server disks, still holding customer data, for sale online. Its disposal vendor
+  had certified destruction for whole batches of equipment, including the batch those disks were in. Most servers due for disposal
+  in the next three years have unencrypted disks. What should the information security manager require?
+options:
+  A: A yearly audit of the vendor's destruction facility
+  B: A change to another certified disposal vendor
+  C: Destruction records per disk, matched to the asset register
+  D: Full-disk encryption on newly bought servers
+answer: C
+explanation:
+  why_correct: A batch certificate covered the disks that were sold, so it gave no assurance that each disk was destroyed. A destruction
+    record for each disk, by serial number, matched against the firm's asset register, shows any disk that has not been accounted
+    for, which matters for the unencrypted servers still to be disposed of.
+  why_not:
+    A: An audit shows how the facility works on the day of the visit, but batch certificates would still not show whether each
+      of the firm's disks was destroyed.
+    B: Changing vendor answers this vendor's failure, but unless certificates cover each disk, the firm still cannot tell whether
+      every disk it hands over is destroyed.
+    D: Encryption protects the disks of servers bought from now on, but most servers due for disposal over the next three years
+      have unencrypted disks.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

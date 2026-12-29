@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0036
+subdomain: '3.2'
+difficulty: hard
+stem: 'A bank''s quarterly control test found that 30 servers had stopped sending logs to the SIEM months earlier, for different
+  reasons: an upgrade, an expired certificate and a firewall change. Each server was still listed as a configured log source. Which
+  change would BEST keep such gaps from lasting?'
+options:
+  A: Upgrade and change checklists that recheck log forwarding
+  B: Monthly instead of quarterly testing of log coverage
+  C: Monthly reconciliation of SIEM sources with the asset inventory
+  D: Alerts when an expected log source stops sending
+answer: D
+explanation:
+  why_correct: Forwarding stopped for several different reasons and stayed broken until the next test found it. Alerting when an
+    expected source goes quiet catches the gap soon after it starts, whatever caused it, instead of relying on a check that comes
+    weeks or months later.
+  why_not:
+    A: Checklists would catch failures caused by upgrades and changes, but the certificate expired without any change being made,
+      and other causes would still go unnoticed.
+    B: Monthly tests shorten the gap from months to weeks, but each failure would still go unseen until the next test, and the
+      testing effort triples.
+    C: Reconciliation finds servers missing from the SIEM's list of sources, but these servers were still listed as configured,
+      so it would have shown nothing wrong.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

@@ -1,0 +1,30 @@
+id: cism-d2-2.2-0020
+subdomain: '2.2'
+difficulty: hard
+stem: A health insurer's developers test claims software on full copies of production data, and a 60-person contractor team
+  will soon join them. Last year's worst defects were found only because the test data kept the unusual address formats
+  and linked policy histories of real records. Which response should the information security manager recommend?
+options:
+  A: Generate synthetic records for the test environments
+  B: Apply production-level access controls to the test environment
+  C: Mask personal fields while keeping formats and record links
+  D: Encrypt the test databases and their backups at rest
+answer: C
+explanation:
+  why_correct: The risk is real personal data in the hands of a growing test team, and the business needs test data that
+    behaves like real records. Masking the personal fields while keeping their formats and the links between records removes
+    the personal data the contractors would see, and keeps the features that exposed last year's worst defects.
+  why_not:
+    A: Synthetic records remove personal data entirely, but they are generated from rules, and last year's worst defects
+      were found only through the unusual formats and linked histories of real records, which generated data may not reproduce.
+    B: Production-grade access controls limit who reaches the test data, but the contractors need that access to do their
+      work, so 60 more people would still see real personal data.
+    D: Encryption at rest protects the data if storage or backups are taken, but anyone who uses the test environment, the
+      contractors included, still sees the records in clear.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

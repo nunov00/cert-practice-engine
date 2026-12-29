@@ -6,7 +6,7 @@ stem: A security policy requires sensitive data to be protected in transit. Engi
 options:
   A: A revised policy naming the protocols teams must use
   B: A procedure describing each team's configuration steps
-  C: A guideline describing the preferred protocols and settings
+  C: A required design review of each team's protocol choices
   D: A standard listing approved protocols and key lengths
 answer: D
 explanation:
@@ -16,7 +16,8 @@ explanation:
     A: Policy states intent and direction at a high level. Naming protocols in it mixes in technical detail that changes often,
       which belongs in a standard that can be updated without reopening the policy.
     B: Procedures describe how to perform tasks; without an agreed standard behind them, each team's steps would still differ.
-    C: A guideline is advisory, so teams could keep their weak choices, which is the problem to solve.
+    C: A required review can catch weak choices one design at a time, but without a published requirement each reviewer
+      judges against their own view of what is strong enough, and teams still choose before anyone checks.
 status: draft
 outline_version: '2026-11-03'
 sample: false

@@ -1,0 +1,30 @@
+id: cism-d2-2.1-0021
+subdomain: '2.1'
+difficulty: hard
+stem: A retail bank's audit committee wants to know whether the ratings in its security risk register can be relied on.
+  Internal audit has time this year to test the controls behind about a tenth of the register's risks. Which risks should
+  the information security manager propose for testing first?
+options:
+  A: Those with the highest residual rating in the register
+  B: Those with the highest inherent rating, before controls apply
+  C: Those whose rating falls most once controls are credited
+  D: Those whose controls were changed most recently
+answer: C
+explanation:
+  why_correct: A rating can be relied on only as far as the controls it credits actually work. The ratings that depend most
+    on that are the ones that drop furthest from inherent to residual, because if those controls fail, the real risk is
+    much higher than the register shows. Testing them first tells the committee the most about whether the ratings hold.
+  why_not:
+    A: High residual risks need attention, but their ratings already show the exposure; a rating misleads most where it
+      shows little risk because of controls that may not work, and those are not the risks this choice picks out.
+    B: High inherent risks matter most if controls fail, but some stay high after controls too, so their ratings rely little
+      on controls working; the size of the drop, not the starting point, shows how much a rating depends on them.
+    D: A recent change is a fair reason to test a control, but a changed control that a rating barely relies on tells the
+      committee little about whether the ratings can be trusted.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

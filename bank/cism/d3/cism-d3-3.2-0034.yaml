@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0034
+subdomain: '3.2'
+difficulty: hard
+stem: At a logistics firm, IT operations chooses which systems the yearly external penetration test covers and also fixes what
+  the test finds. Reports have shown few findings for three years. A breach then came through a customer portal that had never
+  been in scope. What should the information security manager change?
+options:
+  A: Change the testing firm at each contract renewal
+  B: Add the customer portal to each future test
+  C: Have security set scope from asset risk and exposure
+  D: Have internal audit review each test report
+answer: C
+explanation:
+  why_correct: The test kept missing exposed systems because the team that would have to fix the findings also chose what was tested.
+    Setting the scope in security, from each system's risk and internet exposure, removes that conflict and puts the systems that
+    matter, the portal and any others like it, in front of the testers.
+  why_not:
+    A: A new firm brings a fresh, independent view, but testers cover only the scope they are given, so a new
+      firm would still miss systems left out of it.
+    B: Testing the portal closes the gap the breach exposed, but scope would still be chosen by the team that fixes the findings,
+      so other exposed systems could stay out.
+    D: An audit review checks what each report says was tested and found, but systems never put in scope do not appear in the reports
+      it reads.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

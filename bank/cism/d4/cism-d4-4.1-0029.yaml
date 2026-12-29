@@ -1,0 +1,30 @@
+id: cism-d4-4.1-0029
+subdomain: '4.1'
+difficulty: hard
+stem: A mining company's incident response retainer brings a forensic firm on site within four hours of a call. In each of its
+  last two incidents, the firm's analysts arrived on time but spent three days installing their evidence collection agent on servers
+  across remote sites before analysis could start. Which change would BEST improve readiness?
+options:
+  A: Install the firm's collection agent on servers in advance
+  B: Negotiate a shorter on-site response time in the retainer
+  C: Train site IT staff to install the agent when incidents occur
+  D: Add analyst days to the retainer to speed up installation
+answer: A
+explanation:
+  why_correct: The firm arrived on time, and the three days were lost to installing its tools after each incident began. Having
+    the agent already in place on the servers means collection can start as soon as the firm is engaged, so analysis begins in
+    hours rather than days.
+  why_not:
+    B: A shorter response time helps when arrival is the delay, but the analysts already arrived within the four hours, and the
+      installation work would still take as long.
+    C: Trained site staff could share the installation work, but it would still happen during the incident, across remote sites,
+      while those staff are also needed for the response.
+    D: More analyst days could spread the installation across more people, but the work would still start only after the incident
+      began, and it spends retainer time on setup rather than analysis.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

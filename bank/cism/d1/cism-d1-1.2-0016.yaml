@@ -1,0 +1,31 @@
+id: cism-d1-1.2-0016
+subdomain: '1.2'
+difficulty: hard
+stem: A chemicals manufacturer's security strategy sets its target state from an IT-focused control framework. Its plants'
+  control systems run safety functions that cannot be stopped for routine patching, and they now connect to the corporate
+  network for production planning. How should the strategy set the target state for the plants?
+options:
+  A: Apply the corporate IT framework to the plants as written
+  B: Give plant engineering a separate OT security strategy
+  C: Add an industrial control standard to the plant target state
+  D: Apply the IT framework to plants with documented exceptions
+answer: C
+explanation:
+  why_correct: Plant control systems have different priorities from office IT, with safety and continuous operation first,
+    so a framework written for IT leaves their needs uncovered. Adding a standard designed for industrial control systems to
+    the plant target state sets fitting requirements, while keeping the plants in the same strategy as the corporate network
+    they now connect to.
+  why_not:
+    A: One framework everywhere keeps the strategy consistent, but IT controls such as routine patching can conflict with safety
+      functions that cannot be stopped, so applying them as written puts plant operation at risk.
+    B: Plant engineers know these systems best, but the plants now connect to the corporate network, so a separate strategy
+      splits a shared risk and leaves the link between the two environments without a single owner.
+    D: Exceptions handle the controls that cannot apply, but the plants would still be measured against a framework that does
+      not address their safety needs, and the exceptions would grow into a large part of the target.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

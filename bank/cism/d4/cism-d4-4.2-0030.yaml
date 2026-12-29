@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0030
+subdomain: '4.2'
+difficulty: hard
+stem: A medical laboratory finds that an intruder has been altering results in its results database for at least two months, and
+  the intruder's way in has not yet been found. Clinicians use the results to decide treatment, and each result is also stored
+  on the analyser that produced it. What should the incident manager do FIRST?
+options:
+  A: Check each new result against its analyser record before release
+  B: Restore the database from a backup taken before the changes
+  C: Stop releasing results until the database has been rebuilt
+  D: Compare stored results with analyser records to find changes
+answer: A
+explanation:
+  why_correct: Altered results can lead to wrong treatment, and with the way in still open, new results may be altered too. Checking
+    each new result against the analyser's copy before release stops further wrong results reaching clinicians while still giving
+    them the results they need, and the earlier results can then be reviewed.
+  why_not:
+    B: Restoring from backup is a usual recovery step, but the changes began at an unknown date at least two months ago, so no
+      backup can be shown to predate them, and with the way in still open the restored data could be altered again.
+    C: Stopping releases prevents wrong results being used, but clinicians would go without the results they use for treatment
+      until the rebuild is done, when checking against the analyser keeps correct results flowing.
+    D: Finding past changes is needed so clinicians can review earlier decisions, but while that comparison runs, new results can
+      still be altered and released.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending

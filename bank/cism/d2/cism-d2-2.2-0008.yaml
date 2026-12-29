@@ -12,10 +12,11 @@ options:
 answer: A
 explanation:
   why_correct: Independent approval of each release stops one developer from putting altered code into production on their
-    own, so it prevents the diversion. It acts in the release process, not the order path, so it adds no latency.
+    own, which reduces the risk of a diversion before any funds move. A reviewer can still miss a well-hidden malicious change,
+    but the control acts in the release process, not the order path, so it adds no latency.
   why_not:
     B: Out-of-band monitoring adds no latency, but it detects a diversion only after the altered code is running and client
-      funds may already have moved, while a release control prevents it.
+      funds may already have moved, while a second reviewer prevents a unilateral release before it reaches production.
     C: Checking each order in transit could catch tampering, but it sits in the order path and adds the latency the business
       has rejected.
     D: An access review checks who holds release rights, but the developer in the scenario holds them legitimately, so the

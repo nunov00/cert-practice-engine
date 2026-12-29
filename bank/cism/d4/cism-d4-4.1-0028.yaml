@@ -1,0 +1,30 @@
+id: cism-d4-4.1-0028
+subdomain: '4.1'
+difficulty: hard
+stem: During a malware outbreak at a hospital group, responders found 60 infected servers within an hour but spent most of a day
+  working out which clinical services each one supported, so they could not decide which to isolate first. What should the information
+  security manager put in place before the next incident?
+options:
+  A: A business impact analysis ranking the clinical services
+  B: Network segments separating clinical servers from office servers
+  C: Isolation playbooks agreed in advance with clinical system owners
+  D: An asset inventory linking each server to services and owners
+answer: D
+explanation:
+  why_correct: The delay came from not knowing what each infected server did, not from finding the servers. An inventory that links
+    servers to the services they support and to their owners lets responders see at once which isolations would affect which services,
+    so priorities can be set quickly and the right owners called.
+  why_not:
+    A: An impact analysis says which clinical services matter most, but not which servers support them, and that link is what responders
+      spent the day rebuilding.
+    B: Segmentation can limit spread and make isolation easier, but it does not tell responders which clinical service a given
+      server supports.
+    C: Agreed playbooks say how each clinical system may be isolated, but responders would still need to know which system each
+      infected server belongs to before they could use them.
+status: draft
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-29-daily-cism
+  check_verdict: pending
