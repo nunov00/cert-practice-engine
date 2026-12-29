@@ -1,6 +1,6 @@
 id: cism-d2-2.2-0022
 subdomain: '2.2'
-difficulty: hard
+difficulty: medium
 stem: Before each weekly campaign, a cosmetics retailer sends its whole customer file, with names, emails, addresses, birth
   dates and purchase histories, to an email marketing provider. The provider passed the retailer's security assessment, but
   a breach there is rated above appetite because of the file's size and detail. Campaigns go to segments chosen by purchase
@@ -22,10 +22,12 @@ explanation:
       details, stays as likely and as large.
     D: Deleting each file after use shortens how long it is kept, but a new full file arrives every week, so the provider
       holds the whole customer file almost all of the time.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-29-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

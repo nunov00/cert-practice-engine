@@ -1,6 +1,6 @@
 id: cism-d4-4.1-0032
 subdomain: '4.1'
-difficulty: hard
+difficulty: medium
 stem: A pharmaceutical distributor's recovery plan assumes its main data centre could be lost, with systems rebuilt at a recovery
   site from backups. The backups are encrypted with keys held in a key management server at the main data centre, copied each
   night to an offline vault at another site, and restored in quarterly tests at the main data centre. Which is the GREATEST
@@ -23,10 +23,12 @@ explanation:
       in the scenario says a day's loss exceeds what the business can tolerate.
     D: Quarterly tests are a common frequency, and testing more often at the main data centre would still use the keys held
       there, so it would neither reveal nor fix the dependency on that site.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-29-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

@@ -1,6 +1,6 @@
 id: cism-d4-4.2-0031
 subdomain: '4.2'
-difficulty: hard
+difficulty: medium
 stem: A regional council's 3,000 staff work remotely through a gateway whose vendor has warned that a flaw in it is being exploited,
   and that attacks began about three weeks before the warning. This morning the council applied the vendor's interim fix, which
   blocks the flaw; a patch is due next week. What should the incident manager do NEXT?
@@ -21,10 +21,12 @@ explanation:
       and it does not show whether attackers got in earlier and are already further inside.
     C: Log review is the right kind of step, but attacks began three weeks before the warning, so looking only at the period
       after it can miss the compromise that matters most.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-29-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious

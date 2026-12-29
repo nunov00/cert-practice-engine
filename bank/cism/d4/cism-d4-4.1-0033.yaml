@@ -1,6 +1,6 @@
 id: cism-d4-4.1-0033
 subdomain: '4.1'
-difficulty: hard
+difficulty: medium
 stem: An energy trader's security operations centre detects and escalates every scenario in its monthly automated attack simulation,
   which replays a fixed library of common attacker techniques. The chief risk officer asks whether the analysts on shift would
   notice an intruder who moves slowly and uses the firm's own administration tools. Which test would BEST answer this question?
@@ -21,10 +21,12 @@ explanation:
       activity that blends in with normal administration work.
     D: A tabletop tests how analysts reason about a slow intrusion, but they know the scenario in advance and work from a description,
       so it does not show whether they would notice the signs in their own monitoring.
-status: draft
+status: published
 outline_version: '2026-11-03'
 sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-29-daily-cism
-  check_verdict: pending
+  check_verdict: pass
+  checked_by: 2026-12-29-daily-cism-check
+  options_only: not_obvious
