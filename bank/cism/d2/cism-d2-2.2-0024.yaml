@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0024
+subdomain: '2.2'
+difficulty: medium
+stem: The online tool in which a carmaker's engineers draw and edit unreleased designs has been bought by a direct
+  competitor. The contract, with strong confidentiality terms, runs for two more years. Moving to another tool would
+  take about nine months, and engineers use the tool every day. Which response should the information security manager
+  recommend?
+options:
+  A: Stay until the contract ends, with added audit rights
+  B: Encrypt the designs with keys that the carmaker holds
+  C: Start moving now, with the most sensitive designs first
+  D: Stop using the tool until a replacement is running
+answer: C
+explanation:
+  why_correct: The supplier's owner now gains directly from seeing the designs, and a breach of confidentiality could be
+    hard to detect or repair. Starting now ends the exposure as early as the work allows, and taking the most sensitive
+    designs first cuts the largest part of it early, while engineers keep working during the nine months.
+  why_not:
+    A: Confidentiality terms and audits give the carmaker a claim if designs are misused, but the designs would stay with a
+      competitor's company for two years, and a leaked design cannot be recovered through a claim.
+    B: Holding the keys protects files that a provider only stores, but engineers draw and edit inside this tool, so it has
+      to work on readable designs.
+    D: Stopping at once ends the exposure for new work, but engineers use the tool daily and a replacement is nine months
+      away, so design work would halt.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

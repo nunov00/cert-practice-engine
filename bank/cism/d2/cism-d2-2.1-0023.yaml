@@ -1,0 +1,34 @@
+id: cism-d2-2.1-0023
+subdomain: '2.1'
+difficulty: hard
+stem: Two specialists estimate how often ransomware would halt a cold-store operator's warehouse system. One says about
+  every three years, citing cases at operators whose warehouse systems face the internet. The other says less than once
+  in 30 years, citing the operator's own clean record since the system was installed four years ago. What should the
+  information security manager do?
+options:
+  A: Report both figures to the risk owner as a range
+  B: Use the higher estimate as the prudent choice
+  C: Use the midpoint of the two estimates for the rating
+  D: Have both estimate again from agreed facts
+answer: D
+explanation:
+  why_correct: 'The figures differ because each rests on evidence that may not fit: cases from systems that may be more
+    exposed than this one, and a record too short to support a 30-year estimate. Agreeing the facts of this system
+    first, such as its exposure and controls, gives both specialists the same scenario to estimate, and any gap that
+    remains is then real uncertainty worth reporting.'
+  why_not:
+    A: A range is a good way to show real uncertainty, but this one mostly reflects two different sets of assumptions, so
+      the owner would be asked to choose between them without knowing which fits.
+    B: Choosing the higher figure looks cautious, but it comes from systems that face the internet, and nothing yet shows
+      that this one does, so it could divert money from larger risks.
+    C: A midpoint gives a single figure, but combining two estimates built on doubtful evidence does not make the evidence
+      fit this system any better.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

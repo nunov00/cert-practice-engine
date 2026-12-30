@@ -1,0 +1,33 @@
+id: cism-d3-3.1-0041
+subdomain: '3.1'
+difficulty: medium
+stem: An engineering group's data classification scheme has five levels. A sample shows that a third of documents carry
+  the wrong label, and most of the errors are between the two middle levels, whose handling rules differ only in how
+  long printed copies may be kept. Staff completed classification training last quarter. Which change would BEST improve
+  labelling?
+options:
+  A: Merge the two middle levels under one set of handling rules
+  B: Repeat the training with examples from the two middle levels
+  C: Introduce a tool that suggests a label from document content
+  D: Have data owners check the labels on a sample each month
+answer: A
+explanation:
+  why_correct: Most errors fall between two levels that staff cannot tell apart and that lead to almost the same handling.
+    Merging them removes the choice that causes the errors and costs almost no protection, because only one
+    print-retention rule has to be settled.
+  why_not:
+    B: Worked examples help when a distinction matters and staff have not learned it, but these staff were trained last
+      quarter, and the two levels protect documents in almost the same way.
+    C: A suggested label reduces reliance on staff judgement, but the tool would need rules to separate two levels that
+      barely differ, and the group would run and tune it for little gain in protection.
+    D: Owner checks can correct the documents sampled, but they add monthly work and leave staff facing the same unclear
+      choice on each new document.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

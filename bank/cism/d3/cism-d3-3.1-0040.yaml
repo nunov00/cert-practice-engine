@@ -1,0 +1,34 @@
+id: cism-d3-3.1-0040
+subdomain: '3.1'
+difficulty: medium
+stem: Twice this year, callers posing as consultants persuaded a consulting firm's service desk to reset their sign-in.
+  In both cases the consultant's mobile number had been hijacked days earlier, and extracts of personnel files had
+  leaked in the spring. Consultants work at client sites abroad for months at a time. Which check should the service
+  desk require before a reset?
+options:
+  A: Answers to questions drawn from the caller's personnel file
+  B: A call back to the mobile number held in the personnel file
+  C: Confirmation by the caller's manager from their own account
+  D: A visit in person to one of the firm's offices with photo ID
+answer: C
+explanation:
+  why_correct: The attackers could answer personal questions and receive calls meant for the consultant, so the check has
+    to rest on something they do not hold. The manager works with the consultant, can check with them or the client site
+    by a route other than the hijacked number, and confirms from an account the attackers do not control. This works
+    wherever the consultant is.
+  why_not:
+    A: Questions from the personnel file are quick to ask, but extracts of those files have leaked, so a caller posing as a
+      consultant may know the answers.
+    B: Calling back on a recorded number is usually a sound check, but these attackers had taken over the consultants'
+      mobile numbers, so they would answer the call.
+    D: An in-person check with photo ID is strong, but consultants spend months at client sites abroad, so a locked-out
+      consultant could be unable to work until they travel to an office.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

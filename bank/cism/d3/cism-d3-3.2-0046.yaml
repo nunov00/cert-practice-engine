@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0046
+subdomain: '3.2'
+difficulty: hard
+stem: The owner of the leaver process at an airport tests 25 closed leaver tickets each quarter and has found no
+  accounts left active for a year. Internal audit has now taken 25 names from HR's list of leavers and found four with
+  active accounts, which have been disabled. What should the information security manager do NEXT?
+options:
+  A: Check whether the four leavers ever had a ticket
+  B: Have the owner test a larger number of tickets
+  C: Have audit test a larger number of HR's leavers
+  D: Report the process to management as ineffective
+answer: A
+explanation:
+  why_correct: The two tests drew on different lists, so both results can be true. If the four leavers never had a ticket,
+    the process works once started but is not always started, and testing tickets could never show that. Knowing this
+    decides what has to be fixed and how the control should be tested in future.
+  why_not:
+    B: A larger sample normally gives more confidence, but if leavers are missing from the tickets, testing more tickets
+      would go on finding nothing.
+    C: A larger audit sample would measure better how widespread the problem is, but it would not show why accounts stay
+      active, and four cases are already at hand to examine.
+    D: Management should hear about the result, but a report now could not say whether tickets are missing or are closed
+      without the account being disabled, which need different fixes.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0035
+subdomain: '4.1'
+difficulty: medium
+stem: An insurance broker runs its claims work on software hosted by a small supplier whose finances look weak. The
+  broker can handle claims on paper for about two weeks and has no developers. The information security manager is
+  planning for the supplier's sudden failure. Which arrangement would BEST protect the broker?
+options:
+  A: Release of the software's source code from escrow on failure
+  B: Quarterly checks of the supplier's accounts and credit rating
+  C: A contract term giving six months' notice before the service ends
+  D: Regular data exports, tested in another supplier's service
+answer: D
+explanation:
+  why_correct: If the supplier fails suddenly, the broker needs its data and somewhere to use it within the two weeks that
+    paper can cover. Regular exports put the data in its own hands, and testing them in another supplier's service shows
+    whether the broker can move in time.
+  why_not:
+    A: Escrow is a common safeguard against a software supplier's failure, but source code has to be built, hosted and
+      maintained, and the broker has no developers to do that in two weeks.
+    B: Financial checks can give early warning, but accounts lag behind events, and a warning alone gives the broker neither
+      its data nor a place to run claims.
+    C: A notice period helps in an orderly closure, but a supplier that fails suddenly may be unable to keep the service
+      running, whatever the contract says.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

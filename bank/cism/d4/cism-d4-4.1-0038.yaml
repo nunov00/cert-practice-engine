@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0038
+subdomain: '4.1'
+difficulty: medium
+stem: A telecom firm's security operations centre reports that its average time to detect incidents has fallen each
+  quarter. The figure covers the incidents the centre itself detected. Of the last eight serious incidents, five were
+  first reported by customers or partners. Which measure would BEST show the management board how ready the centre is to
+  detect serious incidents?
+options:
+  A: Average detection time for serious incidents that the centre detects
+  B: Time from an outside report to the centre confirming the incident
+  C: Share of serious alerts that the centre investigates within target
+  D: Share of serious incidents that the centre finds before outsiders do
+answer: D
+explanation:
+  why_correct: The present figure leaves out the incidents the centre missed, which are most of the serious ones. The
+    share it finds first counts the known misses, so it shows whether detection works for the incidents that matter and,
+    tracked over time, whether it is improving.
+  why_not:
+    A: Limiting the average to serious incidents looks at the right cases, but it still counts only those the centre
+      detected, so the five it missed would stay out of sight.
+    B: This shows how well the centre reacts once somebody else has raised the alarm, which matters for response but not for
+      its own ability to detect.
+    C: Handling alerts on time is needed for detection to lead to action, but incidents that raise no alert do not appear in
+      this figure.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

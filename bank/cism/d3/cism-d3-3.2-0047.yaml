@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0047
+subdomain: '3.2'
+difficulty: medium
+stem: Two suppliers bid to host a museum group's ticketing. One lists three security incidents in two years, each with
+  its cause and an independent check of the fix. The other states that it has had none. Both hold the same security
+  certificate, and the bids are otherwise equal. What should the information security manager do NEXT?
+options:
+  A: Rate the second supplier higher for its clean record
+  B: Ask the second supplier how it finds and records incidents
+  C: Set incident history aside and compare certificate scopes
+  D: Ask the first supplier what it has changed to avoid more incidents
+answer: B
+explanation:
+  why_correct: A record of no incidents can mean strong security or an inability to notice them. How the second supplier
+    detects and records incidents helps to show which is more likely, so that the two records can be compared more
+    fairly.
+  why_not:
+    A: Fewer incidents would be a good sign if both suppliers looked equally hard, but nothing yet shows that the second one
+      would have noticed an incident.
+    C: Certificate scope is worth checking, but incident history is relevant evidence about how each supplier performs, and
+      asking the second supplier would make it easier to interpret.
+    D: Lasting improvement matters after three incidents, but this supplier has already given causes and independent checks
+      of its fixes, while the other's statement is still unsupported.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: obvious

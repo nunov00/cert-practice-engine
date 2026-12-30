@@ -1,0 +1,33 @@
+id: cism-d1-1.2-0018
+subdomain: '1.2'
+difficulty: medium
+stem: To cut costs, a CFO wants to replace an insurer's 14 security tools with one supplier's suite covering sign-in,
+  endpoints, email, monitoring and backup. The board's appetite statement accepts dependence on a single supplier only
+  where a failure there would not also stop recovery. The saving is a third of the tool budget. What should the
+  information security manager recommend?
+options:
+  A: Adopt the suite, but keep backup with another supplier
+  B: Adopt the suite in full, with strong exit terms in the contract
+  C: Keep the 14 tools and renegotiate their prices with suppliers
+  D: Adopt the suite in full, with yearly tests of its backup
+answer: A
+explanation:
+  why_correct: The board does not object to one supplier as such, but to a failure that also takes away the means to
+    recover. Keeping backup, and access to it, apart from the suite respects that limit and still allows much of the
+    consolidation the CFO wants.
+  why_not:
+    B: Exit terms help the insurer leave the supplier over months, but during a failure of the suite, protection and backup
+      would still be lost together.
+    C: Keeping separate tools avoids the dependence, but renegotiation is unlikely to match the saving, and the appetite
+      statement allows consolidation as long as recovery does not depend on it.
+    D: Yearly tests show that the backup works when the suite is healthy, but a failure at the supplier could still take out
+      the other controls and the backup at the same time.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

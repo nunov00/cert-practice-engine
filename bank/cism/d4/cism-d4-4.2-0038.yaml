@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0038
+subdomain: '4.2'
+difficulty: medium
+stem: At 2 a.m. a payroll clerk's account downloaded the salary file of an entire company. The sign-in was approved on
+  the clerk's phone. The clerk says they were asleep. HR wants to suspend the clerk, while the clerk's manager is sure
+  that the account was hijacked. What should the incident manager do FIRST?
+options:
+  A: Block the account, and preserve the sign-in and phone records
+  B: Reset the clerk's password and sign-in approval, and restore access
+  C: Support the suspension, and collect the clerk's laptop and phone
+  D: Interview the clerk with HR about the download and the approval
+answer: A
+explanation:
+  why_correct: The evidence so far fits both a dishonest clerk and an attacker who got an approval through. Blocking the
+    account stops further access in either case, and preserving the sign-in and phone records keeps the facts that can
+    tell the two apart before anyone acts on a guess.
+  why_not:
+    B: Resetting and restoring is right for a hijacked account, but if the clerk made the download, it hands access back,
+      and resetting the approval method may lose evidence.
+    C: Suspension with collection of devices fits a suspected insider, but nothing yet shows that the clerk did it, and it
+      leaves out the account itself, which an outside attacker could still be using.
+    D: The clerk's account of events will be needed, but the interview goes better once the records have been read, and the
+      account stays usable while it is arranged.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: fail
+  options_only: not_obvious

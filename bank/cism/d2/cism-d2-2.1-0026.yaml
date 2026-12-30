@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0026
+subdomain: '2.1'
+difficulty: medium
+stem: In the quarter after an awareness campaign that also gave staff a one-click reporting button, reports of
+  suspicious email at a building firm doubled. The head of operations asks the information security manager to raise the
+  likelihood of a phishing attack in the risk register. What should the manager do FIRST?
+options:
+  A: Raise the likelihood in line with the rise in reports
+  B: Keep the likelihood, as the campaign explains the rise
+  C: Compare the reports with the email gateway's own counts
+  D: Follow the reports for two more quarters to see the trend
+answer: C
+explanation:
+  why_correct: The rise could mean more attacks, or the same attacks reported more often. The gateway counts the malicious
+    email it detects, whether or not staff report any, so its figures for the same period help to tell the two apart and
+    give the rating a basis.
+  why_not:
+    A: Reports are real evidence and a cautious manager might act on them, but reporting was made easier in the same
+      quarter, so their number alone does not show that attacks have increased.
+    B: The campaign is a likely explanation, but it has not been checked, and a real increase in attacks at the same time
+      would be missed.
+    D: A longer series would show whether the level holds, but the button stays in place, so more quarters of reports alone
+      would leave the same doubt about what they mean.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

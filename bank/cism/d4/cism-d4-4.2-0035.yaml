@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0035
+subdomain: '4.2'
+difficulty: medium
+stem: Ransomware took down a parts distributor's stock system for two days, during which warehouses shipped goods using
+  paper notes. The system has been rebuilt and restored to its state just before the attack. The online shop, which
+  promises next-day delivery from the stock figures, is still closed. Entering the paper notes will take about a day,
+  and a full stock count about a week. What should happen NEXT?
+options:
+  A: Reopen the shop, and enter the paper notes over the next week
+  B: Reopen the shop with a notice that deliveries may be delayed
+  C: Count the stock in the warehouses, then reopen the shop
+  D: Enter and sample-check the paper notes, then reopen the shop
+answer: D
+explanation:
+  why_correct: The restored figures are two days out of date and still show goods that have been shipped. Entering the
+    paper notes brings them up to date, and checking a sample of the entries against the shelves shows whether they can
+    be trusted, so for about one more day of closure the shop can again make promises it can keep.
+  why_not:
+    A: Reopening now brings sales back a day sooner, but the shop would go on selling goods that have already left the
+      warehouses until the last notes were entered.
+    B: A notice is honest about delays, but it does not stop the shop selling stock that no longer exists, so some orders
+      would have to be cancelled rather than delayed.
+    C: A full count gives the most reliable figures, but it keeps the shop closed for about a week, when entering the notes
+      and checking a sample gives usable figures in about a day.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,31 @@
+id: cism-d1-1.1-0019
+subdomain: '1.1'
+difficulty: medium
+stem: After a serious breach that managers had reported weeks late, the board of a freight company wants to tie part of
+  its executives' bonuses to security. A director proposes paying the bonus in full only in a year with no reported
+  security incidents. What should the information security manager recommend instead?
+options:
+  A: Pay on incident numbers, with internal audit checking the reports
+  B: Pay on how fast incidents are reported and causes are fixed
+  C: Pay on the yearly gain in the company's security maturity score
+  D: Pay on incident numbers compared with those of similar companies
+answer: B
+explanation:
+  why_correct: Executives influence what gets reported as well as what goes wrong, so a bonus for few incidents rewards
+    silence. Paying for prompt reporting and lasting fixes rewards what limits the harm of a breach, and it still gives
+    executives a reason to back security.
+  why_not:
+    A: Audit checks make under-reporting harder, but audit cannot easily find incidents that nobody mentioned, so executives
+      would still gain from staff keeping quiet.
+    C: A maturity score avoids rewarding silence, but it mostly shows how well processes are set up, so executives could
+      earn the bonus while incidents are still reported weeks late, as in the breach.
+    D: Comparing with peers looks fairer, but the bonus would still rise as fewer incidents are reported, and companies
+      count incidents in different ways.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  check_verdict: pending
+  options_only: obvious

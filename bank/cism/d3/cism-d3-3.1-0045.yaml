@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0045
+subdomain: '3.1'
+difficulty: medium
+stem: An online shoe shop loads scripts from 12 marketing vendors on its pages, to measure which products visitors view.
+  Vendors update their scripts weekly without notice. Last month attackers altered one vendor's script to copy card
+  details that customers typed at checkout. Which control would BEST prevent a repeat?
+options:
+  A: Security approval of each vendor script before it is first used
+  B: Integrity checks that block a vendor script when it changes
+  C: Alerts when a vendor script on the checkout page changes
+  D: Removal of the vendor scripts from the checkout page
+answer: D
+explanation:
+  why_correct: The scripts are there to measure product views, which happen before checkout, while the harm is done on the
+    page where cards are entered. Taking them off that page means a vendor's altered script no longer runs where card
+    details are typed, and marketing keeps its measurements.
+  why_not:
+    A: Approval checks a script on the day it is added, but these scripts change weekly, and the attackers altered one that
+      was already in use.
+    B: An integrity check would have stopped the altered script, but it would also stop each legitimate weekly update until
+      someone approved it, for 12 vendors, so the shop would be under pressure to bypass it.
+    C: Alerts shorten the time an altered script runs, but card details would be copied until someone acts, and weekly
+      updates would raise frequent alerts for legitimate changes.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

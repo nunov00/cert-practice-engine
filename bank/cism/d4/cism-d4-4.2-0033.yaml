@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0033
+subdomain: '4.2'
+difficulty: medium
+stem: A flood of traffic has made a building society's public website unusable. Twenty minutes later, an alert shows an
+  administrator signing in to the payments server from an unfamiliar device. Three analysts are on shift, and the
+  internet provider offers a filtering service on request. What should the incident manager do?
+options:
+  A: Restore the website first, then look into the sign-in
+  B: Request filtering, and put the analysts on the sign-in
+  C: Divide the analysts between the website and the sign-in
+  D: Suspend administrator access until the website is restored
+answer: B
+explanation:
+  why_correct: An unexplained administrator session on the payments server could cause far greater harm than an
+    unavailable website, and the flood may be a distraction. The provider can filter the flood without much help from
+    the team, so the three analysts can find out quickly whether the sign-in is genuine and contain it if not.
+  why_not:
+    A: The website outage is the more visible problem, but working on it first gives whoever is on the payments server time
+      to act unobserved.
+    C: Sharing the work looks balanced, but it ties up scarce analysts on a flood the provider can filter, and slows the
+      enquiry into the more serious alert.
+    D: Suspending administrator access would stop the suspicious session, but it also locks out the administrators needed
+      for both problems, before the team has checked whether the one sign-in is genuine.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

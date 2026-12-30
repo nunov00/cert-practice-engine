@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0036
+subdomain: '4.2'
+difficulty: medium
+stem: An analyst finds a cloud access key for a tour operator's systems in a public code repository. Someone is using it
+  to start new servers every few minutes, and it could also create further accounts. The operator's hourly booking
+  export uses the same key. A replacement key takes an hour to deploy, and partners can wait half a day for the export.
+  What should the incident manager do FIRST?
+options:
+  A: Disable the key now, and let the export wait for its replacement
+  B: Deploy the replacement key for the export, then disable the old one
+  C: Cut the key's permissions down to what the export needs
+  D: Remove the key from the repository, then deploy a replacement
+answer: A
+explanation:
+  why_correct: The key is being misused now and could be used to create accounts that outlast it, so each minute it works
+    raises the damage. The export can be late by half a day without harm and the replacement takes an hour, so nothing
+    the business needs is lost by disabling the key straight away.
+  why_not:
+    B: Replacing before disabling is the normal order when a key supports a service that cannot stop, but this export can
+      wait, and an hour's delay gives the attacker time to create accounts of their own.
+    C: Narrower permissions would stop new servers and accounts and keep the export running, but the attacker would still
+      hold a working key to the export's booking data.
+    D: The key should come out of the repository, but someone already has it, so removal does nothing to stop them while the
+      replacement is being deployed.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cism-d1-1.1-0018
+subdomain: '1.1'
+difficulty: medium
+stem: A software firm has signed a contract that requires criminal record checks for each engineer who works on the
+  customer's system. The only engineers with the skills for part of the work are in a country whose law bars employers
+  from requesting criminal records for such roles. What should the information security manager recommend?
+options:
+  A: Request the checks with each engineer's written consent
+  B: Give the work to newly trained engineers in another country
+  C: Replace the checks with references, under an internal exception
+  D: Propose other screening for those engineers to the customer
+answer: D
+explanation:
+  why_correct: The firm has to respect both the local law and the contract. It cannot change the law, but the two parties
+    can vary the contract. Proposing screening that is lawful in that country, such as identity, employment and
+    reference checks, gives the customer assurance about the engineers and, if the customer agrees, lets the firm meet
+    both obligations.
+  why_not:
+    A: Consent can support many kinds of staff checks, but this law bars the employer from making the request at all, so an
+      engineer's agreement would not make it lawful.
+    B: Moving the work would respect both the law and the contract, but training engineers takes time the contract may not
+      allow, and it gives up the only people able to do the work now before the customer has been asked.
+    C: References are lawful and give some assurance, but an internal exception is only the firm's own decision. The
+      requirement comes from the customer's contract, which the firm cannot waive alone.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: obvious

@@ -1,0 +1,33 @@
+id: cism-d1-1.1-0016
+subdomain: '1.1'
+difficulty: medium
+stem: The security steering committee at a manufacturer is made up of its senior executives. It spends most of each
+  quarterly meeting on requests for exceptions to security standards, nearly all of which affect several business units,
+  and has twice postponed deciding next year's security priorities. Members say they rarely know enough about the
+  systems involved to judge the requests. What should the information security manager propose?
+options:
+  A: Monthly committee meetings instead of quarterly ones
+  B: The security manager decides requests and reports them
+  C: A group of unit managers decides requests within set limits
+  D: Priorities are taken first on each committee agenda
+answer: C
+explanation:
+  why_correct: The committee is doing work that belongs a level below it. Unit managers are closer to the systems involved
+    and can weigh effects that reach several units, and set limits send the larger risks back up. That leaves the
+    committee's time for priorities, which only executives can settle.
+  why_not:
+    A: More meetings add time, but executives would still be judging requests they say they know too little about, and those
+      requests could fill the extra meetings too.
+    B: This frees the committee and uses security expertise, but the requests affect several units, so the security function
+      would be making trade-offs between business units that belong to the business.
+    D: Reordering the agenda would get the priorities decided, but the requests would still come to executives who say they
+      cannot judge them.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

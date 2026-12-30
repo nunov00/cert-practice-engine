@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0026
+subdomain: '2.2'
+difficulty: medium
+stem: A maker of hotel door locks learns from a researcher of a flaw that lets a phone open any room fitted with one of
+  its models. A fix will be ready in six weeks. The researcher will publish in four, and has already agreed one
+  extension. Hotels can switch off phone unlocking and use key cards. What should the information security manager
+  recommend?
+options:
+  A: Tell the hotels now to switch off phone unlocking until the fix
+  B: Tell the hotels when the fix is ready, to avoid alerting thieves
+  C: Ask the researcher to hold publication until the fix is ready
+  D: Tell the hotels on the day the researcher publishes the flaw
+answer: A
+explanation:
+  why_correct: Guests are exposed now, and the hotels can remove the exposure themselves with a step that is available
+    today. Telling them now what to do, without the technical detail, lets them act before the flaw is public and covers
+    the weeks until the fix arrives.
+  why_not:
+    B: Waiting for a fix is common practice when customers can do nothing in the meantime, but here they can, and the flaw
+      will be public two weeks before the fix.
+    C: Two more weeks would line up the fix with publication and are worth asking for, but the researcher may refuse, and
+      guests stay exposed meanwhile if someone else finds the flaw.
+    D: Notice on that day ends the secrecy at the last moment, but thieves would learn of the flaw at the same time as
+      hotels, before many of them have switched phone unlocking off.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious
