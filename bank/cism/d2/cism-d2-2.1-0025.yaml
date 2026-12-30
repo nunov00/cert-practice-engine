@@ -1,0 +1,34 @@
+id: cism-d2-2.1-0025
+subdomain: '2.1'
+difficulty: medium
+stem: "A brokerage's risk register rates takeover of its trading platform as very unlikely. The rating multiplies
+  together the tested failure rates of three controls: sign-in checks, transaction approval and session monitoring. Each
+  control identifies users through the same identity service. What should the information security manager do about the
+  rating?"
+options:
+  A: Add the identity service's failure rate as a fourth factor
+  B: Assess compromise of the identity service as its own scenario
+  C: Credit only the strongest of the three controls in the rating
+  D: Add a safety margin to the failure rate of each control
+answer: B
+explanation:
+  why_correct: Multiplying failure rates is valid only if the controls fail independently. These three trust the same
+    identity service, so an attacker who controls it could pass all of them at once. Assessing that event as a scenario
+    of its own brings the shared weakness into the assessment, with its own likelihood and its own treatment.
+  why_not:
+    A: This brings the identity service into the calculation, but multiplying by a fourth rate still treats its failure as
+      independent of the other three, and would lower the likelihood further instead of showing that one failure can
+      defeat them all.
+    C: Crediting one control is more cautious than multiplying three, but even the strongest one trusts the identity
+      service, so the rating would still leave out the event that defeats it.
+    D: A margin lowers confidence in each control, but the rates would still be multiplied as if the controls failed
+      separately, which is the assumption that does not hold.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

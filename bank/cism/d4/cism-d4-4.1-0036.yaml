@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0036
+subdomain: '4.1'
+difficulty: medium
+stem: A museum's only security analyst wants early warning of an intruder looking around its file shares. A tool that
+  flags unusual behaviour was tried and raised 200 alerts a day, nearly all of them curators and researchers, who work
+  irregular hours and open widely varying files. Which measure would BEST give the warning?
+options:
+  A: Decoy files and accounts that alert when they are used
+  B: Alerts on file access outside normal working hours
+  C: Weekly review of the file access logs by the analyst
+  D: Alerts when a user opens far more files than usual
+answer: A
+explanation:
+  why_correct: Curators and researchers behave so variedly that unusual activity says little. A decoy file or account has
+    no legitimate use, so any use of it deserves attention. An intruder exploring the shares may well touch one, and one
+    analyst can follow up the few alerts it raises. It does not catch every intruder, so it adds to other controls
+    rather than replacing them.
+  why_not:
+    B: Out-of-hours alerts suit an office with fixed hours, but these staff work irregular hours, so most alerts would again
+      be legitimate work.
+    C: A weekly review uses data the museum already has, but it could find an intruder up to a week late, and one analyst
+      would be searching a large volume of varied, legitimate access.
+    D: Volume alerts can reveal bulk copying, but researchers open widely varying numbers of files, so they would raise many
+      false alerts, and a careful intruder could stay below the limit.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

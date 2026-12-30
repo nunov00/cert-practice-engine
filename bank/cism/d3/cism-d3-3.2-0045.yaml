@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0045
+subdomain: '3.2'
+difficulty: medium
+stem: A manufacturer's data loss rule for spreadsheets of staff data raises 900 alerts a day, and its three analysts now
+  close most of them unread. About 850 come from the HR team's approved daily files to the payroll provider. Earlier
+  this year the same rule caught two real leaks, each a file of about 20 staff. What should the information security
+  manager do?
+options:
+  A: Exclude the HR team's payroll files to the provider from the rule
+  B: Raise the number of staff records a file needs to trigger the rule
+  C: Set the rule to record matches for a weekly review by analysts
+  D: Add analyst capacity so that each alert is read on the day
+answer: A
+explanation:
+  why_correct: Nearly all the noise comes from one known, approved flow. Excluding only that flow, defined by its sender
+    and destination, leaves about 50 alerts a day that analysts can read, and the rule keeps the sensitivity that caught
+    the two leaks.
+  why_not:
+    B: A higher threshold is a common way to cut alerts, but the two real leaks were small files, so it would be likely to
+      miss leaks like them while large payroll files still triggered alerts.
+    C: Recording matches ends the flood of alerts, but a leak could go unseen for up to a week, and the approved files would
+      still fill most of the review.
+    D: More analysts could read the alerts, but most of their time would go on approved payroll files, which is a lasting
+      cost with no gain in protection.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cism-d3-3.1-0043
+subdomain: '3.1'
+difficulty: medium
+stem: At a recruitment agency, any consultant may need to serve any client, so all consultants can see the full client
+  database. Twice, a consultant exported the whole database days before resigning to join a rival, once to a USB drive
+  and once by printing it. Which control would BEST prevent this?
+options:
+  A: Alerts to security when an export is unusually large
+  B: Blocking of USB storage and personal webmail on laptops
+  C: A limit on records exported or printed at once without approval
+  D: Removal of database access on the day notice is given
+answer: C
+explanation:
+  why_correct: Consultants need to see any client, but daily work does not require taking the whole database. A limit on
+    each export or print job, with approval above it, stops the bulk copy before it is made, whatever the consultant
+    plans to do with the file and whether or not they have resigned. Repeated small exports remain possible, but they
+    are slower and easier to notice.
+  why_not:
+    A: Alerts would show a bulk export soon after it happens, but by then the consultant already has the data, and the
+      agency is left trying to get it back.
+    B: Blocking these channels closes the USB route, but one of the two consultants printed the data, and other routes
+      remain once a full export has been made.
+    D: Removing access when notice is given is good leaver practice, but both exports were made days before the consultants
+      resigned.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

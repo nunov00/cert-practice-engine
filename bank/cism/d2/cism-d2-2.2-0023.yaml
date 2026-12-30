@@ -1,0 +1,33 @@
+id: cism-d2-2.2-0023
+subdomain: '2.2'
+difficulty: medium
+stem: An architecture firm's last four data leaks were staff uploads of client drawings to personal file-sharing sites,
+  which nobody needs for work. To stop such leaks, IT proposes decrypting and inspecting staff web traffic. Staff may
+  use the web privately during breaks, and their representatives object to the firm reading private traffic. Which
+  response should the information security manager recommend?
+options:
+  A: Block file-sharing sites, without decrypting traffic
+  B: Inspect traffic, exempting banking and health sites
+  C: Inspect traffic, with access to the logs tightly restricted
+  D: Alert on large uploads by size, without decrypting traffic
+answer: A
+explanation:
+  why_correct: The leaks used one kind of site that has no business use, so blocking that category closes the route seen
+    in each leak. It works from the site's address, so private traffic is not read, and the response stays in proportion
+    to the risk.
+  why_not:
+    B: Exempting sensitive categories is common practice where inspection is needed, but the firm would still read other
+      private traffic, such as personal webmail, to stop leaks that a simple block would prevent.
+    C: Restricting the logs limits who sees private data, but the traffic would still be decrypted and read, which is what
+      staff representatives object to, for a risk that needs less.
+    D: Size alerts avoid reading content, but they tell the firm about an upload after the drawings have left, and small
+      files would not trigger them.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

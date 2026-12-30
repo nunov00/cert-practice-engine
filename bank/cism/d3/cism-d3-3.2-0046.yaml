@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0046
+subdomain: '3.2'
+difficulty: medium
+stem: The owner of the leaver process at an airport tests 25 closed leaver tickets each quarter and for the past year
+  has found no accounts left active. Internal audit has now taken 25 names from HR's list of leavers and found four with
+  active accounts. Those four accounts, and others found in a check of HR's full list, have since been closed. What
+  should the information security manager do FIRST to find out why the two tests disagree?
+options:
+  A: Check whether the four leavers ever had a ticket
+  B: Have the owner test a larger number of tickets
+  C: Have audit repeat the owner's test on the same tickets
+  D: Check whether the four accounts were reactivated later
+answer: A
+explanation:
+  why_correct: The two tests drew on different lists, so both results can be true. If the four leavers never had a ticket,
+    the process was not started for them, a gap that testing tickets could never show. If they did have tickets, the
+    next step is to see how those were handled. Either answer directs the rest of the enquiry.
+  why_not:
+    B: A larger sample gives more confidence and might reveal other failures, but it is still drawn from tickets, so it
+      cannot reveal leavers who never had one.
+    C: Repeating the owner's test would show whether it was done properly, but it looks at the same tickets, so it could not
+      explain leavers who may have no ticket.
+    D: Reactivation is a possible cause, but it matters only if the accounts were disabled in the first place, which
+      normally starts with a ticket, so that is the earlier check.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

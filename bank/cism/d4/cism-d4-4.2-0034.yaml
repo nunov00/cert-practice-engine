@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0034
+subdomain: '4.2'
+difficulty: easy
+stem: Police ask an online marketplace to wait ten days before telling customers that their passwords were stolen,
+  because suspects are close to arrest. Legal counsel confirms that the law allows a delay at police request. Fraudsters
+  are already using some of the stolen passwords to place orders. What should the incident manager recommend?
+options:
+  A: Agree to the delay, and refund customers whose accounts are misused
+  B: Tell customers now, as the passwords are already being misused
+  C: Reset the passwords now, and agree the reset notice with police
+  D: Agree to the delay, and monitor customer accounts for misuse
+answer: C
+explanation:
+  why_correct: Customers are being harmed now, and the police request concerns what they are told, not whether they are
+    protected. Resetting the passwords makes the stolen ones useless on the marketplace straight away, and agreeing the
+    reset notice with the police lets the marketplace tell customers something true about it while limiting the risk to
+    the investigation.
+  why_not:
+    A: Refunds repair some of the loss, but fraudsters could go on using the stolen passwords for ten days, and customers'
+      personal details would stay exposed in their accounts.
+    B: Telling customers at once is the usual course when they are being harmed, and it lets them act, but it could cost the
+      arrests when a reset can stop the misuse on the marketplace without a full disclosure.
+    D: Monitoring can catch some fraudulent orders, but the stolen passwords would still work, and misuse that looks like
+      normal shopping would be missed.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: obvious

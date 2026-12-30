@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0041
+subdomain: '3.2'
+difficulty: medium
+stem: A bakery chain's contract with its security monitoring provider ends in four months, and a new provider has been
+  chosen. The current provider wrote about 200 detection rules specific to the chain's shops and ovens. The contract
+  does not say who owns them. What should the information security manager settle FIRST?
+options:
+  A: Whether the chain may keep and pass on the custom rules
+  B: How long the two providers will monitor in parallel
+  C: Which service levels the new provider will be held to
+  D: When the current provider's access will be withdrawn
+answer: A
+explanation:
+  why_correct: The answer decides how much work the move involves. If the rules can be handed over, the new provider can
+    load and test them; if not, about 200 have to be written again within four months. The chain also has most influence
+    over the current provider while the contract is still running.
+  why_not:
+    B: A parallel run is a good way to check that the new service misses nothing, but its length depends on whether the new
+      provider starts with the existing rules or has to write its own.
+    C: Service levels matter for the new contract, but the new provider cannot commit to detection results until it knows
+      which rules it will have.
+    D: Withdrawing access needs a date and a plan, but it comes at the end of the move and can be set once the handover is
+      agreed.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

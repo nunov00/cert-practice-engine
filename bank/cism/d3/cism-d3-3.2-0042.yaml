@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0042
+subdomain: '3.2'
+difficulty: medium
+stem: A bank's security team has started measuring detection time from the attacker's first activity instead of from the
+  first alert, so that it can compare itself with peers. The figure for this quarter is 12 days, against 3 days last
+  quarter under the old method. Incident records for the past two years are complete. How should the information
+  security manager report the trend to the risk committee?
+options:
+  A: Report the old measure to the committee and use the new one internally
+  B: Start a new trend this quarter and note the change of method
+  C: Show both quarters as measured and explain the difference
+  D: Recalculate the past quarters by the new method and show that trend
+answer: D
+explanation:
+  why_correct: The committee needs to know whether detection is getting better or worse, and figures measured in two ways
+    cannot show that. The incident records are complete, so past quarters can be recalculated from the attacker's first
+    activity, which gives a comparable trend on the measure the bank will use from now on.
+  why_not:
+    A: Keeping the old measure preserves the trend, but the committee would not see the figure used to compare with peers,
+      or how long attackers are really active before they are found.
+    B: Starting again with a note is honest, and it is the right choice when old data cannot be recalculated, but here it
+      would leave the committee without a trend for several quarters for no reason.
+    C: Explaining the difference avoids a false alarm, but the two figures still measure different things, so the committee
+      could not tell whether detection improved.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

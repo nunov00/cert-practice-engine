@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0034
+subdomain: '4.1'
+difficulty: medium
+stem: In an exercise, a design studio's responders needed records of sign-ins to its hosted project platform. The
+  provider keeps these records for 12 hours, and customers can also receive them as a live feed. The studio's support
+  plan promises a reply within a day, so by the time the provider answered, the records were gone. Which change would
+  BEST improve readiness?
+options:
+  A: Upgrade to the support plan with a one-hour reply
+  B: Send the live feed to storage the studio controls
+  C: Add the provider's security contacts to the response plan
+  D: Ask the provider to preserve records when an incident is declared
+answer: B
+explanation:
+  why_correct: Many intrusions are found more than 12 hours after they begin, so records kept only by the provider may be
+    gone however fast it answers. Feeding them to the studio's own storage as they are created means responders already
+    hold them, for as long as the studio chooses, and need not wait for the provider.
+  why_not:
+    A: A one-hour reply might have saved the records in this exercise, but only for the previous 12 hours, so an intrusion
+      found the next day would still leave its start unrecorded.
+    C: Direct contacts can speed up a request, but the studio would still depend on the provider acting before the 12 hours
+      run out.
+    D: A preservation request is a normal step when a provider holds evidence, but it can save only what still exists when
+      the incident is declared, which is at most the last 12 hours.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

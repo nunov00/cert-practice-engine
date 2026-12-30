@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0037
+subdomain: '4.1'
+difficulty: easy
+stem: In a recovery exercise, a wholesaler restored its order system first, as the impact analysis directs. Nobody could
+  sign in, because the directory service was listed near the end of the plan as a low-ranked IT system. The exercise was
+  stopped at that point. What should the information security manager change in the recovery plan?
+options:
+  A: Move the directory service to the top of the restoration order
+  B: Give the order system local accounts that work without the directory
+  C: Place what each critical service depends on ahead of it
+  D: Rate the impact of each system on its own and restore in that order
+answer: C
+explanation:
+  why_correct: The plan ranked systems by the business value of each one alone and overlooked what the critical services
+    need in order to run. The directory is the dependency the exercise reached before it stopped, and there may be
+    others behind it. Mapping what each critical service depends on, and restoring those things first, fixes the
+    directory and any similar gap it finds.
+  why_not:
+    A: Restoring the directory first would have solved the failure seen, but the exercise ended there, so other dependencies
+      in the wrong place might remain undiscovered.
+    B: Local accounts would let staff into one system without the directory, but they add accounts to manage and protect,
+      and they leave the dependencies of other critical services untested.
+    D: Ranking systems by impact is a sound start, but rating each one on its own is how the directory came to be listed
+      near the end. It does not show which systems the critical services need in order to run.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: obvious

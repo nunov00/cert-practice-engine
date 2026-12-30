@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0043
+subdomain: '3.2'
+difficulty: medium
+stem: A retailer freezes system changes from November to January. Two seasons ago, a routine security patch stopped its
+  tills for a day. Last season, a flaw in its web shop was left unpatched during the freeze, and attackers who were
+  already exploiting it elsewhere used it to steal order data. What should the information security manager propose for
+  the coming freeze?
+options:
+  A: Exempt routine and urgent security patches from the freeze
+  B: Allow tested emergency patches for flaws under active attack
+  C: Keep the freeze, with added monitoring of unpatched systems
+  D: Apply outstanding security patches in the last week of October
+answer: B
+explanation:
+  why_correct: 'The two seasons show both risks: patching can stop sales, and not patching can let attackers in. An
+    emergency route limited to flaws under active attack, with testing before release, allows the few changes that
+    cannot wait and keeps the freeze for the many that can.'
+  why_not:
+    A: Exempting each security patch would have closed last season's flaw, but it would also let in routine patches like the
+      one that stopped the tills, at the busiest time of the year.
+    C: Monitoring may show an attack sooner, but the flaw stays open for up to three months to attackers known to be using
+      it.
+    D: Patching just before the freeze is good preparation, but it cannot cover flaws that are disclosed or start to be
+      exploited between November and January.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

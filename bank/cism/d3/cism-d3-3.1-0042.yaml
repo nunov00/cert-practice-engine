@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0042
+subdomain: '3.1'
+difficulty: medium
+stem: A maker of heart monitors signs each firmware update with a key kept in a hardware module that two named officers
+  must unlock together, because a malicious signed update could harm patients. When one officer fell ill, an urgent
+  safety fix waited nine days. Which change BEST addresses the delay?
+options:
+  A: Either named officer can unlock, with each use logged
+  B: The build system signs updates that pass automated tests
+  C: A sealed copy of the key is kept with the operations director
+  D: Any two of five trained officers can unlock together
+answer: D
+explanation:
+  why_correct: The delay came from depending on two particular people, not from requiring two people. Letting any two of
+    five trained officers unlock the key covers illness and leave, and one person still cannot sign an update alone,
+    which is what protects patients.
+  why_not:
+    A: Allowing either officer removes the wait, but one person could then sign a malicious update, and the log would show
+      it only after signing.
+    B: Automated signing is fast and suits many products, but anyone able to alter the build and its tests could get a
+      malicious update signed with no person checking it.
+    C: A sealed copy covers an officer's absence, but it puts a complete key outside the hardware module, where whoever
+      opens it could sign alone.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

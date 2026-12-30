@@ -1,0 +1,34 @@
+id: cism-d3-3.2-0044
+subdomain: '3.2'
+difficulty: medium
+stem: A pension fund plans to sign with a records-scanning supplier in six weeks. The supplier's security certificate is
+  current, but its scope covers only the head office. The fund's records would be scanned at a site the supplier bought
+  last year, which it plans to add to the certificate at its next audit in ten months. It lets customers inspect the
+  site at a week's notice. What should the information security manager do?
+options:
+  A: Accept the certificate, with a contract duty to extend its scope
+  B: Ask the supplier to complete a security questionnaire for the site
+  C: Have the fund assess the scanning site's controls before signing
+  D: Postpone signing until the certificate covers the scanning site
+answer: C
+explanation:
+  why_correct: The certificate gives no assurance about the place where the records will be handled. An assessment of that
+    site by the fund, focused on the scanning service, can be done within six weeks and shows whether the controls are
+    adequate before the fund commits. Once the certificate covers the site, it can support the fund's later reviews
+    within its scope.
+  why_not:
+    A: A duty to extend the scope is worth having in the contract, but signing now would commit the fund to a site that the
+      certificate does not cover and whose controls nobody has verified for it.
+    B: A questionnaire can reach the site in time, but it records the supplier's own view of a site it bought only last
+      year, without evidence that the controls work.
+    D: Waiting could give independent assurance, but it delays signing by more than eight months when the fund can check the
+      site itself in the time available.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0037
+subdomain: '4.2'
+difficulty: medium
+stem: Ransomware has encrypted a flower wholesaler's order system. The latest clean backup is five days old, and orders
+  since then came in by phone and were typed straight into the system. Police have supplied a tool that decrypts this
+  strain, which takes about three days per system and leaves some files damaged. The business needs to take orders again
+  today. What should the incident manager do?
+options:
+  A: Decrypt the system with the tool, then check it before reopening
+  B: Restore the backup, and ask customers to repeat recent orders
+  C: Restore the backup, and decrypt a copy to recover recent orders
+  D: Decrypt a copy first, then restore the backup with its orders
+answer: C
+explanation:
+  why_correct: The two sources solve different parts of the problem. The backup gives a clean system to take orders on
+    today, and decrypting a copy alongside it should bring back most of the five days that exist nowhere else, without
+    the business waiting for a slow tool that damages some files.
+  why_not:
+    A: Decrypting the live system would bring back the most recent data, but orders could not be taken for about three days,
+      and damaged files or traces of the attack might remain in it.
+    B: Restoring gets the business running today, but customers may not remember or respond, and it gives up on orders that
+      the tool can probably recover.
+    D: Bringing the orders back before reopening gives one complete system, but it holds up new orders for the three days
+      that decryption takes.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious

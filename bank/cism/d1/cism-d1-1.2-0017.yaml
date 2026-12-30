@@ -1,0 +1,33 @@
+id: cism-d1-1.2-0017
+subdomain: '1.2'
+difficulty: medium
+stem: A media group's security strategy includes replacing its shared identity system, which loses vendor support in 12
+  months. The board has now announced that it will sell one division, a third of the staff, in about 18 months. Buyers
+  will expect the division to keep operating without interruption. How should the information security manager adapt the
+  strategy?
+options:
+  A: Postpone the replacement until the sale has been completed
+  B: Replace the system for the rest of the group, not the division
+  C: Replace the system with the division in its own separable part
+  D: Replace the system group-wide and separate the division at sale
+answer: C
+explanation:
+  why_correct: Support ends before the sale, so the division needs a supported identity system as much as the rest of the
+    group does. Building its part so that it can be split off gives it that protection now and lets a buyer take it over
+    with little disruption, without doing the work twice.
+  why_not:
+    A: Waiting avoids building for a division that will leave, but the whole group would run an unsupported identity system
+      for about six months, or longer if the sale slips.
+    B: Leaving the division out saves money on staff who will leave, but the division would run on an unsupported system in
+      the months before its sale.
+    D: A single group-wide system is simpler to build, but untangling a third of the staff from it at the time of sale is
+      rework at the moment when the division must keep operating without interruption.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-30-daily-cism
+  checked_by: 2026-12-30-daily-cism-check
+  check_verdict: pass
+  options_only: not_obvious
