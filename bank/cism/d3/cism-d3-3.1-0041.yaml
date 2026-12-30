@@ -1,20 +1,20 @@
 id: cism-d3-3.1-0041
 subdomain: '3.1'
 difficulty: medium
-stem: An engineering group's data classification scheme has five levels. A sample shows that a third of documents carry
-  the wrong label, and most of the errors are between the two middle levels, whose handling rules differ only in how
-  long printed copies may be kept. Staff completed classification training last quarter. Which change would BEST improve
-  labelling?
+stem: An engineering group classifies data as public, internal, restricted, confidential or secret. A sample shows that
+  a third of documents carry the wrong label, and most of the errors are between restricted and confidential, whose
+  handling rules differ only in how long printed copies may be kept. Data owners say one period would suit both. Staff
+  completed classification training last quarter. Which change would BEST improve labelling?
 options:
-  A: Merge the two middle levels under one set of handling rules
-  B: Repeat the training with examples from the two middle levels
+  A: Merge restricted and confidential under one set of rules
+  B: Repeat the training with restricted and confidential examples
   C: Introduce a tool that suggests a label from document content
   D: Have data owners check the labels on a sample each month
 answer: A
 explanation:
   why_correct: Most errors fall between two levels that staff cannot tell apart and that lead to almost the same handling.
-    Merging them removes the choice that causes the errors and costs almost no protection, because only one
-    print-retention rule has to be settled.
+    Merging them removes the choice that causes the errors and costs almost no protection, because the data owners
+    accept one print-retention period for both.
   why_not:
     B: Worked examples help when a distinction matters and staff have not learned it, but these staff were trained last
       quarter, and the two levels protect documents in almost the same way.
@@ -22,7 +22,7 @@ explanation:
       barely differ, and the group would run and tune it for little gain in protection.
     D: Owner checks can correct the documents sampled, but they add monthly work and leave staff facing the same unclear
       choice on each new document.
-status: published
+status: draft
 outline_version: 2026-11-03
 sample: false
 provenance:

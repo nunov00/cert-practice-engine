@@ -16,12 +16,12 @@ explanation:
     the team, so the three analysts can find out quickly whether the sign-in is genuine and contain it if not.
   why_not:
     A: The website outage is the more visible problem, but working on it first gives whoever is on the payments server time
-      to act unobserved.
+      to act unchecked.
     C: Sharing the work looks balanced, but it ties up scarce analysts on a flood the provider can filter, and slows the
       enquiry into the more serious alert.
-    D: Suspending administrator access would stop the suspicious session, but it also locks out the administrators needed
-      for both problems, before the team has checked whether the one sign-in is genuine.
-status: published
+    D: Suspending access blocks new administrator sign-ins, but a session already open can continue unless it is ended as
+      well, and the step locks out the administrators needed for both problems.
+status: draft
 outline_version: 2026-11-03
 sample: false
 provenance:
@@ -29,4 +29,4 @@ provenance:
   run_id: 2026-12-30-daily-cism
   checked_by: 2026-12-30-daily-cism-check
   check_verdict: pass
-  options_only: not_obvious
+  options_only: obvious

@@ -8,21 +8,21 @@ options:
   A: Move the directory service to the top of the restoration order
   B: Give the order system local accounts that work without the directory
   C: Place what each critical service depends on ahead of it
-  D: Raise the directory service's rating in the impact analysis
+  D: Rate the impact of each system on its own and restore in that order
 answer: C
 explanation:
   why_correct: The plan ranked systems by the business value of each one alone and overlooked what the critical services
     need in order to run. The directory is the dependency the exercise reached before it stopped, and there may be
     others behind it. Mapping what each critical service depends on, and restoring those things first, fixes the
-    directory and any similar gap.
+    directory and any similar gap it finds.
   why_not:
     A: Restoring the directory first would have solved the failure seen, but the exercise ended there, so other dependencies
       in the wrong place might remain undiscovered.
     B: Local accounts would let staff into one system without the directory, but they add accounts to manage and protect,
       and they leave other critical services with the same problem.
-    D: A higher rating would move the directory up, but the impact analysis ranks business processes by the harm their loss
-      causes, and rerating one system there does not show what else critical services rely on.
-status: published
+    D: Ranking systems by impact is a sound start, but rating each one on its own is how the directory came to be listed
+      near the end. It does not show which systems the critical services need in order to run.
+status: draft
 outline_version: 2026-11-03
 sample: false
 provenance:
@@ -30,4 +30,4 @@ provenance:
   run_id: 2026-12-30-daily-cism
   checked_by: 2026-12-30-daily-cism-check
   check_verdict: pass
-  options_only: not_obvious
+  options_only: obvious
