@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0042
+subdomain: '4.2'
+difficulty: medium
+stem: A review of a breach at a parcel company blames an administrator who opened a database to the internet by mistake,
+  and recommends training. The change had been approved the day before, and the database stayed open for five months. What
+  should the information security manager do with the review?
+options:
+  A: Extend it to the approval and monitoring of the change
+  B: Extend it to the attackers' route to the database
+  C: Accept it, and scan weekly for databases open to the internet
+  D: Accept it, and train the other administrators as well
+answer: A
+explanation:
+  why_correct: One person's mistake explains how the database was opened, but not why the approval let it through or why
+    nobody noticed for five months. Until those questions are answered, the company cannot know which safeguards to change,
+    and the next mistake could last as long.
+  why_not:
+    B: How attackers found the database may be useful to know, but anything open to the internet for months is likely to
+      be found, so the answer would not show how to keep it from happening.
+    C: A weekly scan would shorten this kind of exposure, but it is chosen before anyone knows why the existing checks failed,
+      and it covers only this one kind of mistake.
+    D: Wider training may reduce mistakes, but people will still make some, and the review has not looked at why this one
+      went unnoticed for five months.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

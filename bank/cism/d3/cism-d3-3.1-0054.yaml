@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0054
+subdomain: '3.1'
+difficulty: medium
+stem: Clerks at a land registry open documents that lawyers upload through a website. An infected document passed the registry's
+  up-to-date scanner and took over three clerks' computers. The clerks only read the documents, and they expect each one
+  within minutes of its upload. Which control would BEST prevent a repeat?
+options:
+  A: Turning each upload into plain page images for the clerks
+  B: Running each upload in a test environment before release
+  C: Checking uploads with two scanners from different makers
+  D: Accepting uploads only from lawyers with verified accounts
+answer: A
+explanation:
+  why_correct: The clerks need to read the pages, not the original file. Turning each upload into plain images removes any
+    active content, known or unknown, before a clerk opens it, and can be done within minutes.
+  why_not:
+    B: A test environment can catch files that a scanner misses, but some malicious files wait or behave normally when tested,
+      and thorough testing would delay documents that clerks expect within minutes.
+    C: A second scanner catches some files that the first misses, but both depend on recognising a file as harmful, so a
+      new kind of infected document could pass them both.
+    D: Verified accounts make it easier to trace a file, but a genuine lawyer may upload an infected document without knowing
+      it.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

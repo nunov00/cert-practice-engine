@@ -41,7 +41,7 @@ market; every row is *to verify* until a daily run checks it).
 | Rank | Exam (issuer) | Format | Demand | Fit | Calib. | Pay | Synergy | Total | Checked |
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-12-30 |
-| 2 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-09 |
+| 2 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-31 |
 | 3 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
 | 4 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-12-11 |
 | 5 | CC (ISC2) | Adaptive (CAT), 100-125 items, 2 h, 5 domains (outline from 2026-09-01: 24/17.3/20/21.3/17.3) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-19 |
@@ -94,6 +94,13 @@ older Checked date.
   10-question practice quiz, and no outline change announced.
   Re-checked 2026-11-17: unchanged (150 questions, 26/22/32/20%, no update
   notice on the outline page, free 10-question practice quiz still published).
+  Re-checked 2026-12-31: the outline page still gives 150 questions and the same
+  four weights, with no outline change announced. The free 10-question practice
+  quiz is still live, at "the same level of difficulty" as the exam per ISACA,
+  with results after a form, so calibration stays at 5. The CRISC page shows a
+  "33K+" holders graphic, lower than the 46,000 recorded on 2026-11-07, which
+  may count everyone certified since 2010; either figure fits a demand score of
+  3. Scores, total and rank unchanged.
 - **CCSP:** ISC2's cloud security exam, often taken after CISSP; shares
   CISSP's style. Checked 2026-10-24: adaptive (CAT) since 2025-10-01, 100 to
   150 items in 3 hours, pass mark 700/1000; outline in force since 2026-08-01
@@ -449,3 +456,4 @@ older Checked date.
 | 2026-12-28 | Owner rule: exams already live leave the queue. CISM removed (live since 2026-12-23) and its notes dropped (history stays in this table); ranks 2-10 move up one; CSSLP added at rank 10 as a *to verify* row (eight domains and the 2023-09-15 outline confirmed on the outline page; format, weights and scores still to verify) | ISC2 [CSSLP outline page](https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline) |
 | 2026-12-29 | CSSLP row verified: outline effective 2023-09-15 and its eight domains confirmed on the outline page, no outline change announced; format and weights from the outline page's examination tables and its linked official outline PDF (125 items, multiple choice and advanced item types, 3 hours, 700/1000, weights 12/11/13/15/14/14/11/10%; adaptive or linear delivery not stated), *to verify* dropped; fit stays at 5, as for SSCP and CGRC; DoDM 8140.03 approval and a quiz and flash cards (flash cards behind a sign-up form) linked, quiz not read, calibration stays at 3; standard U.S. price $599, pay stays at 4; ISC2 2024 Annual Report gives 3,687 CSSLP certifications for 2024 (page 10), demand stays at 2; scores and total (20) unchanged, rank unchanged (10th, newest Checked date among the 20-point ties) | ISC2 [CSSLP outline page](https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline), [CSSLP outline PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/CSSLP-Exam-Outline-November-2023-English.pdf), [CSSLP page](https://www.isc2.org/certifications/csslp), [exam pricing](https://www.isc2.org/register-for-exam/isc2-exam-pricing), [2024 Annual Report](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/annual-report/CORP-ISC2-Annual-Report-2024.pdf) |
 | 2026-12-30 | CISA row re-checked (oldest Checked date): 150 questions and weights 18/18/12/26/26% confirmed on the outline page, no outline change announced, "more than 200,000" holders unchanged; free practice quiz still live at exam difficulty, results after a form; scores, total and rank unchanged | ISACA [CISA outline](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline), [CISA practice quiz](https://www.isaca.org/credentialing/cisa/cisa-practice-quiz) |
+| 2026-12-31 | CRISC row re-checked (oldest Checked date): 150 questions and weights 26/22/32/20% confirmed on the outline page, no outline change announced; the CRISC page shows a "33K+" holders graphic, against more than 46,000 certified since 2010 recorded earlier, so demand stays at 3; free 10-question practice quiz still live at exam difficulty, results after a form; scores, total and rank unchanged | ISACA [CRISC outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/crisc/crisc-practice-quiz), [CRISC page](https://www.isaca.org/credentialing/crisc) |

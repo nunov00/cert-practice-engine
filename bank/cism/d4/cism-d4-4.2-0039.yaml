@@ -1,0 +1,30 @@
+id: cism-d4-4.2-0039
+subdomain: '4.2'
+difficulty: medium
+stem: A car-parts maker has removed malware from its network and rebuilt the affected servers. Its largest customer cut
+  the link, which carries orders, design files and remote support, and wants assurance before restoring it. The full forensic
+  report is due in three weeks, the customer's testers are free in two, and the customer's stock lasts one week. What should
+  the incident manager propose?
+options:
+  A: To restore the link when the forensic report is ready
+  B: To restore the link on a signed statement from the chief executive
+  C: To have the customer's testers examine the network first
+  D: To share the evidence so far and restore order traffic alone
+answer: D
+explanation:
+  why_correct: The customer needs both assurance and parts. Evidence of what was found, removed and rebuilt gives it something
+    to judge now, and restoring only the traffic that carries orders keeps the remaining exposure small until the full report
+    is ready.
+  why_not:
+    A: The report would give the best assurance, but it comes two weeks after the customer's stock runs out.
+    B: A signed statement shows commitment, but it offers the customer no evidence that it can judge for itself.
+    C: A test by the customer would give it direct assurance, but the testers are not free until a week after the stock
+      runs out.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pending
+  options_only: not_obvious

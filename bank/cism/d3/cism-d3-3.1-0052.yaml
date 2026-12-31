@@ -1,0 +1,34 @@
+id: cism-d3-3.1-0052
+subdomain: '3.1'
+difficulty: hard
+stem: An energy retailer's security programme aims to stop criminals taking over customer accounts. It has introduced optional
+  sign-in approval in its app. Takeovers come to light about four months later, when customers dispute charges, and nearly
+  all of them hit customers who have a stored payment card. Which metric would BEST guide the steering committee's quarterly
+  spending decisions?
+options:
+  A: Share of stored-card customers who use sign-in approval
+  B: Confirmed takeovers in the quarter per 100,000 customers
+  C: Share of customer sign-ins that use sign-in approval
+  D: Sign-in attempts from known criminal sources blocked
+answer: A
+explanation:
+  why_correct: The committee needs a measure that moves in time for its next decision. How many of the customers who account
+    for nearly all known takeovers are protected can be measured now, and it shows where further effort is needed. Confirmed
+    takeovers, which arrive months later, can then be used to check that the protection works.
+  why_not:
+    B: This is the outcome the programme cares about, but takeovers surface about four months late, so the figure for a
+      quarter reflects conditions before the latest spending.
+    C: This is current, but it counts sign-ins by customers with no stored card, who account for few of the known takeovers,
+      and frequent users weigh more than others, so it can rise while the group with nearly all the known takeovers stays
+      exposed.
+    D: Blocked attempts show that a control is working, but the number moves mainly with how much criminals attack, and
+      it says nothing about the attempts that succeed.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

@@ -1,0 +1,31 @@
+id: cism-d4-4.1-0044
+subdomain: '4.1'
+difficulty: medium
+stem: A games company creates and removes several thousand servers a day, and most exist for less than an hour. In an exercise,
+  central monitoring raised alerts within a minute about an unknown program on several servers, but the servers were gone
+  before responders could examine it. Which change would BEST prepare the company for a real case?
+options:
+  A: Keep each server for a day before it is removed
+  B: Record more detail about programs in the central logs
+  C: Quarantine a server that raises an alert, and keep it
+  D: Send responders to a server within 15 minutes of an alert
+answer: C
+explanation:
+  why_correct: Responders need the server itself, but only in the few cases that raise suspicion. The alerts come within
+    a minute, so linking them to the removal process keeps those servers, cut off from the rest, while the others are replaced
+    as usual.
+  why_not:
+    A: Keeping each server would preserve the evidence, but the company would pay to keep thousands of servers a day, nearly
+      all of which nobody will need to examine.
+    B: More detail would tell responders more about what ran, but the program itself, and what it left on the server, would
+      still be gone.
+    D: A quicker response may reach some servers in time, but the automatic removal would still go on, and could delete
+      a server while it is being examined.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pending
+  options_only: not_obvious

@@ -1,0 +1,28 @@
+id: cism-d3-3.2-0056
+subdomain: '3.2'
+difficulty: easy
+stem: An airline's outsourced call centre takes card payments by phone. An agent sold card numbers that customers had read
+  out. The call centre operator proposes stricter checks on its agents, many of whom stay for only a few months. What should
+  the airline's information security manager ask for?
+options:
+  A: Yearly criminal record checks for agents who take payments
+  B: Keypad entry by customers, with the tones hidden from agents
+  C: Pausing of call recordings while customers give card numbers
+  D: Entry of card numbers by agents on a screen that masks them
+answer: B
+explanation:
+  why_correct: Agents can misuse card numbers only if they learn them. When customers type the number on the keypad, and
+    the tones are hidden, the agent can finish the sale without seeing or hearing it, however long the agent stays.
+  why_not:
+    A: Record checks filter out people with a known history, but many agents leave within months, and someone with no record
+      can still note down a number.
+    C: This keeps card numbers out of stored recordings, but the agent still hears each one.
+    D: Masking stops others from reading the screen, but the customer has already read the number out to the agent.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pending
+  options_only: obvious

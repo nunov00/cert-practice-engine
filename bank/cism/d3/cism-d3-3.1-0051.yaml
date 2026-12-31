@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0051
+subdomain: '3.1'
+difficulty: easy
+stem: A property developer labels its plans for a new site secret until the site is announced, which can take from two months
+  to six years. Many plans still carry the label long after that, and staff now tend to ignore it. How should the information
+  security manager change the labelling scheme?
+options:
+  A: Let secret labels lapse two years after a plan is created
+  B: Have department heads review secret plans twice a year
+  C: Tie each label to a site, and lift it when building starts
+  D: Tie each label to a site, and lift it on announcement
+answer: D
+explanation:
+  why_correct: The plans stop being secret because of an event, the announcement of their site, and not because of their
+    age. Tying each label to its site lets one announcement lift it from the plans it covers, so the label again marks only
+    what is still secret.
+  why_not:
+    A: A fixed period is simple to automate, but it would expose plans for sites that take longer than two years to announce
+      and keep the label on others long after it is needed.
+    B: Reviews would catch old labels, but plans could carry the wrong label for months, and the heads would check a growing
+      number of plans by hand.
+    C: Tying the label to a site is the right idea, but building usually starts well after the announcement, so the label
+      would stay on plans that are no longer secret.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0043
+subdomain: '4.1'
+difficulty: medium
+stem: A power fault stopped a tax adviser's main data centre. After seven hours without power, managers moved to the standby
+  site, which took three hours. The business can be without its systems for eight hours. Most faults end within an hour,
+  and moving back afterwards disrupts work for a day. What should be added to the plan?
+options:
+  A: A move to the standby site as soon as a power fault begins
+  B: A time limit for waiting, after which the move begins
+  C: Authority for the duty manager to order the move alone
+  D: Preparation of the standby site while managers are waiting
+answer: B
+explanation:
+  why_correct: Waiting makes sense at first, because most faults are short, but the move takes three of the eight hours,
+    so waiting has to stop by about the fifth. A limit agreed in advance ends the wait while the move can still be completed
+    in time.
+  why_not:
+    A: Moving at once would meet the eight hours, but most faults end within an hour, so the company would often suffer
+      a day of disruption for nothing.
+    C: One person can decide more quickly than a group, but without a limit the duty manager may also go on waiting for
+      the power to return.
+    D: Preparing during the wait could shorten the move, but it does not say when to stop waiting, so a long enough wait
+      would still pass the eight hours.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

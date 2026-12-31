@@ -1,0 +1,31 @@
+id: cism-d3-3.2-0052
+subdomain: '3.2'
+difficulty: easy
+stem: Each yearly penetration test of a hotel company's servers reports about 35 weaknesses. The server team fixes each
+  one within the deadline, yet the next test finds the same kinds of weakness on other servers. The team keeps a few standard
+  images, from which it builds and replaces servers all year. What should the information security manager propose?
+options:
+  A: Extend each fix to the servers built from the same image
+  B: Correct the standard images, and rebuild servers from them
+  C: Scan each new server, and correct it before it goes live
+  D: Test twice a year, and include servers built after the last test
+answer: B
+explanation:
+  why_correct: The same kinds of weakness keep appearing on different servers, which suggests that they come from what the
+    servers have in common. Correcting the images stops new servers from starting out weak, and rebuilding carries the correction
+    to the rest.
+  why_not:
+    A: Extending each fix would clean up the servers running now, but new servers built from the unchanged images would
+      probably bring the weaknesses back.
+    C: A scan before use would catch many weaknesses in time, but the team would correct the same ones by hand on each new
+      server, while servers already running stay as they are.
+    D: More testing would find more examples sooner, but the team would still be fixing servers one at a time while new
+      weak ones are built.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pending
+  options_only: obvious

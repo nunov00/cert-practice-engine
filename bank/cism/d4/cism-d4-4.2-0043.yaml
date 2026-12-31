@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0043
+subdomain: '4.2'
+difficulty: medium
+stem: A fake sign-in page is emailed to 900 staff of a shipping agent. Web records show that 70 opened it and 11 typed in
+  a password. The message is still in most mailboxes. In earlier attacks of this kind, criminals used stolen passwords within
+  minutes. What should the incident manager do FIRST?
+options:
+  A: Remove the message from the mailboxes of the 900 staff
+  B: Lock the accounts of the 11 staff who typed in a password
+  C: Block the fake page for staff on the company's network
+  D: Reset the passwords of the 70 staff who opened the page
+answer: B
+explanation:
+  why_correct: Criminals can already use these 11 passwords, and have done so within minutes before, so these accounts are
+    where harm is most likely to happen next. Locking a short, known list takes little time, after which the page and the
+    message can be dealt with.
+  why_not:
+    A: Removing the message prevents more victims and should follow quickly, but it does nothing about the 11 passwords
+      the criminals already hold.
+    C: Blocking the page protects staff who have not yet opened it, but it comes too late for the 11, and staff away from
+      the network could still reach it.
+    D: Resetting 70 accounts covers people who opened the page without typing anything, and the wider work delays action
+      on the 11 who did.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

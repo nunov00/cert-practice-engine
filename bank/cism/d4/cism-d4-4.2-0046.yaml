@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0046
+subdomain: '4.2'
+difficulty: medium
+stem: Ransomware has stopped a port's systems, and the team can restore one system a day. The impact analysis ranks the
+  crane planning system first and customs reporting fourth, by average loss per day. Crane crews can work from paper plans
+  until the weekend. It is Tuesday evening, so the first system will be ready on Wednesday evening. The monthly customs
+  report, without which cargo cannot be released, is due on Wednesday night. What should the incident manager propose?
+options:
+  A: Restore crane planning first, as the impact analysis ranks it
+  B: Restore customs reporting first, and crane planning after it
+  C: Restore both together, with the team divided between them
+  D: Restore crane planning first, and ask customs for more time
+answer: B
+explanation:
+  why_correct: The ranking uses average losses, but the harm depends on the date. A missed report would stop cargo from
+    being released, while paper plans keep the cranes working until the weekend, so restoring customs reporting first and
+    crane planning next avoids both losses.
+  why_not:
+    A: The analysis is the normal starting point, but its ranking rests on an average day. This week the cranes can work
+      without the system, while customs reporting would be ready on Thursday at the earliest, after the deadline.
+    C: Working on both looks balanced, but the team can restore one system a day, so dividing it would probably leave neither
+      ready by Wednesday night.
+    D: Customs may agree to an extension, but that is outside the port's control, and restoring the cranes first gains little
+      while paper plans still work.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

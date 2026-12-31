@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0047
+subdomain: '4.2'
+difficulty: medium
+stem: A hotel company is recovering from ransomware that was set off on 20 April by attackers who had entered through a
+  supplier's account in mid-March. The network is clean again. About 400 staff laptops were switched off or away from the
+  network on 20 April, and their users now want to connect. Rebuilding one laptop takes the IT team about two hours. What
+  should the incident manager require?
+options:
+  A: A clean scan by the standard antivirus product before connecting
+  B: Proof from system records that a laptop was off on 20 April
+  C: A check for this attack's traces on a separate network first
+  D: A rebuild of each laptop from the standard image beforehand
+answer: C
+explanation:
+  why_correct: The attackers were inside for about five weeks before 20 April, so a laptop that was never encrypted may
+    still carry something they left. Checking each one for the traces found in this attack, on a network kept apart from
+    the clean one, finds such laptops without holding up the rest for long.
+  why_not:
+    A: A scan is quick, but these attackers worked for five weeks without the standard products stopping them, so a clean
+      result is weak evidence.
+    B: A laptop that was off that day has probably escaped encryption, but it may have been connected at some time in the
+      five weeks before, when the attackers were already inside.
+    D: Rebuilding gives the most certainty, but at two hours each it would take about 800 hours of the team's time during
+      the recovery and keep 400 people waiting, although most laptops may turn out to be clean.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pending
+  options_only: not_obvious

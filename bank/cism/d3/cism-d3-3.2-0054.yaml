@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0054
+subdomain: '3.2'
+difficulty: medium
+stem: An opinion research company has ended its contract with a data hosting supplier. The supplier has deleted the live
+  data, but copies remain in backups that hold many customers' data together and expire after 90 days. The contract's security
+  and confidentiality terms end this week. What should the information security manager do?
+options:
+  A: Extend the terms until the supplier's backups expire
+  B: Obtain a certificate that the live data has been deleted
+  C: Require the supplier to remove the data from the backups now
+  D: Inspect how the supplier protects its backups before closing
+answer: A
+explanation:
+  why_correct: The supplier will hold the company's data for up to 90 days more. Keeping the security and confidentiality
+    terms in force for that time protects the copies while they exist, and the company can ask for confirmation once they
+    have expired.
+  why_not:
+    B: A certificate is good evidence for the live data, but it says nothing about the backups, which the supplier would
+      go on holding without any contract terms.
+    C: Removing the data at once would end the exposure, but the backups hold many customers' data together, so taking out
+      one customer's part is seldom practical and could damage the rest.
+    D: An inspection would show how the backups are protected this week, but it places no duty on the supplier to go on
+      protecting them after the terms end.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

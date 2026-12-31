@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0047
+subdomain: '3.1'
+difficulty: hard
+stem: A marine insurer emails board papers to its eight outside directors at their personal addresses. The directors sit
+  on several boards and will not carry another device. An attacker who broke into one director's mailbox found four years
+  of the insurer's papers. Whatever replaces email will require MFA. Which option would BEST reduce this exposure?
+options:
+  A: Company mailboxes for the outside directors
+  B: A portal that withdraws the papers after each meeting
+  C: Links to papers that are kept in a company folder
+  D: Papers sent as files with a separate password for each
+answer: B
+explanation:
+  why_correct: The attacker found so much because papers stayed in the mailbox long after they were needed. Each option
+    would have MFA, but only this one also takes the papers away after the meeting, so a later break-in would expose much
+    less.
+  why_not:
+    A: Company mailboxes would be under the insurer's control and need no extra device, but papers would go on collecting
+      in them, so an attacker who did get in could again find years of papers.
+    C: Links keep the papers out of email, but unless old papers are removed, one stolen session would still open years
+      of them.
+    D: Passwords add a barrier, but the files would still collect with each director, and passwords sent for each file tend
+      to be kept close to it.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

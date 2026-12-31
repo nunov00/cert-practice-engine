@@ -1,0 +1,31 @@
+id: cism-d4-4.1-0045
+subdomain: '4.1'
+difficulty: medium
+stem: A blood donation service copies its donor database each night. If it loses a day's records, that day's donations must
+  be thrown away. Donors fill in paper forms, which staff type in within the hour and then shred. A standby database that
+  would lose only minutes of data is planned for next autumn. What should the information security manager arrange FIRST?
+options:
+  A: Keeping the paper forms until the next night's copy is checked
+  B: Bringing the standby database forward to the spring
+  C: Copying the donor database at noon as well as at night
+  D: Testing how quickly the database can be restored from a copy
+answer: A
+explanation:
+  why_correct: The records that a failure would destroy already exist on paper. Keeping the forms until a good copy has
+    been made closes the gap at once and at almost no cost, while the standby database is being built.
+  why_not:
+    B: The standby database is the lasting solution, but even if it were brought forward, donations would stay at risk for
+      months, when the forms could cover the gap now.
+    C: A second copy reduces the loss, but a failure in the evening would still destroy the afternoon's records, and the
+      forms for them would already be gone.
+    D: A restore test is good practice, but it shows how long the recovery takes, not how to recover records made since
+      the last copy.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check
