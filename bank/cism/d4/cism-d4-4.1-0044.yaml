@@ -7,7 +7,7 @@ stem: A games company creates and removes several thousand servers a day, and mo
 options:
   A: Keep each server for a day before it is removed
   B: Record more detail about programs in the central logs
-  C: Hold a server back from removal when it raises an alert
+  C: Quarantine a server that raises an alert, and keep it
   D: Send responders to a server within 15 minutes of an alert
 answer: C
 explanation:
@@ -27,6 +27,5 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-31-daily-cism
-  check_verdict: pass
+  check_verdict: pending
   options_only: not_obvious
-  checked_by: 2026-12-31-daily-cism-check

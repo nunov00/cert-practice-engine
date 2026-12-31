@@ -6,14 +6,13 @@ stem: An airline's outsourced call centre takes card payments by phone. An agent
   the airline's information security manager ask for?
 options:
   A: Yearly criminal record checks for agents who take payments
-  B: Entry of card numbers by customers on their phone keypads
+  B: Keypad entry by customers, with the tones hidden from agents
   C: Pausing of call recordings while customers give card numbers
   D: Entry of card numbers by agents on a screen that masks them
 answer: B
 explanation:
-  why_correct: Agents can misuse card numbers only if they learn them. When customers type the number on the keypad, in
-    a set-up that also masks the tones, the agent can finish the sale without seeing or hearing it, however long the agent
-    stays.
+  why_correct: Agents can misuse card numbers only if they learn them. When customers type the number on the keypad, and
+    the tones are hidden, the agent can finish the sale without seeing or hearing it, however long the agent stays.
   why_not:
     A: Record checks filter out people with a known history, but many agents leave within months, and someone with no record
       can still note down a number.
@@ -25,6 +24,5 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2026-12-31-daily-cism
-  check_verdict: pass
+  check_verdict: pending
   options_only: obvious
-  checked_by: 2026-12-31-daily-cism-check
