@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0040
+subdomain: '4.1'
+difficulty: medium
+stem: A hospital's security tool can cut a device off the network within seconds of seeing signs of ransomware. In simulations,
+  analysts took 40 minutes to do the same at night. The tool raises about two false alarms a month, spread over office computers,
+  laboratory machines and operating-theatre equipment. How should the information security manager set up the tool?
+options:
+  A: Automatic at night, with analysts deciding during the day
+  B: Automatic except on devices used directly in patient care
+  C: Automatic on each device, with a phone line for quick release
+  D: Alert only, with an analyst on call to act within 10 minutes
+answer: B
+explanation:
+  why_correct: Speed matters most on the many devices where a mistaken cut-off is only a nuisance, so the tool can act there
+    by itself. On devices used directly in care, a false alarm could harm a patient, so a person decides. This gains most
+    of the speed and avoids the most serious mistakes.
+  why_not:
+    A: This helps when analysts are slowest, but ransomware can spread in minutes in the daytime too, and at night the tool
+      could still cut off a device in use on a patient.
+    C: A release line shortens a mistaken cut-off, but equipment in use during an operation could be lost at a critical
+      moment before anyone answers the call.
+    D: A person deciding avoids mistakes and is far quicker than now, but 10 minutes is still slow against an attack that
+      the tool can stop in seconds on devices where a mistake would do little harm.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

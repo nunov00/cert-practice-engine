@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0055
+subdomain: '3.2'
+difficulty: medium
+stem: A building society's analysts adjust its payment fraud rules several times a week to cut false alarms. Two of last
+  month's adjustments let through frauds that the earlier rules had been stopping. Fraud is rare, at about one payment in
+  20,000. Which control would BEST prevent a repeat without slowing the analysts?
+options:
+  A: A trial of each change on a small share of payments
+  B: Approval of each change by a second analyst before use
+  C: Alerts when a changed rule stops far fewer payments
+  D: A test of each change against past frauds before use
+answer: D
+explanation:
+  why_correct: The changes did harm because nobody saw which frauds they would miss. Past frauds bring together many rare
+    cases, so running each change against them shows what it would let through, and the test can be automated so that the
+    analysts keep their pace.
+  why_not:
+    A: A trial limits the damage from a bad change, but fraud is so rare that a small share of payments would probably contain
+      too few cases to show what the change misses.
+    B: A second analyst may notice an obvious mistake, but both would be judging by reading the rule, and it is hard to
+      see that way which frauds a change will let through.
+    C: A fall in stopped payments is what a change to cut false alarms is meant to produce, so an alert could not tell a
+      good change from a harmful one.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

@@ -1,0 +1,30 @@
+id: cism-d3-3.2-0053
+subdomain: '3.2'
+difficulty: medium
+stem: An accountancy firm must encrypt its 4,000 laptops within ten weeks. A pilot on 50 laptops in IT, all of the newest
+  of five models in use, went well. If encryption fails, a laptop can be unusable for days. Who should receive it NEXT?
+options:
+  A: Two hundred audit staff, who carry client files off site
+  B: Two hundred office staff on two models, which IT can quickly repair
+  C: Fifty staff who use the four models not in the pilot
+  D: Two hundred staff who use the same model as the pilot
+answer: C
+explanation:
+  why_correct: The pilot shows only that encryption works on one model. A small group using the other four can reveal problems
+    on each while few people are affected and there is still time to correct them, after which the rollout can go quickly
+    to those with the most sensitive data.
+  why_not:
+    A: Audit staff carry the most sensitive data off site, so they should be early in the full rollout, but putting them
+      next would risk days without a laptop on models that have not been tried.
+    B: Failures would be easier to deal with in the office, but this group uses only two of the models, so problems with
+      the others could still appear later, among travelling staff.
+    D: This gives quick progress at low risk, but it leaves the four untried models, where failures are less predictable,
+      until less time remains to solve them.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pending
+  options_only: not_obvious

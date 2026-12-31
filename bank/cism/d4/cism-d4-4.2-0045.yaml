@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0045
+subdomain: '4.2'
+difficulty: hard
+stem: Responders at a brewery have removed an intruder who, according to the logs, had come back nine times over four months.
+  The route that the intruder used has been closed. Rebuilt servers have run for three days without any sign of a return,
+  and a full scan of the network is clean. The operations director asks to close the incident. What should the incident
+  manager recommend?
+options:
+  A: Close it after one full week without any sign of a return
+  B: Close it today, and keep alerts for the intruder's known tools
+  C: Close it after three more weeks of watching for a return
+  D: Close it once a test confirms that the route is closed
+answer: C
+explanation:
+  why_correct: The intruder came back nine times in four months, about every two weeks, so three quiet days say little.
+    Watching for longer than that gap, while normal work goes on, gives a real test of whether the intruder still has a
+    way in.
+  why_not:
+    A: A quiet week sounds reassuring, but nine visits in four months means roughly two weeks between visits, so a week
+      without a sign is normal for this intruder.
+    B: Alerts should stay in place, but closing today ends the close watch before the intruder's usual time to return has
+      passed, and alerts for known tools can miss new ones.
+    D: A test would confirm that the known route is shut, but an intruder who returned nine times may have prepared another,
+      which the test would not show.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

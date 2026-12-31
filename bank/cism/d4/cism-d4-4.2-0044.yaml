@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0044
+subdomain: '4.2'
+difficulty: medium
+stem: Attackers used an unknown flaw to get into a payroll bureau's file-exchange server for six hours on Sunday. The bureau's
+  300 clients pass files through the server, which deletes each file after 24 hours. The server's logs are copied to a separate
+  system as they are written. It is now Wednesday. Which source should the team use FIRST to find out whose data may have
+  been taken?
+options:
+  A: The server's sign-in records for Sunday
+  B: The network records of data leaving the server on Sunday
+  C: The list of clients that have an account on the server
+  D: The transfer records of files held there on Sunday
+answer: D
+explanation:
+  why_correct: The attackers could take only what was on the server during those six hours. The records of files received
+    and deleted show which clients' files were there at that time, which gives the list of those whose data may have been
+    taken. Network records can then help to narrow it.
+  why_not:
+    A: Sign-in records show whose accounts were used, but attackers who came in through a flaw may not have signed in at
+      all, and could reach files of clients whose accounts were idle.
+    B: These records may show how much left the server, and they help to confirm a theft, but volumes alone rarely show
+      which clients' files were in it.
+    C: The list shows who could have been affected, but it would treat all 300 clients as affected when only some may have
+      had files there on Sunday.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

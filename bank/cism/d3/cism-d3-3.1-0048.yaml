@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0048
+subdomain: '3.1'
+difficulty: easy
+stem: An airline gives 25 travel agencies keys to its booking interface. One agency's key was stolen from its server, and
+  the thief used it to download bookings made through other agencies. The agencies vary widely in how well they protect
+  their systems. Which control would MOST limit the harm from the next stolen key?
+options:
+  A: Restricting each key to the agency's own bookings
+  B: Replacing each agency's key with a new one monthly
+  C: Alerting on downloads above an agency's normal volume
+  D: Requiring agencies to pass a yearly security assessment
+answer: A
+explanation:
+  why_correct: Some agencies will protect their keys poorly, so another theft is likely. What turned one agency's weakness
+    into a loss for the others was a key that could read their bookings. Restricting each key to its agency's own bookings
+    caps what any stolen key can reach.
+  why_not:
+    B: Monthly replacement shortens the life of a stolen key, but for up to a month it would still open bookings made through
+      every agency.
+    C: Volume alerts may reveal a thief who downloads quickly, but data is lost before anyone acts, and a patient thief
+      can stay under the limit.
+    D: An assessment may raise the weaker agencies' standards and make theft less likely, but it does not change what a
+      stolen key can reach.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

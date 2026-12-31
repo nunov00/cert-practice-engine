@@ -1,0 +1,30 @@
+id: cism-d4-4.1-0042
+subdomain: '4.1'
+difficulty: medium
+stem: A travel company runs 400 servers in one cloud region. Its recovery plan starts replacements in a second region when
+  they are needed, and a test with 20 servers went well. Many of the provider's other customers name the same second region
+  in their plans. Which step would BEST ensure that the plan works if the first region fails?
+options:
+  A: Test the start of 400 servers in the second region
+  B: Add a third region to the plan as another place to start
+  C: Keep up-to-date images of the servers in the second region
+  D: Reserve second-region capacity for the main services
+answer: D
+explanation:
+  why_correct: If the first region fails, many customers will ask for machines in the second at once, and spare capacity
+    may run out. A reservation sets capacity aside for the company beforehand, and limiting it to the main services keeps
+    the cost in proportion.
+  why_not:
+    A: A full test would show whether the plan and the company's own limits can handle 400 servers, but on an ordinary day
+      the other customers are not asking for the same capacity.
+    B: A third region gives the company another chance, but other customers may turn there too, and nothing in it would
+      be held for the company.
+    C: Current images make the start quicker and are needed in any case, but they do not provide the machines to run on.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pending
+  options_only: not_obvious

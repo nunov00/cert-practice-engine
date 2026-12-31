@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0050
+subdomain: '3.1'
+difficulty: medium
+stem: A third of the people listed as information owners at a county council have left or changed jobs, so requests for
+  access to their data wait for weeks. The council reorganises its departments almost every year around the services that
+  it must provide by law, such as housing support. How should the information security manager keep ownership current?
+options:
+  A: Name a deputy who acts when an information owner leaves
+  B: Assign ownership to the post that runs each service
+  C: Have HR prompt for a new owner when an owner moves
+  D: Pass ownership to the department head when an owner leaves
+answer: B
+explanation:
+  why_correct: People and departments change often at the council, but it must go on providing the services. Tying ownership
+    to the post that runs a service means that it passes to the next holder with the job, without a separate update.
+  why_not:
+    A: A deputy covers a gap, but deputies also leave and change jobs, and one reorganisation can move both people, so the
+      list would go out of date in the same way.
+    C: A prompt from HR would shorten the gap, but someone would still have to choose and brief a new owner each time, and
+      almost yearly reorganisations would bring many prompts at once.
+    D: Passing ownership up gives the data an owner straight away, but departments change almost every year, and heads would
+      collect data from services that may move elsewhere.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0049
+subdomain: '3.2'
+difficulty: easy
+stem: A report on a manufacturer's finance system lists 900 users who hold rights to both create and approve purchases.
+  Removing the extra rights will take about a year. The external auditor asks, before the accounts close in three months,
+  whether the conflict has been misused. What should the information security manager do FIRST?
+options:
+  A: Find purchases that one user both created and approved
+  B: Remove the extra rights of users with the highest limits
+  C: Have managers confirm which users need both rights
+  D: Start a monthly check of a sample of new purchases
+answer: A
+explanation:
+  why_correct: The question is whether anyone has used both rights, not who holds them. Searching for purchases created
+    and approved by the same user turns 900 possible cases into the ones that happened, which can be checked before the
+    accounts close, and shows whose rights to remove first.
+  why_not:
+    B: Starting with the highest limits is a sound way to order the removal, but it reduces future risk and does not tell
+      the auditor what has already happened.
+    C: Managers can say who needs the rights, which will help the clean-up, but a manager's view of need is not evidence
+      of how the rights have been used.
+    D: A monthly check would help to detect misuse from now on, but it looks at new purchases, while the auditor asks about
+      the past.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check

@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0040
+subdomain: '4.2'
+difficulty: medium
+stem: Malware that mines digital currency is found on a university's computing cluster. The stolen account it used has been
+  disabled. The cluster holds no personal data, and results can be checked against a known test case. A climate calculation
+  that has run for five months, and cannot be paused, will finish in two days. What should the incident manager do?
+options:
+  A: Rebuild the cluster now, and run the calculation again
+  B: Cut the cluster off, let the run finish, then rebuild
+  C: Delete the malware, and rebuild only if it comes back
+  D: Watch the cluster closely until the calculation has ended
+answer: B
+explanation:
+  why_correct: With the cluster cut off, the malware can neither reach its owner nor spread, so two more days add little
+    risk, while stopping now would cost five months. The result can be checked against the test case, and the rebuild then
+    removes whatever the attacker left.
+  why_not:
+    A: Rebuilding at once is the usual answer, but it throws away five months of work to avoid two days of a risk that can
+      be kept small.
+    C: Deleting what was found lets the calculation go on, but the attacker may have left other changes, and waiting for
+      signs of them leaves the cluster connected and unproven.
+    D: Watching would show new activity, but the cluster would stay connected for two days, and an attacker could spread
+      from it before anyone reacted.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2026-12-31-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2026-12-31-daily-cism-check
