@@ -13,7 +13,8 @@ options:
 answer: A
 explanation:
   why_correct: The provider sees the activity but cannot tell whether it was meant to happen. A daily list of planned work
-    supplies what it lacks, so that it can close alerts that match the list and question those that do not.
+    supplies the context that it lacks. An alert that does not match the list deserves a question at once, and for one that
+    does, the provider can check that the account, the target and the action fit before closing it.
   why_not:
     B: The brewery's staff could find out whether a task was planned, but two people would receive about 60 alerts a day,
       many of them at night.

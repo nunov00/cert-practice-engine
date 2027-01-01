@@ -6,7 +6,7 @@ stem: A group's security centre works from three countries in turn. In an exerci
   The branch can afford one analyst, who works in the daytime. How should the group prepare for a real case?
 options:
   A: Have the branch's analyst on call at night to examine alerts
-  B: Let analysts abroad cut off a computer that raises an alert, seeing only its number
+  B: Let analysts abroad cut off an alerting computer by its number
   C: Send analysts abroad the full alerts with staff names removed
   D: Hire analysts in the branch to cover nights and weekends
 answer: B
@@ -27,5 +27,6 @@ sample: false
 provenance:
   generated_by: claude
   run_id: 2027-01-01-daily-cism
-  check_verdict: pending
+  check_verdict: pass
   options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

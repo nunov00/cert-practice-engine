@@ -1,10 +1,10 @@
 id: cism-d4-4.2-0049
 subdomain: '4.2'
 difficulty: medium
-stem: Intruders copied the password store of an engineering firm's directory server, which holds the passwords of 9,000
-  staff. The team has found a hidden way back into that server. Closing it means that nobody can sign in for three hours.
-  It is Monday of the last week of the quarter, and the sales director asks for no interruption before Saturday. What should
-  the incident manager recommend?
+stem: Intruders copied the password store of an engineering firm's directory server, and have since signed in with several
+  of the 9,000 staff passwords in it. The team has found a hidden way back into that server. Closing it means that nobody
+  can sign in for three hours. It is Monday of the last week of the quarter, and the sales director asks for no interruption
+  before Saturday. What should the incident manager recommend?
 options:
   A: Close the way in tonight, and then begin to reset passwords
   B: Reset administrators' passwords tonight, and close the way in tomorrow
@@ -13,15 +13,15 @@ options:
 answer: A
 explanation:
   why_correct: New passwords are of little use while intruders can return to the server that stores them and copy them again.
-    The way in has to be closed first, and three hours at night is a small cost compared with five days of open access to
-    each account in the firm.
+    The way in has to be closed first, and three hours at night is a small cost compared with five more days in which the
+    intruders can come back and may misuse further accounts.
   why_not:
     B: Administrators' accounts are the most valuable, so this is a natural place to begin, but the intruders could come
       back before tomorrow's work and copy the new passwords too.
     C: This respects the sales director's request and replaces what was stolen, but a large effort would be wasted if the
       store were copied again before Saturday.
-    D: Watching gives a chance to react, but for five days the intruders would hold working passwords and could sign in
-      as staff without using the hidden way in.
+    D: Watching gives a chance to react, but for five days the intruders could come back to the server, and could sign in
+      with any stolen password that they are able to use.
 status: published
 outline_version: 2026-11-03
 sample: false
