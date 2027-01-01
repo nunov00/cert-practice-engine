@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0050
+subdomain: '4.2'
+difficulty: medium
+stem: Intruders had administrator rights on a law firm's document server and on its central log store for a month. They
+  may have sent a large volume of client files out over the firm's internet link. Neither the server's own logs nor the
+  log store shows a large transfer. Which source would BEST help to establish whether one took place?
+options:
+  A: The server's own logs, compared line by line with the log store
+  B: The antivirus maker's own records of alerts from the server
+  C: The internet provider's stored records of traffic on the firm's link
+  D: The backup copies of the log store made during that month
+answer: C
+explanation:
+  why_correct: The intruders could have changed the logs on both systems, so the fact that the two agree proves little.
+    The provider's records were made outside their reach, and a large transfer over the link would be likely to show in
+    them. They would support or weaken the suspicion, but may not show which files were sent.
+  why_not:
+    A: Comparing two sources is good practice and would reveal a change made in only one of them, but the intruders had
+      the rights to change both in the same way.
+    B: These records were also made outside the intruders' reach, but they show programs that were recognised as harmful.
+      Somebody with administrator rights can copy files with ordinary tools, which may raise no alert.
+    D: Backups may preserve entries that were deleted or altered later, so they are worth checking, but entries that the
+      intruders suppressed or changed before a backup was made would be wrong in it too.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

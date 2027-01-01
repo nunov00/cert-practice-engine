@@ -1,0 +1,34 @@
+id: cism-d3-3.1-0057
+subdomain: '3.1'
+difficulty: medium
+stem: Hospital wards email test results to patients. In March, the wards with the highest rate of misdirected emails received
+  a tool that asks senders to confirm the address. Since April, a campaign in each ward has urged staff to report their
+  own mistakes, which rarely come to light in any other way. The report rate is the number of reports per thousand emails.
+  Which comparison of report rates would BEST show whether the tool works?
+options:
+  A: The tool's wards in February with the tool's wards in May
+  B: The tool's wards in May with the other wards in May
+  C: The change from February to May in the tool's wards and in the others
+  D: The change from April to May in the tool's wards and in the others
+answer: C
+explanation:
+  why_correct: 'Two things blur the picture: the campaign may increase reporting in each ward, and the tool went to wards
+    that began with a higher rate. Comparing how the rate changed in each group, from before the tool arrived, takes both
+    into account. It assumes that the campaign affects reporting in the two groups in a similar way, and unusually high
+    rates may fall a little by themselves, so the result is good evidence but not proof.'
+  why_not:
+    A: This follows the right wards from their own starting point, but the campaign may increase reporting in them as well,
+      so a tool that works could look like a failure.
+    B: Comparing with other wards in the same month allows for the campaign, but the tool's wards began with a higher rate,
+      so theirs could still be higher after a real improvement.
+    D: This allows for the campaign and for different starting points, but the tool arrived in March, so an improvement
+      that it brought at once would already be in the April rate and would not show as a change.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

@@ -42,7 +42,7 @@ market; every row is *to verify* until a daily run checks it).
 |---:|---|---|---:|---:|---:|---:|---:|---:|---|
 | 1 | CISA (ISACA) | 150 MCQ, 5 domains (18/18/12/26/26%) | 5 | 5 | 5 | 5 | 4 | 29 | 2026-12-30 |
 | 2 | CRISC (ISACA) | 150 MCQ, 4 domains (26/22/32/20%) | 3 | 5 | 5 | 5 | 5 | 26 | 2026-12-31 |
-| 3 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2026-12-10 |
+| 3 | CCSP (ISC2) | 100-150 CAT items (MCQ and advanced types), 6 domains (17/20/17/16/17/13%) | 4 | 5 | 3 | 5 | 4 | 25 | 2027-01-01 |
 | 4 | Security+ (CompTIA) | up to 90 in 90 min, MCQ and performance-based, 5 domains (16/24/19/27/14% in outline order on V8, SY0-801, launched 2026-11-17) | 5 | 3 | 3 | 4 | 3 | 23 | 2026-12-11 |
 | 5 | CC (ISC2) | Adaptive (CAT), 100-125 items, 2 h, 5 domains (outline from 2026-09-01: 24/17.3/20/21.3/17.3) | 4 | 5 | 4 | 2 | 4 | 23 | 2026-12-19 |
 | 6 | CEH (EC-Council) | 125 MCQ in 4 hours, v13; official blueprint v5 lists 9 domains (6/17/15/24/14/5/10/5/5%), applicability to v13 to confirm | 4 | 5 | 2 | 4 | 2 | 21 | 2026-12-24 |
@@ -131,6 +131,12 @@ older Checked date.
   six weights (17/20/17/16/17/13%), with no new outline announced. No holder
   count or readable quiz items, so demand stays at 4 and calibration at 3.
   Scores, total and rank unchanged.
+  Re-checked 2027-01-01: the outline page, still dated 2026-08-01, gives the
+  same format (CAT, 3 hours, 100 to 150 items, multiple choice and advanced
+  item types, 700/1000) and the same six weights (17/20/17/16/17/13%), with no
+  outline change announced. The CCSP page still lists U.S. DoDM 8140.03
+  approval, and shows no holder count or practice quiz in its page text, so
+  demand stays at 4 and calibration at 3. Scores, total and rank unchanged.
 - **Security+:** the most widely held entry security certification and a US
   DoD 8140 baseline, so its demand is the highest on the list. It ranks lower
   because its performance-based items cannot be practised here; a product note
@@ -457,3 +463,4 @@ older Checked date.
 | 2026-12-29 | CSSLP row verified: outline effective 2023-09-15 and its eight domains confirmed on the outline page, no outline change announced; format and weights from the outline page's examination tables and its linked official outline PDF (125 items, multiple choice and advanced item types, 3 hours, 700/1000, weights 12/11/13/15/14/14/11/10%; adaptive or linear delivery not stated), *to verify* dropped; fit stays at 5, as for SSCP and CGRC; DoDM 8140.03 approval and a quiz and flash cards (flash cards behind a sign-up form) linked, quiz not read, calibration stays at 3; standard U.S. price $599, pay stays at 4; ISC2 2024 Annual Report gives 3,687 CSSLP certifications for 2024 (page 10), demand stays at 2; scores and total (20) unchanged, rank unchanged (10th, newest Checked date among the 20-point ties) | ISC2 [CSSLP outline page](https://www.isc2.org/certifications/csslp/csslp-certification-exam-outline), [CSSLP outline PDF](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/exam-outlines/CSSLP-Exam-Outline-November-2023-English.pdf), [CSSLP page](https://www.isc2.org/certifications/csslp), [exam pricing](https://www.isc2.org/register-for-exam/isc2-exam-pricing), [2024 Annual Report](https://edge.sitecorecloud.io/internationf173-xmc4e73-prodbc0f-9660/media/Project/ISC2/Main/Media/documents/annual-report/CORP-ISC2-Annual-Report-2024.pdf) |
 | 2026-12-30 | CISA row re-checked (oldest Checked date): 150 questions and weights 18/18/12/26/26% confirmed on the outline page, no outline change announced, "more than 200,000" holders unchanged; free practice quiz still live at exam difficulty, results after a form; scores, total and rank unchanged | ISACA [CISA outline](https://www.isaca.org/credentialing/cisa/cisa-exam-content-outline), [CISA practice quiz](https://www.isaca.org/credentialing/cisa/cisa-practice-quiz) |
 | 2026-12-31 | CRISC row re-checked (oldest Checked date): 150 questions and weights 26/22/32/20% confirmed on the outline page, no outline change announced; the CRISC page shows a "33K+" holders graphic, against more than 46,000 certified since 2010 recorded earlier, so demand stays at 3; free 10-question practice quiz still live at exam difficulty, results after a form; scores, total and rank unchanged | ISACA [CRISC outline](https://www.isaca.org/credentialing/crisc/crisc-exam-content-outline), [practice quiz](https://www.isaca.org/credentialing/crisc/crisc-practice-quiz), [CRISC page](https://www.isaca.org/credentialing/crisc) |
+| 2027-01-01 | CCSP row re-checked (oldest Checked date): outline dated 2026-08-01, CAT delivery, 100-150 items in 3 hours, 700/1000, multiple choice and advanced item types, and weights 17/20/17/16/17/13% confirmed on the outline page; no outline change announced; DoDM 8140.03 approval still listed; no holder count or quiz in the page text, so demand stays at 4 and calibration at 3; scores, total and rank unchanged | ISC2 [outline page](https://www.isc2.org/certifications/ccsp/ccsp-certification-exam-outline), [CCSP page](https://www.isc2.org/certifications/ccsp) |

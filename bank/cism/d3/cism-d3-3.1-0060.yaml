@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0060
+subdomain: '3.1'
+difficulty: medium
+stem: A design agency's security standard bans outside file-sharing services. Last year it approved 140 exceptions, each
+  after a week, nearly all for clients that insist on using their own service. Both of the year's leaks came from free services
+  that staff had picked themselves, in order to send files the same day. Which change would BEST reduce leaks?
+options:
+  A: Permit client services that pass a check, and provide one of its own
+  B: Permit outside services that staff judge to meet set conditions
+  C: Keep the rule, and decide requests for exceptions within a day
+  D: Keep the rule, and block free services on the agency's network
+answer: A
+explanation:
+  why_correct: The exceptions and the leaks come from two different needs. Checking a client's service once and then permitting
+    it ends the repeated wait for work that depends on it. A service that the agency provides gives staff a safe choice
+    when they must send files the same day, which is how both leaks began.
+  why_not:
+    B: Conditions are more flexible than a ban and need no waiting, but staff in a hurry would be judging each service for
+      themselves, and both leaks came from services that staff had picked.
+    C: Quicker decisions would help with clients' own services, but files that are wanted the same day could still come
+      too late, and an approval would not give staff a safe service to use.
+    D: Blocking closes the route that leaked, but on its own it gives staff no approved way to send files on the same day,
+      so they are likely to look for another one, such as personal email.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

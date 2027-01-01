@@ -1,0 +1,34 @@
+id: cism-d3-3.1-0058
+subdomain: '3.1'
+difficulty: medium
+stem: An aircraft-parts maker receives drawings labelled under eight customers' own schemes, which those customers will
+  not change. Details from the drawings are copied into the maker's work instructions, and a machinist may handle work for
+  five customers in one shift. One scheme permits paper copies only; most other work is loaded onto machines as files. How
+  should the maker label this information?
+options:
+  A: Match the labels to one strict level, and carry it into copies
+  B: Match each label to one of the maker's levels, and carry it into copies
+  C: Match each label to a level on drawings, and give instructions one fixed level
+  D: Keep customers' labels throughout, and train machinists in each scheme
+answer: B
+explanation:
+  why_correct: Machinists need one set of levels that they can apply to each customer's work, and customers need their rules
+    respected. Matching each customer's label to an internal level whose handling rules are at least as strict does both,
+    with special rules such as paper only kept for the level that needs them. Carrying the level into copies protects the
+    details that move into work instructions.
+  why_not:
+    A: One strict level would satisfy the customers and is simple to remember, but to meet the strictest scheme it would
+      allow paper only, while most work is loaded onto machines as files.
+    C: This gives machinists one scheme, but a fixed level for the instructions would handle details from the most sensitive
+      drawing like those from the least.
+    D: This keeps the customers' meaning intact, but a machinist would have to recall up to five different schemes in one
+      shift, which invites mistakes.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

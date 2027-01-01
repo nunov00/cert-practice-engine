@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0061
+subdomain: '3.1'
+difficulty: easy
+stem: 'A credit union can fund two posts for three new security jobs: advising projects on the design of controls, running
+  the access management system, and testing whether controls work, on which its regulator will rely. Its IT department cannot
+  take on any of them. How should the jobs be divided?'
+options:
+  A: One post designs and tests controls; the other runs access management
+  B: One post runs access management and tests controls; the other designs them
+  C: Both posts share the three jobs, and each tests the other's work
+  D: One post designs controls and runs access management; the other tests them
+answer: D
+explanation:
+  why_correct: Testing is the job on which others rely, so the person who does it should not be judging their own work.
+    Design and the running of access management can sit together at modest risk, because the separate tester looks at both.
+  why_not:
+    A: Somebody who designs controls knows well how they should work, but would be testing their own designs, and is least
+      likely to see a flaw in them.
+    B: The person who runs the system can test it cheaply and often, but would be reporting to the regulator on their own
+      work in access management.
+    C: Each person avoids testing their own work and can cover for the other, but two colleagues who depend on each other's
+      results each year give weaker assurance than a tester with no controls of their own.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: fail
+  options_only: obvious
+  checked_by: 2027-01-01-daily-cism-check

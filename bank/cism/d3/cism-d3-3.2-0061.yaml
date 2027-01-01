@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0061
+subdomain: '3.2'
+difficulty: medium
+stem: A company relies on a payroll supplier's yearly assurance report for its own accounts, which run from January to December.
+  The latest report, which is clean, covers January to September. The supplier replaced its access control system in November,
+  changed nothing else, and offers a signed letter stating that its controls stayed effective until the end of the year.
+  What should the information security manager do about October to December?
+options:
+  A: Obtain the supplier's records of how the new system was introduced
+  B: Accept the letter, and compare it with the next yearly report
+  C: Obtain evidence of how access was controlled on the new system
+  D: Obtain evidence on the controls that the report tested, one by one
+answer: C
+explanation:
+  why_correct: A letter can reasonably bridge a short gap when little has changed, because it leans on the testing behind
+    the report. The new access control system was not covered by that testing, so this is where the company needs evidence
+    of its own. For controls that did not change, the letter may be enough.
+  why_not:
+    A: These records can show that the change was planned and approved, but not whether access was properly controlled once
+      the system was in use.
+    B: The next report will probably test the new system, but it arrives long after the company's accounts have to rely
+      on the last three months.
+    D: Testing each control again would give strong assurance, but it repeats work on controls that have not changed, when
+      the doubt concerns the one that has.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

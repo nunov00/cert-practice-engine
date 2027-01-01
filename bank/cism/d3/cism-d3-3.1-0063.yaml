@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0063
+subdomain: '3.1'
+difficulty: medium
+stem: A savings bank finds that most thefts from its older customers are committed by relatives who share their home. They
+  start with a transfer to a new payee, and customers often notice months later. The bank wants a control that works before
+  the first transfer to a new payee leaves the account. Which control would BEST prevent these thefts?
+options:
+  A: A hold until a friend whom the customer has named confirms it
+  B: A call from the bank to the customer's registered phone number
+  C: A hold while the customer is told by letter, phone and email
+  D: Approval in the bank's app with the customer's fingerprint or code
+answer: A
+explanation:
+  why_correct: A relative in the home can often reach the customer's phone, post and codes, so a check that arrives there
+    may be hidden or answered by the thief. A friend whom the customer chose beforehand is somebody whom the relative is
+    less likely to control, and who can ask the customer about the transfer before it goes ahead.
+  why_not:
+    B: A call is a good check against a distant criminal, but a relative in the home may answer the phone, pose as the customer
+      or stand beside them while they speak.
+    C: The hold gives time to object, and three channels are hard for a distant criminal to intercept, but a relative in
+      the home may be able to reach each of them before the customer does.
+    D: App approval is strong against a stolen password, but a relative may know the code that unlocks the app, or may have
+      set up the phone for the customer.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

@@ -1,0 +1,31 @@
+id: cism-d3-3.1-0059
+subdomain: '3.1'
+difficulty: medium
+stem: Attackers who controlled a shipping firm's payment server changed the account number on three payments after a clerk
+  had entered them. The approver saw the right number on screen and approved each payment, and the bank paid the altered
+  account. The firm makes about 20 payments a day. Which control would BEST prevent a repeat?
+options:
+  A: Hardware keys for clerks and approvers to sign in to the server
+  B: A second approver for payments above a set amount
+  C: Approval on the bank's own website, against the supplier's invoice
+  D: A check of account numbers against the supplier list before approval
+answer: C
+explanation:
+  why_correct: The approver was shown what the attackers wanted them to see, so a check that relies on the same server can
+    be deceived in the same way. Approving on the bank's website shows the account that will really be paid, and 20 payments
+    a day is few enough to compare with invoices.
+  why_not:
+    A: Hardware keys make stolen passwords far less useful, but these attackers controlled the server itself and altered
+      payments that genuine staff had entered and approved.
+    B: A second approver helps against a careless or dishonest colleague, but both approvers would see the same false screen.
+    D: This would catch a wrong number entered by the clerk, but the number was right at that point, and attackers who control
+      the server can change it afterwards or alter what the check reports.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

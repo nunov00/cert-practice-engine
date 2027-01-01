@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0063
+subdomain: '3.2'
+difficulty: medium
+stem: A brewery's monitoring provider closed two real intrusions as normal administrator activity. In each, the intruder
+  used an administrator's account at night, with everyday commands. The brewery's six administrators often work at night,
+  on tasks that only they know of beforehand. Administrator alerts number about 60 a day, and the brewery's security team
+  has two people. What should the information security manager change?
+options:
+  A: Send the provider the administrators' planned work each day
+  B: Have the provider pass each administrator alert to the brewery
+  C: Have the provider alert only on rare administrator commands
+  D: Fine the provider for each real intrusion that it closes
+answer: A
+explanation:
+  why_correct: The provider sees the activity but cannot tell whether it was meant to happen. A daily list of planned work
+    supplies the context that it lacks. An alert that does not match the list deserves a question at once, and for one that
+    does, the provider can check that the account, the target and the action fit before closing it.
+  why_not:
+    B: The brewery's staff could find out whether a task was planned, but two people would receive about 60 alerts a day,
+      many of them at night.
+    C: Fewer alerts would be easier to study, but both intruders used everyday commands, which would no longer be looked
+      at.
+    D: A fine gives the provider a reason to take more care, but it would still not know which work was planned, and would
+      probably pass on alerts that it cannot judge.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

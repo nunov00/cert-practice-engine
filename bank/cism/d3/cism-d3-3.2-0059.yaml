@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0059
+subdomain: '3.2'
+difficulty: medium
+stem: A food importer's contract fines its warehouse-software supplier for each security incident. The supplier has reported
+  none in two years. In the few records open to it, the importer finds three that the supplier's staff had recorded as technical
+  faults. The supplier logs about 400 faults a month, each in one line that seldom shows the cause. The contract is up for
+  renewal. Which change would BEST improve what the importer learns?
+options:
+  A: Fine the supplier more for an incident that it has not reported
+  B: Fine the supplier for late or missing reports, not for incidents
+  C: Have the supplier's management sign each quarter's incident report
+  D: Have the supplier report its technical faults as well as incidents
+answer: B
+explanation:
+  why_correct: At present an honest report costs the supplier money, and silence usually costs nothing. Fining late or missing
+    reports instead makes telling the importer the cheaper choice. The importer gives up a penalty for the incidents themselves,
+    so it has to press for better security in other ways.
+  why_not:
+    A: A larger fine raises the price of silence, but the importer sees few of the supplier's records, so the risk of being
+      caught stays low, while each honest report still brings a fine.
+    C: A signature makes managers answerable and may prompt questions, but they would still be signing a report that costs
+      the company money for each incident listed.
+    D: The three hidden incidents were logged as faults, so this looks direct, but the importer would receive about 400
+      short entries a month that seldom show the cause, and the supplier would still pay for calling one an incident.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

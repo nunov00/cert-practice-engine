@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0048
+subdomain: '4.2'
+difficulty: hard
+stem: Intruders have left a program on 30 of a printing company's 200 servers, which run its presses day and night. If it
+  cannot reach the intruders' address for 12 hours, it wipes the server. It tests only whether the address answers. Checking
+  the remaining servers will take two days. The intruders are slowly copying customer files out through the same address.
+  What should the incident manager do FIRST?
+options:
+  A: Block the address, and remove the program from the 30 servers
+  B: Leave the address open until the 200 servers have been checked
+  C: Shut the 200 servers down, and check them one at a time
+  D: Redirect traffic for the address to a server that the team runs
+answer: D
+explanation:
+  why_correct: The theft has to stop now, but the program must go on getting an answer until each copy has been found. Traffic
+    sent to the team's own server no longer reaches the intruders, and because the program tests only for an answer, it
+    has no reason to wipe anything while the checks are finished.
+  why_not:
+    A: Blocking is the usual way to stop a theft, and the 30 known servers would be safe, but any undiscovered copies would
+      wipe their servers after 12 hours, long before the two days of checks end.
+    B: This avoids setting off the wipe, but the intruders could go on copying customer files for two more days.
+    C: This stops both the theft and the wipe, but it also stops the presses, possibly for days, when a step with far less
+      disruption is available.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

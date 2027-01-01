@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0053
+subdomain: '4.2'
+difficulty: medium
+stem: A security firm is testing a tour operator's website this week, as agreed. Analysts now see someone working through
+  the operator's personnel server from the firm's network address. The personnel server is not part of the test. What should
+  the incident manager do FIRST?
+options:
+  A: Ask the firm whether its testers are on the personnel server
+  B: Log the activity as part of the test, and remind the firm of its scope
+  C: End the test, and ask the firm for a record of its activity
+  D: Block the address from the personnel server
+answer: D
+explanation:
+  why_correct: 'The activity should stop whoever is behind it: a tester who has strayed, or a criminal using the firm''s
+    network. Blocking the address from that one server protects the personnel data straight away and lets the agreed website
+    test go on. A call to the firm can then help to find out which it was.'
+  why_not:
+    A: The firm is the quickest source of an explanation, but personnel data stays exposed until it answers, and it may
+      not know if its own network has been broken into.
+    B: Testers do sometimes stray, and the address fits, but this assumes the harmless explanation, and nobody would look
+      into the other one.
+    C: Ending the test removes confusion, but an intruder who uses the firm's network would not stop because the test had
+      ended.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check
