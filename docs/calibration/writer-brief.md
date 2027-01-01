@@ -19,8 +19,9 @@ You write original multiple-choice questions for one exam. Read these first:
 - **Every distractor is a defensible practice** a competent professional would
   choose in some situation, at the same level of abstraction and in the same
   form as the key. It is wrong here only because of a specific stem detail.
-- **Put a deciding fact in the stem**, and make sure the stem does not
-  paraphrase the key or rule out the other options one by one.
+- **Let the stem decide, without pointing at the key.** It must not paraphrase
+  the key or rule out the other options one by one. A hard question needs two
+  facts together (see below); one deciding fact makes it `medium` at most.
 - **Include the reflex answer as a distractor** where one exists, ruled out by
   the stem.
 - **No one-sided wording.** No absolute words (all, every, never, immediately,
@@ -38,24 +39,37 @@ You write original multiple-choice questions for one exam. Read these first:
 
 ## Writing hard questions that stay hard
 
-From the reviews of the 2026-10-23 to 2026-10-27 batches, where checkers,
-Codex and the final review lowered most `hard` labels. Before a hard pass,
-read the exam's published `hard` questions in the target domain as models of
-the bar (for form only; test a different decision).
+Rewritten 2027-01-01 (owner-approved) after most `hard` labels were lowered
+night after night. A stem with one fact that settles the answer makes a medium
+question at most, however long it is. Build a hard one in this order:
 
-What survives review:
+1. **Start from the decision, not the control.** Pick a decision on which two
+   competent professionals would really disagree. If one textbook sentence
+   settles it ("phishing-resistant MFA beats push"), choose another.
+2. **Write the three rivals before the stem.** Each is what a good professional
+   would do if one circumstance were different. Note that circumstance. An
+   option that is wrong in most circumstances is not a rival.
+3. **Need two facts together.** The key wins only when the reader combines two
+   stem facts, or works out a consequence the stem does not state (the date the
+   attackers entered makes a "clean" backup useless). No single sentence
+   decides it.
+4. **Beat the rivals for different reasons.** Each fails on a different fact or
+   combination. If one fact removes two rivals, change one of them.
+5. **Every rival partly works.** It meets at least one of the stem's needs and
+   costs something on another. The key has a visible cost too.
+6. **Do not name the gap.** Give symptoms, figures and constraints, not the
+   diagnosis. Delete any sentence whose only job is to rule out an option, and
+   any that the key simply mirrors.
+7. **The key still wins clearly for an expert** on what the stem says. Never
+   rest it on an unstated fact. Difficulty comes from the weighing, not from
+   missing information or trivia.
+8. **Keep it short.** Aim for 40 to 55 words, never over 60, with at most two
+   figures. If it needs more, choose a simpler decision.
+9. **Vary it.** Do not let each question turn on durations, volumes or staff
+   numbers. Use authority, incentives, ownership, obligations and trust too.
 
-- **A real tradeoff.** The scenario sets two goals or constraints against each
-  other, and two or more distractors are what a good professional would do in
-  a slightly different situation (best practice elsewhere, wrong here).
-- **One deciding detail.** A single stem fact (a requirement, a constraint, who
-  owns what, what has already failed) decides between the key and its closest
-  rivals. It must not name the gap or point at the key.
-- **Fix the cause, not the symptom.** Strong distractors treat the visible
-  symptom, add a contract or policy, or reduce data in a way the stem's purpose
-  cannot accept; the key addresses where the problem actually sits.
-- **Same-form options.** All four are concrete actions (or all four are
-  controls, roles or documents) of similar length and specificity.
+Keep all four options in the same form (actions, controls, roles or
+documents), with similar length and specificity.
 
 What gets a `hard` label lowered:
 
@@ -70,9 +84,12 @@ What gets a `hard` label lowered:
   most).
 - It tests a decision already tested in the subdomain, drafts included.
 
-Self-test before handing over a hard question: name the two distractors that
-survive the stem, and the stem detail that beats each. If you cannot, it is
-`medium`; label it so, and write another hard question instead.
+Self-test before handing over a hard question: for each rival, name the
+circumstance in which it would be right and the fact or pair of facts that
+beats it here. Then delete each deciding fact in turn: if the answer is still
+clear, that fact is not doing its work. If fewer than two rivals survive the
+whole stem, it is `medium`; label it so, and write another hard question
+instead.
 
 ## Before you hand over
 

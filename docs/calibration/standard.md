@@ -129,4 +129,5 @@ What works:
 - **The reflex answer as a distractor:** include the answer a well-read
   candidate picks on reflex, ruled out by a stem fact ("already in place", or it
   does not reach the failure described).
-- **A deciding fact in the stem:** the key holds only because of it.
+- **Deciding facts in the stem:** the key holds only because of them. A hard
+  question needs two facts combined; one that settles it alone makes it medium.
