@@ -86,10 +86,14 @@ exam-specific notes for writers.
 
 ## 4. Difficulty
 
-- `easy`: one concept, direct application; one distractor is close.
-- `medium`: two or more distractors are reasonable; a stem detail decides.
-- `hard`: all distractors are reasonable, and the answer turns on a subtle
-  priority, sequence or scoping judgment, or on several factors together.
+- `easy`: one concept, direct application; at most one distractor is close.
+- `medium`: one distractor stays plausible after reading the whole stem, or the
+  answer is a computed figure, a definition or a recall fact.
+- `hard`: at least two distractors stay plausible after reading the whole stem,
+  and only stem details separate them from the key.
+
+This is the same bar as the calibration standard, the writer and checker briefs
+and the daily batch. Judge every label against it and no other.
 
 Stem length is not difficulty. A question that can be answered from the options
 alone is `easy` at most, and should be rewritten.
