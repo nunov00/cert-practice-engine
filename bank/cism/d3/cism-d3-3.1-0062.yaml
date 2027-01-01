@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0062
+subdomain: '3.1'
+difficulty: medium
+stem: At a film archive, a hijacked administrator account deleted a storage volume last year. This year an administrator
+  deleted the wrong one by mistake. Each time, recovery from tape took three weeks. Volumes are known only by number, and
+  are deleted daily, several weeks before the space is needed. Which control would BEST prevent such losses?
+options:
+  A: Approval of each deletion by the archive's director
+  B: A fixed ten-day hold during which a deletion can be undone
+  C: A hardware key for each administrator's sign-in
+  D: A prompt to type the volume's number before deletion
+answer: B
+explanation:
+  why_correct: The two losses had different causes, an intruder and a mistake. A hold during which the deletion can be undone
+    deals with both, and because its length is fixed, somebody using an administrator's account cannot shorten it. It costs
+    little, as the space is not needed for several weeks.
+  why_not:
+    A: Approval could stop an intruder's deletion if the director noticed that it was unexpected, but a request shows only
+      a number, so a wrong one would probably be approved.
+    C: A hardware key makes an account much harder to hijack, but the second loss was made by a genuine administrator who
+      had signed in properly.
+    D: Typing the number makes a person stop and think, so it may prevent some mistakes, but an intruder who wants to do
+      harm would simply type it.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

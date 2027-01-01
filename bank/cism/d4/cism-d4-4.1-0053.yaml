@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0053
+subdomain: '4.1'
+difficulty: medium
+stem: A bakery group's recovery plan wipes encrypted servers and restores them from backups within a day, the longest stop
+  that it can afford. Its insurer pays only if the original disks of the affected servers are kept for an examiner, whose
+  work usually takes a week. Which change would BEST allow the group to recover and to be paid?
+options:
+  A: Copy each server's disks before the server is wiped
+  B: Agree with the insurer that an examiner arrives within hours
+  C: Insure against the loss of sales during the examination
+  D: Keep spare disks on which to restore the main servers
+answer: D
+explanation:
+  why_correct: The original disks have to be set aside for about a week, while the servers are needed within a day. With
+    spare disks the group can take the originals out and keep them untouched, and restore the same servers at once. The
+    cost is a stock of disks that may never be used.
+  why_not:
+    A: A copy of a disk is often good enough for an investigation, but this insurer asks for the originals, which would
+      still be wiped.
+    B: An early start shortens the wait, but the examination itself usually takes a week, far longer than the day that the
+      group can afford.
+    C: More cover would repay some of the loss, but the group would still be unable to bake and deliver for a week, which
+      it cannot afford.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

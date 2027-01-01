@@ -1,0 +1,33 @@
+id: cism-d4-4.2-0052
+subdomain: '4.2'
+difficulty: medium
+stem: On a Saturday, a software host sees an intruder using a pharmacy chain's account to probe a database that the host's
+  90 customers share for monthly reports. The chain is dispensing medicines through the same account, and nobody there can
+  be reached. The contract lets the host suspend a customer's service without consent in order to protect others. What should
+  the host do FIRST?
+options:
+  A: Cut the chain's account off from the shared database
+  B: Suspend the chain's service, as the contract permits
+  C: Change the password of the account that the intruder uses
+  D: Watch the intruder while trying to reach the chain
+answer: A
+explanation:
+  why_correct: The danger to the other customers lies in the shared database, which the chain needs only for monthly reports.
+    Cutting the account off from it protects them at once and leaves the pharmacies able to dispense. The intruder in the
+    chain's own service still has to be dealt with, together with the chain.
+  why_not:
+    B: The contract allows it and it would stop the intruder, but pharmacies would be unable to dispense, when a smaller
+      step protects the other customers.
+    C: A new password might shut the intruder out, but the chain uses the same account and cannot be told the new one, so
+      dispensing would stop as well.
+    D: Watching avoids harm to the pharmacies, but the intruder could break into the data of 90 customers before anybody
+      at the chain replies.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

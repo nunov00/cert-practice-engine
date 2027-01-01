@@ -1,0 +1,31 @@
+id: cism-d4-4.2-0054
+subdomain: '4.2'
+difficulty: easy
+stem: Details from an energy supplier's 45-person incident chat have twice reached a journalist. The chat includes eight
+  suppliers, each helping with a different part of the recovery, which needs three more days. Most decisions are made in
+  the chat within minutes. What should the incident manager do?
+options:
+  A: Move the chat to a service that encrypts its messages
+  B: Remove the eight suppliers from the chat, and phone them instead
+  C: Split the chat by task, with only those who need each part
+  D: Replace the chat with two meetings a day for team leaders
+answer: C
+explanation:
+  why_correct: The likeliest source is somebody who is entitled to read the chat, or a message passed on by such a person.
+    Splitting it by task means that each person sees only the part that they work on, so a further leak reveals less and
+    has fewer possible sources, while decisions can still be made within minutes.
+  why_not:
+    A: Encryption protects messages from outsiders on the way, but the details would still be shown to the same 45 people.
+    B: This takes out a group that may include the source, but each supplier is helping with part of the recovery, and phone
+      calls would slow decisions, while the remaining members would still see each detail.
+    D: Meetings with fewer people would limit what gets out, but decisions that now take minutes would wait for hours during
+      the last three days of the recovery.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: obvious
+  checked_by: 2027-01-01-daily-cism-check

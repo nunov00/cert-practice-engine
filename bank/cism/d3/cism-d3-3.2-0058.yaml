@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0058
+subdomain: '3.2'
+difficulty: medium
+stem: A bank's code scanner raises 500 findings a week. Developers may close a finding as a false alarm by themselves, and
+  each team is scored on its open findings. A check shows that a fifth of these closures hid real flaws. Before scoring
+  began, most findings stayed open for months. The security team has three staff. What should the information security manager
+  change?
+options:
+  A: Stop scoring teams on findings that are still open
+  B: Have a second developer in the team confirm each closure
+  C: Have the security team confirm each closure before it counts
+  D: Have security test some closures, and count wrong ones against teams
+answer: D
+explanation:
+  why_correct: The score makes teams act, but it rewards a false closure as much as a real fix. Testing some of the closures,
+    chosen at random, and counting the wrong ones against the team reduces that reward, and three people can manage it.
+  why_not:
+    A: Without the score, teams would have no reason to close a finding falsely, but findings stayed open for months before
+      scoring began.
+    B: A second opinion can catch honest mistakes, but a colleague in the same team shares its score and so has the same
+      reason to agree.
+    C: This gives the most reliable result, but three people could face hundreds of closures a week, and real fixes would
+      wait behind them.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

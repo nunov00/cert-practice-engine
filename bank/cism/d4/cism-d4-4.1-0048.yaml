@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0048
+subdomain: '4.1'
+difficulty: medium
+stem: A surveying firm has room for 40 backup copies of its project files. Intruders in its sector are typically found about
+  seven weeks after they get in. Ordinary losses, such as a deleted folder, are noticed within a day or two, and the firm
+  then needs the previous day's version. After an intrusion, it wants to lose as little work as possible. Which backup schedule
+  BEST prepares the firm for both?
+options:
+  A: One copy a day, kept for the most recent 40 days
+  B: One copy a day for ten days, and one a week for 30 weeks
+  C: One copy a day for 30 days, and one a month for ten months
+  D: One copy a week, kept for the most recent 40 weeks
+answer: B
+explanation:
+  why_correct: 'The two kinds of loss need different things: a copy from yesterday, and a copy from before an intruder arrived.
+    A short run of daily copies meets the first and a long run of weekly copies the second, within the space for 40. The
+    last copy before an intrusion would be no more than about a week older than the intrusion itself.'
+  why_not:
+    A: Daily copies serve ordinary losses well, but the oldest would be less than six weeks old, so after a typical intrusion
+      each copy might date from a time when the intruder was already inside.
+    C: This also reaches back far enough and serves ordinary losses, but the last copy before an intrusion could be up to
+      a month older than the intrusion, so the firm could lose several more weeks of work.
+    D: This reaches back far enough for an intrusion, but after an ordinary loss the firm might get back a version that
+      is almost a week old.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

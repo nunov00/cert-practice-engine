@@ -1,0 +1,32 @@
+id: cism-d3-3.2-0064
+subdomain: '3.2'
+difficulty: medium
+stem: A university is introducing a second sign-in factor. Attackers have been guessing passwords and reading staff mail
+  through an old mail protocol that cannot ask for one. Apart from a few staff who still use old mail programs, only 300
+  office scanners need it, each with its own account that receives no mail. Which step should come FIRST?
+options:
+  A: Require the second factor for administrators
+  B: Require the second factor for staff who handle payments
+  C: Turn off the old protocol except for the scanners' accounts
+  D: Replace the office scanners with models that do not need it
+answer: C
+explanation:
+  why_correct: While the old protocol accepts staff accounts, an attacker with a guessed password can read mail without
+    meeting the second factor. Turning it off for people closes that way in and lets the later steps do their work. The
+    few staff with old programs need help to change, and the scanners' accounts hold no mail to read.
+  why_not:
+    A: Administrators' accounts are usually the first to protect, but mail in them could still be read through the old protocol,
+      which skips the second factor.
+    B: Staff who handle payments are attractive targets, but the factor would not be asked for when an attacker uses the
+      old protocol.
+    D: Replacing the scanners would allow the protocol to be turned off completely, but it takes time and money, and staff
+      accounts would stay open to attack until it was done.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

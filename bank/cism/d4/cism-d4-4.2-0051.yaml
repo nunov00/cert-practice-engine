@@ -1,0 +1,32 @@
+id: cism-d4-4.2-0051
+subdomain: '4.2'
+difficulty: medium
+stem: Last week attackers used a stolen password to enter a ferry company's network and sent a command to erase the booking
+  database. It failed only because the database was switched off for repairs that night. Nothing was lost. The team is still
+  working through 12 improvements from an incident in the autumn. What should the information security manager do about
+  last week's attack?
+options:
+  A: Record it as an attempt without impact, and change the password
+  B: Hold a full incident review of it now
+  C: Add it to the yearly review of attempted attacks on the company
+  D: Finish the 12 improvements, and then review what happened
+answer: B
+explanation:
+  why_correct: The company's defences did not stop this attack; a chance repair did. The same steps would succeed on another
+    night, so the attack deserves the attention that a real loss would receive. The review may also show which of the 12
+    improvements should come first.
+  why_not:
+    A: Changing the password is needed, and rating by actual impact is common, but it would hide the fact that the defences
+      did not stop the attackers from reaching the database.
+    C: A yearly review suits attempts that were blocked as intended, but it would leave these weaknesses open for months.
+    D: Finishing what was started is sound discipline, but the open weaknesses from last week may matter more than some
+      of the 12, and nobody would know until the review.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

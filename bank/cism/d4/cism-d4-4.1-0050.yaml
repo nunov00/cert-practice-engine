@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0050
+subdomain: '4.1'
+difficulty: medium
+stem: In an exercise at a cement maker, responders could not put events in order, because the clocks on plant devices were
+  wrong by different amounts. The devices cannot use a time server and will be replaced in two years. Each clock drifts
+  by up to a minute a day. The devices send their logs to a central store in batches, every few hours. What should be done
+  until then?
+options:
+  A: Set the clock on each device by hand on the first day of the month
+  B: Have the central store record the time at which each log arrives
+  C: Have the central store convert log times to one time zone
+  D: Record daily how far each device's clock is from the right time
+answer: D
+explanation:
+  why_correct: Responders need to work out when an event really happened. If the error of each clock is recorded daily,
+    they can correct the times in its logs to within about a minute, although the clocks themselves stay wrong. It is a
+    daily task, but it changes nothing on the devices.
+  why_not:
+    A: Setting the clocks corrects them for a while, but at up to a minute a day, each could be half an hour wrong before
+      the next setting.
+    B: Arrival times come from one reliable clock, but the logs are sent in batches, so the time of arrival may be hours
+      after the event.
+    C: One time zone removes a common cause of confusion, but it shifts each time by a fixed amount, and the clocks are
+      wrong by amounts that differ and change.
+status: published
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-01-daily-cism-check

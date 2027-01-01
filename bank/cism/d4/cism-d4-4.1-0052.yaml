@@ -1,0 +1,31 @@
+id: cism-d4-4.1-0052
+subdomain: '4.1'
+difficulty: medium
+stem: A group's security centre works from three countries in turn. In an exercise, malware spread within minutes one night
+  through its branch in a fourth country, whose law forbids analysts abroad to see what staff there do on their computers.
+  The branch can afford one analyst, who works in the daytime. How should the group prepare for a real case?
+options:
+  A: Have the branch's analyst on call at night to examine alerts
+  B: Let analysts abroad cut off a computer that raises an alert, seeing only its number
+  C: Send analysts abroad the full alerts with staff names removed
+  D: Hire analysts in the branch to cover nights and weekends
+answer: B
+explanation:
+  why_correct: What has to happen at night is to stop the spread, and this does not require knowing what anybody did. Analysts
+    abroad can cut off a computer that raises an alert while seeing only the computer's number, and the branch's analyst
+    can lawfully examine the activity on it the next day. Some computers will be cut off for nothing.
+  why_not:
+    A: The branch's analyst may lawfully see what staff do, but the malware spread within minutes, before somebody called
+      at home could examine an alert, and one person cannot be on call each night for long.
+    C: Removing names is a common privacy measure, but the analysts would still see what staff do on their computers, which
+      the law forbids.
+    D: Analysts in the branch could see whatever they needed at any hour, but several people would be needed to cover each
+      night and weekend, and the branch can afford one.
+status: draft
+outline_version: 2026-11-03
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-01-daily-cism
+  check_verdict: pending
+  options_only: not_obvious
