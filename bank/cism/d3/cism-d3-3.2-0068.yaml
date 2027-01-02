@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0068
+subdomain: '3.2'
+difficulty: medium
+stem: An insurer belongs to a sector group whose members swap details of attacks, mostly addresses and file names that lose
+  value within days. Members that send little will lose access. The insurer sends almost nothing, as its one specialist lawyer
+  clears each item for customer data, which takes weeks. What should the information security manager propose?
+options:
+  A: Sending items through the group's operator without the insurer's name
+  B: Sending the lawyer a monthly summary of attacks to clear for the group
+  C: Agreeing with the lawyer which kinds of item analysts may send unaided
+  D: Agreeing with the lawyer a two-day limit for clearing each item
+answer: C
+explanation:
+  why_correct: Most items are addresses and file names, and much of this will probably contain no customer data, so the lawyer
+    can judge them once as a kind and not one at a time. Analysts can then send them while they are still useful, and the
+    lawyer sees only the unusual ones. The cost is that an analyst may now and then misjudge an item, so the agreed kinds
+    need clear limits and a check from time to time.
+  why_not:
+    A: Leaving out the name may ease worries about reputation, but an item could still contain customer data and need clearing,
+      and the insurer might get no credit for what it sends.
+    B: One summary a month would take far less of the lawyer's time and can describe trends, but most of the details would
+      have lost their value by the time it was sent.
+    D: A limit would bring items out sooner if it were kept, but one lawyer would still clear each item, and nothing has been
+      done to reduce the work that now takes weeks.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

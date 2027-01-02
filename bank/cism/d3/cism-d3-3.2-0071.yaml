@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0071
+subdomain: '3.2'
+difficulty: medium
+stem: Testers broke into a museum's network twice, once through a ticket kiosk and once through a staff member's email. Each
+  time, they went on to take over the account that copies ticket sales between systems at night. With it they opened donor
+  records and deleted a backup. The museum's engineer can make one change this month. Which should come FIRST?
+options:
+  A: Move the ticket kiosks to a network of their own
+  B: Add a second sign-in factor to staff email accounts
+  C: Limit the copying account to the ticket sales files
+  D: Keep a second backup that network accounts cannot delete
+answer: C
+explanation:
+  why_correct: Both break-ins passed through the same account, and both kinds of harm were done with it. The account needs
+    only the ticket sales files, so limiting it to them interrupts either route before the donor records and the backups are
+    reached. The cost is that the two ways in stay open for now, so an intruder could still get into the network and look
+    for another path.
+  why_not:
+    A: Kiosks stand in public and are an obvious place to start, and this would contain an intruder there, but the route through
+      staff email would still lead to the same account.
+    B: This would make staff email much harder to take over, and staff are a common target, but an intruder at a kiosk could
+      still reach the same account.
+    D: This protects the museum's ability to recover, which may matter most in a serious attack, but the donor records could
+      still be opened by either route.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

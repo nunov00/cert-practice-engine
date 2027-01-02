@@ -1,0 +1,32 @@
+id: cism-d1-1.2-0022
+subdomain: '1.2'
+difficulty: hard
+stem: A toy maker's strategy hands security monitoring and first response to an outside provider. In a trial, the provider
+  caught attacks quickly, mostly at night, but twice shut down the wrong production line while following system notes supplied
+  by the plants. The firm will keep two security staff, working days. Which task should the strategy reserve for them?
+options:
+  A: Rechecking the provider's alerts against the original logs
+  B: Approving the provider's shutdowns of production lines
+  C: Measuring the provider's results against its contract
+  D: Keeping the provider's notes on plant systems accurate
+answer: D
+explanation:
+  why_correct: The provider detected well but acted on wrong information about the plants, which is knowledge the firm holds
+    and the provider lacks. Keeping the notes accurate can be done by day and improves what the provider does at night. The
+    cost is that the provider still decides on shutdowns without anyone from the firm approving them.
+  why_not:
+    A: Rechecking alerts gives the firm its own view of the provider's work, but detection went well in the trial, so this
+      would use scarce staff where the provider is already strong.
+    B: Keeping approval in-house would put plant knowledge into each shutdown, but most attacks came at night, when two staff
+      on day work are not there to approve, so containment could be held up.
+    C: A firm should oversee an outsourced service, and measurement would show further wrong shutdowns. It would count them
+      afterwards, while the provider went on using the same notes.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

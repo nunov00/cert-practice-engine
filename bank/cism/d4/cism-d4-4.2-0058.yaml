@@ -1,0 +1,34 @@
+id: cism-d4-4.2-0058
+subdomain: '4.2'
+difficulty: medium
+stem: Criminals stole names, email addresses and account numbers from a savings bank. They now email customers false bank
+  notices, with a link to a copy of its website. The bank has a current email address for each customer. About two thirds
+  use its app, and letters take a week to arrive. How should the bank warn its customers FIRST?
+options:
+  A: An email without a link, asking them to open the bank's site as usual
+  B: An email with a link, quoting the customer's account number as proof
+  C: A message in the bank's app, shown when the customer next signs in
+  D: A letter to each customer's home, with a phone number for questions
+answer: A
+explanation:
+  why_correct: The false notices are arriving now, so the warning has to reach customers quickly and in a way that does not
+    resemble the trap. An email reaches each of them today, and asking them to open the bank's site in their usual way lets
+    them confirm the warning without trusting the email. Some customers may take it for another false notice, so the app and
+    letters should follow.
+  why_not:
+    B: A personal detail is a familiar way to show that a message is genuine, and a link is convenient. The criminals hold
+      the account numbers too and could send the same kind of email, and the link would make customers more used to following
+      one.
+    C: The app is the channel that criminals would find hardest to imitate, so it is a good second step. About a third of
+      customers do not use it, and others would see the message only when they next sign in.
+    D: A letter reaches customers without the app and is harder to confuse with the false emails. It takes a week, during
+      which customers could give their details to the copied website.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

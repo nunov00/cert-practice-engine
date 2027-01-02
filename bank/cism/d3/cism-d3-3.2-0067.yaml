@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0067
+subdomain: '3.2'
+difficulty: medium
+stem: A hospital group plans a covert test of its monitoring team. Before the last test, the team's manager was told, and
+  analysts were unusually alert that week. In the one before, only the information security manager knew, and the operations
+  director had ward systems shut down before hearing that it was a test. Who else should be told this time?
+options:
+  A: The operations director, who would be asked to approve a shutdown
+  B: The monitoring team's manager, who would direct the analysts' response
+  C: The heads of the wards, who would have to work without their systems
+  D: The service desk lead, who would be first to hear of odd behaviour
+answer: A
+explanation:
+  why_correct: The test has to surprise the analysts, yet somebody must be able to stop their response from harming patient
+    care. The operations director decides on shutdowns and is outside the team being tested, so can hold one back while the
+    analysts carry on as usual. The cost is that the director's own decisions are no longer fully tested, and the director
+    must keep the secret.
+  why_not:
+    B: The manager could stop an overreaction earliest and knows the analysts well, but the analysts were unusually alert
+      when the manager was told last time, so the result might again look better than normal.
+    C: Ward heads could prepare for lost systems and protect patients, but they do not decide on shutdowns, and telling several
+      people makes it more likely that the analysts will hear of the test.
+    D: The desk lead could warn the security manager early, but does not decide on shutdowns, so one could still be ordered
+      before the warning was passed on.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

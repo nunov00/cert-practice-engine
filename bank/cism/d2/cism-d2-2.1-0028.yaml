@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0028
+subdomain: '2.1'
+difficulty: hard
+stem: A mining company's sector group warns that criminals are paying help-desk agents at mining firms to reset passwords.
+  The company's help desk is outsourced, and agents are screened when hired. Its log shows which agent reset which account,
+  but not who asked. What should the information security manager do FIRST to judge whether this is happening at the company?
+options:
+  A: Ask holders of recently reset accounts if they requested it
+  B: Ask the provider to screen its current agents again
+  C: Ask the sector group how the other firms were affected
+  D: Ask the provider to record the requester of each reset
+answer: A
+explanation:
+  why_correct: A paid reset would appear in the log like any other, but the account holder would know that they had not asked
+    for it. Checking recent resets with their holders supplies the missing fact from the company's own cases. The cost is
+    the effort of contacting people, some of whom may not remember, and the questions could alert a dishonest agent.
+  why_not:
+    B: Fresh screening might show money trouble or a criminal record acquired after hiring, but an agent who has just taken
+      a payment may show nothing, and the result would not identify a false reset.
+    C: Details from other firms would help the manager know what to look for and are worth requesting, but they describe events
+      elsewhere and cannot show whether resets here were genuine.
+    D: Recording requesters closes a gap in the log for the future. It tells nothing about resets already made, and a paid
+      agent could enter a false name.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

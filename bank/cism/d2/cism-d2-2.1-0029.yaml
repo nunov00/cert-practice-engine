@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0029
+subdomain: '2.1'
+difficulty: medium
+stem: A maker of crop-spraying drones, on open sale worldwide, has won an army contract. Its engineers will design the army
+  model on the army's own network, and work on the crop model at the office, carrying one laptop between both. Until now its
+  risk register has considered only criminals seeking money. Which new scenario should be assessed FIRST?
+options:
+  A: Activists taking the company's website offline in protest
+  B: A foreign state copying drone designs from the office network
+  C: A foreign state entering the army network through a laptop
+  D: Criminals threatening to publish the army contract's terms
+answer: C
+explanation:
+  why_correct: The contract makes the company interesting to attackers who want military information, and that information
+    sits on the army's network, not in the office. The engineers' laptops, used in both places, could give such attackers
+    a way in. The cost is that assessing this needs the army's cooperation, and the company's other new scenarios wait.
+  why_not:
+    A: A military contract may well draw protest, and this kind of attack is easy to mount. A website outage would be likely
+      to do less harm than an intrusion into a customer's military network.
+    B: This names the new kind of attacker and the asset most people would think of. But the office holds the crop model,
+      which a state could simply buy and take apart, while the army model is designed elsewhere.
+    D: Extortion over contract papers is possible and could embarrass the company, but it comes from attackers the register
+      already considers, and the papers are likely to matter less than the army network.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

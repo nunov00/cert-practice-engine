@@ -1,0 +1,32 @@
+id: cism-d2-2.2-0029
+subdomain: '2.2'
+difficulty: medium
+stem: A clinic chain must keep old consent forms, with signatures that can still be verified, for ten years. The signatures
+  can be verified only in the retired system that created them, which no longer receives security updates. Staff look up a
+  form about twice a month, and may take up to 30 days. Which response would MOST reduce the risk?
+options:
+  A: Move the forms to a supported archive system
+  B: Limit the system to named staff on a separate network
+  C: Keep the system shut down, starting it offline for requests
+  D: Buy security updates for the system from a specialist firm
+answer: C
+explanation:
+  why_correct: Requests are few and can wait, so the system does not have to be running or connected between them. Keeping
+    it shut down and starting it offline takes away most chances to attack it while the signatures can still be verified.
+    The cost is slower, manual look-ups and the need to test now and then that the system still starts.
+  why_not:
+    A: Moving records to a supported system is the usual way to retire an old one and would end the exposure. Here the signatures
+      could no longer be verified once the forms left the system, which the chain has to keep possible.
+    B: A separate network and few users would cut the exposure a good deal and keep look-ups quick. The system would still
+      be running with known weaknesses day and night, for a speed of access that nobody needs.
+    D: Bought updates would fix some weaknesses and keep the signatures usable, but the system would stay running and reachable,
+      and cover from a specialist firm may not last for ten years.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

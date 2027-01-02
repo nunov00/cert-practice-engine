@@ -1,0 +1,34 @@
+id: cism-d4-4.2-0060
+subdomain: '4.2'
+difficulty: medium
+stem: Attackers entered a water company through an unknown flaw in a control product. The company found a setting that blocks
+  the attack. By agreement, product details are confidential except towards public authorities. The vendor prefers to inform
+  customers with its fix next month. The national response centre sends utilities confidential warnings. How should the company
+  BEST help other utilities?
+options:
+  A: Send them the attackers' addresses, without naming the product
+  B: Press the vendor to send its customers the protective setting now
+  C: Prepare a joint notice with the vendor, to go out with the fix
+  D: Give the response centre the details and the protective setting
+answer: D
+explanation:
+  why_correct: Other utilities need to know which product is affected and which setting protects it, and they need it before
+    next month. The response centre may receive these details under the agreement and can pass on a warning in confidence.
+    The company gives up control over the wording and timing, and should tell the vendor what it has reported.
+  why_not:
+    A: This respects the agreement and can help others to notice the same attackers. Addresses are easily changed, and without
+      the product's name the utilities would not know that they have a flaw to protect against.
+    B: The vendor knows who uses the product, and its advice would carry weight, so the request is worth making. Its preference
+      is to wait for the fix, and the company would depend on changing its mind while another route is open now.
+    C: Publishing a flaw together with its fix is a respected practice, because it gives other attackers less time to use
+      it. Here the flaw is already being used and a protective setting exists, so a month of silence leaves the others exposed
+      for less benefit.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

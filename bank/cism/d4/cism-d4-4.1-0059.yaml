@@ -1,0 +1,35 @@
+id: cism-d4-4.1-0059
+subdomain: '4.1'
+difficulty: medium
+stem: In a hospital's ransomware exercises, the incident lead spent most of the time settling disputes between clinical departments
+  over which services to shut down, and relied on the analysts for technical choices. The lead needs a deputy who can take
+  over at any stage of a real incident. Who would be the BEST choice?
+options:
+  A: The head of IT operations, who directs the recovery of systems
+  B: The senior security analyst, who wrote the incident response plan
+  C: The emergency manager, who coordinates departments in major accidents
+  D: The risk manager, who reports serious incidents to the regulator
+answer: C
+explanation:
+  why_correct: The exercises show that the lead's work is mostly to bring departments to a decision, while the analysts supply
+    the technical knowledge. The emergency manager already coordinates the same departments under pressure and is the closest
+    match to that work. The cost is that this person has to learn the response plan and will depend on sound technical advice.
+  why_not:
+    A: This person has seniority and knows the systems, which would matter most if the lead made the technical choices. In
+      a ransomware incident they would also be directing the recovery, so taking over the lead would pull them away from it
+      or leave them with two demanding roles.
+    B: Nobody knows the plan better, and the analyst could take over with little preparation. But the work is mainly settling
+      disputes between departments, which draws on standing and experience that writing the plan does not show, and the analysts
+      would lose a senior member.
+    D: The risk manager understands the hospital's duties and sees beyond a single department. Reporting to a regulator is
+      useful experience, but it is further from settling disputes during an emergency than the work that the emergency manager
+      already does.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

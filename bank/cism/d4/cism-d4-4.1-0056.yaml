@@ -1,0 +1,35 @@
+id: cism-d4-4.1-0056
+subdomain: '4.1'
+difficulty: medium
+stem: If ransomware strikes, a council's response plan shuts down its network, and its continuity plan has staff work from
+  home. Forty staff must approve benefit payments by the next day, in a system hosted by a supplier that accepts connections
+  only from the council's network. Payments change with each week's claims. What should the information security manager arrange
+  in advance?
+options:
+  A: Remote access that stays open for the 40 staff, with stricter sign-in checks
+  B: Desks and computers for the 40 staff at a neighbouring council's offices
+  C: A second approved route to the supplier's system, from laptops kept apart
+  D: Authority for the supplier to repeat the previous week's payments once
+answer: C
+explanation:
+  why_correct: Each plan is reasonable alone, but together they leave the 40 staff without a way into the payment system,
+    because the only route to it runs through the network that is shut down. A second route agreed with the supplier, used
+    from laptops that are kept apart from the council's network, lets them approve the current payments while the network
+    stays down. The council has to pay for the laptops, and keep both them and the route secure and tested.
+  why_not:
+    A: This keeps the exception small and the checks help against stolen passwords. However, the connection would still pass
+      through the council's network, so that network would have to stay partly open during the attack that the response plan
+      tries to stop.
+    B: Another office solves the loss of a workplace and offers clean computers. The supplier would still refuse connections
+      from it, as they would not come from the council's network.
+    D: Repeating a payment run is a known emergency measure and would reach many people on time. Since claims change each
+      week, some people would be paid wrongly and new claimants would be missed, when a second route allows correct payments.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check
