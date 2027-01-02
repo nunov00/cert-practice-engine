@@ -1,0 +1,33 @@
+id: cism-d1-1.2-0021
+subdomain: '1.2'
+difficulty: medium
+stem: A call-centre group's CFO counts a project's benefit only if a budget holder will give up the money saved. The information
+  security manager wants to automate staff accounts. The service desk has pledged its savings to another project. Audit tests
+  access yearly. Operations hires temporary agents whenever new ones wait for accounts, and would accept a smaller budget
+  for them. Which benefit should lead the case?
+options:
+  A: Service desk time saved on account requests
+  B: Temporary cover no longer needed for new agents
+  C: Breach losses avoided through faster account removal
+  D: Audit time saved on testing staff access
+answer: B
+explanation:
+  why_correct: Faster accounts mean fewer temporary agents to cover for new ones, and operations, which pays for them, would
+    accept a smaller budget. That is money a budget holder will give up, as the CFO requires. The cost is that the case leads
+    with staffing rather than security, and the saving depends on accounts really arriving on time.
+  why_not:
+    A: Less handling time would be a real result of automation, but the service desk has already pledged its savings to another
+      project, so the same money could not be counted again.
+    C: Lower breach exposure is the main security reason for the project and belongs in the case, but it is an expected loss,
+      not money that a budget holder has set aside and can give up.
+    D: Audit could give up some budget if testing took less time, but access is tested once a year, so the saving is likely
+      to be small, and nothing shows that audit would give it up.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

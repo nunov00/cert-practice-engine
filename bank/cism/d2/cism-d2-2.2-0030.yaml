@@ -1,0 +1,32 @@
+id: cism-d2-2.2-0030
+subdomain: '2.2'
+difficulty: hard
+stem: One engineer at a water company runs its old billing system, makes changes alone and is the only person with administrator
+  rights. Much of how it works is not written down. A replacement is due in two years, and a competitor has approached the
+  engineer about a job. Which response should the information security manager recommend until then?
+options:
+  A: Assign a second engineer to share the work and the rights
+  B: Offer the engineer a bonus for staying until the replacement
+  C: Have the engineer document the system and deposit the passwords
+  D: Retain a support firm to take over if the engineer leaves
+answer: A
+explanation:
+  why_correct: The company depends on one person both for knowledge and for honest, correct changes. A second engineer who
+    does the work learns what is not written down and can review changes as they are made. The cost is a second person's time
+    for two years on a system that is going away, and the first engineer may need persuading to share.
+  why_not:
+    B: A bonus answers the competitor's approach at modest cost and keeps the knowledge in place. The company would still
+      be exposed if the engineer fell ill or left anyway, and changes would still be made alone.
+    C: Documents and deposited passwords are a sound, cheap step and would help a successor. Nobody else would have practised
+      running the system or be able to tell what had been left out, and changes would still go unreviewed.
+    D: A support firm gives the company someone to call and avoids a second post. It would have to learn a largely unwritten
+      system after the person who knows it had gone, and it adds no check on changes meanwhile.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

@@ -1,0 +1,34 @@
+id: cism-d2-2.1-0027
+subdomain: '2.1'
+difficulty: medium
+stem: Criminals can now copy voices convincingly. A grain trader's payment system releases large sums only after its phone
+  system logs a call from finance to the requesting manager's number in the staff directory, and finance accepts the voice.
+  Managers update their own directory entries online. What should the information security manager examine FIRST when reassessing
+  payment fraud?
+options:
+  A: How well finance staff can recognise a copied voice
+  B: How changes to directory phone numbers are protected
+  C: How much recorded speech by managers is public
+  D: How large a payment can be made without a call
+answer: B
+explanation:
+  why_correct: Finance places the call to the number in the directory, so a copied voice normally helps only if the criminal
+    can receive that call. Changing the manager's directory entry is one way to do that, which makes the protection of those
+    changes central to the new threat. The cost is that other routes, such as a hijacked phone number, still have to be examined
+    afterwards.
+  why_not:
+    A: Recognising voices is the part of the check that the new threat weakens, and it deserves attention. But while the call
+      reaches the real manager, a copied voice is not heard, so what decides the exposure is first who can receive the call.
+    C: Public recordings show which managers would be easiest to copy, which helps to judge likelihood. They do not show whether
+      a copied voice could ever answer the call that finance makes.
+    D: The limit shows how much could be lost on payments outside the check and is worth reviewing, but those payments involve
+      no voice, so it says little about what voice copying changes.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

@@ -1,0 +1,33 @@
+id: cism-d3-3.1-0066
+subdomain: '3.1'
+difficulty: medium
+stem: An airline's AI assistant reads passengers' emails and pays about 3,000 refunds a day, which the airline promises within
+  the hour. Fraudsters wrote emails that talked it into refunding ordinary fares for flights already taken. Their wording
+  changed each time. The booking system records who has flown. Which control would BEST prevent a repeat?
+options:
+  A: Staff approve refunds above a set amount before payment
+  B: A second AI model checks each refund against the passenger's email
+  C: The booking system rejects refunds that its own records do not support
+  D: A filter removes instructions to the assistant from incoming emails
+answer: C
+explanation:
+  why_correct: The assistant can be misled by what it reads, so the decision to pay should rest on something that the sender
+    of an email cannot influence. The booking system already knows whether the flight was taken and can check each refund
+    within the hour. The cost is that refund rules must be built into the booking system, and unusual but valid claims will
+    need another route.
+  why_not:
+    A: Staff approval puts human judgement on the largest payments and limits the worst losses, but these frauds were for
+      ordinary fares, which would probably fall below the amount.
+    B: A second model might notice some odd requests, but it would read the same email that deceived the first, so it could
+      be misled as well.
+    D: A filter may stop known tricks and is a useful extra layer, but the wording changed each time, so some emails would
+      be likely to get through and still lead to a payment.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

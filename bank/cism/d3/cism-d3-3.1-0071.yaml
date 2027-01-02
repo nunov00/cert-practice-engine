@@ -1,0 +1,33 @@
+id: cism-d3-3.1-0071
+subdomain: '3.1'
+difficulty: hard
+stem: Engineers at a payroll software firm can open any customer's records to solve reported faults. Customers answer to their
+  own employees for keeping pay details private, and increasingly ask the firm how it limits access to them. Most faults are
+  solved within hours, but some are passed to engineers overseas to work on overnight. Which access design would BEST meet
+  customers' needs?
+options:
+  A: The customer opens its records for a fault, for a period that it sets
+  B: A support manager opens the records for a fault, for a period that fits it
+  C: Engineers give a fault number to open records, and customers can see the log
+  D: Engineers work on a fault through a screen that the customer shares
+answer: A
+explanation:
+  why_correct: Customers carry the duty to their employees, so they are best placed to decide when somebody outside may see
+    pay details. A period that the customer sets also lets engineers overseas go on working after the customer has gone home.
+    The cost is some delay when nobody at the customer is free to open the records.
+  why_not:
+    B: This limits access to real faults and avoids waiting for the customer, but the firm would be deciding for itself when
+      to see data for which the customer has to answer.
+    C: This is quick, and the log tells customers who looked and why, but they would learn of it only afterwards, when an
+      improper look at pay details can no longer be undone.
+    D: The customer sees and controls what the engineer does, which suits a short fault, but somebody at the customer would
+      have to stay connected while engineers overseas work overnight.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

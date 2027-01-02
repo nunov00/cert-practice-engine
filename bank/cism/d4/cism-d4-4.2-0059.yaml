@@ -1,0 +1,34 @@
+id: cism-d4-4.2-0059
+subdomain: '4.2'
+difficulty: medium
+stem: An intruder took over a help-desk laptop at an insurer, and two weeks later signed in to a finance server with a genuine
+  administrator's account. The help desk connects remotely to most of the insurer's 600 laptops. Examiners can study ten laptops
+  today. Which should they examine FIRST to learn how the intruder reached the server?
+options:
+  A: Laptops that the server's administrators used in those two weeks
+  B: Laptops that the help-desk laptop connected to most in those two weeks
+  C: Laptops that raised the most security alerts in those two weeks
+  D: Laptops of the finance staff who used the server most in those two weeks
+answer: A
+explanation:
+  why_correct: At some point between the two events the intruder gained the use of an administrator's account. The laptops
+    on which the server's administrators worked are likely places for that to have happened, and there are probably few of
+    them. The account may have been stolen elsewhere, so the examiners may need to widen the search if these laptops show
+    nothing.
+  why_not:
+    B: Following connections from the first known laptop is a sound method and may show where the intruder went. The help
+      desk connects to most laptops as part of its work, so the most frequent connections may only reflect ordinary support,
+      and they say nothing about the administrator's account.
+    C: Alerts are a quick guide to machines that may be infected, and they should be checked. An intruder who uses genuine
+      accounts may raise few of them, and an alert alone does not link a laptop to the administrator's account.
+    D: These laptops have a regular connection to the server and could matter if a finance user's account had been used. The
+      intruder signed in as an administrator, so they are a less direct place to look for how that account was obtained.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

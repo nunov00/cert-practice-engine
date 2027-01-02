@@ -1,0 +1,32 @@
+id: cism-d2-2.2-0027
+subdomain: '2.2'
+difficulty: hard
+stem: Attackers are guessing passwords on a mountain rescue service's call-out app. Volunteers sign in on their own phones,
+  often only a few times a year, when an alarm sounds. Their user names match the names on the public team page. A single
+  duty officer runs each rescue. Which response should the information security manager recommend?
+options:
+  A: Lock an account after five wrong passwords
+  B: Slow repeated sign-in attempts from unfamiliar phones
+  C: Require longer passwords, renewed each year
+  D: Alert the duty officer to repeated wrong passwords
+answer: B
+explanation:
+  why_correct: Slowing attempts from phones the app does not know makes guessing far less productive, while a volunteer on
+    their usual phone can still sign in when an alarm sounds. The cost is that a volunteer with a new phone may be delayed,
+    and a patient attacker can still make some guesses.
+  why_not:
+    A: A lockout is a common and effective brake on guessing, but anyone can work out the user names from the team page. An
+      attacker could lock out volunteers on purpose, possibly during a rescue.
+    C: Longer passwords are harder to guess, but people who sign in a few times a year are likely to forget them, and they
+      would find out when an alarm sounds.
+    D: Alerts would reveal an attack in progress and interfere with no one's sign-in, but they leave the guessing unhindered
+      and depend on one officer who may be busy running a rescue.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

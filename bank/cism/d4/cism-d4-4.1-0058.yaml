@@ -1,0 +1,32 @@
+id: cism-d4-4.1-0058
+subdomain: '4.1'
+difficulty: hard
+stem: An investment firm has an emergency administrator password for when company sign-in fails. It must be usable within
+  30 minutes at any hour. Last year an administrator used it alone to read colleagues' email. The firm's password vault uses
+  the company sign-in. One administrator and one duty manager are always on call at home. Where should the password be kept?
+options:
+  A: In two halves, one with the administrators and one with the duty managers
+  B: In the password vault, released when a duty manager approves the request
+  C: In a head-office safe that a duty manager opens for the administrator
+  D: With the on-call administrator, with an alert to the duty manager on use
+answer: A
+explanation:
+  why_correct: 'The password has to work when the sign-in system is down, and no single person should be able to use it. Two
+    people who are always on call can put the halves together by phone within minutes, without the sign-in system. The cost
+    is some upkeep: the password should be changed after each use and when a holder leaves, and both people have to be reachable.'
+  why_not:
+    B: Approval by a second person in a vault is often the best arrangement and leaves a good record. This vault is opened
+      with the company sign-in, so it would probably be out of reach in the very failure for which the password is kept.
+    C: A safe works without the sign-in system and brings in a second person. Both people are on call from home, so a journey
+      to head office at night could easily take longer than 30 minutes.
+    D: This is the quickest arrangement, and the alert makes misuse more likely to be noticed. One administrator could still
+      use the password alone, as happened last year, and the alert would come only afterwards.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

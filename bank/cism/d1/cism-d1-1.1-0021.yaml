@@ -1,0 +1,33 @@
+id: cism-d1-1.1-0021
+subdomain: '1.1'
+difficulty: hard
+stem: A theme park's steering committee decides on exceptions to security standards. Its chair, the chief operating officer,
+  sponsors a new booking system that needs an exception before launch. The other members are operations managers who know
+  the system well and report to the chair. How should the information security manager propose that this request be decided?
+options:
+  A: By the chief executive, on the committee's written advice
+  B: By the other committee members, with the chair absent
+  C: By the full committee, on an outside firm's risk assessment
+  D: By the information security manager, on the members' advice
+answer: A
+explanation:
+  why_correct: The chair has a stake in the launch, and the other members work for the chair, so the committee cannot easily
+    decide this request independently. The chief executive has authority over the chair and can still use what the members
+    know through their advice. The cost is senior time spent on a single exception, and advice that may itself lean towards
+    the sponsor.
+  why_not:
+    B: Stepping out is the usual answer to a conflict of interest and keeps the decision with people who know the system.
+      Here those people report to the absent chair, so they may still feel bound to approve the chair's project.
+    C: An outside assessment gives the committee more neutral evidence, but the decision on that evidence would still be taken
+      by the sponsor and the sponsor's own staff.
+    D: This takes the decision away from the sponsor and uses security expertise, but it makes the security function accept
+      a business risk, which is the role of business leadership.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

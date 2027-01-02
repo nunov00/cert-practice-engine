@@ -1,0 +1,34 @@
+id: cism-d4-4.2-0055
+subdomain: '4.2'
+difficulty: hard
+stem: A port's network manager is leading the containment of an intruder who is still active, and is the only person who understands
+  the old cargo network. Responders now find that the manager switched off an important warning last month, for reasons unknown.
+  The change records are on systems that the manager administers. What should the incident manager do?
+options:
+  A: Copy the records elsewhere, and leave the network manager in the lead
+  B: Keep the network manager in the lead, with a colleague approving changes
+  C: Pass the containment to an outside specialist in old networks
+  D: Move the lead and the access to a colleague, with the network manager advising
+answer: D
+explanation:
+  why_correct: The reason for switching off the warning may be innocent, but until it is known the network manager should
+    neither direct the response nor be able to alter the records. The port still needs this person's knowledge while the intruder
+    is active. Giving a colleague the lead and the access, with the manager advising, meets both needs. Work will be slower,
+    and the advice has to be checked where possible.
+  why_not:
+    A: Copying the records protects the evidence and costs no time in the containment. It still leaves the response in the
+      hands of somebody whose part in the incident is unexplained, and who could steer it or hold back what they know.
+    B: A second person's approval guards against a harmful change and keeps the work moving. The manager would still hold
+      access to the change records and decide which changes are proposed at all.
+    C: An outsider has no part in the matter and would be the better choice if the network were well documented. Here the
+      specialist would have to learn the old cargo network while the intruder is active, without the one person who understands
+      it.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

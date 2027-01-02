@@ -1,0 +1,33 @@
+id: cism-d4-4.1-0057
+subdomain: '4.1'
+difficulty: medium
+stem: A small airline can manage without its check-in system for four hours. The supplier serves 40 airlines and recovers
+  them in groups after a failure. Its latest test report shows recovery in three hours, measured on its two largest customers.
+  What should the airline ask the supplier for FIRST, to judge whether four hours can be met?
+options:
+  A: An independent auditor's confirmation of the results in the test report
+  B: A signed commitment to recover the airline's system within four hours
+  C: An invitation to observe the supplier's next recovery test on site
+  D: The airline's place in the recovery order, and the time for each group
+answer: D
+explanation:
+  why_correct: Three hours is the result for the two largest customers, and the supplier recovers its customers in groups,
+    so a small airline may come back much later. Its place in the order and the time that each group takes show whether four
+    hours is realistic. The answer is partly an estimate, so it should be tested later, but it shows first whether there is
+    a gap to deal with.
+  why_not:
+    A: An auditor would make the report more trustworthy, which matters if its accuracy is in doubt. Even a fully confirmed
+      report would describe the two largest customers and not the small airline.
+    B: A commitment gives the airline a claim and may influence the supplier's priorities. It records what the supplier promises,
+      but does not show whether the supplier can do it for an airline in a later group.
+    C: Observing a test gives first-hand evidence of how the supplier works. The airline would have to wait for the next test,
+      which may again cover only the largest customers, while the recovery order can be asked for now.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

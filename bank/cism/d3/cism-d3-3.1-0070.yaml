@@ -1,0 +1,32 @@
+id: cism-d3-3.1-0070
+subdomain: '3.1'
+difficulty: medium
+stem: A charity runs shelters for people escaping violence. Their case files sit on one server, which staff reach from many
+  systems. If files are opened by an intruder, the charity must tell each person affected. Intruders at similar charities
+  were usually found after about five months. The budget covers one kind of record. Which should the charity keep?
+options:
+  A: Copies of traffic to and from the case server, for eight months
+  B: Sign-ins to each system that staff use, for two years
+  C: Commands run by administrators on each system, for two years
+  D: Files opened on the case server by each account, for one year
+answer: D
+explanation:
+  why_correct: The charity will have to work out whose files were opened, probably months after the event. A year of records
+    showing which account opened which file answers that directly, and holds far less about the people themselves than the
+    files do. The cost is that the charity will see little of how an intruder moved through its other systems.
+  why_not:
+    A: Traffic copies reach back far enough and could show much of what left the server, but they may be unreadable where
+      traffic is encrypted, and where readable they create a second store of the most sensitive files.
+    B: Sign-in records cover each system and could show when and where an intruder got in, but they would not show which files
+      were opened, so the charity might have to warn far more people than were affected.
+    C: These records can reveal an intruder who gains wide control, and they reach back two years, but one who uses an ordinary
+      staff account to read files would leave little trace in them.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

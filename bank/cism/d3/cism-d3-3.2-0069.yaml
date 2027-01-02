@@ -1,0 +1,33 @@
+id: cism-d3-3.2-0069
+subdomain: '3.2'
+difficulty: medium
+stem: A survey of security departments' budgets puts an insurer at twice its peers' average. The board asks why, and will
+  then decide whether to cut. Most peers outsource their IT at a price that includes security work, which the insurer's own
+  security department does. What should the information security manager present FIRST?
+options:
+  A: The main risks that the budget reduces, and what a cut would expose
+  B: The estimated cost of the same security work, at the insurer and at peers
+  C: The number of security staff per 100 employees, at the insurer and at peers
+  D: The losses from security incidents, at the insurer and at peers
+answer: B
+explanation:
+  why_correct: The survey counts department budgets, so security work that peers buy within outsourced IT probably does not
+    appear in their figures. Estimating the cost of the same work on both sides shows how much of the difference is real,
+    which is what the board has asked. The cost is that the peers' side can only be an estimate, and it may still show that
+    the insurer spends more.
+  why_not:
+    A: The board will need this before it decides on a cut, and it is the usual way to defend a budget, but it does not explain
+      why the insurer's figure is twice that of its peers.
+    C: Staff numbers are easy to compare and avoid differences in pay, but people at the peers' outsourcing firms would probably
+      be left out, so the same distortion would return.
+    D: Losses could show whether higher spending brings better results, but they do not explain the gap in spending, and a
+      comparison would rely on what peers disclose about their incidents.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check

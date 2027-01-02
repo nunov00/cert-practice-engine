@@ -1,0 +1,32 @@
+id: cism-d2-2.1-0031
+subdomain: '2.1'
+difficulty: hard
+stem: A tram operator needs a rating of how likely an attack on its signalling system is. The supplier's engineers designed
+  the system and hope to sell an upgrade. The operator's engineers run it daily from manuals that predate several updates.
+  An outside firm knows how signalling is attacked but not this system. Which arrangement gives the MOST reliable rating?
+options:
+  A: The supplier's engineers rate it, and the outside firm reviews the rating
+  B: The outside firm rates it, after questioning the operator's engineers
+  C: The operator's engineers rate it, after questioning the supplier's engineers
+  D: The outside firm rates it, after questioning the supplier's engineers
+answer: D
+explanation:
+  why_correct: A likelihood rating needs knowledge of how such systems are attacked and of how this one is now built. The
+    outside firm brings the first, and the supplier can provide the second. The firm, which has no stated interest in the
+    upgrade, makes the judgment. The cost is that the supplier may still colour its answers, so the firm should ask for evidence.
+  why_not:
+    A: This uses the people who know the design best and adds a check. But the rating would start from a party that may gain
+      from a high one, and a reviewer new to the system would find it hard to challenge.
+    B: This keeps the supplier's interest out and draws on daily experience of the system. The operator's engineers work from
+      manuals older than several updates, so the firm could be rating a design that has since changed.
+    C: The operator's engineers know daily use and could learn the current design by asking. They are not shown to know how
+      signalling is attacked, so they would be poorly placed to judge likelihood or to test the supplier's claims.
+status: published
+outline_version: '2026-11-03'
+sample: false
+provenance:
+  generated_by: claude
+  run_id: 2027-01-02-daily-cism
+  check_verdict: pass
+  options_only: not_obvious
+  checked_by: 2027-01-02-daily-cism-check
