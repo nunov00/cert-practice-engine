@@ -5,9 +5,9 @@ stem: The board of a regional bank asks for one measure showing how ready the ba
   The bank has had no major incident in five years, and its response team handles about thirty minor ones a month. Which measure
   would BEST answer the board?
 options:
-  A: Mean time to contain incidents over the past year
+  A: Time to contain the most serious incidents of the past year
   B: Major-incident exercise results against set targets
-  C: Share of response staff holding current certifications
+  C: Audit results for the response plan against set targets
   D: Share of response playbooks reviewed in the past year
 answer: B
 explanation:
@@ -15,9 +15,11 @@ explanation:
     incident in five years, results from major-incident exercises measured against agreed targets, such as time to escalate
     and to decide, are the closest evidence of how the bank would respond.
   why_not:
-    A: Containment time is a sound outcome measure, but here it comes from minor incidents, which do not test the escalation,
-      decisions and coordination a major incident needs.
-    C: Certifications show individual skills, not whether the bank as a whole can coordinate a response to a major incident.
+    A: Containment time is a sound outcome measure, but with no major incident in five years, the most serious incidents of
+      the past year were still minor ones. They do not test the escalation, decisions and coordination that a major incident
+      needs.
+    C: An audit can show that the plan is complete and kept up to date, but not whether people can carry it out together under
+      pressure.
     D: Reviewed playbooks are current on paper, but a review does not show that people can carry them out under pressure.
 status: draft
 outline_version: '2026-11-03'
@@ -27,4 +29,4 @@ provenance:
   run_id: 2026-12-27-daily-cism
   checked_by: 2026-12-27-daily-cism-check
   check_verdict: pass
-  options_only: obvious
+  options_only: not_obvious
